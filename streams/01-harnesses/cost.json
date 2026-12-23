@@ -13,7 +13,7 @@
     "tool_calls": 112,
     "usd": 7.8721,
     "model": "opus",
-    "minutes": 289.4
+    "minutes": 293.9
    },
    "helpers": [
     {
@@ -291,18 +291,18 @@
     {
      "job": "Attack the stream 01 report",
      "kind": "skeptic",
-     "turns": 20,
+     "turns": 25,
      "start_tokens": 9573,
      "largest": 172739,
-     "fresh": 40,
-     "written": 168342,
-     "reread": 1606044,
-     "out": 18072,
+     "fresh": 50,
+     "written": 198615,
+     "reread": 1730293,
+     "out": 23893,
      "searches": 8,
-     "tool_calls": 54,
-     "usd": 0.8423,
+     "tool_calls": 59,
+     "usd": 0.9886,
      "model": "sonnet",
-     "minutes": 6.8
+     "minutes": 7.6
     },
     {
      "job": "What Claude Code gives by configuration",
@@ -563,11 +563,11 @@
    ]
   }
  },
- "usd_total": 17.92,
+ "usd_total": 18.07,
  "helpers_total": 34,
  "usd_by_model": {
   "opus": 7.87,
-  "sonnet": 5.92,
+  "sonnet": 6.07,
   "haiku": 4.12
  },
  "usd_lead": 7.87
