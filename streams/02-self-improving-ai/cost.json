@@ -35,18 +35,18 @@
     {
      "job": "Read prompt optimisers with few cases",
      "kind": "reader",
-     "turns": 5,
+     "turns": 6,
      "start_tokens": 9408,
-     "largest": 68948,
-     "fresh": 10,
-     "written": 63313,
-     "reread": 118179,
-     "out": 2189,
+     "largest": 87159,
+     "fresh": 12,
+     "written": 81524,
+     "reread": 187125,
+     "out": 5031,
      "searches": 0,
-     "tool_calls": 21,
-     "usd": 0.192,
+     "tool_calls": 25,
+     "usd": 0.2729,
      "model": "sonnet",
-     "minutes": 1.4
+     "minutes": 1.7
     },
     {
      "job": "Harness evolution held-out gains A",
@@ -419,11 +419,11 @@
    ]
   }
  },
- "usd_total": 8.34,
+ "usd_total": 8.42,
  "helpers_total": 25,
  "usd_by_model": {
   "opus": 3.86,
-  "sonnet": 2.71,
+  "sonnet": 2.79,
   "haiku": 1.76
  },
  "usd_lead": 3.86
