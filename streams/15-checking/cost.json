@@ -19,16 +19,16 @@
     {
      "job": "Check packet 1",
      "kind": "general-purpose",
-     "turns": 35,
+     "turns": 36,
      "start_tokens": 18748,
-     "largest": 124927,
-     "fresh": 70,
-     "written": 124925,
-     "reread": 2610161,
-     "out": 11150,
+     "largest": 126042,
+     "fresh": 72,
+     "written": 126040,
+     "reread": 2735086,
+     "out": 11933,
      "searches": 0,
-     "tool_calls": 38,
-     "usd": 0.685,
+     "tool_calls": 39,
+     "usd": 0.7081,
      "model": "sonnet",
      "minutes": 1.6
     },
@@ -147,10 +147,10 @@
    ]
   }
  },
- "usd_total": 4.27,
+ "usd_total": 4.3,
  "helpers_total": 8,
  "usd_by_model": {
-  "sonnet": 4.29
+  "sonnet": 4.31
  },
  "usd_lead": 0.49
 }
