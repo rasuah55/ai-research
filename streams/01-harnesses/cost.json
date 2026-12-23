@@ -131,16 +131,16 @@
     {
      "job": "Small models need what (Haiku)",
      "kind": "scout",
-     "turns": 50,
+     "turns": 51,
      "start_tokens": 7758,
-     "largest": 94348,
-     "fresh": 100,
-     "written": 94346,
-     "reread": 2390876,
-     "out": 30519,
+     "largest": 95284,
+     "fresh": 102,
+     "written": 95282,
+     "reread": 2485222,
+     "out": 31020,
      "searches": 0,
-     "tool_calls": 51,
-     "usd": 0.051,
+     "tool_calls": 52,
+     "usd": 0.0523,
      "model": "haiku",
      "minutes": 16.8
     },
@@ -387,18 +387,18 @@
     {
      "job": "Read time budgets, variance split, Malena",
      "kind": "reader",
-     "turns": 12,
+     "turns": 13,
      "start_tokens": 7608,
-     "largest": 88330,
-     "fresh": 24,
-     "written": 82695,
-     "reread": 523175,
-     "out": 11180,
+     "largest": 90597,
+     "fresh": 26,
+     "written": 84962,
+     "reread": 611503,
+     "out": 11455,
      "searches": 0,
-     "tool_calls": 21,
-     "usd": 0.3709,
+     "tool_calls": 22,
+     "usd": 0.3882,
      "model": "sonnet",
-     "minutes": 1.3
+     "minutes": 1.4
     },
     {
      "job": "Process packs and their evidence",
@@ -446,7 +446,7 @@
      "tool_calls": 12,
      "usd": 0.1194,
      "model": "sonnet",
-     "minutes": 0.2
+     "minutes": 0.3
     },
     {
      "job": "Small models need what (Sonnet)",
@@ -547,11 +547,11 @@
    ]
   }
  },
- "usd_total": 13.3,
+ "usd_total": 13.32,
  "helpers_total": 33,
  "usd_by_model": {
   "opus": 5.02,
-  "sonnet": 4.3,
+  "sonnet": 4.32,
   "haiku": 3.97
  },
  "usd_lead": 5.02
