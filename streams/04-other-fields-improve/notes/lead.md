@@ -10,5 +10,5 @@
 - Trying many versions on the same 10 cases and keeping the best flatters it: 12 equal versions, the best looks like 91% when all are 70%.
 
 ## Trouble
-- Pushing fails since about 22:47 UTC: shallow clone, no common ancestor with origin/main. Asked the coordinating session whether `git fetch --unshallow origin main` is allowed. Work is committed locally only until then.
+- Pushing failed from 22:47 to 22:52 UTC (shallow clone, no common ancestor). Fixed with the new tools/save.sh from the coordinating session.
 - Scout negative-results is back (15 claims). Claim 14 is reported only, and the 34% prior-success figure behind claim 15 was never opened: carry neither as a verdict without a second look.
