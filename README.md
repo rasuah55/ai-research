@@ -4,7 +4,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Where it stands
 
-0 of 15 topics done, 5 running, 0 paused, 10 waiting. 2398 findings saved, 2352 with the quote found in its source by a script. So far 110 helpers have worked on it; at list price all of it would have cost $45. Times are UTC.
+0 of 15 topics done, 6 running, 0 paused, 9 waiting. 2398 findings saved, 2352 with the quote found in its source by a script. So far 110 helpers have worked on it; at list price all of it would have cost $45. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
@@ -22,7 +22,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 | 12 | [Finding what normal search misses](streams/12-finding-what-search-misses/) | Waiting |  |  |  |  |
 | 13 | [Knowing whether it works, and when to stop](streams/13-does-it-work-when-to-stop/) | Waiting |  |  |  |  |
 | 14 | [Choosing the proof before the work](streams/14-proof-before-work/) | Waiting |  |  |  |  |
-| 15 | [Checking our own findings](streams/15-checking/) | Waiting |  |  |  |  |
+| 15 | [Checking our own findings](streams/15-checking/) | **Running** | drawing the sample |  |  | 2026-12-23 22:49 |
 
 ## Latest finding per topic
 
