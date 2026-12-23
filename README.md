@@ -4,7 +4,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Where it stands
 
-0 of 14 topics done, 2 running, 0 paused, 12 waiting. 28 findings saved, 28 with the quote found in its source by a script. Times are UTC.
+0 of 14 topics done, 3 running, 0 paused, 11 waiting. 32 findings saved, 32 with the quote found in its source by a script. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
@@ -15,7 +15,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 | 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | **Running** | scouting |  |  | 2026-12-23 18:03 |
 | 06 | [Compression everywhere else](streams/06-compression-elsewhere/) | Waiting |  |  |  |  |
 | 07 | [Several models on one job](streams/07-several-models/) | Waiting |  |  |  |  |
-| 08 | [A strong brain directing cheap workers](streams/08-strong-brain-cheap-workers/) | Waiting |  |  |  |  |
+| 08 | [A strong brain directing cheap workers](streams/08-strong-brain-cheap-workers/) | **Running** | scouting | 4 of 4 |  | 2026-12-23 18:03 |
 | 09 | [Skills: choosing, loading, indexing, ordering](streams/09-skills-choosing-indexing/) | Waiting |  |  |  |  |
 | 10 | [Decision models and cheap scoring](streams/10-decision-models/) | Waiting |  |  |  |  |
 | 11 | [Psychology and sociology](streams/11-psychology-sociology/) | Waiting |  |  |  |  |
