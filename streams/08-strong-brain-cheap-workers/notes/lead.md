@@ -30,3 +30,10 @@
   - Check bound to evidence before "done": 0 of 66 false finishes against 40 of 66 (2608.23623, synthetic).
   - Strong lead + cheap executors broke permission limits in 12.5% of tasks against 0.6% all-strong (2608.07556). Check each call against the user's ORIGINAL request (costs 1.6 points), do not pass permissions down the chain (costs up to 36.3 points).
   - Plan corrections: 48 to 89% "no search" figure is from 2611.39334 (one author, own product, 50 questions), NOT Compact-Bench. NabaOS 91%/4% is on self-injected errors, and only 78.4% on made-up sources.
+- handoff back. F3 and F6.
+  - Keep where a fact came from in its own field: after a prose briefing only, 76 of 100 answers passed off weak-source claims as solid; a typed source field cut that to 3 of 100 (2611.38579, GPT-4o).
+  - Otherwise format hardly matters: preregistered study (2612.04274) found no effect of full brief against request, or summary against structure, that held across task sets; genuine summaries beat structured handoffs by 7.6 points after an earlier 17-point result reversed. So F6: free text plus a few typed fields (source, status), not a fully structured state. Inference.
+  - Brief contents on a small model: background + procedure + common mistakes +10.6 points on MedQA, passages +3.9, worked examples lowered accuracy (2510.13935).
+  - Loss is worst in the first two or three hops (2612.21020): one layer of workers only. Agrees with the depth-2 harm in rlm.
+  - Plan correction: COPE (2506.11578) is a maths test, goal 30.2%, guideline 23.2%, no help 25.2%. It is not a test of goal-only against step-by-step briefs for workers.
+  - MAST gives shares per failure type, not where errors start. Nobody has measured brief / worker / report / merge shares.
