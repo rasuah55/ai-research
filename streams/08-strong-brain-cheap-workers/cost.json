@@ -2,51 +2,51 @@
  "parts": {
   "2284cf": {
    "lead": {
-    "turns": 28,
+    "turns": 29,
     "start_tokens": 84180,
     "largest": 174484,
-    "fresh": 55,
-    "written": 163517,
-    "reread": 3843275,
-    "out": 22117,
+    "fresh": 57,
+    "written": 166296,
+    "reread": 3955755,
+    "out": 22662,
     "searches": 0,
-    "tool_calls": 46,
-    "usd": 2.5194,
+    "tool_calls": 47,
+    "usd": 2.575,
     "model": "opus",
-    "minutes": 11.1
+    "minutes": 11.2
    },
    "helpers": [
     {
      "job": "Supervision studies in human fields",
      "kind": "scout",
-     "turns": 49,
+     "turns": 50,
      "start_tokens": 7701,
-     "largest": 95771,
-     "fresh": 98,
-     "written": 89744,
-     "reread": 2724611,
-     "out": 30069,
+     "largest": 98010,
+     "fresh": 100,
+     "written": 91983,
+     "reread": 2820380,
+     "out": 30812,
      "searches": 7,
-     "tool_calls": 67,
-     "usd": 0.1235,
+     "tool_calls": 68,
+     "usd": 0.1251,
      "model": "haiku",
-     "minutes": 9.5
+     "minutes": 9.6
     },
     {
      "job": "Orchestrator with cheap workers papers",
      "kind": "scout",
-     "turns": 20,
+     "turns": 21,
      "start_tokens": 7779,
-     "largest": 69725,
-     "fresh": 40,
-     "written": 63698,
-     "reread": 800567,
-     "out": 16511,
+     "largest": 71644,
+     "fresh": 42,
+     "written": 65617,
+     "reread": 870290,
+     "out": 17258,
      "searches": 0,
-     "tool_calls": 29,
-     "usd": 0.0242,
+     "tool_calls": 31,
+     "usd": 0.0255,
      "model": "haiku",
-     "minutes": 9.5
+     "minutes": 9.6
     },
     {
      "job": "Prose-first vs strict JSON workers",
@@ -62,7 +62,7 @@
      "tool_calls": 32,
      "usd": 0.0381,
      "model": "haiku",
-     "minutes": 9.3
+     "minutes": 9.6
     },
     {
      "job": "Escalation: checks vs confidence",
@@ -179,18 +179,18 @@
     {
      "job": "Planner vs executor strength ablations",
      "kind": "scout",
-     "turns": 6,
+     "turns": 8,
      "start_tokens": 7722,
-     "largest": 28486,
-     "fresh": 12,
-     "written": 22459,
-     "reread": 93266,
-     "out": 2989,
+     "largest": 32336,
+     "fresh": 16,
+     "written": 26309,
+     "reread": 151297,
+     "out": 3455,
      "searches": 0,
-     "tool_calls": 10,
-     "usd": 0.0052,
+     "tool_calls": 12,
+     "usd": 0.0065,
      "model": "haiku",
-     "minutes": 9.5
+     "minutes": 9.6
     },
     {
      "job": "Vendor subagent cost tests",
@@ -211,18 +211,18 @@
     {
      "job": "Strong model as offline compiler",
      "kind": "scout",
-     "turns": 17,
+     "turns": 18,
      "start_tokens": 7747,
-     "largest": 53470,
-     "fresh": 34,
-     "written": 47443,
-     "reread": 475091,
-     "out": 11362,
+     "largest": 57728,
+     "fresh": 36,
+     "written": 51701,
+     "reread": 528559,
+     "out": 13110,
      "searches": 1,
-     "tool_calls": 31,
-     "usd": 0.0264,
+     "tool_calls": 33,
+     "usd": 0.0283,
      "model": "haiku",
-     "minutes": 9.4
+     "minutes": 9.5
     },
     {
      "job": "Management, delegation, span of control",
@@ -270,23 +270,23 @@
      "tool_calls": 31,
      "usd": 0.0672,
      "model": "haiku",
-     "minutes": 9.4
+     "minutes": 9.6
     },
     {
      "job": "Effort setting vs output caps",
      "kind": "scout",
-     "turns": 43,
+     "turns": 44,
      "start_tokens": 7720,
-     "largest": 139304,
-     "fresh": 86,
-     "written": 133277,
-     "reread": 3369187,
-     "out": 28304,
+     "largest": 141882,
+     "fresh": 88,
+     "written": 135855,
+     "reread": 3508489,
+     "out": 29619,
      "searches": 8,
-     "tool_calls": 57,
-     "usd": 0.2452,
+     "tool_calls": 58,
+     "usd": 0.2571,
      "model": "haiku",
-     "minutes": 9.5
+     "minutes": 9.7
     },
     {
      "job": "Prices, DeepSeek data handling, model scores",
@@ -318,7 +318,7 @@
      "tool_calls": 35,
      "usd": 0.0608,
      "model": "haiku",
-     "minutes": 9.4
+     "minutes": 9.7
     },
     {
      "job": "Advisor strategy evidence",
@@ -371,11 +371,11 @@
    ]
   }
  },
- "usd_total": 4.45,
+ "usd_total": 4.52,
  "helpers_total": 22,
  "usd_by_model": {
-  "opus": 2.52,
-  "haiku": 1.93
+  "opus": 2.58,
+  "haiku": 1.96
  },
- "usd_lead": 2.52
+ "usd_lead": 2.58
 }
