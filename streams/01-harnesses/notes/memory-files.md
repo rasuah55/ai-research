@@ -4,7 +4,7 @@ Claims are in streams/01-harnesses/claims/memory-files.jsonl (IDs 01-memory-file
 
 ## What exists
 - Controlled study of context files (2602.11988, Gloaguen et al., v3): developer-written and LLM-written AGENTS.md on SWE-bench Lite and CTXbench, four models (-01, -02, -03, -06, -07).
-- Rule-violation study (2612.09551, v4): one model (gpt-out-120b in OpenClaw), 1,138 runs; owner rules placed in system prompt, in chat, or just before the task (-08, -09, -10).
+- Rule-violation study (2612.09551, v4): one model (gpt-oss-120b in OpenClaw), 1,138 runs; owner rules placed in system prompt, in chat, or just before the task (-08, -09, -10).
 - Instruction-file conflicts (2612.00485) and wording/compliance (2611.04367) (-11, -12, -18, -19).
 - Efficiency on Codex (2601.20404) and a two-agent ablation (REALM) (-14, -15, -16).
 - Stale instructions (2611.09802) and real-commit adherence (2611.13709) (-20, -21, -22).
