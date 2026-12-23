@@ -2,18 +2,18 @@
  "parts": {
   "56077e": {
    "lead": {
-    "turns": 58,
+    "turns": 60,
     "start_tokens": 84119,
     "largest": 171551,
-    "fresh": 119,
-    "written": 368785,
-    "reread": 6483210,
-    "out": 52760,
+    "fresh": 123,
+    "written": 372844,
+    "reread": 6699173,
+    "out": 53007,
     "searches": 0,
-    "tool_calls": 89,
-    "usd": 5.3026,
+    "tool_calls": 90,
+    "usd": 5.3832,
     "model": "opus",
-    "minutes": 294.3
+    "minutes": 296.0
    },
    "helpers": [
     {
@@ -307,18 +307,18 @@
     {
      "job": "Second reading, packet 4",
      "kind": "checker",
-     "turns": 1,
+     "turns": 26,
      "start_tokens": 7733,
-     "largest": 7733,
-     "fresh": 2,
-     "written": 3306,
-     "reread": 4425,
-     "out": 73,
+     "largest": 100235,
+     "fresh": 52,
+     "written": 95808,
+     "reread": 1180987,
+     "out": 13571,
      "searches": 0,
-     "tool_calls": 1,
-     "usd": 0.0094,
+     "tool_calls": 34,
+     "usd": 0.4934,
      "model": "sonnet",
-     "minutes": 3.3
+     "minutes": 4.9
     },
     {
      "job": "Long sessions and self-managed context",
@@ -403,34 +403,34 @@
     {
      "job": "Second reading, packet 2",
      "kind": "checker",
-     "turns": 1,
+     "turns": 26,
      "start_tokens": 7735,
-     "largest": 7735,
-     "fresh": 2,
-     "written": 3308,
-     "reread": 4425,
-     "out": 87,
+     "largest": 94931,
+     "fresh": 52,
+     "written": 90504,
+     "reread": 1365951,
+     "out": 12317,
      "searches": 0,
-     "tool_calls": 1,
-     "usd": 0.0096,
+     "tool_calls": 30,
+     "usd": 0.4861,
      "model": "sonnet",
-     "minutes": 3.3
+     "minutes": 4.7
     },
     {
      "job": "Second reading, packet 3",
      "kind": "checker",
-     "turns": 1,
+     "turns": 31,
      "start_tokens": 7739,
-     "largest": 7739,
-     "fresh": 2,
-     "written": 3312,
-     "reread": 4425,
-     "out": 87,
+     "largest": 137610,
+     "fresh": 62,
+     "written": 133183,
+     "reread": 2130772,
+     "out": 12679,
      "searches": 0,
-     "tool_calls": 1,
-     "usd": 0.0096,
+     "tool_calls": 38,
+     "usd": 0.6729,
      "model": "sonnet",
-     "minutes": 3.3
+     "minutes": 4.9
     },
     {
      "job": "WHISPER prompt endings",
@@ -515,28 +515,28 @@
     {
      "job": "Second reading, packet 1",
      "kind": "checker",
-     "turns": 1,
+     "turns": 24,
      "start_tokens": 7733,
-     "largest": 7733,
-     "fresh": 2,
-     "written": 3306,
-     "reread": 4425,
-     "out": 73,
+     "largest": 98524,
+     "fresh": 48,
+     "written": 94097,
+     "reread": 1195866,
+     "out": 11241,
      "searches": 0,
-     "tool_calls": 1,
-     "usd": 0.0094,
+     "tool_calls": 28,
+     "usd": 0.4673,
      "model": "sonnet",
-     "minutes": 3.3
+     "minutes": 4.9
     }
    ]
   }
  },
- "usd_total": 12.58,
+ "usd_total": 14.74,
  "helpers_total": 32,
  "usd_by_model": {
-  "opus": 5.3,
-  "sonnet": 5.71,
+  "opus": 5.38,
+  "sonnet": 7.79,
   "haiku": 1.56
  },
- "usd_lead": 5.3
+ "usd_lead": 5.38
 }
