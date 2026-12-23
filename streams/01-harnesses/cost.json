@@ -2,18 +2,18 @@
  "parts": {
   "6b56c5": {
    "lead": {
-    "turns": 45,
+    "turns": 46,
     "start_tokens": 84206,
     "largest": 210044,
-    "fresh": 96,
-    "written": 467992,
-    "reread": 6165976,
-    "out": 41139,
+    "fresh": 98,
+    "written": 469496,
+    "reread": 6255231,
+    "out": 41385,
     "searches": 0,
-    "tool_calls": 90,
-    "usd": 5.8003,
+    "tool_calls": 92,
+    "usd": 5.8351,
     "model": "opus",
-    "minutes": 20.8
+    "minutes": 20.9
    },
    "helpers": [
     {
@@ -195,18 +195,18 @@
     {
      "job": "Read non-coding harness gains",
      "kind": "reader",
-     "turns": 14,
+     "turns": 15,
      "start_tokens": 9363,
-     "largest": 90708,
-     "fresh": 28,
-     "written": 85073,
-     "reread": 645247,
-     "out": 11010,
+     "largest": 93084,
+     "fresh": 30,
+     "written": 87449,
+     "reread": 735953,
+     "out": 11795,
      "searches": 1,
-     "tool_calls": 24,
-     "usd": 0.3974,
+     "tool_calls": 25,
+     "usd": 0.4202,
      "model": "sonnet",
-     "minutes": 1.7
+     "minutes": 1.8
     },
     {
      "job": "Parts thrown away as models improve",
@@ -446,7 +446,7 @@
      "tool_calls": 25,
      "usd": 0.3945,
      "model": "sonnet",
-     "minutes": 1.6
+     "minutes": 1.9
     },
     {
      "job": "Small models need what (Sonnet)",
@@ -494,7 +494,7 @@
      "tool_calls": 64,
      "usd": 0.1814,
      "model": "haiku",
-     "minutes": 18.1
+     "minutes": 18.5
     },
     {
      "job": "Harness effects outside coding",
@@ -547,12 +547,12 @@
    ]
   }
  },
- "usd_total": 14.95,
+ "usd_total": 15.01,
  "helpers_total": 33,
  "usd_by_model": {
-  "opus": 5.8,
-  "sonnet": 5.03,
+  "opus": 5.84,
+  "sonnet": 5.05,
   "haiku": 4.11
  },
- "usd_lead": 5.8
+ "usd_lead": 5.84
 }
