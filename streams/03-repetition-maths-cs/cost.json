@@ -2,16 +2,16 @@
  "parts": {
   "72dfac": {
    "lead": {
-    "turns": 18,
+    "turns": 20,
     "start_tokens": 84086,
     "largest": 174543,
-    "fresh": 36,
-    "written": 180024,
-    "reread": 2218681,
-    "out": 26291,
+    "fresh": 40,
+    "written": 182639,
+    "reread": 2342890,
+    "out": 26776,
     "searches": 0,
-    "tool_calls": 40,
-    "usd": 2.4099,
+    "tool_calls": 41,
+    "usd": 2.4654,
     "model": "opus",
     "minutes": 6.2
    },
@@ -67,18 +67,18 @@
     {
      "job": "Policy iteration and AlphaZero",
      "kind": "scout",
-     "turns": 12,
+     "turns": 13,
      "start_tokens": 7805,
-     "largest": 41731,
-     "fresh": 24,
-     "written": 35704,
-     "reread": 269176,
-     "out": 7119,
+     "largest": 42906,
+     "fresh": 26,
+     "written": 36879,
+     "reread": 310905,
+     "out": 9558,
      "searches": 2,
-     "tool_calls": 19,
-     "usd": 0.0307,
+     "tool_calls": 23,
+     "usd": 0.0325,
      "model": "haiku",
-     "minutes": 4.6
+     "minutes": 4.7
     },
     {
      "job": "Tiered JIT, deoptimisation, PGO",
@@ -142,7 +142,7 @@
      "tool_calls": 23,
      "usd": 0.0823,
      "model": "haiku",
-     "minutes": 4.6
+     "minutes": 4.7
     },
     {
      "job": "Bandits, racing, best arm",
@@ -163,18 +163,18 @@
     {
      "job": "Library learning by compression",
      "kind": "scout",
-     "turns": 7,
+     "turns": 8,
      "start_tokens": 7788,
-     "largest": 28799,
-     "fresh": 14,
-     "written": 22772,
-     "reread": 117728,
-     "out": 2539,
+     "largest": 30614,
+     "fresh": 16,
+     "written": 24587,
+     "reread": 146525,
+     "out": 5199,
      "searches": 0,
-     "tool_calls": 13,
-     "usd": 0.0053,
+     "tool_calls": 14,
+     "usd": 0.0071,
      "model": "haiku",
-     "minutes": 4.5
+     "minutes": 4.6
     },
     {
      "job": "Boosting and majority votes",
@@ -211,18 +211,18 @@
     {
      "job": "Stochastic approximation and EM",
      "kind": "scout",
-     "turns": 10,
+     "turns": 11,
      "start_tokens": 7790,
-     "largest": 38788,
-     "fresh": 20,
-     "written": 32761,
-     "reread": 223678,
-     "out": 8403,
+     "largest": 42207,
+     "fresh": 22,
+     "written": 36180,
+     "reread": 262464,
+     "out": 10328,
      "searches": 3,
-     "tool_calls": 22,
-     "usd": 0.0405,
+     "tool_calls": 23,
+     "usd": 0.0423,
      "model": "haiku",
-     "minutes": 4.6
+     "minutes": 4.7
     },
     {
      "job": "Self-reference limits: L\u00f6b, Rice",
@@ -286,7 +286,7 @@
      "tool_calls": 6,
      "usd": 0.002,
      "model": "haiku",
-     "minutes": 4.3
+     "minutes": 4.8
     },
     {
      "job": "Iterative refinement limits",
@@ -371,12 +371,12 @@
    ]
   }
  },
- "usd_total": 3.02,
+ "usd_total": 3.08,
  "helpers_total": 22,
  "usd_by_model": {
-  "opus": 2.41,
+  "opus": 2.47,
   "haiku": 0.54,
   "sonnet": 0.05
  },
- "usd_lead": 2.41
+ "usd_lead": 2.47
 }
