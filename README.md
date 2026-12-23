@@ -4,15 +4,15 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Where it stands
 
-0 of 15 topics done, 6 running, 0 paused, 9 waiting. 2398 findings saved, 2352 with the quote found in its source by a script. So far 110 helpers have worked on it; at list price all of it would have cost $45. Times are UTC.
+0 of 15 topics done, 6 running, 0 paused, 9 waiting. 2415 findings saved, 2369 with the quote found in its source by a script. So far 110 helpers have worked on it; at list price all of it would have cost $45. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
 | 01 | [Harnesses people have built](streams/01-harnesses/) | **Running** | skeptic on draft | 751 of 790 | [report](streams/01-harnesses/report.md) | 2026-12-23 22:47 |
 | 02 | [AI that improves itself](streams/02-self-improving-ai/) | **Running** | 5 readers in, 3 readers and 1 digger out | 520 of 520 |  | 2026-12-23 22:46 |
-| 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | **Running** | scouting; simulations done | 47 of 47 |  | 2026-12-23 22:47 |
+| 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | **Running** | scouting; simulations done | 60 of 60 |  | 2026-12-23 22:47 |
 | 04 | [How every other field improves itself](streams/04-other-fields-improve/) | Waiting |  |  |  |  |
-| 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | **Running** | wave 2 running: 1 digger, 5 readers | 486 of 488 |  | 2026-12-23 22:45 |
+| 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | **Running** | wave 2 running: 1 digger, 5 readers | 490 of 492 |  | 2026-12-23 22:45 |
 | 06 | [Compression everywhere else](streams/06-compression-elsewhere/) | Waiting |  |  |  |  |
 | 07 | [Several models on one job](streams/07-several-models/) | Waiting |  |  |  |  |
 | 08 | [A strong brain directing cheap workers](streams/08-strong-brain-cheap-workers/) | **Running** | reading | 548 of 553 |  | 2026-12-23 22:46 |
