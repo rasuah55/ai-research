@@ -13,22 +13,22 @@
     "tool_calls": 54,
     "usd": 2.7954,
     "model": "opus",
-    "minutes": 12.5
+    "minutes": 12.6
    },
    "helpers": [
     {
      "job": "Read HarnessTax against rerun study",
      "kind": "reader",
-     "turns": 2,
+     "turns": 3,
      "start_tokens": 7646,
-     "largest": 18451,
-     "fresh": 4,
-     "written": 14054,
-     "reread": 12039,
-     "out": 406,
+     "largest": 36355,
+     "fresh": 6,
+     "written": 31958,
+     "reread": 30488,
+     "out": 721,
      "searches": 0,
-     "tool_calls": 4,
-     "usd": 0.0404,
+     "tool_calls": 6,
+     "usd": 0.0902,
      "model": "sonnet",
      "minutes": 0.1
     },
@@ -99,16 +99,16 @@
     {
      "job": "Read the strongest big-swing papers",
      "kind": "reader",
-     "turns": 1,
+     "turns": 2,
      "start_tokens": 7731,
-     "largest": 7731,
-     "fresh": 2,
-     "written": 3334,
-     "reread": 4395,
-     "out": 231,
+     "largest": 22131,
+     "fresh": 4,
+     "written": 17734,
+     "reread": 12124,
+     "out": 541,
      "searches": 0,
-     "tool_calls": 2,
-     "usd": 0.0111,
+     "tool_calls": 6,
+     "usd": 0.051,
      "model": "sonnet",
      "minutes": 0.1
     },
@@ -158,23 +158,23 @@
      "tool_calls": 25,
      "usd": 0.0264,
      "model": "haiku",
-     "minutes": 10.0
+     "minutes": 10.1
     },
     {
      "job": "Long-running work evidence",
      "kind": "scout",
-     "turns": 25,
+     "turns": 26,
      "start_tokens": 7747,
-     "largest": 74942,
-     "fresh": 50,
-     "written": 76660,
-     "reread": 1023185,
-     "out": 19650,
+     "largest": 78075,
+     "fresh": 52,
+     "written": 79793,
+     "reread": 1098125,
+     "out": 19880,
      "searches": 11,
-     "tool_calls": 45,
-     "usd": 0.1396,
+     "tool_calls": 46,
+     "usd": 0.1409,
      "model": "haiku",
-     "minutes": 10.0
+     "minutes": 10.1
     },
     {
      "job": "Parts thrown away as models improve",
@@ -195,18 +195,18 @@
     {
      "job": "Map open-source harnesses",
      "kind": "scout",
-     "turns": 34,
+     "turns": 35,
      "start_tokens": 7782,
-     "largest": 60910,
-     "fresh": 68,
-     "written": 60908,
-     "reread": 1262568,
-     "out": 21589,
+     "largest": 62268,
+     "fresh": 70,
+     "written": 62266,
+     "reread": 1323476,
+     "out": 22112,
      "searches": 0,
-     "tool_calls": 44,
-     "usd": 0.031,
+     "tool_calls": 45,
+     "usd": 0.0321,
      "model": "haiku",
-     "minutes": 10.0
+     "minutes": 10.1
     },
     {
      "job": "Headless DeepSeek workers under Claude Code",
@@ -371,18 +371,18 @@
     {
      "job": "Big harness swings (Haiku)",
      "kind": "scout",
-     "turns": 29,
+     "turns": 30,
      "start_tokens": 7808,
-     "largest": 86068,
-     "fresh": 58,
-     "written": 86066,
-     "reread": 1349544,
-     "out": 19725,
-     "searches": 6,
-     "tool_calls": 46,
-     "usd": 0.0941,
+     "largest": 88269,
+     "fresh": 60,
+     "written": 88267,
+     "reread": 1435610,
+     "out": 20334,
+     "searches": 8,
+     "tool_calls": 49,
+     "usd": 0.1156,
      "model": "haiku",
-     "minutes": 10.0
+     "minutes": 10.1
     },
     {
      "job": "Noise and statistics in harness tests",
@@ -414,7 +414,7 @@
      "tool_calls": 21,
      "usd": 0.0324,
      "model": "haiku",
-     "minutes": 8.1
+     "minutes": 10.1
     },
     {
      "job": "Deep research and science harnesses",
@@ -435,28 +435,28 @@
     {
      "job": "Ablations: verification and retries",
      "kind": "scout",
-     "turns": 23,
+     "turns": 25,
      "start_tokens": 7718,
-     "largest": 55999,
-     "fresh": 46,
-     "written": 55997,
-     "reread": 719637,
-     "out": 9981,
+     "largest": 58474,
+     "fresh": 50,
+     "written": 58472,
+     "reread": 833246,
+     "out": 10424,
      "searches": 0,
-     "tool_calls": 23,
-     "usd": 0.0192,
+     "tool_calls": 25,
+     "usd": 0.0209,
      "model": "haiku",
      "minutes": 10.1
     }
    ]
   }
  },
- "usd_total": 6.07,
+ "usd_total": 6.19,
  "helpers_total": 27,
  "usd_by_model": {
   "opus": 2.8,
-  "sonnet": 1.14,
-  "haiku": 2.12
+  "sonnet": 1.23,
+  "haiku": 2.15
  },
  "usd_lead": 2.8
 }
