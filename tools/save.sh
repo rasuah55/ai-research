@@ -5,6 +5,8 @@ cd "$(dirname "${BASH_SOURCE[0]}")/.." || exit 0
 [ -d .git ] || exit 0
 msg="${1:-Save progress}"
 target=$(cat .git/save_branch 2>/dev/null || echo main)
+# Helpers finish every few seconds in a big wave. One save a minute is enough for them; the timer takes the rest.
+if [ "$msg" = "Save after a helper finished" ] && [ -n "$(find .git/last_save -newermt '-60 seconds' 2>/dev/null)" ]; then exit 0; fi
 exec 9>>.git/save.lock
 flock -w 100 9 || { echo "Another save is running; it will take these changes with it."; exit 0; }
 git checkout -q -- README.md 2>/dev/null
@@ -28,7 +30,7 @@ onto() {   # git can't merge (history cleaned, shallow copy): take GitHub's vers
   git reset -q --soft "origin/$target" && git checkout -q "origin/$target" -- . ":(exclude)$mine" && git add -A -- "$mine" && check
   git diff --cached --quiet || commit "$msg"
 }
-for i in 1 2 3 4 5 6; do
+for i in 1 2 3 4 5 6 7 8 9 10; do
   git fetch -q origin "$target" 2>/dev/null
   if git rev-parse -q --verify "origin/$target" >/dev/null && ! git merge-base --is-ancestor "origin/$target" HEAD 2>/dev/null; then
     if ! why=$(git merge -q --no-edit -m "Bring in other sessions' work" "origin/$target" 2>&1); then
@@ -37,11 +39,12 @@ for i in 1 2 3 4 5 6; do
     fi
   fi
   made=0
-  [ "${AUTOSAVE:-}" = 1 ] || python3 tools/track.py build   # small automatic saves leave the tracker page alone
+  # The tracker page is rebuilt when a state was set (tools/track.py leaves a note), and by the coordinating session. All others leave it alone, so that saves rarely collide.
+  if [ -f .git/readme_due ] || [ -f .git/coordinator ]; then python3 tools/track.py build; fi
   if ! git diff --quiet -- README.md || ! git ls-files --error-unmatch README.md >/dev/null 2>&1; then git add README.md; commit "Update the tracker"; made=1; fi
-  if err=$(git push -q origin "HEAD:$target" 2>&1); then echo "Saved to $target: $msg"; [ $held = 1 ] && exit "${SAVE_FAIL_CODE:-1}"; exit 0; fi
+  if err=$(git push -q origin "HEAD:$target" 2>&1); then touch .git/last_save; rm -f .git/readme_due; echo "Saved to $target: $msg"; [ $held = 1 ] && exit "${SAVE_FAIL_CODE:-1}"; exit 0; fi
   if [ $made = 1 ]; then git reset -q --soft HEAD~1; git checkout -q HEAD -- README.md 2>/dev/null; fi
-  sleep $((i * 2 + RANDOM % 4))
+  sleep "$((RANDOM % (i < 5 ? 2 * i : 10))).$((RANDOM % 10))"
 done
 echo "Committed here, but the push failed: $err"
 exit "${SAVE_FAIL_CODE:-1}"
