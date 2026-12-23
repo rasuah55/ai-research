@@ -2,20 +2,36 @@
  "parts": {
   "610359": {
    "lead": {
-    "turns": 37,
+    "turns": 39,
     "start_tokens": 84094,
     "largest": 172846,
-    "fresh": 82,
-    "written": 174197,
-    "reread": 3769271,
-    "out": 22316,
+    "fresh": 86,
+    "written": 198746,
+    "reread": 3964349,
+    "out": 26701,
     "searches": 0,
-    "tool_calls": 56,
-    "usd": 2.5941,
+    "tool_calls": 62,
+    "usd": 2.9172,
     "model": "opus",
-    "minutes": 11.2
+    "minutes": 11.9
    },
    "helpers": [
+    {
+     "job": "Dig: how often fixes break other things",
+     "kind": "digger",
+     "turns": 3,
+     "start_tokens": 10039,
+     "largest": 23589,
+     "fresh": 6,
+     "written": 19192,
+     "reread": 34576,
+     "out": 1168,
+     "searches": 1,
+     "tool_calls": 6,
+     "usd": 0.0731,
+     "model": "sonnet",
+     "minutes": 1.8
+    },
     {
      "job": "Learning curves and forgetting",
      "kind": "scout",
@@ -51,18 +67,18 @@
     {
      "job": "Control theory and cybernetics",
      "kind": "scout",
-     "turns": 30,
+     "turns": 36,
      "start_tokens": 7737,
-     "largest": 66021,
-     "fresh": 60,
-     "written": 59994,
-     "reread": 1180922,
-     "out": 17236,
-     "searches": 6,
-     "tool_calls": 45,
-     "usd": 0.0879,
+     "largest": 75253,
+     "fresh": 72,
+     "written": 69226,
+     "reread": 1601322,
+     "out": 21203,
+     "searches": 7,
+     "tool_calls": 52,
+     "usd": 0.1053,
      "model": "haiku",
-     "minutes": 10.0
+     "minutes": 10.6
     },
     {
      "job": "Biology: error threshold, selection",
@@ -142,7 +158,23 @@
      "tool_calls": 43,
      "usd": 0.1197,
      "model": "haiku",
-     "minutes": 8.8
+     "minutes": 10.7
+    },
+    {
+     "job": "Read: checklist trials, controlled against uncontrolled",
+     "kind": "reader",
+     "turns": 4,
+     "start_tokens": 9483,
+     "largest": 24939,
+     "fresh": 8,
+     "written": 20542,
+     "reread": 42755,
+     "out": 1311,
+     "searches": 1,
+     "tool_calls": 6,
+     "usd": 0.0788,
+     "model": "sonnet",
+     "minutes": 1.8
     },
     {
      "job": "How rulebooks grow and get pruned",
@@ -175,6 +207,22 @@
      "usd": 0.136,
      "model": "haiku",
      "minutes": 6.4
+    },
+    {
+     "job": "Read: do lessons libraries get used",
+     "kind": "reader",
+     "turns": 9,
+     "start_tokens": 9610,
+     "largest": 59627,
+     "fresh": 18,
+     "written": 55230,
+     "reread": 248076,
+     "out": 2606,
+     "searches": 0,
+     "tool_calls": 16,
+     "usd": 0.189,
+     "model": "sonnet",
+     "minutes": 1.9
     },
     {
      "job": "Negative results across improvement",
@@ -225,6 +273,22 @@
      "minutes": 9.7
     },
     {
+     "job": "Read: how often ideas win, when to keep",
+     "kind": "reader",
+     "turns": 7,
+     "start_tokens": 9676,
+     "largest": 48019,
+     "fresh": 14,
+     "written": 43622,
+     "reread": 154741,
+     "out": 2777,
+     "searches": 0,
+     "tool_calls": 17,
+     "usd": 0.1523,
+     "model": "sonnet",
+     "minutes": 1.9
+    },
+    {
      "job": "Military lessons learned systems",
      "kind": "scout",
      "turns": 30,
@@ -257,6 +321,38 @@
      "minutes": 9.2
     },
     {
+     "job": "Read: debriefs and root cause analysis",
+     "kind": "reader",
+     "turns": 6,
+     "start_tokens": 9606,
+     "largest": 53628,
+     "fresh": 12,
+     "written": 49231,
+     "reread": 133142,
+     "out": 3024,
+     "searches": 0,
+     "tool_calls": 17,
+     "usd": 0.1667,
+     "model": "sonnet",
+     "minutes": 1.9
+    },
+    {
+     "job": "Dig: does tracing to the first break work",
+     "kind": "digger",
+     "turns": 2,
+     "start_tokens": 10100,
+     "largest": 17851,
+     "fresh": 4,
+     "written": 13454,
+     "reread": 14493,
+     "out": 1080,
+     "searches": 1,
+     "tool_calls": 7,
+     "usd": 0.0559,
+     "model": "sonnet",
+     "minutes": 1.8
+    },
+    {
      "job": "Guideline upkeep and de-implementation",
      "kind": "scout",
      "turns": 49,
@@ -275,34 +371,34 @@
     {
      "job": "Practice, feedback, expertise reversal",
      "kind": "scout",
-     "turns": 33,
+     "turns": 37,
      "start_tokens": 7787,
-     "largest": 71424,
-     "fresh": 66,
-     "written": 65397,
-     "reread": 1409489,
-     "out": 21558,
-     "searches": 6,
-     "tool_calls": 52,
-     "usd": 0.0931,
+     "largest": 79557,
+     "fresh": 74,
+     "written": 73530,
+     "reread": 1706424,
+     "out": 24362,
+     "searches": 8,
+     "tool_calls": 59,
+     "usd": 0.1184,
      "model": "haiku",
-     "minutes": 10.0
+     "minutes": 10.5
     },
     {
      "job": "Medicine: audit, PDSA, I-PASS",
      "kind": "scout",
-     "turns": 55,
+     "turns": 60,
      "start_tokens": 7751,
-     "largest": 91908,
-     "fresh": 110,
-     "written": 85881,
-     "reread": 3013544,
-     "out": 24561,
-     "searches": 8,
-     "tool_calls": 67,
-     "usd": 0.1332,
+     "largest": 101434,
+     "fresh": 120,
+     "written": 95407,
+     "reread": 3494064,
+     "out": 27330,
+     "searches": 9,
+     "tool_calls": 73,
+     "usd": 0.1626,
      "model": "haiku",
-     "minutes": 10.0
+     "minutes": 10.5
     },
     {
      "job": "Adaptive, N-of-1, few-case testing",
@@ -339,27 +435,28 @@
     {
      "job": "Quality programme failure rates",
      "kind": "scout",
-     "turns": 60,
+     "turns": 63,
      "start_tokens": 7756,
      "largest": 102599,
-     "fresh": 120,
-     "written": 96572,
-     "reread": 3635333,
-     "out": 30591,
+     "fresh": 126,
+     "written": 112599,
+     "reread": 3681554,
+     "out": 33726,
      "searches": 6,
-     "tool_calls": 71,
-     "usd": 0.14,
+     "tool_calls": 75,
+     "usd": 0.144,
      "model": "haiku",
-     "minutes": 10.0
+     "minutes": 10.3
     }
    ]
   }
  },
- "usd_total": 5.34,
- "helpers_total": 21,
+ "usd_total": 6.45,
+ "helpers_total": 27,
  "usd_by_model": {
-  "opus": 2.59,
-  "haiku": 2.73
+  "opus": 2.92,
+  "sonnet": 0.72,
+  "haiku": 2.81
  },
- "usd_lead": 2.59
+ "usd_lead": 2.92
 }
