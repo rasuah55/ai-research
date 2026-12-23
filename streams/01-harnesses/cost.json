@@ -13,7 +13,7 @@
     "tool_calls": 54,
     "usd": 2.8286,
     "model": "opus",
-    "minutes": 13.1
+    "minutes": 13.3
    },
    "helpers": [
     {
@@ -286,7 +286,7 @@
      "tool_calls": 38,
      "usd": 0.0822,
      "model": "haiku",
-     "minutes": 9.1
+     "minutes": 10.8
     },
     {
      "job": "Map vendor coding harnesses",
@@ -430,7 +430,7 @@
      "tool_calls": 55,
      "usd": 0.1441,
      "model": "haiku",
-     "minutes": 10.7
+     "minutes": 10.8
     },
     {
      "job": "Ablations: verification and retries",
