@@ -4,7 +4,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Where it stands
 
-1 of 15 topics done, 6 running, 0 paused, 8 waiting. 3039 findings saved, 2974 with the quote found in its source by a script. So far 170 helpers have worked on it; at list price all of it would have cost $69. Times are UTC.
+1 of 15 topics done, 6 running, 0 paused, 8 waiting. 3041 findings saved, 2976 with the quote found in its source by a script. So far 170 helpers have worked on it; at list price all of it would have cost $69. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
@@ -15,7 +15,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 | 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | **Running** | report drafted | 501 of 503 | [report](streams/05-shrinking-ai-context/report.md) | 2026-12-23 22:52 |
 | 06 | [Compression everywhere else](streams/06-compression-elsewhere/) | Waiting |  |  |  |  |
 | 07 | [Several models on one job](streams/07-several-models/) | Waiting |  |  |  |  |
-| 08 | [A strong brain directing cheap workers](streams/08-strong-brain-cheap-workers/) | **Running** | reading | 557 of 562 |  | 2026-12-23 22:46 |
+| 08 | [A strong brain directing cheap workers](streams/08-strong-brain-cheap-workers/) | **Running** | doubting | 559 of 564 | [report](streams/08-strong-brain-cheap-workers/report.md) | 2026-12-23 22:56 |
 | 09 | [Skills: choosing, loading, indexing, ordering](streams/09-skills-choosing-indexing/) | Waiting |  |  |  |  |
 | 10 | [Decision models and cheap scoring](streams/10-decision-models/) | Waiting |  |  |  |  |
 | 11 | [Psychology and sociology](streams/11-psychology-sociology/) | Waiting |  |  |  |  |
@@ -30,7 +30,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 - **AI that improves itself:** About half of a tuned gain survives on new tasks, very unevenly; confirmed failures and a replay check matter more than a clever optimiser
 - **Improvement by repetition in maths and computer science:** A cheap-worker chain loses quality only through wrong answers its check lets pass
 - **Shrinking what AI models carry:** Our sums: cut documents before the strong model first reads them (about 9x cheaper on Fable), not after they are cached (almost nothing saved)
-- **A strong brain directing cheap workers:** On one public index, Opus 5.6 at low effort scores 59 for $1.42 a task and Sonnet 5.6 at high effort 54 for $1.40, so the rival to beat is the strong model alone at low effort.
+- **A strong brain directing cheap workers:** No test found shows the split beating one good mid-priced model at equal money; it pays when material is too big for one session (Opus + Sonnet workers 0.831 for $139 v Opus alone 0.827 for $200).
 - **Checking our own findings:** Second reading: Haiku findings right 65% of the time, Sonnet 88%, Opus 83% (small samples); checkers missed 2 of 8 planted mistakes
 
 ## How it works
