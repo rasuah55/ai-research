@@ -13,24 +13,24 @@
     "tool_calls": 42,
     "usd": 2.0434,
     "model": "opus",
-    "minutes": 9.9
+    "minutes": 10.0
    },
    "helpers": [
     {
      "job": "Supervision studies in human fields",
      "kind": "scout",
-     "turns": 42,
+     "turns": 43,
      "start_tokens": 7701,
-     "largest": 88577,
-     "fresh": 84,
-     "written": 82550,
-     "reread": 2077597,
-     "out": 25525,
-     "searches": 6,
-     "tool_calls": 59,
-     "usd": 0.1039,
+     "largest": 89311,
+     "fresh": 86,
+     "written": 83284,
+     "reread": 2166172,
+     "out": 25812,
+     "searches": 7,
+     "tool_calls": 61,
+     "usd": 0.115,
      "model": "haiku",
-     "minutes": 8.2
+     "minutes": 8.4
     },
     {
      "job": "Orchestrator with cheap workers papers",
@@ -51,18 +51,18 @@
     {
      "job": "Prose-first vs strict JSON workers",
      "kind": "scout",
-     "turns": 23,
+     "turns": 24,
      "start_tokens": 7691,
-     "largest": 64446,
-     "fresh": 46,
-     "written": 58419,
-     "reread": 822479,
-     "out": 12664,
+     "largest": 66353,
+     "fresh": 48,
+     "written": 60326,
+     "reread": 886923,
+     "out": 14005,
      "searches": 0,
-     "tool_calls": 26,
-     "usd": 0.0219,
+     "tool_calls": 27,
+     "usd": 0.0234,
      "model": "haiku",
-     "minutes": 8.3
+     "minutes": 8.4
     },
     {
      "job": "Escalation: checks vs confidence",
@@ -99,18 +99,18 @@
     {
      "job": "Minions matched comparisons",
      "kind": "scout",
-     "turns": 32,
+     "turns": 33,
      "start_tokens": 7733,
-     "largest": 95257,
-     "fresh": 64,
-     "written": 89230,
-     "reread": 1654889,
-     "out": 25437,
+     "largest": 98509,
+     "fresh": 66,
+     "written": 92482,
+     "reread": 1750144,
+     "out": 25679,
      "searches": 4,
-     "tool_calls": 40,
-     "usd": 0.0804,
+     "tool_calls": 41,
+     "usd": 0.0819,
      "model": "haiku",
-     "minutes": 8.3
+     "minutes": 8.4
     },
     {
      "job": "Cursor planner-worker posts",
@@ -227,18 +227,18 @@
     {
      "job": "Management, delegation, span of control",
      "kind": "scout",
-     "turns": 37,
+     "turns": 38,
      "start_tokens": 7725,
-     "largest": 72667,
-     "fresh": 74,
-     "written": 66640,
-     "reread": 1643627,
-     "out": 21110,
+     "largest": 74280,
+     "fresh": 76,
+     "written": 68253,
+     "reread": 1716292,
+     "out": 21845,
      "searches": 2,
-     "tool_calls": 47,
-     "usd": 0.0553,
+     "tool_calls": 48,
+     "usd": 0.0566,
      "model": "haiku",
-     "minutes": 8.3
+     "minutes": 8.4
     },
     {
      "job": "Anthropic multi-agent and long-running posts",
@@ -286,7 +286,7 @@
      "tool_calls": 53,
      "usd": 0.2089,
      "model": "haiku",
-     "minutes": 8.2
+     "minutes": 8.4
     },
     {
      "job": "Prices, DeepSeek data handling, model scores",
@@ -318,7 +318,7 @@
      "tool_calls": 29,
      "usd": 0.0464,
      "model": "haiku",
-     "minutes": 8.1
+     "minutes": 8.4
     },
     {
      "job": "Advisor strategy evidence",
@@ -371,11 +371,11 @@
    ]
   }
  },
- "usd_total": 3.82,
+ "usd_total": 3.83,
  "helpers_total": 22,
  "usd_by_model": {
   "opus": 2.04,
-  "haiku": 1.76
+  "haiku": 1.78
  },
  "usd_lead": 2.04
 }
