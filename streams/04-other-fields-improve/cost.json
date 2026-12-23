@@ -13,7 +13,7 @@
     "tool_calls": 56,
     "usd": 2.5941,
     "model": "opus",
-    "minutes": 11.2
+    "minutes": 11.8
    },
    "helpers": [
     {
@@ -51,18 +51,18 @@
     {
      "job": "Control theory and cybernetics",
      "kind": "scout",
-     "turns": 30,
+     "turns": 33,
      "start_tokens": 7737,
-     "largest": 66021,
-     "fresh": 60,
-     "written": 59994,
-     "reread": 1180922,
-     "out": 17236,
-     "searches": 6,
-     "tool_calls": 45,
-     "usd": 0.0879,
+     "largest": 70615,
+     "fresh": 66,
+     "written": 64588,
+     "reread": 1385009,
+     "out": 18405,
+     "searches": 7,
+     "tool_calls": 49,
+     "usd": 0.1011,
      "model": "haiku",
-     "minutes": 10.0
+     "minutes": 10.3
     },
     {
      "job": "Biology: error threshold, selection",
@@ -142,7 +142,7 @@
      "tool_calls": 43,
      "usd": 0.1197,
      "model": "haiku",
-     "minutes": 8.8
+     "minutes": 10.2
     },
     {
      "job": "How rulebooks grow and get pruned",
@@ -275,34 +275,34 @@
     {
      "job": "Practice, feedback, expertise reversal",
      "kind": "scout",
-     "turns": 33,
+     "turns": 35,
      "start_tokens": 7787,
-     "largest": 71424,
-     "fresh": 66,
-     "written": 65397,
-     "reread": 1409489,
-     "out": 21558,
-     "searches": 6,
-     "tool_calls": 52,
-     "usd": 0.0931,
+     "largest": 75880,
+     "fresh": 70,
+     "written": 69853,
+     "reread": 1553987,
+     "out": 22570,
+     "searches": 7,
+     "tool_calls": 56,
+     "usd": 0.1056,
      "model": "haiku",
-     "minutes": 10.0
+     "minutes": 10.3
     },
     {
      "job": "Medicine: audit, PDSA, I-PASS",
      "kind": "scout",
-     "turns": 55,
+     "turns": 57,
      "start_tokens": 7751,
-     "largest": 91908,
-     "fresh": 110,
-     "written": 85881,
-     "reread": 3013544,
-     "out": 24561,
-     "searches": 8,
-     "tool_calls": 67,
-     "usd": 0.1332,
+     "largest": 96601,
+     "fresh": 114,
+     "written": 90574,
+     "reread": 3198491,
+     "out": 25726,
+     "searches": 9,
+     "tool_calls": 70,
+     "usd": 0.1462,
      "model": "haiku",
-     "minutes": 10.0
+     "minutes": 10.3
     },
     {
      "job": "Adaptive, N-of-1, few-case testing",
@@ -339,27 +339,27 @@
     {
      "job": "Quality programme failure rates",
      "kind": "scout",
-     "turns": 60,
+     "turns": 63,
      "start_tokens": 7756,
      "largest": 102599,
-     "fresh": 120,
-     "written": 96572,
-     "reread": 3635333,
-     "out": 30591,
+     "fresh": 126,
+     "written": 112599,
+     "reread": 3681554,
+     "out": 33726,
      "searches": 6,
-     "tool_calls": 71,
-     "usd": 0.14,
+     "tool_calls": 75,
+     "usd": 0.144,
      "model": "haiku",
-     "minutes": 10.0
+     "minutes": 10.3
     }
    ]
   }
  },
- "usd_total": 5.34,
+ "usd_total": 5.38,
  "helpers_total": 21,
  "usd_by_model": {
   "opus": 2.59,
-  "haiku": 2.73
+  "haiku": 2.78
  },
  "usd_lead": 2.59
 }
