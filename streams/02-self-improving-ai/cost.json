@@ -13,7 +13,7 @@
     "tool_calls": 36,
     "usd": 1.8145,
     "model": "opus",
-    "minutes": 13.4
+    "minutes": 13.6
    },
    "helpers": [
     {
@@ -83,18 +83,18 @@
     {
      "job": "Memory and playbook loops",
      "kind": "scout",
-     "turns": 39,
+     "turns": 40,
      "start_tokens": 7795,
-     "largest": 75222,
-     "fresh": 78,
-     "written": 69195,
-     "reread": 1810574,
-     "out": 19864,
+     "largest": 76502,
+     "fresh": 80,
+     "written": 70475,
+     "reread": 1885794,
+     "out": 20773,
      "searches": 0,
-     "tool_calls": 46,
-     "usd": 0.0367,
+     "tool_calls": 47,
+     "usd": 0.0381,
      "model": "haiku",
-     "minutes": 10.6
+     "minutes": 10.7
     },
     {
      "job": "Harness evolution held-out gains B",
@@ -110,7 +110,7 @@
      "tool_calls": 48,
      "usd": 0.0499,
      "model": "haiku",
-     "minutes": 9.8
+     "minutes": 10.8
     },
     {
      "job": "Loops that change model weights",
@@ -163,18 +163,18 @@
     {
      "job": "Bloat, drift, forgetting in loops",
      "kind": "scout",
-     "turns": 19,
+     "turns": 22,
      "start_tokens": 7801,
-     "largest": 48730,
-     "fresh": 38,
-     "written": 42703,
-     "reread": 525152,
-     "out": 10627,
+     "largest": 54454,
+     "fresh": 44,
+     "written": 48427,
+     "reread": 677460,
+     "out": 11957,
      "searches": 0,
-     "tool_calls": 20,
-     "usd": 0.0159,
+     "tool_calls": 23,
+     "usd": 0.0188,
      "model": "haiku",
-     "minutes": 10.6
+     "minutes": 10.8
     },
     {
      "job": "Automatic prompt optimisers evidence",
@@ -211,50 +211,50 @@
     {
      "job": "Gain per round curves",
      "kind": "scout",
-     "turns": 48,
+     "turns": 49,
      "start_tokens": 7802,
-     "largest": 81180,
-     "fresh": 96,
-     "written": 75153,
-     "reread": 2237821,
-     "out": 17654,
+     "largest": 82023,
+     "fresh": 98,
+     "written": 75996,
+     "reread": 2318999,
+     "out": 18620,
      "searches": 0,
-     "tool_calls": 50,
-     "usd": 0.0406,
+     "tool_calls": 51,
+     "usd": 0.042,
      "model": "haiku",
-     "minutes": 10.6
+     "minutes": 10.7
     },
     {
      "job": "Reward hacking and grader gaming",
      "kind": "scout",
-     "turns": 35,
+     "turns": 36,
      "start_tokens": 7788,
      "largest": 102867,
-     "fresh": 70,
-     "written": 96840,
-     "reread": 1889695,
-     "out": 30002,
+     "fresh": 72,
+     "written": 105863,
+     "reread": 1895720,
+     "out": 30359,
      "searches": 5,
      "tool_calls": 52,
-     "usd": 0.1119,
+     "usd": 0.1133,
      "model": "haiku",
-     "minutes": 10.4
+     "minutes": 10.7
     },
     {
      "job": "Few-case optimisation evidence",
      "kind": "scout",
-     "turns": 12,
+     "turns": 13,
      "start_tokens": 7790,
-     "largest": 52889,
-     "fresh": 24,
-     "written": 48625,
-     "reread": 349289,
-     "out": 11103,
+     "largest": 53957,
+     "fresh": 26,
+     "written": 49693,
+     "reread": 402176,
+     "out": 13299,
      "searches": 1,
-     "tool_calls": 23,
-     "usd": 0.0251,
+     "tool_calls": 24,
+     "usd": 0.0269,
      "model": "haiku",
-     "minutes": 10.6
+     "minutes": 10.7
     },
     {
      "job": "Self-correction without outside signal",
@@ -275,18 +275,18 @@
     {
      "job": "Improving the improver, compounding",
      "kind": "scout",
-     "turns": 38,
+     "turns": 39,
      "start_tokens": 7771,
-     "largest": 96031,
-     "fresh": 76,
-     "written": 90004,
-     "reread": 2172520,
-     "out": 23144,
+     "largest": 99666,
+     "fresh": 78,
+     "written": 93639,
+     "reread": 2268549,
+     "out": 23608,
      "searches": 2,
-     "tool_calls": 50,
-     "usd": 0.0646,
+     "tool_calls": 52,
+     "usd": 0.0662,
      "model": "haiku",
-     "minutes": 10.6
+     "minutes": 10.7
     },
     {
      "job": "Negative results and failed replications",
@@ -307,11 +307,11 @@
    ]
   }
  },
- "usd_total": 3.09,
+ "usd_total": 3.1,
  "helpers_total": 18,
  "usd_by_model": {
   "opus": 1.81,
-  "haiku": 1.27
+  "haiku": 1.28
  },
  "usd_lead": 1.81
 }
