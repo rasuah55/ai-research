@@ -227,18 +227,18 @@
     {
      "job": "Management, delegation, span of control",
      "kind": "scout",
-     "turns": 36,
+     "turns": 37,
      "start_tokens": 7725,
-     "largest": 72285,
-     "fresh": 72,
-     "written": 66258,
-     "reread": 1571344,
-     "out": 19586,
+     "largest": 72667,
+     "fresh": 74,
+     "written": 66640,
+     "reread": 1643627,
+     "out": 21110,
      "searches": 2,
-     "tool_calls": 46,
-     "usd": 0.0538,
+     "tool_calls": 47,
+     "usd": 0.0553,
      "model": "haiku",
-     "minutes": 8.2
+     "minutes": 8.3
     },
     {
      "job": "Anthropic multi-agent and long-running posts",
@@ -371,11 +371,11 @@
    ]
   }
  },
- "usd_total": 3.81,
+ "usd_total": 3.82,
  "helpers_total": 22,
  "usd_by_model": {
   "opus": 2.04,
-  "haiku": 1.75
+  "haiku": 1.76
  },
  "usd_lead": 2.04
 }
