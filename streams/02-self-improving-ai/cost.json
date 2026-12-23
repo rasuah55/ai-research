@@ -13,22 +13,22 @@
     "tool_calls": 34,
     "usd": 1.6333,
     "model": "opus",
-    "minutes": 12.3
+    "minutes": 12.4
    },
    "helpers": [
     {
      "job": "Harness evolution held-out gains A",
      "kind": "scout",
-     "turns": 49,
+     "turns": 50,
      "start_tokens": 7818,
-     "largest": 91429,
-     "fresh": 98,
-     "written": 85402,
-     "reread": 2476060,
-     "out": 27223,
+     "largest": 94488,
+     "fresh": 100,
+     "written": 88461,
+     "reread": 2567487,
+     "out": 28618,
      "searches": 0,
-     "tool_calls": 50,
-     "usd": 0.0491,
+     "tool_calls": 51,
+     "usd": 0.0511,
      "model": "haiku",
      "minutes": 9.5
     },
@@ -83,18 +83,18 @@
     {
      "job": "Memory and playbook loops",
      "kind": "scout",
-     "turns": 23,
+     "turns": 24,
      "start_tokens": 7795,
-     "largest": 53414,
-     "fresh": 46,
-     "written": 47387,
-     "reread": 781726,
-     "out": 12339,
+     "largest": 56219,
+     "fresh": 48,
+     "written": 50192,
+     "reread": 835138,
+     "out": 12765,
      "searches": 0,
-     "tool_calls": 30,
-     "usd": 0.0199,
+     "tool_calls": 31,
+     "usd": 0.021,
      "model": "haiku",
-     "minutes": 9.5
+     "minutes": 9.6
     },
     {
      "job": "Harness evolution held-out gains B",
@@ -227,16 +227,16 @@
     {
      "job": "Reward hacking and grader gaming",
      "kind": "scout",
-     "turns": 32,
+     "turns": 33,
      "start_tokens": 7788,
-     "largest": 96658,
-     "fresh": 64,
-     "written": 90631,
-     "reread": 1593720,
-     "out": 25401,
+     "largest": 98777,
+     "fresh": 66,
+     "written": 92750,
+     "reread": 1690376,
+     "out": 27066,
      "searches": 5,
-     "tool_calls": 49,
-     "usd": 0.09,
+     "tool_calls": 50,
+     "usd": 0.092,
      "model": "haiku",
      "minutes": 9.5
     },
@@ -307,7 +307,7 @@
    ]
   }
  },
- "usd_total": 2.75,
+ "usd_total": 2.76,
  "helpers_total": 18,
  "usd_by_model": {
   "opus": 1.63,
