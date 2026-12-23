@@ -10,10 +10,11 @@ flock -w 100 9 || { echo "Another save is running; it will take these changes wi
 git checkout -q -- README.md 2>/dev/null
 [ "${AUTOSAVE:-}" = 1 ] || python3 tools/cost.py 2>/dev/null   # costs from the session's own logs
 git add -A -- . ':!README.md'
-if ! found=$(python3 tools/scrub.py --staged); then
-  git reset -q
-  echo "NOT SAVED. Take these out, then save again:"; echo "$found"
-  exit "${SAVE_FAIL_CODE:-1}"
+held=0
+if ! found=$(python3 tools/scrub.py --staged); then   # keep back only the files with private details, save the rest
+  printf '%s\n' "$found" | sed -E 's/:[0-9]+ holds .*//' | sort -u | while IFS= read -r f; do git reset -q -- "$f"; done
+  echo "KEPT BACK, NOT SAVED: these files hold private details. Take them out, then save again:"; echo "$found"; held=1
+  if ! python3 tools/scrub.py --staged >/dev/null; then git reset -q; echo "Nothing was saved."; exit "${SAVE_FAIL_CODE:-1}"; fi
 fi
 commit() { if [ -s .git/trailer.txt ]; then git commit -q -m "$1" -m "$(cat .git/trailer.txt)"; else git commit -q -m "$1" -m "Co-Authored-By: Claude <noreply@anthropic.com>"; fi; }
 git diff --cached --quiet || commit "$msg"
@@ -26,7 +27,7 @@ for i in 1 2 3 4 5 6; do
   made=0
   [ "${AUTOSAVE:-}" = 1 ] || python3 tools/track.py build   # small automatic saves leave the tracker page alone
   if ! git diff --quiet -- README.md || ! git ls-files --error-unmatch README.md >/dev/null 2>&1; then git add README.md; commit "Update the tracker"; made=1; fi
-  if err=$(git push -q origin "HEAD:$target" 2>&1); then echo "Saved to $target: $msg"; exit 0; fi
+  if err=$(git push -q origin "HEAD:$target" 2>&1); then echo "Saved to $target: $msg"; [ $held = 1 ] && exit "${SAVE_FAIL_CODE:-1}"; exit 0; fi
   if [ $made = 1 ]; then git reset -q --soft HEAD~1; git checkout -q HEAD -- README.md 2>/dev/null; fi
   sleep $((i * 2 + RANDOM % 4))
 done

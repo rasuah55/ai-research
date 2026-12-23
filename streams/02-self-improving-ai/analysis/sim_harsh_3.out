@@ -1,0 +1,26 @@
+
+PART 3. Twenty edits in a row, one library. True change in pass rate after 20 tries (points), and share of libraries that end worse
+n=7   runs=1 all     change  -40.1   ends worse   98%   edits kept 20.0 of 20
+n=7   runs=1 better  change   -6.1   ends worse   67%   edits kept  6.2 of 20
+n=7   runs=1 2net    change   -1.0   ends worse   55%   edits kept  2.5 of 20
+n=7   runs=1 2net0   change   -0.4   ends worse   50%   edits kept  1.9 of 20
+n=7   runs=3 all     change  -39.9   ends worse   98%   edits kept 20.0 of 20
+n=7   runs=3 better  change   -2.0   ends worse   57%   edits kept  6.9 of 20
+n=7   runs=3 2net    change    0.3   ends worse   46%   edits kept  1.8 of 20
+n=7   runs=3 2net0   change    0.7   ends worse   42%   edits kept  1.6 of 20
+n=15  runs=1 all     change  -39.7   ends worse   98%   edits kept 20.0 of 20
+n=15  runs=1 better  change   -2.9   ends worse   59%   edits kept  6.8 of 20
+n=15  runs=1 2net    change    0.5   ends worse   51%   edits kept  3.9 of 20
+n=15  runs=1 2net0   change    1.2   ends worse   31%   edits kept  1.1 of 20
+n=15  runs=3 all     change  -39.7   ends worse   98%   edits kept 20.0 of 20
+n=15  runs=3 better  change    2.0   ends worse   43%   edits kept  7.0 of 20
+n=15  runs=3 2net    change    2.7   ends worse   40%   edits kept  3.1 of 20
+n=15  runs=3 2net0   change    2.3   ends worse   33%   edits kept  1.5 of 20
+n=30  runs=1 all     change  -40.0   ends worse   98%   edits kept 20.0 of 20
+n=30  runs=1 better  change    0.9   ends worse   46%   edits kept  6.9 of 20
+n=30  runs=1 2net    change    2.6   ends worse   41%   edits kept  4.9 of 20
+n=30  runs=1 2net0   change    0.6   ends worse    3%   edits kept  0.1 of 20
+n=30  runs=3 all     change  -40.1   ends worse   98%   edits kept 20.0 of 20
+n=30  runs=3 better  change    4.7   ends worse   33%   edits kept  6.9 of 20
+n=30  runs=3 2net    change    4.6   ends worse   34%   edits kept  4.1 of 20
+n=30  runs=3 2net0   change    1.8   ends worse    8%   edits kept  0.4 of 20
