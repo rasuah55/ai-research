@@ -2,35 +2,35 @@
  "parts": {
   "3c7893": {
    "lead": {
-    "turns": 33,
+    "turns": 34,
     "start_tokens": 84043,
     "largest": 175943,
-    "fresh": 77,
-    "written": 304299,
-    "reread": 4155691,
-    "out": 29929,
+    "fresh": 79,
+    "written": 306947,
+    "reread": 4303275,
+    "out": 29955,
     "searches": 0,
     "tool_calls": 69,
-    "usd": 3.8644,
+    "usd": 3.9156,
     "model": "opus",
-    "minutes": 283.5
+    "minutes": 283.7
    },
    "helpers": [
     {
      "job": "Settle self-correction without outside signal",
      "kind": "digger",
-     "turns": 4,
+     "turns": 5,
      "start_tokens": 9911,
-     "largest": 32979,
-     "fresh": 8,
-     "written": 28582,
-     "reread": 63892,
-     "out": 1612,
-     "searches": 0,
-     "tool_calls": 10,
-     "usd": 0.094,
+     "largest": 36225,
+     "fresh": 10,
+     "written": 31828,
+     "reread": 96869,
+     "out": 2047,
+     "searches": 2,
+     "tool_calls": 14,
+     "usd": 0.1297,
      "model": "sonnet",
-     "minutes": 1.6
+     "minutes": 1.9
     },
     {
      "job": "Read prompt optimisers with few cases",
@@ -46,7 +46,7 @@
      "tool_calls": 25,
      "usd": 0.2729,
      "model": "sonnet",
-     "minutes": 1.7
+     "minutes": 1.8
     },
     {
      "job": "Harness evolution held-out gains A",
@@ -179,18 +179,18 @@
     {
      "job": "Human-curated against automatic loops",
      "kind": "scout",
-     "turns": 34,
+     "turns": 35,
      "start_tokens": 7793,
      "largest": 66059,
-     "fresh": 68,
-     "written": 81362,
-     "reread": 1157578,
-     "out": 16200,
+     "fresh": 70,
+     "written": 82544,
+     "reread": 1180986,
+     "out": 16528,
      "searches": 2,
-     "tool_calls": 43,
-     "usd": 0.0499,
+     "tool_calls": 44,
+     "usd": 0.0504,
      "model": "haiku",
-     "minutes": 280.5
+     "minutes": 280.9
     },
     {
      "job": "Bloat, drift, forgetting in loops",
@@ -270,7 +270,7 @@
      "tool_calls": 26,
      "usd": 0.4395,
      "model": "sonnet",
-     "minutes": 267.0
+     "minutes": 267.5
     },
     {
      "job": "AI speeding up AI research",
@@ -414,17 +414,17 @@
      "tool_calls": 31,
      "usd": 0.04,
      "model": "haiku",
-     "minutes": 280.3
+     "minutes": 280.9
     }
    ]
   }
  },
- "usd_total": 8.42,
+ "usd_total": 8.51,
  "helpers_total": 25,
  "usd_by_model": {
-  "opus": 3.86,
-  "sonnet": 2.79,
+  "opus": 3.92,
+  "sonnet": 2.83,
   "haiku": 1.76
  },
- "usd_lead": 3.86
+ "usd_lead": 3.92
 }
