@@ -2,18 +2,18 @@
  "parts": {
   "6b56c5": {
    "lead": {
-    "turns": 46,
+    "turns": 47,
     "start_tokens": 84206,
     "largest": 210044,
-    "fresh": 98,
-    "written": 469496,
-    "reread": 6255231,
-    "out": 41385,
+    "fresh": 99,
+    "written": 481785,
+    "reread": 6345990,
+    "out": 42246,
     "searches": 0,
-    "tool_calls": 92,
-    "usd": 5.8351,
+    "tool_calls": 94,
+    "usd": 5.9688,
     "model": "opus",
-    "minutes": 20.9
+    "minutes": 21.0
    },
    "helpers": [
     {
@@ -435,18 +435,18 @@
     {
      "job": "Read everyday-task harness spreads",
      "kind": "reader",
-     "turns": 15,
+     "turns": 16,
      "start_tokens": 9435,
-     "largest": 99423,
-     "fresh": 30,
-     "written": 93788,
-     "reread": 676562,
-     "out": 8235,
+     "largest": 100201,
+     "fresh": 32,
+     "written": 94566,
+     "reread": 775983,
+     "out": 9870,
      "searches": 1,
-     "tool_calls": 25,
-     "usd": 0.3945,
+     "tool_calls": 26,
+     "usd": 0.4228,
      "model": "sonnet",
-     "minutes": 1.9
+     "minutes": 2.0
     },
     {
      "job": "Small models need what (Sonnet)",
@@ -483,18 +483,18 @@
     {
      "job": "Noise and statistics in harness tests",
      "kind": "scout",
-     "turns": 60,
+     "turns": 62,
      "start_tokens": 7756,
      "largest": 117854,
-     "fresh": 120,
-     "written": 117852,
-     "reread": 3990704,
-     "out": 28655,
+     "fresh": 124,
+     "written": 132697,
+     "reread": 4015080,
+     "out": 29203,
      "searches": 3,
-     "tool_calls": 64,
-     "usd": 0.1814,
+     "tool_calls": 66,
+     "usd": 0.1838,
      "model": "haiku",
-     "minutes": 18.5
+     "minutes": 18.6
     },
     {
      "job": "Harness effects outside coding",
@@ -547,12 +547,12 @@
    ]
   }
  },
- "usd_total": 15.01,
+ "usd_total": 15.17,
  "helpers_total": 33,
  "usd_by_model": {
-  "opus": 5.84,
-  "sonnet": 5.05,
+  "opus": 5.97,
+  "sonnet": 5.08,
   "haiku": 4.11
  },
- "usd_lead": 5.84
+ "usd_lead": 5.97
 }
