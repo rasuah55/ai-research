@@ -13,7 +13,7 @@
     "tool_calls": 40,
     "usd": 2.4099,
     "model": "opus",
-    "minutes": 6.1
+    "minutes": 6.2
    },
    "helpers": [
     {
@@ -67,18 +67,18 @@
     {
      "job": "Policy iteration and AlphaZero",
      "kind": "scout",
-     "turns": 11,
+     "turns": 12,
      "start_tokens": 7805,
-     "largest": 40319,
-     "fresh": 22,
-     "written": 34292,
-     "reread": 228859,
-     "out": 6862,
+     "largest": 41731,
+     "fresh": 24,
+     "written": 35704,
+     "reread": 269176,
+     "out": 7119,
      "searches": 2,
-     "tool_calls": 18,
-     "usd": 0.03,
+     "tool_calls": 19,
+     "usd": 0.0307,
      "model": "haiku",
-     "minutes": 4.5
+     "minutes": 4.6
     },
     {
      "job": "Tiered JIT, deoptimisation, PGO",
@@ -131,18 +131,18 @@
     {
      "job": "Program checking, self-correction",
      "kind": "scout",
-     "turns": 9,
+     "turns": 10,
      "start_tokens": 7805,
-     "largest": 45684,
-     "fresh": 18,
-     "written": 39657,
-     "reread": 230518,
-     "out": 7627,
+     "largest": 47977,
+     "fresh": 20,
+     "written": 41950,
+     "reread": 276200,
+     "out": 8647,
      "searches": 7,
-     "tool_calls": 21,
-     "usd": 0.0811,
+     "tool_calls": 23,
+     "usd": 0.0823,
      "model": "haiku",
-     "minutes": 4.5
+     "minutes": 4.6
     },
     {
      "job": "Bandits, racing, best arm",
@@ -211,16 +211,16 @@
     {
      "job": "Stochastic approximation and EM",
      "kind": "scout",
-     "turns": 9,
+     "turns": 10,
      "start_tokens": 7790,
-     "largest": 37049,
-     "fresh": 18,
-     "written": 31022,
-     "reread": 186631,
-     "out": 7861,
+     "largest": 38788,
+     "fresh": 20,
+     "written": 32761,
+     "reread": 223678,
+     "out": 8403,
      "searches": 3,
-     "tool_calls": 20,
-     "usd": 0.0397,
+     "tool_calls": 22,
+     "usd": 0.0405,
      "model": "haiku",
      "minutes": 4.6
     },
@@ -291,18 +291,18 @@
     {
      "job": "Iterative refinement limits",
      "kind": "scout",
-     "turns": 36,
+     "turns": 37,
      "start_tokens": 7774,
-     "largest": 87561,
-     "fresh": 72,
-     "written": 81534,
-     "reread": 1624173,
-     "out": 27993,
+     "largest": 89884,
+     "fresh": 74,
+     "written": 83857,
+     "reread": 1711732,
+     "out": 28718,
      "searches": 5,
-     "tool_calls": 46,
-     "usd": 0.0904,
+     "tool_calls": 47,
+     "usd": 0.092,
      "model": "haiku",
-     "minutes": 4.5
+     "minutes": 4.6
     },
     {
      "job": "Test ordering and self-tuning",
