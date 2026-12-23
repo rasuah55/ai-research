@@ -1,79 +1,60 @@
 #!/usr/bin/env python3
-"""Self-improvement with small noisy tests: which rule for accepting an edit really improves a procedure?
+"""Self-improvement with small noisy tests: which rule for keeping an edit really improves a procedure?
 
-A procedure succeeds on a case with some probability. Each round someone proposes an edit. Most edits do nothing,
-some help a little, a few help a lot, some harm. We can only see pass/fail on n cases. The rule decides: keep or not.
-After K rounds we compare what the tests said with what is true.
+A procedure succeeds on a case with some probability. Each round someone proposes an edit. Most edits do nothing, some
+help, some harm. We only see pass or fail on n cases. A rule decides: keep the edit or not. After 20 rounds we compare what
+the tests showed with what is true for new cases.
 
-Case i has its own difficulty. An edit changes the chance on every case by a shift plus case-specific noise
-(an edit written to fix one failure helps that case more than the others: this is what makes re-using cases dangerous).
+Each case has its own difficulty. An edit written after looking at a failed case also helps that one case (`patch`).
+That is what makes re-using the same cases misleading.
 
-Run: python3 promotion_rule.py            (about a minute)
+Run: python3 promotion_rule.py      (under a minute)
 """
-import numpy as np, sys
-rng = np.random.default_rng(7)
+import numpy as np
+from multiprocessing import Pool
 SIG = lambda x: 1 / (1 + np.exp(-x))
+POP = np.random.default_rng(1).normal(0, 1.2, 1500)
 
 
-def edits(R, good=0.20, bad=0.20, size=0.5):
-    """true general effect of each proposed edit, in log-odds"""
-    k = rng.choice([0, 1, 2], size=R, p=[1 - good - bad, good, bad])
-    return np.where(k == 1, np.abs(rng.normal(size, size / 2, R)), np.where(k == 2, -np.abs(rng.normal(size, size / 2, R)), 0.0))
-
-
-def run(rule, n, K=20, R=4000, start=0.62, spread=1.2, patch=1.0, good=0.20, bad=0.20, size=0.5, reps=1):
-    """R independent projects at once. Returns true start, true end, what the last accepted test showed."""
-    base = np.log(start / (1 - start)) * np.sqrt(1 + spread**2 / 3)      # mean log-odds giving about `start` on average
-    pop = rng.normal(0, spread, (1, 4000))                               # the real population of future cases
-    gen = np.full(R, base)                                               # general skill of the current version
-    dif = rng.normal(0, spread, (R, n))                                  # the fixed test cases
-    loc = np.zeros((R, n))                                               # extra, case-specific gains on the fixed cases
-    true = lambda g: SIG(g[:, None] + pop).mean(1)
-    t0 = true(gen); seen = np.full(R, np.nan); tests = np.zeros(R); acc = np.zeros(R)
-    cur = (rng.random((R, n, reps)) < SIG(gen[:, None] + dif + loc)[:, :, None]).mean(2)   # first score of the start version
-    for k in range(K):
-        e = edits(R, good, bad, size)
-        if rule.startswith("fresh"):                                     # new cases each round, both versions run on them
-            d = rng.normal(0, spread, (R, n)); l0 = np.zeros((R, n)); l1 = l0
+def run(job):
+    rule, n, good, bad, seed = job
+    rng = np.random.default_rng(seed); R, K, spread, patch, size = 3000, 20, 1.2, 1.0, 0.5
+    fresh, final = rule.startswith("new cases"), "final check" in rule
+    g0 = 0.60; gen = np.full(R, g0); dif = rng.normal(0, spread, (R, n)); loc = np.zeros((R, n))
+    true = lambda g: np.array([SIG(x + POP).mean() for x in np.linspace(-6, 12, 721)])[np.clip(((g + 6) * 40).round().astype(int), 0, 720)]
+    draw = lambda g, d: rng.random(d.shape) < SIG(g[:, None] + d)
+    cur = draw(gen, dif); runs = np.full(R, float(n)); kept = np.zeros(R); idle = np.zeros(R); seen = cur.mean(1)
+    for _ in range(K):
+        k = rng.choice(3, size=R, p=[1 - good - bad, good, bad]); m = np.abs(rng.normal(size, size / 2, R)); e = np.where(k == 1, m, np.where(k == 2, -m, 0))
+        if fresh:
+            d = rng.normal(0, spread, (R, n)); old, new = draw(gen, d), draw(gen + e, d); runs += 2 * n; l1 = loc
         else:
-            d, l0 = dif, loc
-            hit = np.zeros((R, n)); fail = np.argmin(cur + rng.random((R, n)) * 1e-3, axis=1)
-            hit[np.arange(R), fail] = patch                              # the edit was written looking at one failed case
-            l1 = loc + hit
-        new = (rng.random((R, n, reps)) < SIG((gen + e)[:, None] + d + l1)[:, :, None]).mean(2)
-        if rule.startswith("fresh") or "rerun" in rule:
-            old = (rng.random((R, n, reps)) < SIG(gen[:, None] + d + l0)[:, :, None]).mean(2); tests += 2 * n * reps
-        else:
-            old = cur; tests += n * reps
-        w = (new > old).sum(1); b = (new < old).sum(1)
-        if rule in ("reuse: any gain", "fresh: any gain", "reuse, rerun old: any gain"): ok = new.mean(1) > old.mean(1)
-        elif rule.endswith("not worse"): ok = new.mean(1) >= old.mean(1)
-        elif rule.endswith("net 2"): ok = (w - b) >= 2
-        elif rule.endswith("net 3"): ok = (w - b) >= 3
-        elif rule.endswith("net 2, confirm"):
-            ok = (w - b) >= 2; c = np.zeros(R, bool); idx = np.where(ok)[0]
-            if len(idx):                                                 # second look on new cases, only for the winners
-                d2 = rng.normal(0, spread, (len(idx), n))
-                a1 = (rng.random((len(idx), n)) < SIG((gen + e)[idx, None] + d2)); a0 = (rng.random((len(idx), n)) < SIG(gen[idx, None] + d2))
-                c[idx] = a1.sum(1) > a0.sum(1); tests[idx] += 2 * n
-            ok = c
-        elif rule.endswith("never"): ok = np.zeros(R, bool)
-        elif rule.endswith("always"): ok = np.ones(R, bool)
-        elif rule.endswith("oracle"): ok = e > 0
-        else: raise ValueError(rule)
-        gen = np.where(ok, gen + e, gen); acc += ok
-        if not rule.startswith("fresh"): loc = np.where(ok[:, None], l1, loc); cur = np.where(ok[:, None], new, cur if "rerun" not in rule else old)
+            hit = np.zeros((R, n)); hit[np.arange(R), np.argmin(cur + rng.random((R, n)) * .001, axis=1)] = patch; l1 = loc + hit
+            old, new = cur, draw(gen + e, dif + l1); runs += n
+        w, b = (new & ~old).sum(1), (~new & old).sum(1)
+        ok = {"any gain": w > b, "not worse": w >= b, "net +2": w - b >= 2, "net +3": w - b >= 3, "fixes 1+, breaks none": (w >= 1) & (b == 0), "fixes 2+, breaks none": (w >= 2) & (b == 0),
+              "keep everything": np.ones(R, bool)}[rule.split(": ")[1].split(" | ")[0]]
+        if "confirm" in rule:                                        # the winners are tried once more on other new cases
+            i = np.where(ok)[0]; d2 = rng.normal(0, spread, (len(i), n)); ok = np.zeros(R, bool)
+            ok[i] = draw((gen + e)[i], d2).sum(1) > draw(gen[i], d2).sum(1); runs[i] += 2 * n
+        gen = np.where(ok, gen + e, gen); kept += ok; idle += ok & (e == 0); loc = np.where(ok[:, None], l1, loc)
+        if not fresh: cur = np.where(ok[:, None], new, cur)
         seen = np.where(ok, new.mean(1), seen)
-    t1 = true(gen)
-    return t0.mean(), t1, np.where(np.isnan(seen), t0, seen), acc.mean(), tests.mean()
+    if final:                                                        # at the end: start version against end version, 30 new cases
+        d = rng.normal(0, spread, (R, 30)); good_end = draw(gen, d).sum(1) > draw(np.full(R, g0), d).sum(1); gen = np.where(good_end, gen, g0); runs += 60
+    t0, t1 = true(np.full(R, g0)), true(gen)
+    return job, t0.mean(), seen.mean(), t1.mean(), (t1 < t0 - .005).mean(), kept.mean(), idle.mean(), runs.mean()
 
 
+RULES = ["new cases: keep everything", "same cases: any gain", "same cases: not worse", "new cases: any gain", "new cases: net +2", "new cases: fixes 1+, breaks none",
+         "new cases: fixes 2+, breaks none", "new cases: net +2 | confirm", "new cases: any gain | final check", "new cases: net +2 | confirm | final check"]
 if __name__ == "__main__":
-    rules = ["fresh: always", "reuse: any gain", "reuse: not worse", "reuse, rerun old: any gain", "fresh: any gain", "fresh: net 2", "fresh: net 3", "fresh: net 2, confirm", "fresh: oracle"]
-    for label, kw in (("Mixed edits (20% help, 20% harm, 60% nothing)", {}), ("Poor edits (10% help, 30% harm)", dict(good=.10, bad=.30)), ("Good edits (40% help, 10% harm)", dict(good=.40, bad=.10))):
-        print("\n" + label); print(f"{'rule':<30}{'n':>4}{'start':>8}{'shown':>8}{'true end':>10}{'true gain':>11}{'ended worse':>13}{'accepted':>10}{'test runs':>11}")
+    sets = [("Edits as they often are: 20% help, 20% harm, 60% do nothing", .2, .2), ("Poor edits: 10% help, 30% harm", .1, .3), ("Good edits: 40% help, 10% harm", .4, .1)]
+    jobs = [(r, n, g, b, 11 + i * 7 + n) for _, g, b in sets for n in (8, 15, 30) for i, r in enumerate(RULES)]
+    with Pool() as p: res = {x[0][:4]: x[1:] for x in p.imap_unordered(run, jobs)}
+    for name, g, b in sets:
+        print(f"\n{name}\n{'rule':<44}{'cases':>6}{'start':>7}{'tests show':>11}{'really':>8}{'gain':>7}{'ended worse':>12}{'kept':>6}{'useless kept':>13}{'test runs':>10}")
         for n in (8, 15, 30):
-            for r in rules:
-                if r in ("fresh: always", "fresh: oracle") and n != 8: continue
-                t0, t1, s, a, c = run(r, n, **kw)
-                print(f"{r:<30}{n:>4}{t0:>8.1%}{s.mean():>8.1%}{t1.mean():>10.1%}{t1.mean() - t0:>+11.1%}{(t1 < t0 - .005).mean():>13.0%}{a:>10.1f}{c:>11.0f}")
+            for r in RULES:
+                t0, s, t1, worse, k, i, c = res[(r, n, g, b)]
+                print(f"{r:<44}{n:>6}{t0:>7.0%}{s:>11.0%}{t1:>8.0%}{(t1 - t0) * 100:>+7.1f}{worse:>12.0%}{k:>6.1f}{i:>13.1f}{c:>10.0f}")
