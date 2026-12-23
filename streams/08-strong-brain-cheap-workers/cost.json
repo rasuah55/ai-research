@@ -2,18 +2,18 @@
  "parts": {
   "2284cf": {
    "lead": {
-    "turns": 67,
+    "turns": 75,
     "start_tokens": 84180,
     "largest": 174851,
-    "fresh": 132,
-    "written": 327712,
-    "reread": 8118761,
-    "out": 44296,
+    "fresh": 150,
+    "written": 354573,
+    "reread": 9133718,
+    "out": 55479,
     "searches": 0,
-    "tool_calls": 87,
-    "usd": 5.1319,
+    "tool_calls": 95,
+    "usd": 5.7735,
     "model": "opus",
-    "minutes": 291.3
+    "minutes": 294.4
    },
    "helpers": [
     {
@@ -31,6 +31,22 @@
      "usd": 0.1251,
      "model": "haiku",
      "minutes": 9.6
+    },
+    {
+     "job": "Try to break the stream 08 report",
+     "kind": "skeptic",
+     "turns": 7,
+     "start_tokens": 9411,
+     "largest": 50881,
+     "fresh": 14,
+     "written": 45435,
+     "reread": 169082,
+     "out": 3294,
+     "searches": 0,
+     "tool_calls": 15,
+     "usd": 0.1635,
+     "model": "sonnet",
+     "minutes": 11.5
     },
     {
      "job": "Read AgentCARD and two team papers",
@@ -419,12 +435,12 @@
    ]
   }
  },
- "usd_total": 9.93,
- "helpers_total": 25,
+ "usd_total": 10.73,
+ "helpers_total": 26,
  "usd_by_model": {
-  "opus": 5.13,
+  "opus": 5.77,
   "haiku": 2.57,
-  "sonnet": 2.23
+  "sonnet": 2.39
  },
- "usd_lead": 5.13
+ "usd_lead": 5.77
 }
