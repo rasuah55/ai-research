@@ -2,18 +2,18 @@
  "parts": {
   "2284cf": {
    "lead": {
-    "turns": 34,
+    "turns": 35,
     "start_tokens": 84180,
     "largest": 174484,
-    "fresh": 66,
-    "written": 175769,
-    "reread": 4554490,
-    "out": 25394,
+    "fresh": 68,
+    "written": 178309,
+    "reread": 4679222,
+    "out": 25796,
     "searches": 0,
-    "tool_calls": 50,
-    "usd": 2.8252,
+    "tool_calls": 51,
+    "usd": 2.8785,
     "model": "opus",
-    "minutes": 12.3
+    "minutes": 12.4
    },
    "helpers": [
     {
@@ -211,18 +211,18 @@
     {
      "job": "Strong model as offline compiler",
      "kind": "scout",
-     "turns": 22,
+     "turns": 23,
      "start_tokens": 7747,
-     "largest": 67562,
-     "fresh": 44,
-     "written": 61535,
-     "reread": 775152,
-     "out": 15584,
+     "largest": 70855,
+     "fresh": 46,
+     "written": 64828,
+     "reread": 842712,
+     "out": 16051,
      "searches": 2,
-     "tool_calls": 40,
-     "usd": 0.0432,
+     "tool_calls": 41,
+     "usd": 0.0446,
      "model": "haiku",
-     "minutes": 10.7
+     "minutes": 10.8
     },
     {
      "job": "Management, delegation, span of control",
@@ -259,18 +259,18 @@
     {
      "job": "Task briefs and handoff failures",
      "kind": "scout",
-     "turns": 15,
+     "turns": 17,
      "start_tokens": 7739,
-     "largest": 73763,
-     "fresh": 30,
-     "written": 67736,
-     "reread": 587157,
-     "out": 15978,
+     "largest": 83404,
+     "fresh": 34,
+     "written": 77377,
+     "reread": 739743,
+     "out": 16777,
      "searches": 6,
-     "tool_calls": 38,
-     "usd": 0.0823,
+     "tool_calls": 41,
+     "usd": 0.0855,
      "model": "haiku",
-     "minutes": 10.6
+     "minutes": 10.8
     },
     {
      "job": "Effort setting vs output caps",
@@ -318,7 +318,7 @@
      "tool_calls": 47,
      "usd": 0.0907,
      "model": "haiku",
-     "minutes": 10.7
+     "minutes": 10.8
     },
     {
      "job": "Advisor strategy evidence",
@@ -371,11 +371,11 @@
    ]
   }
  },
- "usd_total": 4.95,
+ "usd_total": 5.01,
  "helpers_total": 22,
  "usd_by_model": {
-  "opus": 2.83,
-  "haiku": 2.11
+  "opus": 2.88,
+  "haiku": 2.12
  },
- "usd_lead": 2.83
+ "usd_lead": 2.88
 }
