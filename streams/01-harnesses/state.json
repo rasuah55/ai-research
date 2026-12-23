@@ -2,9 +2,9 @@
  "id": "01",
  "title": "Harnesses people have built",
  "status": "running",
- "step": "wave 1 scouts still reporting; 4 of 5 readers in",
- "next": "collect remaining scouts and read-delegation, then claim.py list 01, take stock, draft report.md",
+ "step": "second reader wave running (time limits; finish checks)",
+ "next": "collect noncoding, memory-files, missed-evidence, negatives, noise-stats, small-models-h, subagents-planning; then draft report.md",
  "headline": "Swapping one mature harness for another moves cost, rarely success; big swings come from weak baselines, broken parts or tuning on the test",
- "updated": "2026-12-23 18:15",
+ "updated": "2026-12-23 18:16",
  "started": "2026-12-23 17:58"
 }
