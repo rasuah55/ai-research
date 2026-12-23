@@ -1,9 +1,10 @@
 {
  "id": "08",
  "title": "A strong brain directing cheap workers",
- "status": "waiting",
- "step": "",
- "next": "start",
+ "status": "running",
+ "step": "scouting",
+ "next": "wave 1 of scouts, then take stock",
  "headline": "",
- "updated": ""
+ "updated": "2026-12-23 18:03",
+ "started": "2026-12-23 18:03"
 }
