@@ -19,3 +19,10 @@
 - Calibrate the simulation with the real rate: 42.2% of 1,137 rewrites below their parent.
 - Check wording myself: DGM "faked logs" against "removed logging".
 - Tools: claude plugin eval (paired, 3 runs per arm); skill-creator (2-3 prompts; hold-out only for descriptions). GEPA needs an API key.
+
+## Second stock-taking (improve-improver, curves, ai-rnd-speedup in; first two asked once to finish their notes)
+- Reader read-improver started: 2612.14010, 2612.33075, parts of 2505.22954 (also settles the DGM logging wording).
+- Compounding: a better improver can help once and can transfer (DGM 50 against 39 frozen; HyperAgents transfer 0.630, but equal to the hand-made baseline 0.630; RSI-Kernel +0.60). Stacking is not shown: 2612.14010 no build-up over 8 generations; HyperAgents second run 0.640 against 0.610, not significant; R^3 (2612.35479) editor gain 56.8% on the selection panel, 8.3% on fresh seeds.
+- Curves: most gain in rounds 1 to 3 (Self-Refine, APE, OPRO). Self-judged training: length-controlled score peaks at round 1 and falls (2502.08922).
+- AI speeding up AI research: METR trial 19% slower (early 2025 tools), later update unreliable by METR's own account; METR review of Anthropic about 2x (1.3 to 3); self-reports 3x. No randomised measure of ML research output found.
+- Sign of METR Feb 2026 figure: being checked by me at the source.
