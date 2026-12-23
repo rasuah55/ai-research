@@ -67,3 +67,10 @@ Use these wordings in the report:
 - Everyday spread reader stopped at the usage limit after saving 10 claims, which answer its question. Not restarted. small-models-h and subagents-planning have claims but no notes file.
 - The coordinator asked for a raw git command to move onto the cleaned history. CLAUDE.md allows only save.sh, and save.sh had already done the move (new protocol and digger present), so it was not run.
 - Verdict claims with one opener only: memory-files-08 (2612.09551), small-models-h-35/-36 (2609.20804), long-running-26. Sent to the skeptic.
+
+## Skeptic outcome (lead)
+- Held: finished harnesses usually differ less than models; handoff numbers; 9 of 54; script figures; Pi as a command looks allowed.
+- Changed in the report: F1 evidence, rule placement, planning by model size, missed-evidence gap, packs row, OpenCode licence, Pi and DeepSeek wording, P7 reasoning. Point 3 of the analysis was circular and was rewritten.
+- **Delegent (2611.33098), opened by the skeptic and by the lead:** 663 of 694 search questions right alone and with a Qwen worker, brain cost $0.091 to $0.037. Coding: 29 of 50 both ways, $2.11 to $0.81 in all. The last column of its search table (194.2) is worker CALLS per question, not seconds. Worker cost for search is not counted, so our break-even is $0.054 / 194 = about $0.0003 a worker call.
+- Not checked: Pi with DeepSeek never run; cloud access to DeepSeek; version numbers opened once; Aider's last release.
+- Left out for length: the state of Qwen Code, Kimi Code, Gemini CLI (closed to consumers), Copilot CLI, Cursor and Amp; orchestrator code against plain prompt (2604.27891). Claims are saved.
