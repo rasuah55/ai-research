@@ -13,7 +13,7 @@
     "tool_calls": 61,
     "usd": 3.4232,
     "model": "opus",
-    "minutes": 285.6
+    "minutes": 285.7
    },
    "helpers": [
     {
@@ -30,7 +30,7 @@
      "tool_calls": 27,
      "usd": 0.3094,
      "model": "sonnet",
-     "minutes": 3.7
+     "minutes": 3.8
     },
     {
      "job": "Soft prompts and gist tokens",
@@ -286,7 +286,7 @@
      "tool_calls": 34,
      "usd": 0.5162,
      "model": "sonnet",
-     "minutes": 3.7
+     "minutes": 3.8
     },
     {
      "job": "Rules lost when context is shortened",
