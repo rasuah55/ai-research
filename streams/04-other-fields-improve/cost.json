@@ -13,24 +13,24 @@
     "tool_calls": 51,
     "usd": 2.4301,
     "model": "opus",
-    "minutes": 10.5
+    "minutes": 10.7
    },
    "helpers": [
     {
      "job": "Learning curves and forgetting",
      "kind": "scout",
-     "turns": 60,
+     "turns": 62,
      "start_tokens": 7739,
      "largest": 97118,
-     "fresh": 120,
-     "written": 91091,
-     "reread": 3219665,
-     "out": 27173,
+     "fresh": 124,
+     "written": 104773,
+     "reread": 3243574,
+     "out": 29705,
      "searches": 7,
-     "tool_calls": 65,
-     "usd": 0.1272,
+     "tool_calls": 67,
+     "usd": 0.1304,
      "model": "haiku",
-     "minutes": 9.0
+     "minutes": 9.2
     },
     {
      "job": "Debriefs, incident reports, HRO",
@@ -51,18 +51,18 @@
     {
      "job": "Control theory and cybernetics",
      "kind": "scout",
-     "turns": 25,
+     "turns": 26,
      "start_tokens": 7737,
-     "largest": 58651,
-     "fresh": 50,
-     "written": 52624,
-     "reread": 875074,
-     "out": 13673,
+     "largest": 59463,
+     "fresh": 52,
+     "written": 53436,
+     "reread": 933723,
+     "out": 13853,
      "searches": 6,
-     "tool_calls": 40,
-     "usd": 0.0822,
+     "tool_calls": 41,
+     "usd": 0.0829,
      "model": "haiku",
-     "minutes": 9.1
+     "minutes": 9.2
     },
     {
      "job": "Biology: error threshold, selection",
@@ -222,7 +222,7 @@
      "tool_calls": 58,
      "usd": 0.1404,
      "model": "haiku",
-     "minutes": 7.9
+     "minutes": 9.2
     },
     {
      "job": "Military lessons learned systems",
@@ -243,50 +243,50 @@
     {
      "job": "Expert ideas tested by experiment",
      "kind": "scout",
-     "turns": 64,
+     "turns": 66,
      "start_tokens": 7755,
      "largest": 103230,
-     "fresh": 128,
-     "written": 113055,
-     "reread": 3380419,
-     "out": 33872,
+     "fresh": 132,
+     "written": 117635,
+     "reread": 3422604,
+     "out": 35708,
      "searches": 9,
-     "tool_calls": 89,
-     "usd": 0.1695,
+     "tool_calls": 91,
+     "usd": 0.1714,
      "model": "haiku",
-     "minutes": 9.1
+     "minutes": 9.2
     },
     {
      "job": "Guideline upkeep and de-implementation",
      "kind": "scout",
-     "turns": 41,
+     "turns": 42,
      "start_tokens": 7742,
-     "largest": 71330,
-     "fresh": 82,
-     "written": 65303,
-     "reread": 1815526,
-     "out": 21571,
+     "largest": 72206,
+     "fresh": 84,
+     "written": 66179,
+     "reread": 1886854,
+     "out": 21934,
      "searches": 3,
-     "tool_calls": 52,
-     "usd": 0.0671,
+     "tool_calls": 53,
+     "usd": 0.0681,
      "model": "haiku",
-     "minutes": 9.0
+     "minutes": 9.2
     },
     {
      "job": "Practice, feedback, expertise reversal",
      "kind": "scout",
-     "turns": 29,
+     "turns": 30,
      "start_tokens": 7787,
-     "largest": 61893,
-     "fresh": 58,
-     "written": 55866,
-     "reread": 1149507,
-     "out": 17416,
+     "largest": 63845,
+     "fresh": 60,
+     "written": 57818,
+     "reread": 1211398,
+     "out": 18512,
      "searches": 5,
-     "tool_calls": 46,
-     "usd": 0.0772,
+     "tool_calls": 47,
+     "usd": 0.0786,
      "model": "haiku",
-     "minutes": 9.1
+     "minutes": 9.2
     },
     {
      "job": "Medicine: audit, PDSA, I-PASS",
@@ -339,23 +339,23 @@
     {
      "job": "Quality programme failure rates",
      "kind": "scout",
-     "turns": 56,
+     "turns": 57,
      "start_tokens": 7756,
-     "largest": 97546,
-     "fresh": 112,
-     "written": 91519,
-     "reread": 3237352,
-     "out": 29060,
+     "largest": 98207,
+     "fresh": 114,
+     "written": 92180,
+     "reread": 3334896,
+     "out": 29570,
      "searches": 6,
-     "tool_calls": 67,
-     "usd": 0.1184,
+     "tool_calls": 68,
+     "usd": 0.1197,
      "model": "haiku",
-     "minutes": 9.1
+     "minutes": 9.2
     }
    ]
   }
  },
- "usd_total": 5.07,
+ "usd_total": 5.08,
  "helpers_total": 21,
  "usd_by_model": {
   "opus": 2.43,
