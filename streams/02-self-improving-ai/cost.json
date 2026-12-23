@@ -126,7 +126,7 @@
      "tool_calls": 49,
      "usd": 0.0332,
      "model": "haiku",
-     "minutes": 14.0
+     "minutes": 14.6
     },
     {
      "job": "Claude skill tools and evals",
