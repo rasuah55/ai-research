@@ -27,3 +27,8 @@ Leads found by the lead, given to scouts: 2609.40303, 2610.04178, 2609.05736, 26
 - Tool note: scout `survey-anatomy` hit its 60-turn limit before writing notes; its claims were safe. The scout rule "stop after about 40 tool calls" is not followed by all.
 - Correction: `survey-anatomy` had saved 28 claims, under the name `anatomy`. Several scouts shorten or change their helper name (`cfg`, `anatomy`, `scout01`, `harnesses-h1`), so claims are hard to match to a helper. Fix: say "NAME is exactly ..." in the agent file.
 - A scout saved raw downloads (READMEs, npm records) in `notes/`. They held strangers' email addresses, so **every save was refused for the whole session until they were moved out**. One helper can block all saving. Fix: tell scouts to keep downloads out of the repository, and let `save.sh` leave out a bad file instead of refusing everything.
+
+## Haiku against Sonnet: harness swings question (first look)
+- Same key papers found by both (2603.28052, 2609.05736, 2605.15184, LangChain, 2605.23950). Haiku 8 claims, Sonnet 27.
+- Only Sonnet found the evidence that decides the conflict: METR's null result, reruns against swaps (2610.04433), 35 releases with no gain (2607.03691), the evolved harness that gained 7.3 where tuned and 0.4 elsewhere, and the leaderboard entry with answer files (81.8 to 71.7).
+- Only Haiku found HAL (2510.11977). It also put figures in a claim that it had seen only in a search snippet (68 against 34), which breaks the rule; it did say so.
