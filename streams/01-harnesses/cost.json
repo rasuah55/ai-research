@@ -13,7 +13,7 @@
     "tool_calls": 69,
     "usd": 4.2074,
     "model": "opus",
-    "minutes": 17.6
+    "minutes": 17.7
    },
    "helpers": [
     {
@@ -147,18 +147,18 @@
     {
      "job": "Ablations: system prompt and tools",
      "kind": "scout",
-     "turns": 47,
+     "turns": 48,
      "start_tokens": 7743,
-     "largest": 132172,
-     "fresh": 94,
-     "written": 132170,
-     "reread": 3478843,
-     "out": 35022,
+     "largest": 134158,
+     "fresh": 96,
+     "written": 134156,
+     "reread": 3611013,
+     "out": 35584,
      "searches": 10,
-     "tool_calls": 65,
-     "usd": 0.2805,
+     "tool_calls": 66,
+     "usd": 0.2897,
      "model": "haiku",
-     "minutes": 15.1
+     "minutes": 15.2
     },
     {
      "job": "Finish-too-early and missed evidence",
@@ -243,18 +243,18 @@
     {
      "job": "Ablations: subagents and planning",
      "kind": "scout",
-     "turns": 36,
+     "turns": 38,
      "start_tokens": 7767,
-     "largest": 81654,
-     "fresh": 72,
-     "written": 87923,
-     "reread": 1353475,
-     "out": 16551,
+     "largest": 84632,
+     "fresh": 76,
+     "written": 90901,
+     "reread": 1517662,
+     "out": 17057,
      "searches": 2,
-     "tool_calls": 41,
-     "usd": 0.0528,
+     "tool_calls": 43,
+     "usd": 0.0551,
      "model": "haiku",
-     "minutes": 15.1
+     "minutes": 15.2
     },
     {
      "job": "Instruction and memory files evidence",
@@ -382,7 +382,7 @@
      "tool_calls": 38,
      "usd": 0.0548,
      "model": "haiku",
-     "minutes": 15.0
+     "minutes": 15.1
     },
     {
      "job": "Small models need what (Sonnet)",
@@ -419,32 +419,32 @@
     {
      "job": "Noise and statistics in harness tests",
      "kind": "scout",
-     "turns": 44,
+     "turns": 45,
      "start_tokens": 7756,
-     "largest": 89247,
-     "fresh": 88,
-     "written": 89245,
-     "reread": 2277213,
-     "out": 21345,
+     "largest": 96947,
+     "fresh": 90,
+     "written": 96945,
+     "reread": 2366458,
+     "out": 22564,
      "searches": 3,
-     "tool_calls": 48,
-     "usd": 0.0746,
+     "tool_calls": 49,
+     "usd": 0.0771,
      "model": "haiku",
      "minutes": 15.1
     },
     {
      "job": "Harness effects outside coding",
      "kind": "scout",
-     "turns": 50,
+     "turns": 51,
      "start_tokens": 7767,
-     "largest": 116896,
-     "fresh": 100,
-     "written": 116894,
-     "reread": 3045381,
-     "out": 30018,
+     "largest": 117901,
+     "fresh": 102,
+     "written": 117899,
+     "reread": 3162275,
+     "out": 30556,
      "searches": 7,
-     "tool_calls": 64,
-     "usd": 0.1827,
+     "tool_calls": 65,
+     "usd": 0.1905,
      "model": "haiku",
      "minutes": 15.1
     },
@@ -483,12 +483,12 @@
    ]
   }
  },
- "usd_total": 11.16,
+ "usd_total": 11.18,
  "helpers_total": 29,
  "usd_by_model": {
   "opus": 4.21,
   "sonnet": 3.31,
-  "haiku": 3.62
+  "haiku": 3.66
  },
  "usd_lead": 4.21
 }
