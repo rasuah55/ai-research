@@ -14,7 +14,7 @@ Work from the repository root. `python3 tools/src.py grep ID_OR_URL "regex" --c 
 ## Steps
 1. Your task names a round and a packet number P. Read `checks/ROUND/packet-P.md`.
 2. For each finding, look at the place itself: the table's column heads and caption, or the paragraph and the setup it refers to. Make sure you know what was compared with what, on which model and which tasks.
-3. Judge:
+3. Judge. If a finding makes several statements, it is right only if each one is; name the one that is not. Statements that carry no source are not yours to judge.
    - `right`: it says what the source says. Rounding and other words are fine.
    - `overstated`: the core is there, but it is stronger or broader than the source, or leaves out a condition that would change what a reader does with it. If the lines "Setting given" or "Limits given" already name that condition, it is not left out.
    - `wrong`: a number, direction, model, comparison or setting is not what the source says.

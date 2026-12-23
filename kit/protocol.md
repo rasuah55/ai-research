@@ -21,7 +21,7 @@ Their order of priorities: money first, then their own attention. What they read
 
 ## Your team
 
-Four kinds of helper are defined in `.claude/agents`. Start them with the Agent tool, all of a wave together, in the background.
+Five kinds of helper are defined in `.claude/agents`. Start them with the Agent tool, all of a wave together, in the background.
 
 | Helper | Model | Use for | How many | Cost each |
 |---|---|---|---|---|
@@ -29,6 +29,7 @@ Four kinds of helper are defined in `.claude/agents`. Start them with the Agent 
 | `digger` | Sonnet | The questions that decide a verdict, or where sources disagree | 3 to 5 | about $0.60 |
 | `reader` | Sonnet | One to three decisive sources, read properly, including claims you wrote yourself | 2 to 5 | about $0.50 |
 | `skeptic` | Sonnet | Trying to break your conclusions before anyone relies on them | 1 or 2 | about $0.80 |
+| `checker` | Sonnet | Reading the lines of your report against their sources | 1 for every 10 lines | about $0.45 |
 
 This mix comes from a trial. On the same disputed question a Haiku scout saved 8 findings and a Sonnet one 27, and only the Sonnet one found the evidence that settled it. On mapping questions Haiku did as well for a sixth of the price. And when a second reader checked claims the Opus lead had written itself, six of ten needed softer wording. So: cheap for width, stronger for what decides, and nobody checks their own work.
 
@@ -47,7 +48,8 @@ Do not poll helpers. You are told when each one finishes; let several finish bef
 3. **Read.** Readers on the few sources that will carry verdicts, and on disputes. More scouts for gaps.
 4. **Draft** `report.md`. Save.
 5. **Doubt.** A skeptic gets your conclusions with the claim IDs under each. Fix what it breaks.
-6. **Finish** the report, run `python3 tools/claim.py check NN`, set the state to done, save, and send the closing message.
+6. **Second reading.** Someone who did not write it reads every line of your report that cites a source against that source. `python3 tools/sample.py report NN` makes the packets. Start one `checker` per packet, all in one go ("Round NN-report, packet P."), then run `python3 tools/sample.py score NN-report` and fix the report line by line. Where you disagree with a checker, open the source. Do this once, after the skeptic's changes. Why: in our first blind check every quote was real, and still 35% of the scouts' findings and 12% of the Sonnet helpers' were overstated or wrong.
+7. **Finish.** Run `python3 tools/claim.py check NN`, set the state to done, save, and send the closing message. Give the second reading's result in one line.
 
 After each step: update the state (`--step`, `--next`, `--headline` with your best finding so far in one sentence), then `bash tools/save.sh "..."` and read what it prints.
 

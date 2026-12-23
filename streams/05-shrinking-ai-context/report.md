@@ -113,7 +113,7 @@ Haiku 5.5 charges [five times as much for prompts over 100,000 tokens](https://p
 8. Quotes that carry a claim, with their location.
 9. The path to the full log.
 
-Code should copy these. A model should not retype them. In one study, putting rules back word for word (about 47 tokens) took violations [from 30% to 0%](https://arxiv.org/abs/2608.11242).
+Code should copy these. A model should not retype them. In one study, putting rules back word for word (about 47 tokens) took violations [from 30% to 0%](https://arxiv.org/abs/2606.22528).
 
 ## Our analysis
 
