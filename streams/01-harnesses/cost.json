@@ -13,7 +13,7 @@
     "tool_calls": 82,
     "usd": 5.0191,
     "model": "opus",
-    "minutes": 20.2
+    "minutes": 20.3
    },
    "helpers": [
     {
@@ -142,7 +142,7 @@
      "tool_calls": 57,
      "usd": 0.0765,
      "model": "haiku",
-     "minutes": 17.7
+     "minutes": 17.8
     },
     {
      "job": "Ablations: system prompt and tools",
@@ -195,16 +195,16 @@
     {
      "job": "Read non-coding harness gains",
      "kind": "reader",
-     "turns": 11,
+     "turns": 12,
      "start_tokens": 9363,
-     "largest": 71039,
-     "fresh": 22,
-     "written": 65404,
-     "reread": 403482,
-     "out": 6317,
+     "largest": 83187,
+     "fresh": 24,
+     "written": 77552,
+     "reread": 474519,
+     "out": 6903,
      "searches": 1,
-     "tool_calls": 20,
-     "usd": 0.2771,
+     "tool_calls": 21,
+     "usd": 0.3204,
      "model": "sonnet",
      "minutes": 1.2
     },
@@ -259,18 +259,18 @@
     {
      "job": "Ablations: subagents and planning",
      "kind": "scout",
-     "turns": 57,
+     "turns": 58,
      "start_tokens": 7767,
-     "largest": 111609,
-     "fresh": 114,
-     "written": 117878,
-     "reread": 3348448,
-     "out": 27164,
+     "largest": 112724,
+     "fresh": 116,
+     "written": 118993,
+     "reread": 3460055,
+     "out": 27749,
      "searches": 2,
-     "tool_calls": 62,
-     "usd": 0.1256,
+     "tool_calls": 63,
+     "usd": 0.1334,
      "model": "haiku",
-     "minutes": 17.7
+     "minutes": 17.9
     },
     {
      "job": "Instruction and memory files evidence",
@@ -419,34 +419,34 @@
     {
      "job": "Negative results on harnesses",
      "kind": "scout",
-     "turns": 30,
+     "turns": 31,
      "start_tokens": 7795,
-     "largest": 100566,
-     "fresh": 60,
-     "written": 102332,
-     "reread": 1817105,
-     "out": 24460,
+     "largest": 102459,
+     "fresh": 62,
+     "written": 104225,
+     "reread": 1917669,
+     "out": 26369,
      "searches": 5,
-     "tool_calls": 58,
-     "usd": 0.1012,
+     "tool_calls": 59,
+     "usd": 0.1122,
      "model": "haiku",
-     "minutes": 17.6
+     "minutes": 17.8
     },
     {
      "job": "Read everyday-task harness spreads",
      "kind": "reader",
-     "turns": 11,
+     "turns": 12,
      "start_tokens": 9435,
-     "largest": 72226,
-     "fresh": 22,
-     "written": 66591,
-     "reread": 353305,
-     "out": 5982,
+     "largest": 75919,
+     "fresh": 24,
+     "written": 70284,
+     "reread": 425529,
+     "out": 6696,
      "searches": 0,
-     "tool_calls": 17,
-     "usd": 0.2617,
+     "tool_calls": 18,
+     "usd": 0.2853,
      "model": "sonnet",
-     "minutes": 1.2
+     "minutes": 1.3
     },
     {
      "job": "Small models need what (Sonnet)",
@@ -547,12 +547,12 @@
    ]
   }
  },
- "usd_total": 13.84,
+ "usd_total": 13.93,
  "helpers_total": 33,
  "usd_by_model": {
   "opus": 5.02,
-  "sonnet": 4.78,
-  "haiku": 4.05
+  "sonnet": 4.85,
+  "haiku": 4.06
  },
  "usd_lead": 5.02
 }
