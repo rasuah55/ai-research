@@ -13,7 +13,7 @@
     "tool_calls": 44,
     "usd": 2.6334,
     "model": "opus",
-    "minutes": 10.6
+    "minutes": 10.8
    },
    "helpers": [
     {
@@ -46,7 +46,7 @@
      "tool_calls": 7,
      "usd": 0.0029,
      "model": "haiku",
-     "minutes": 8.9
+     "minutes": 9.2
     },
     {
      "job": "What feedback makes loops improve",
@@ -126,7 +126,7 @@
      "tool_calls": 27,
      "usd": 0.022,
      "model": "haiku",
-     "minutes": 8.6
+     "minutes": 9.3
     },
     {
      "job": "Program checking, self-correction",
@@ -190,7 +190,7 @@
      "tool_calls": 16,
      "usd": 0.0077,
      "model": "haiku",
-     "minutes": 8.4
+     "minutes": 9.2
     },
     {
      "job": "CEGIS and counterexample loops",
@@ -254,7 +254,7 @@
      "tool_calls": 32,
      "usd": 0.0393,
      "model": "haiku",
-     "minutes": 8.8
+     "minutes": 9.3
     },
     {
      "job": "Negative results on improvement loops",
@@ -286,7 +286,7 @@
      "tool_calls": 37,
      "usd": 0.05,
      "model": "haiku",
-     "minutes": 8.5
+     "minutes": 9.2
     },
     {
      "job": "Iterative refinement limits",
@@ -334,23 +334,23 @@
      "tool_calls": 28,
      "usd": 0.0368,
      "model": "haiku",
-     "minutes": 8.6
+     "minutes": 9.2
     },
     {
      "job": "Cascades with real imperfect checks",
      "kind": "digger",
-     "turns": 2,
+     "turns": 3,
      "start_tokens": 9762,
-     "largest": 14431,
-     "fresh": 4,
-     "written": 8250,
-     "reread": 15939,
-     "out": 667,
+     "largest": 17146,
+     "fresh": 6,
+     "written": 10965,
+     "reread": 30368,
+     "out": 1114,
      "searches": 1,
-     "tool_calls": 5,
-     "usd": 0.0389,
+     "tool_calls": 7,
+     "usd": 0.0516,
      "model": "sonnet",
-     "minutes": 3.9
+     "minutes": 5.5
     },
     {
      "job": "Strong model compiles rules for cheap",
@@ -371,12 +371,12 @@
    ]
   }
  },
- "usd_total": 4.08,
+ "usd_total": 4.09,
  "helpers_total": 22,
  "usd_by_model": {
   "opus": 2.63,
   "haiku": 1.08,
-  "sonnet": 0.36
+  "sonnet": 0.37
  },
  "usd_lead": 2.63
 }
