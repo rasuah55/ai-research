@@ -13,7 +13,7 @@
     "tool_calls": 60,
     "usd": 3.217,
     "model": "opus",
-    "minutes": 14.9
+    "minutes": 15.1
    },
    "helpers": [
     {
@@ -243,18 +243,18 @@
     {
      "job": "Instruction and memory files evidence",
      "kind": "scout",
-     "turns": 30,
+     "turns": 31,
      "start_tokens": 7723,
-     "largest": 58229,
-     "fresh": 60,
-     "written": 58227,
-     "reread": 999451,
-     "out": 14382,
+     "largest": 60174,
+     "fresh": 62,
+     "written": 60172,
+     "reread": 1057678,
+     "out": 14811,
      "searches": 1,
-     "tool_calls": 33,
-     "usd": 0.0345,
+     "tool_calls": 34,
+     "usd": 0.0355,
      "model": "haiku",
-     "minutes": 12.5
+     "minutes": 12.6
     },
     {
      "job": "What Claude Code gives by configuration",
@@ -350,7 +350,7 @@
      "tool_calls": 49,
      "usd": 0.0648,
      "model": "haiku",
-     "minutes": 11.8
+     "minutes": 12.6
     },
     {
      "job": "Negative results on harnesses",
@@ -398,7 +398,7 @@
      "tool_calls": 73,
      "usd": 0.2784,
      "model": "haiku",
-     "minutes": 12.5
+     "minutes": 12.6
     },
     {
      "job": "Noise and statistics in harness tests",
@@ -435,18 +435,18 @@
     {
      "job": "Deep research and science harnesses",
      "kind": "scout",
-     "turns": 55,
+     "turns": 56,
      "start_tokens": 7774,
      "largest": 115119,
-     "fresh": 110,
-     "written": 115117,
-     "reread": 3368219,
-     "out": 29529,
+     "fresh": 112,
+     "written": 124677,
+     "reread": 3374244,
+     "out": 30031,
      "searches": 10,
      "tool_calls": 67,
-     "usd": 0.2315,
+     "usd": 0.233,
      "model": "haiku",
-     "minutes": 12.5
+     "minutes": 12.6
     },
     {
      "job": "Ablations: verification and retries",
@@ -467,12 +467,12 @@
    ]
   }
  },
- "usd_total": 8.62,
+ "usd_total": 8.63,
  "helpers_total": 28,
  "usd_by_model": {
   "opus": 3.22,
   "sonnet": 2.53,
-  "haiku": 2.88
+  "haiku": 2.89
  },
  "usd_lead": 3.22
 }
