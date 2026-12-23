@@ -2,18 +2,18 @@
  "parts": {
   "2284cf": {
    "lead": {
-    "turns": 45,
+    "turns": 46,
     "start_tokens": 84180,
     "largest": 174484,
-    "fresh": 88,
-    "written": 204506,
-    "reread": 6057386,
-    "out": 30631,
+    "fresh": 90,
+    "written": 207271,
+    "reread": 6210855,
+    "out": 31237,
     "searches": 0,
-    "tool_calls": 58,
-    "usd": 3.4605,
+    "tool_calls": 59,
+    "usd": 3.5254,
     "model": "opus",
-    "minutes": 15.9
+    "minutes": 16.1
    },
    "helpers": [
     {
@@ -35,18 +35,18 @@
     {
      "job": "Orchestrator with cheap workers papers",
      "kind": "scout",
-     "turns": 42,
+     "turns": 44,
      "start_tokens": 7779,
-     "largest": 118773,
-     "fresh": 84,
-     "written": 112746,
-     "reread": 2902280,
-     "out": 28885,
+     "largest": 121365,
+     "fresh": 88,
+     "written": 115338,
+     "reread": 3140345,
+     "out": 31839,
      "searches": 1,
-     "tool_calls": 54,
-     "usd": 0.1363,
+     "tool_calls": 56,
+     "usd": 0.1572,
      "model": "haiku",
-     "minutes": 14.2
+     "minutes": 14.4
     },
     {
      "job": "Prose-first vs strict JSON workers",
@@ -179,18 +179,18 @@
     {
      "job": "Planner vs executor strength ablations",
      "kind": "scout",
-     "turns": 27,
+     "turns": 29,
      "start_tokens": 7722,
-     "largest": 64117,
-     "fresh": 54,
-     "written": 58090,
-     "reread": 1118722,
-     "out": 15826,
+     "largest": 68604,
+     "fresh": 58,
+     "written": 62577,
+     "reread": 1248598,
+     "out": 16478,
      "searches": 0,
-     "tool_calls": 32,
-     "usd": 0.0264,
+     "tool_calls": 34,
+     "usd": 0.0286,
      "model": "haiku",
-     "minutes": 14.2
+     "minutes": 14.5
     },
     {
      "job": "Vendor subagent cost tests",
@@ -211,18 +211,18 @@
     {
      "job": "Strong model as offline compiler",
      "kind": "scout",
-     "turns": 41,
+     "turns": 42,
      "start_tokens": 7747,
-     "largest": 109629,
-     "fresh": 82,
-     "written": 103602,
-     "reread": 2455996,
-     "out": 27363,
+     "largest": 111698,
+     "fresh": 84,
+     "written": 105671,
+     "reread": 2565623,
+     "out": 27857,
      "searches": 5,
-     "tool_calls": 71,
-     "usd": 0.1342,
+     "tool_calls": 72,
+     "usd": 0.1422,
      "model": "haiku",
-     "minutes": 14.2
+     "minutes": 14.3
     },
     {
      "job": "Management, delegation, span of control",
@@ -371,11 +371,11 @@
    ]
   }
  },
- "usd_total": 5.97,
+ "usd_total": 6.07,
  "helpers_total": 22,
  "usd_by_model": {
-  "opus": 3.46,
-  "haiku": 2.51
+  "opus": 3.53,
+  "haiku": 2.54
  },
- "usd_lead": 3.46
+ "usd_lead": 3.53
 }

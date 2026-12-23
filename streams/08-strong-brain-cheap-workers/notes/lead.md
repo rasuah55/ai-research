@@ -39,3 +39,9 @@
   - MAST gives shares per failure type, not where errors start. Nobody has measured brief / worker / report / merge shares.
   - For F1, from 2612.04274 too: over 8,000 workflows and nine models, one agent reading the whole request was cheapest and never clearly beaten on quality. GIVE TO A READER with 2612.28759 (were any mixes strong lead + cheap workers?).
   - Fixed limits must not live only in a summary: after compaction agents kept 17% of the user's constraints, and deleted emails without approval in 30 of 100 sessions against 0 before (2608.11242). Copy limits word for word into every brief.
+- escalation back. M4. The plan's two reasons for "never on confidence" are both misread; I checked 5.3% in the paper myself.
+  - 5.3% (2609.07786, section 7.2; the scout missed it): share of test items where the bigger model turns a RIGHT answer wrong if you always step up; it fixes 12.4%. It is not a harm rate of confidence triggers. Best result was stepping up half the items, 69.4, against 68.9 for all.
+  - 52% (REFLEX 2609.26532): accuracy at deciding whether to call any function on BFCL, not trigger accuracy.
+  - "Failure-triggered" in 2606.21399 means a PREDICTED failure score crossing a line, not a failed test. So its 45% at 35% handoffs against 37% at 48% counts against confidence-type triggers and does NOT count against failed-check triggers.
+  - No matched test of failed check against confidence exists. Rule stands on reasoning: a failed check is outside evidence. Add: step up only when the strong model can fix it, and restart clean from the last good point (87.8% rewind, 78.0% restart with lessons, 62.2% carrying on; 2608.14380, same strong model throughout).
+  - Confidence can rank well (AUROC 0.990) and still change nothing (0 of 60; 2611.21651).
