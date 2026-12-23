@@ -13,7 +13,7 @@
     "tool_calls": 89,
     "usd": 5.3312,
     "model": "opus",
-    "minutes": 295.9
+    "minutes": 296.0
    },
    "helpers": [
     {
@@ -419,16 +419,16 @@
     {
      "job": "Second reading, packet 3",
      "kind": "checker",
-     "turns": 30,
+     "turns": 31,
      "start_tokens": 7739,
-     "largest": 131103,
-     "fresh": 60,
-     "written": 126676,
-     "reread": 1999671,
-     "out": 12255,
+     "largest": 137610,
+     "fresh": 62,
+     "written": 133183,
+     "reread": 2130772,
+     "out": 12679,
      "searches": 0,
-     "tool_calls": 37,
-     "usd": 0.6393,
+     "tool_calls": 38,
+     "usd": 0.6729,
      "model": "sonnet",
      "minutes": 4.9
     },
@@ -531,11 +531,11 @@
    ]
   }
  },
- "usd_total": 14.66,
+ "usd_total": 14.69,
  "helpers_total": 32,
  "usd_by_model": {
   "opus": 5.33,
-  "sonnet": 7.76,
+  "sonnet": 7.79,
   "haiku": 1.56
  },
  "usd_lead": 5.33
