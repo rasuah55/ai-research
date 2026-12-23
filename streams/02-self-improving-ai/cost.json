@@ -2,51 +2,51 @@
  "parts": {
   "3c7893": {
    "lead": {
-    "turns": 35,
+    "turns": 36,
     "start_tokens": 84043,
     "largest": 175943,
-    "fresh": 81,
-    "written": 307951,
-    "reread": 4453533,
-    "out": 29990,
+    "fresh": 83,
+    "written": 311158,
+    "reread": 4604795,
+    "out": 30045,
     "searches": 0,
     "tool_calls": 69,
-    "usd": 3.9544,
+    "usd": 4.0115,
     "model": "opus",
-    "minutes": 284.1
+    "minutes": 284.2
    },
    "helpers": [
     {
      "job": "Settle self-correction without outside signal",
      "kind": "digger",
-     "turns": 5,
+     "turns": 6,
      "start_tokens": 9911,
-     "largest": 36225,
-     "fresh": 10,
-     "written": 31828,
-     "reread": 96869,
-     "out": 2047,
+     "largest": 43395,
+     "fresh": 12,
+     "written": 38998,
+     "reread": 133092,
+     "out": 3676,
      "searches": 2,
-     "tool_calls": 14,
-     "usd": 0.1297,
+     "tool_calls": 16,
+     "usd": 0.1676,
      "model": "sonnet",
-     "minutes": 2.1
+     "minutes": 2.2
     },
     {
      "job": "Read prompt optimisers with few cases",
      "kind": "reader",
-     "turns": 7,
+     "turns": 8,
      "start_tokens": 9408,
-     "largest": 93618,
-     "fresh": 14,
-     "written": 87983,
-     "reread": 274282,
-     "out": 5322,
+     "largest": 94648,
+     "fresh": 16,
+     "written": 89013,
+     "reread": 367898,
+     "out": 8607,
      "searches": 0,
-     "tool_calls": 26,
-     "usd": 0.3006,
+     "tool_calls": 27,
+     "usd": 0.3454,
      "model": "sonnet",
-     "minutes": 1.9
+     "minutes": 2.2
     },
     {
      "job": "Harness evolution held-out gains A",
@@ -334,7 +334,7 @@
      "tool_calls": 16,
      "usd": 0.2361,
      "model": "sonnet",
-     "minutes": 1.9
+     "minutes": 2.3
     },
     {
      "job": "Reward hacking and grader gaming",
@@ -419,12 +419,12 @@
    ]
   }
  },
- "usd_total": 8.69,
+ "usd_total": 8.83,
  "helpers_total": 25,
  "usd_by_model": {
-  "opus": 3.95,
-  "sonnet": 2.97,
+  "opus": 4.01,
+  "sonnet": 3.06,
   "haiku": 1.76
  },
- "usd_lead": 3.95
+ "usd_lead": 4.01
 }
