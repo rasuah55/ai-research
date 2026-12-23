@@ -36,3 +36,10 @@
 - Claude 3.7 -46%, Gemini 2.5 -50% on MATH-500, but no accuracy given in text (08). Maths only, one team, no replication.
 - The best endings cite made-up-looking studies (06, 19): feeding a model false evidence. 
 - Leaning verdict Y2: `drop` for the plan; the effort setting is the supported way to do the same. Correct "2 to 3 times" in the plan. Confirm with short-reasoning scout.
+
+## Memory systems, after memory-systems scout (claims 05-memory-systems-*)
+- Full text beats memory layers whenever it fits: LoCoMo 79.9% full v 60.7 vector, 52.1 Graphiti, 45.8 Mem0 (20; not peer reviewed). Mem0's OWN paper: full 72.9 v Mem0 66.9 (08).
+- Plain keyword search (BM25) 41.5 = full context 42.2 >> MemGPT 28.3, Zep 24.0, Mem0 21.1 (14, 15; GPT-4o-mini, old model).
+- For memory: tokens (26,751 v 681) and cost from about 10 turns (07). OUR POINT: with cached input at 2-5% of fresh that break-even moves out; check whether 07 priced caching.
+- Leaning: do not build a memory layer. Keep the full record, pass it whole if it fits, plain search if not.
+- Open: no full-context baseline on histories too big to fit.
