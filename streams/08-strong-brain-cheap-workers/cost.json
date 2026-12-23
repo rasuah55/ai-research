@@ -110,7 +110,7 @@
      "tool_calls": 40,
      "usd": 0.0804,
      "model": "haiku",
-     "minutes": 7.9
+     "minutes": 8.3
     },
     {
      "job": "Cursor planner-worker posts",
@@ -222,7 +222,7 @@
      "tool_calls": 28,
      "usd": 0.0235,
      "model": "haiku",
-     "minutes": 8.2
+     "minutes": 8.3
     },
     {
      "job": "Management, delegation, span of control",
