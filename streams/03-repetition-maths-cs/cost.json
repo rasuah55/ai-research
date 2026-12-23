@@ -2,18 +2,18 @@
  "parts": {
   "72dfac": {
    "lead": {
-    "turns": 20,
+    "turns": 21,
     "start_tokens": 84086,
     "largest": 174543,
-    "fresh": 40,
-    "written": 182639,
-    "reread": 2342890,
-    "out": 26776,
+    "fresh": 42,
+    "written": 183777,
+    "reread": 2407411,
+    "out": 27213,
     "searches": 0,
     "tool_calls": 41,
-    "usd": 2.4654,
+    "usd": 2.4961,
     "model": "opus",
-    "minutes": 9.0
+    "minutes": 9.3
    },
    "helpers": [
     {
@@ -30,7 +30,7 @@
      "tool_calls": 29,
      "usd": 0.0265,
      "model": "haiku",
-     "minutes": 6.7
+     "minutes": 7.7
     },
     {
      "job": "Partial evaluation and F11",
@@ -51,34 +51,34 @@
     {
      "job": "What feedback makes loops improve",
      "kind": "digger",
-     "turns": 5,
+     "turns": 9,
      "start_tokens": 9768,
-     "largest": 23905,
-     "fresh": 10,
-     "written": 17724,
-     "reread": 74265,
-     "out": 2592,
+     "largest": 25503,
+     "fresh": 18,
+     "written": 19322,
+     "reread": 172422,
+     "out": 3278,
      "searches": 0,
-     "tool_calls": 9,
-     "usd": 0.0777,
+     "tool_calls": 13,
+     "usd": 0.0984,
      "model": "sonnet",
-     "minutes": 2.7
+     "minutes": 3.9
     },
     {
      "job": "Policy iteration and AlphaZero",
      "kind": "scout",
-     "turns": 17,
+     "turns": 18,
      "start_tokens": 7805,
-     "largest": 53980,
-     "fresh": 34,
-     "written": 47953,
-     "reread": 502851,
-     "out": 12673,
+     "largest": 57698,
+     "fresh": 36,
+     "written": 51671,
+     "reread": 556829,
+     "out": 13150,
      "searches": 4,
-     "tool_calls": 32,
-     "usd": 0.0574,
+     "tool_calls": 34,
+     "usd": 0.0586,
      "model": "haiku",
-     "minutes": 5.8
+     "minutes": 7.7
     },
     {
      "job": "Tiered JIT, deoptimisation, PGO",
@@ -147,34 +147,34 @@
     {
      "job": "Bandits, racing, best arm",
      "kind": "scout",
-     "turns": 25,
+     "turns": 26,
      "start_tokens": 7795,
-     "largest": 59922,
-     "fresh": 50,
-     "written": 53895,
-     "reread": 903450,
-     "out": 10991,
+     "largest": 61553,
+     "fresh": 52,
+     "written": 55526,
+     "reread": 963370,
+     "out": 12230,
      "searches": 0,
-     "tool_calls": 28,
-     "usd": 0.0213,
+     "tool_calls": 29,
+     "usd": 0.0227,
      "model": "haiku",
-     "minutes": 6.7
+     "minutes": 7.7
     },
     {
      "job": "Library learning by compression",
      "kind": "scout",
-     "turns": 16,
+     "turns": 17,
      "start_tokens": 7788,
-     "largest": 54386,
-     "fresh": 32,
-     "written": 48359,
-     "reread": 486392,
-     "out": 11287,
+     "largest": 56020,
+     "fresh": 34,
+     "written": 49993,
+     "reread": 540776,
+     "out": 12491,
      "searches": 2,
-     "tool_calls": 26,
-     "usd": 0.0366,
+     "tool_calls": 27,
+     "usd": 0.0379,
      "model": "haiku",
-     "minutes": 7.4
+     "minutes": 7.5
     },
     {
      "job": "Boosting and majority votes",
@@ -222,7 +222,7 @@
      "tool_calls": 39,
      "usd": 0.0856,
      "model": "haiku",
-     "minutes": 6.0
+     "minutes": 7.7
     },
     {
      "job": "Self-reference limits: L\u00f6b, Rice",
@@ -275,18 +275,18 @@
     {
      "job": "G\u00f6del machine, Levin, no free lunch",
      "kind": "scout",
-     "turns": 13,
+     "turns": 14,
      "start_tokens": 7820,
-     "largest": 33592,
-     "fresh": 26,
-     "written": 27565,
-     "reread": 256043,
-     "out": 6125,
+     "largest": 36036,
+     "fresh": 28,
+     "written": 30009,
+     "reread": 289633,
+     "out": 7718,
      "searches": 0,
-     "tool_calls": 21,
-     "usd": 0.0091,
+     "tool_calls": 22,
+     "usd": 0.0105,
      "model": "haiku",
-     "minutes": 7.4
+     "minutes": 7.5
     },
     {
      "job": "Iterative refinement limits",
@@ -307,50 +307,50 @@
     {
      "job": "Test ordering and self-tuning",
      "kind": "scout",
-     "turns": 17,
+     "turns": 19,
      "start_tokens": 7836,
-     "largest": 55217,
-     "fresh": 34,
-     "written": 49190,
-     "reread": 519555,
-     "out": 11535,
-     "searches": 5,
-     "tool_calls": 29,
-     "usd": 0.0671,
+     "largest": 59337,
+     "fresh": 38,
+     "written": 53310,
+     "reread": 632034,
+     "out": 13229,
+     "searches": 6,
+     "tool_calls": 34,
+     "usd": 0.0796,
      "model": "haiku",
-     "minutes": 7.5
+     "minutes": 7.7
     },
     {
      "job": "Fixed points and convergence",
      "kind": "scout",
-     "turns": 7,
+     "turns": 9,
      "start_tokens": 7821,
-     "largest": 24914,
-     "fresh": 14,
-     "written": 18887,
-     "reread": 103465,
-     "out": 3194,
+     "largest": 31606,
+     "fresh": 18,
+     "written": 25579,
+     "reread": 155567,
+     "out": 4143,
      "searches": 0,
-     "tool_calls": 11,
-     "usd": 0.005,
+     "tool_calls": 15,
+     "usd": 0.0068,
      "model": "haiku",
-     "minutes": 5.5
+     "minutes": 7.7
     },
     {
      "job": "Cascades with real imperfect checks",
      "kind": "digger",
-     "turns": 1,
+     "turns": 2,
      "start_tokens": 9762,
-     "largest": 9762,
-     "fresh": 2,
-     "written": 3581,
-     "reread": 6179,
-     "out": 422,
-     "searches": 0,
-     "tool_calls": 3,
-     "usd": 0.0138,
+     "largest": 14431,
+     "fresh": 4,
+     "written": 8250,
+     "reread": 15939,
+     "out": 667,
+     "searches": 1,
+     "tool_calls": 5,
+     "usd": 0.0389,
      "model": "sonnet",
-     "minutes": 1.7
+     "minutes": 3.9
     },
     {
      "job": "Strong model compiles rules for cheap",
@@ -371,12 +371,12 @@
    ]
   }
  },
- "usd_total": 3.55,
+ "usd_total": 3.64,
  "helpers_total": 22,
  "usd_by_model": {
-  "opus": 2.47,
-  "haiku": 0.94,
-  "sonnet": 0.16
+  "opus": 2.5,
+  "haiku": 0.95,
+  "sonnet": 0.21
  },
- "usd_lead": 2.47
+ "usd_lead": 2.5
 }
