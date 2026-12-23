@@ -13,7 +13,7 @@
     "tool_calls": 36,
     "usd": 1.8554,
     "model": "opus",
-    "minutes": 13.6
+    "minutes": 13.7
    },
    "helpers": [
     {
@@ -30,7 +30,7 @@
      "tool_calls": 61,
      "usd": 0.1171,
      "model": "haiku",
-     "minutes": 10.5
+     "minutes": 11.0
     },
     {
      "job": "Ready optimiser tools: needs and cost",
@@ -83,18 +83,18 @@
     {
      "job": "Memory and playbook loops",
      "kind": "scout",
-     "turns": 40,
+     "turns": 41,
      "start_tokens": 7795,
-     "largest": 76502,
-     "fresh": 80,
-     "written": 70475,
-     "reread": 1885794,
-     "out": 20773,
-     "searches": 0,
-     "tool_calls": 47,
-     "usd": 0.0381,
+     "largest": 77999,
+     "fresh": 82,
+     "written": 71972,
+     "reread": 1962294,
+     "out": 21251,
+     "searches": 1,
+     "tool_calls": 50,
+     "usd": 0.0493,
      "model": "haiku",
-     "minutes": 10.7
+     "minutes": 10.9
     },
     {
      "job": "Harness evolution held-out gains B",
@@ -115,16 +115,16 @@
     {
      "job": "Loops that change model weights",
      "kind": "scout",
-     "turns": 13,
+     "turns": 14,
      "start_tokens": 7756,
-     "largest": 49527,
-     "fresh": 26,
-     "written": 43500,
-     "reread": 353430,
-     "out": 8834,
+     "largest": 53600,
+     "fresh": 28,
+     "written": 47573,
+     "reread": 402955,
+     "out": 9271,
      "searches": 0,
-     "tool_calls": 27,
-     "usd": 0.0134,
+     "tool_calls": 28,
+     "usd": 0.0146,
      "model": "haiku",
      "minutes": 10.9
     },
@@ -163,18 +163,18 @@
     {
      "job": "Bloat, drift, forgetting in loops",
      "kind": "scout",
-     "turns": 22,
+     "turns": 23,
      "start_tokens": 7801,
-     "largest": 54454,
-     "fresh": 44,
-     "written": 48427,
-     "reread": 677460,
-     "out": 11957,
+     "largest": 55509,
+     "fresh": 46,
+     "written": 49482,
+     "reread": 731912,
+     "out": 12136,
      "searches": 0,
-     "tool_calls": 23,
-     "usd": 0.0188,
+     "tool_calls": 24,
+     "usd": 0.0196,
      "model": "haiku",
-     "minutes": 10.8
+     "minutes": 10.9
     },
     {
      "job": "Automatic prompt optimisers evidence",
@@ -211,18 +211,18 @@
     {
      "job": "Gain per round curves",
      "kind": "scout",
-     "turns": 49,
+     "turns": 50,
      "start_tokens": 7802,
-     "largest": 82023,
-     "fresh": 98,
-     "written": 75996,
-     "reread": 2318999,
-     "out": 18620,
-     "searches": 0,
-     "tool_calls": 51,
-     "usd": 0.042,
+     "largest": 83047,
+     "fresh": 100,
+     "written": 77020,
+     "reread": 2401020,
+     "out": 19130,
+     "searches": 1,
+     "tool_calls": 53,
+     "usd": 0.0532,
      "model": "haiku",
-     "minutes": 10.7
+     "minutes": 10.9
     },
     {
      "job": "Reward hacking and grader gaming",
@@ -270,7 +270,7 @@
      "tool_calls": 21,
      "usd": 0.013,
      "model": "haiku",
-     "minutes": 9.9
+     "minutes": 10.9
     },
     {
      "job": "Improving the improver, compounding",
@@ -307,11 +307,11 @@
    ]
   }
  },
- "usd_total": 3.14,
+ "usd_total": 3.17,
  "helpers_total": 18,
  "usd_by_model": {
   "opus": 1.86,
-  "haiku": 1.28
+  "haiku": 1.3
  },
  "usd_lead": 1.86
 }
