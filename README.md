@@ -9,7 +9,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
 | 01 | [Harnesses people have built](streams/01-harnesses/) | **Running** | second reader wave running (time limits; finish checks) | 751 of 790 |  | 2026-12-23 18:16 |
-| 02 | [AI that improves itself](streams/02-self-improving-ai/) | **Running** | after reset: 5 readers, 1 digger, 4 scouts finishing | 475 of 475 |  | 2026-12-23 22:45 |
+| 02 | [AI that improves itself](streams/02-self-improving-ai/) | **Running** | 5 readers in, 3 readers and 1 digger out | 475 of 475 |  | 2026-12-23 22:46 |
 | 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | Waiting |  |  |  |  |
 | 04 | [How every other field improves itself](streams/04-other-fields-improve/) | Waiting |  |  |  |  |
 | 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | **Running** | wave 2 running: 1 digger, 5 readers | 396 of 397 |  | 2026-12-23 22:45 |
@@ -26,7 +26,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 ## Latest finding per topic
 
 - **Harnesses people have built:** Swapping one mature harness for another moves cost, rarely success; big swings come from weak baselines, broken parts or tuning on the test
-- **AI that improves itself:** Most of what self-improving harnesses gain on their tuning tasks does not carry over to new tasks; a real-failure trigger and a test gate matter more than a clever optimiser
+- **AI that improves itself:** Roughly half of a tuned gain survives on new tasks, very unevenly; edits tied to real failures and checked on past cases matter more than a clever optimiser
 - **Shrinking what AI models carry:** Our sums: cut documents before the strong model first reads them (about 9x cheaper on Fable), not after they are cached (almost nothing saved)
 - **A strong brain directing cheap workers:** On one public index, Opus 5.6 at low effort scores 59 for $1.42 a task and Sonnet 5.6 at high effort 54 for $1.40, so the rival to beat is the strong model alone at low effort.
 
