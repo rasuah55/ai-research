@@ -13,7 +13,7 @@
     "tool_calls": 51,
     "usd": 2.4301,
     "model": "opus",
-    "minutes": 10.4
+    "minutes": 10.5
    },
    "helpers": [
     {
@@ -254,23 +254,23 @@
      "tool_calls": 85,
      "usd": 0.1662,
      "model": "haiku",
-     "minutes": 8.6
+     "minutes": 9.0
     },
     {
      "job": "Guideline upkeep and de-implementation",
      "kind": "scout",
-     "turns": 39,
+     "turns": 40,
      "start_tokens": 7742,
-     "largest": 68737,
-     "fresh": 78,
-     "written": 62710,
-     "reread": 1676135,
-     "out": 20452,
+     "largest": 70658,
+     "fresh": 80,
+     "written": 64631,
+     "reread": 1744870,
+     "out": 20763,
      "searches": 3,
-     "tool_calls": 50,
-     "usd": 0.0648,
+     "tool_calls": 51,
+     "usd": 0.0659,
      "model": "haiku",
-     "minutes": 8.9
+     "minutes": 9.0
     },
     {
      "job": "Practice, feedback, expertise reversal",
@@ -286,7 +286,7 @@
      "tool_calls": 45,
      "usd": 0.0759,
      "model": "haiku",
-     "minutes": 8.9
+     "minutes": 9.0
     },
     {
      "job": "Medicine: audit, PDSA, I-PASS",
@@ -350,16 +350,16 @@
      "tool_calls": 64,
      "usd": 0.114,
      "model": "haiku",
-     "minutes": 8.9
+     "minutes": 9.0
     }
    ]
   }
  },
- "usd_total": 5.05,
+ "usd_total": 5.06,
  "helpers_total": 21,
  "usd_by_model": {
   "opus": 2.43,
-  "haiku": 2.61
+  "haiku": 2.62
  },
  "usd_lead": 2.43
 }
