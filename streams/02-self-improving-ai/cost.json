@@ -13,7 +13,7 @@
     "tool_calls": 36,
     "usd": 1.9011,
     "model": "opus",
-    "minutes": 14.3
+    "minutes": 14.8
    },
    "helpers": [
     {
@@ -67,18 +67,18 @@
     {
      "job": "Program evolution search against simple baselines",
      "kind": "scout",
-     "turns": 15,
+     "turns": 19,
      "start_tokens": 7817,
-     "largest": 42417,
-     "fresh": 30,
-     "written": 36390,
-     "reread": 368961,
-     "out": 8089,
+     "largest": 53402,
+     "fresh": 38,
+     "written": 47375,
+     "reread": 554305,
+     "out": 10553,
      "searches": 1,
-     "tool_calls": 22,
-     "usd": 0.0223,
+     "tool_calls": 28,
+     "usd": 0.0267,
      "model": "haiku",
-     "minutes": 10.4
+     "minutes": 11.9
     },
     {
      "job": "Memory and playbook loops",
@@ -94,23 +94,23 @@
      "tool_calls": 50,
      "usd": 0.0493,
      "model": "haiku",
-     "minutes": 10.9
+     "minutes": 11.6
     },
     {
      "job": "Harness evolution held-out gains B",
      "kind": "scout",
-     "turns": 38,
+     "turns": 43,
      "start_tokens": 7842,
-     "largest": 92787,
-     "fresh": 76,
-     "written": 86760,
-     "reread": 1899493,
-     "out": 24986,
+     "largest": 102193,
+     "fresh": 86,
+     "written": 96166,
+     "reread": 2384152,
+     "out": 29538,
      "searches": 1,
-     "tool_calls": 50,
-     "usd": 0.0523,
+     "tool_calls": 56,
+     "usd": 0.0752,
      "model": "haiku",
-     "minutes": 11.5
+     "minutes": 12.0
     },
     {
      "job": "Loops that change model weights",
@@ -163,18 +163,18 @@
     {
      "job": "Bloat, drift, forgetting in loops",
      "kind": "scout",
-     "turns": 28,
+     "turns": 31,
      "start_tokens": 7801,
-     "largest": 66267,
-     "fresh": 56,
-     "written": 60240,
-     "reread": 1028942,
-     "out": 14514,
+     "largest": 72362,
+     "fresh": 62,
+     "written": 66335,
+     "reread": 1233314,
+     "out": 16557,
      "searches": 0,
-     "tool_calls": 29,
-     "usd": 0.0251,
+     "tool_calls": 32,
+     "usd": 0.0289,
      "model": "haiku",
-     "minutes": 11.2
+     "minutes": 11.9
     },
     {
      "job": "Automatic prompt optimisers evidence",
@@ -195,34 +195,34 @@
     {
      "job": "AI speeding up AI research",
      "kind": "scout",
-     "turns": 20,
+     "turns": 22,
      "start_tokens": 7785,
-     "largest": 61822,
-     "fresh": 40,
-     "written": 55795,
-     "reread": 678061,
-     "out": 15860,
+     "largest": 64922,
+     "fresh": 44,
+     "written": 58895,
+     "reread": 803299,
+     "out": 17131,
      "searches": 8,
-     "tool_calls": 38,
-     "usd": 0.1017,
+     "tool_calls": 40,
+     "usd": 0.104,
      "model": "haiku",
-     "minutes": 11.5
+     "minutes": 11.7
     },
     {
      "job": "Gain per round curves",
      "kind": "scout",
-     "turns": 50,
+     "turns": 54,
      "start_tokens": 7802,
-     "largest": 83047,
-     "fresh": 100,
-     "written": 77020,
-     "reread": 2401020,
-     "out": 19130,
+     "largest": 91089,
+     "fresh": 108,
+     "written": 85062,
+     "reread": 2744911,
+     "out": 21502,
      "searches": 1,
-     "tool_calls": 53,
-     "usd": 0.0532,
+     "tool_calls": 57,
+     "usd": 0.0588,
      "model": "haiku",
-     "minutes": 11.0
+     "minutes": 11.9
     },
     {
      "job": "Reward hacking and grader gaming",
@@ -259,34 +259,34 @@
     {
      "job": "Self-correction without outside signal",
      "kind": "scout",
-     "turns": 13,
+     "turns": 14,
      "start_tokens": 7801,
-     "largest": 42962,
-     "fresh": 26,
-     "written": 36935,
-     "reread": 327433,
-     "out": 10272,
+     "largest": 45222,
+     "fresh": 28,
+     "written": 39195,
+     "reread": 370393,
+     "out": 10783,
      "searches": 0,
-     "tool_calls": 21,
-     "usd": 0.013,
+     "tool_calls": 23,
+     "usd": 0.014,
      "model": "haiku",
-     "minutes": 11.5
+     "minutes": 11.6
     },
     {
      "job": "Improving the improver, compounding",
      "kind": "scout",
-     "turns": 42,
+     "turns": 52,
      "start_tokens": 7771,
-     "largest": 102821,
-     "fresh": 84,
-     "written": 96794,
-     "reread": 2571131,
-     "out": 24649,
+     "largest": 129188,
+     "fresh": 104,
+     "written": 123161,
+     "reread": 3724731,
+     "out": 26999,
      "searches": 2,
-     "tool_calls": 58,
-     "usd": 0.0859,
+     "tool_calls": 68,
+     "usd": 0.166,
      "model": "haiku",
-     "minutes": 11.5
+     "minutes": 12.0
     },
     {
      "job": "Negative results and failed replications",
@@ -307,11 +307,11 @@
    ]
   }
  },
- "usd_total": 3.26,
+ "usd_total": 3.38,
  "helpers_total": 18,
  "usd_by_model": {
   "opus": 1.9,
-  "haiku": 1.35
+  "haiku": 1.48
  },
  "usd_lead": 1.9
 }
