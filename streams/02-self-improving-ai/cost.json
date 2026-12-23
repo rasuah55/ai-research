@@ -2,18 +2,18 @@
  "parts": {
   "3c7893": {
    "lead": {
-    "turns": 29,
+    "turns": 30,
     "start_tokens": 84043,
     "largest": 175943,
-    "fresh": 69,
-    "written": 251134,
-    "reread": 3697381,
-    "out": 24697,
+    "fresh": 71,
+    "written": 254988,
+    "reread": 3791800,
+    "out": 25887,
     "searches": 0,
-    "tool_calls": 54,
-    "usd": 3.2428,
+    "tool_calls": 63,
+    "usd": 3.3163,
     "model": "opus",
-    "minutes": 282.4
+    "minutes": 282.6
    },
    "helpers": [
     {
@@ -206,7 +206,7 @@
      "tool_calls": 28,
      "usd": 0.4082,
      "model": "sonnet",
-     "minutes": 2.8
+     "minutes": 267.5
     },
     {
      "job": "Read skill self-improvement evidence",
@@ -238,7 +238,7 @@
      "tool_calls": 14,
      "usd": 0.1171,
      "model": "sonnet",
-     "minutes": 0.3
+     "minutes": 266.4
     },
     {
      "job": "AI speeding up AI research",
@@ -270,7 +270,7 @@
      "tool_calls": 26,
      "usd": 0.3498,
      "model": "sonnet",
-     "minutes": 2.7
+     "minutes": 267.5
     },
     {
      "job": "Gain per round curves",
@@ -334,7 +334,7 @@
      "tool_calls": 35,
      "usd": 0.0253,
      "model": "haiku",
-     "minutes": 14.5
+     "minutes": 279.8
     },
     {
      "job": "Improving the improver, compounding",
@@ -371,12 +371,12 @@
    ]
   }
  },
- "usd_total": 6.26,
+ "usd_total": 6.33,
  "helpers_total": 22,
  "usd_by_model": {
-  "opus": 3.24,
+  "opus": 3.32,
   "haiku": 1.74,
   "sonnet": 1.29
  },
- "usd_lead": 3.24
+ "usd_lead": 3.32
 }
