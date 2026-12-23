@@ -2,18 +2,18 @@
  "parts": {
   "3c7893": {
    "lead": {
-    "turns": 32,
+    "turns": 33,
     "start_tokens": 84043,
     "largest": 175943,
-    "fresh": 75,
-    "written": 292939,
-    "reread": 4019467,
-    "out": 28795,
+    "fresh": 77,
+    "written": 304299,
+    "reread": 4155691,
+    "out": 29929,
     "searches": 0,
-    "tool_calls": 68,
-    "usd": 3.7236,
+    "tool_calls": 69,
+    "usd": 3.8644,
     "model": "opus",
-    "minutes": 283.4
+    "minutes": 283.5
    },
    "helpers": [
     {
@@ -334,7 +334,7 @@
      "tool_calls": 15,
      "usd": 0.1897,
      "model": "sonnet",
-     "minutes": 1.5
+     "minutes": 1.6
     },
     {
      "job": "Reward hacking and grader gaming",
@@ -419,12 +419,12 @@
    ]
   }
  },
- "usd_total": 8.2,
+ "usd_total": 8.34,
  "helpers_total": 25,
  "usd_by_model": {
-  "opus": 3.72,
+  "opus": 3.86,
   "sonnet": 2.71,
   "haiku": 1.76
  },
- "usd_lead": 3.72
+ "usd_lead": 3.86
 }
