@@ -13,24 +13,24 @@
     "tool_calls": 61,
     "usd": 3.3016,
     "model": "opus",
-    "minutes": 284.6
+    "minutes": 284.8
    },
    "helpers": [
     {
      "job": "Worker reports: quotes versus summaries",
      "kind": "digger",
-     "turns": 7,
+     "turns": 8,
      "start_tokens": 9943,
-     "largest": 44494,
-     "fresh": 14,
-     "written": 38313,
-     "reread": 144690,
-     "out": 4561,
+     "largest": 50601,
+     "fresh": 16,
+     "written": 44420,
+     "reread": 189182,
+     "out": 5813,
      "searches": 4,
-     "tool_calls": 20,
-     "usd": 0.1959,
+     "tool_calls": 22,
+     "usd": 0.2281,
      "model": "sonnet",
-     "minutes": 2.7
+     "minutes": 2.9
     },
     {
      "job": "Soft prompts and gist tokens",
@@ -67,18 +67,18 @@
     {
      "job": "Shorthand and compact notations",
      "kind": "reader",
-     "turns": 16,
+     "turns": 17,
      "start_tokens": 9334,
-     "largest": 103091,
-     "fresh": 32,
-     "written": 97456,
-     "reread": 760813,
-     "out": 11405,
+     "largest": 105401,
+     "fresh": 34,
+     "written": 99766,
+     "reread": 863902,
+     "out": 12896,
      "searches": 0,
-     "tool_calls": 31,
-     "usd": 0.4338,
+     "tool_calls": 32,
+     "usd": 0.4648,
      "model": "sonnet",
-     "minutes": 2.6
+     "minutes": 2.9
     },
     {
      "job": "Memory systems versus full text",
@@ -99,18 +99,18 @@
     {
      "job": "Fixed load and code as action",
      "kind": "reader",
-     "turns": 14,
+     "turns": 15,
      "start_tokens": 9326,
-     "largest": 107176,
-     "fresh": 28,
-     "written": 101541,
-     "reread": 709701,
-     "out": 8756,
+     "largest": 109581,
+     "fresh": 30,
+     "written": 103946,
+     "reread": 816875,
+     "out": 11057,
      "searches": 0,
-     "tool_calls": 26,
-     "usd": 0.4124,
+     "tool_calls": 27,
+     "usd": 0.4522,
      "model": "sonnet",
-     "minutes": 2.6
+     "minutes": 2.8
     },
     {
      "job": "Shorter reasoning: effort and brevity",
@@ -206,7 +206,7 @@
      "tool_calls": 32,
      "usd": 0.445,
      "model": "sonnet",
-     "minutes": 2.6
+     "minutes": 2.7
     },
     {
      "job": "What compression loses first",
@@ -435,11 +435,11 @@
    ]
   }
  },
- "usd_total": 8.12,
+ "usd_total": 8.22,
  "helpers_total": 26,
  "usd_by_model": {
   "opus": 3.3,
-  "sonnet": 3.25,
+  "sonnet": 3.35,
   "haiku": 1.56
  },
  "usd_lead": 3.3
