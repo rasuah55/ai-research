@@ -2,51 +2,51 @@
  "parts": {
   "610359": {
    "lead": {
-    "turns": 20,
+    "turns": 21,
     "start_tokens": 84094,
     "largest": 172846,
-    "fresh": 42,
-    "written": 146395,
-    "reread": 2477309,
-    "out": 20191,
+    "fresh": 44,
+    "written": 153439,
+    "reread": 2538809,
+    "out": 20306,
     "searches": 0,
     "tool_calls": 45,
-    "usd": 2.0706,
+    "usd": 2.1416,
     "model": "opus",
-    "minutes": 8.2
+    "minutes": 8.4
    },
    "helpers": [
     {
      "job": "Learning curves and forgetting",
      "kind": "scout",
-     "turns": 52,
+     "turns": 54,
      "start_tokens": 7739,
-     "largest": 86260,
-     "fresh": 104,
-     "written": 80233,
-     "reread": 2488885,
-     "out": 22663,
+     "largest": 90268,
+     "fresh": 108,
+     "written": 84241,
+     "reread": 2663901,
+     "out": 24511,
      "searches": 7,
-     "tool_calls": 57,
-     "usd": 0.1163,
+     "tool_calls": 59,
+     "usd": 0.1194,
      "model": "haiku",
-     "minutes": 6.7
+     "minutes": 6.9
     },
     {
      "job": "Debriefs, incident reports, HRO",
      "kind": "scout",
-     "turns": 59,
+     "turns": 60,
      "start_tokens": 7773,
-     "largest": 94985,
-     "fresh": 118,
-     "written": 88958,
-     "reread": 3238624,
-     "out": 26773,
+     "largest": 98389,
+     "fresh": 120,
+     "written": 92362,
+     "reread": 3333607,
+     "out": 27129,
      "searches": 13,
-     "tool_calls": 76,
-     "usd": 0.1869,
+     "tool_calls": 77,
+     "usd": 0.1885,
      "model": "haiku",
-     "minutes": 6.7
+     "minutes": 6.9
     },
     {
      "job": "Control theory and cybernetics",
@@ -62,7 +62,7 @@
      "tool_calls": 29,
      "usd": 0.0636,
      "model": "haiku",
-     "minutes": 6.8
+     "minutes": 6.9
     },
     {
      "job": "Biology: error threshold, selection",
@@ -142,23 +142,23 @@
      "tool_calls": 34,
      "usd": 0.1008,
      "model": "haiku",
-     "minutes": 6.8
+     "minutes": 6.9
     },
     {
      "job": "How rulebooks grow and get pruned",
      "kind": "scout",
-     "turns": 53,
+     "turns": 55,
      "start_tokens": 7794,
-     "largest": 90570,
-     "fresh": 106,
-     "written": 84543,
-     "reread": 2792441,
-     "out": 24479,
+     "largest": 92754,
+     "fresh": 110,
+     "written": 86727,
+     "reread": 2973977,
+     "out": 25616,
      "searches": 3,
-     "tool_calls": 66,
-     "usd": 0.0807,
+     "tool_calls": 68,
+     "usd": 0.0834,
      "model": "haiku",
-     "minutes": 6.8
+     "minutes": 6.9
     },
     {
      "job": "Biology: proofreading, affinity maturation",
@@ -238,39 +238,39 @@
      "tool_calls": 47,
      "usd": 0.1427,
      "model": "haiku",
-     "minutes": 6.8
+     "minutes": 6.9
     },
     {
      "job": "Expert ideas tested by experiment",
      "kind": "scout",
-     "turns": 51,
+     "turns": 53,
      "start_tokens": 7755,
-     "largest": 90270,
-     "fresh": 102,
-     "written": 84243,
-     "reread": 2469079,
-     "out": 24873,
+     "largest": 92130,
+     "fresh": 106,
+     "written": 86103,
+     "reread": 2650267,
+     "out": 26544,
      "searches": 9,
-     "tool_calls": 76,
-     "usd": 0.1377,
+     "tool_calls": 78,
+     "usd": 0.1405,
      "model": "haiku",
-     "minutes": 6.8
+     "minutes": 6.9
     },
     {
      "job": "Guideline upkeep and de-implementation",
      "kind": "scout",
-     "turns": 26,
+     "turns": 27,
      "start_tokens": 7742,
-     "largest": 53427,
-     "fresh": 52,
-     "written": 47400,
-     "reread": 883537,
-     "out": 12389,
+     "largest": 54387,
+     "fresh": 54,
+     "written": 48360,
+     "reread": 936962,
+     "out": 12804,
      "searches": 3,
-     "tool_calls": 37,
-     "usd": 0.051,
+     "tool_calls": 38,
+     "usd": 0.0518,
      "model": "haiku",
-     "minutes": 6.6
+     "minutes": 6.9
     },
     {
      "job": "Practice, feedback, expertise reversal",
@@ -291,18 +291,18 @@
     {
      "job": "Medicine: audit, PDSA, I-PASS",
      "kind": "scout",
-     "turns": 31,
+     "turns": 32,
      "start_tokens": 7751,
-     "largest": 60958,
-     "fresh": 62,
-     "written": 54931,
-     "reread": 1175481,
-     "out": 15031,
+     "largest": 62468,
+     "fresh": 64,
+     "written": 56441,
+     "reread": 1236437,
+     "out": 15271,
      "searches": 3,
-     "tool_calls": 40,
-     "usd": 0.0561,
+     "tool_calls": 41,
+     "usd": 0.0571,
      "model": "haiku",
-     "minutes": 6.8
+     "minutes": 6.9
     },
     {
      "job": "Adaptive, N-of-1, few-case testing",
@@ -355,11 +355,11 @@
    ]
   }
  },
- "usd_total": 4.43,
+ "usd_total": 4.51,
  "helpers_total": 21,
  "usd_by_model": {
-  "opus": 2.07,
+  "opus": 2.14,
   "haiku": 2.35
  },
- "usd_lead": 2.07
+ "usd_lead": 2.14
 }
