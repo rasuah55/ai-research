@@ -2,18 +2,18 @@
  "parts": {
   "2284cf": {
    "lead": {
-    "turns": 29,
+    "turns": 30,
     "start_tokens": 84180,
     "largest": 174484,
-    "fresh": 57,
-    "written": 166296,
-    "reread": 3955755,
-    "out": 22662,
+    "fresh": 59,
+    "written": 170172,
+    "reread": 4071014,
+    "out": 23337,
     "searches": 0,
-    "tool_calls": 47,
-    "usd": 2.575,
+    "tool_calls": 48,
+    "usd": 2.6426,
     "model": "opus",
-    "minutes": 11.2
+    "minutes": 11.6
    },
    "helpers": [
     {
@@ -78,7 +78,7 @@
      "tool_calls": 19,
      "usd": 0.0094,
      "model": "haiku",
-     "minutes": 9.8
+     "minutes": 9.9
     },
     {
      "job": "Negative results on the split",
@@ -190,7 +190,7 @@
      "tool_calls": 13,
      "usd": 0.0081,
      "model": "haiku",
-     "minutes": 9.7
+     "minutes": 9.9
     },
     {
      "job": "Vendor subagent cost tests",
@@ -222,7 +222,7 @@
      "tool_calls": 33,
      "usd": 0.0283,
      "model": "haiku",
-     "minutes": 9.5
+     "minutes": 9.9
     },
     {
      "job": "Management, delegation, span of control",
@@ -259,18 +259,18 @@
     {
      "job": "Task briefs and handoff failures",
      "kind": "scout",
-     "turns": 14,
+     "turns": 15,
      "start_tokens": 7739,
-     "largest": 70385,
-     "fresh": 28,
-     "written": 64358,
-     "reread": 516774,
-     "out": 13904,
-     "searches": 5,
-     "tool_calls": 35,
-     "usd": 0.0702,
+     "largest": 73763,
+     "fresh": 30,
+     "written": 67736,
+     "reread": 587157,
+     "out": 15978,
+     "searches": 6,
+     "tool_calls": 38,
+     "usd": 0.0823,
      "model": "haiku",
-     "minutes": 9.8
+     "minutes": 9.9
     },
     {
      "job": "Effort setting vs output caps",
@@ -286,7 +286,7 @@
      "tool_calls": 60,
      "usd": 0.2764,
      "model": "haiku",
-     "minutes": 9.8
+     "minutes": 9.9
     },
     {
      "job": "Prices, DeepSeek data handling, model scores",
@@ -307,18 +307,18 @@
     {
      "job": "Code checks and missed-evidence rules",
      "kind": "scout",
-     "turns": 22,
+     "turns": 23,
      "start_tokens": 7694,
-     "largest": 65441,
-     "fresh": 44,
-     "written": 59414,
-     "reread": 787701,
-     "out": 13891,
-     "searches": 4,
-     "tool_calls": 37,
-     "usd": 0.0623,
+     "largest": 67022,
+     "fresh": 46,
+     "written": 60995,
+     "reread": 853140,
+     "out": 14836,
+     "searches": 5,
+     "tool_calls": 39,
+     "usd": 0.0736,
      "model": "haiku",
-     "minutes": 9.8
+     "minutes": 9.9
     },
     {
      "job": "Advisor strategy evidence",
@@ -371,11 +371,11 @@
    ]
   }
  },
- "usd_total": 4.55,
+ "usd_total": 4.64,
  "helpers_total": 22,
  "usd_by_model": {
-  "opus": 2.58,
-  "haiku": 1.98
+  "opus": 2.64,
+  "haiku": 2.0
  },
- "usd_lead": 2.58
+ "usd_lead": 2.64
 }
