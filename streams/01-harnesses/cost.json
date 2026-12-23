@@ -2,18 +2,18 @@
  "parts": {
   "6b56c5": {
    "lead": {
-    "turns": 44,
+    "turns": 45,
     "start_tokens": 84206,
     "largest": 210044,
-    "fresh": 94,
-    "written": 459972,
-    "reread": 6084741,
-    "out": 40647,
+    "fresh": 96,
+    "written": 467992,
+    "reread": 6165976,
+    "out": 41139,
     "searches": 0,
-    "tool_calls": 87,
-    "usd": 5.71,
+    "tool_calls": 90,
+    "usd": 5.8003,
     "model": "opus",
-    "minutes": 20.6
+    "minutes": 20.8
    },
    "helpers": [
     {
@@ -142,7 +142,7 @@
      "tool_calls": 61,
      "usd": 0.1146,
      "model": "haiku",
-     "minutes": 18.2
+     "minutes": 18.3
     },
     {
      "job": "Ablations: system prompt and tools",
@@ -195,18 +195,18 @@
     {
      "job": "Read non-coding harness gains",
      "kind": "reader",
-     "turns": 13,
+     "turns": 14,
      "start_tokens": 9363,
-     "largest": 87545,
-     "fresh": 26,
-     "written": 81910,
-     "reread": 557704,
-     "out": 8687,
+     "largest": 90708,
+     "fresh": 28,
+     "written": 85073,
+     "reread": 645247,
+     "out": 11010,
      "searches": 1,
-     "tool_calls": 23,
-     "usd": 0.3575,
+     "tool_calls": 24,
+     "usd": 0.3974,
      "model": "sonnet",
-     "minutes": 1.5
+     "minutes": 1.7
     },
     {
      "job": "Parts thrown away as models improve",
@@ -270,7 +270,7 @@
      "tool_calls": 65,
      "usd": 0.1488,
      "model": "haiku",
-     "minutes": 18.0
+     "minutes": 18.3
     },
     {
      "job": "Instruction and memory files evidence",
@@ -547,12 +547,12 @@
    ]
   }
  },
- "usd_total": 14.82,
+ "usd_total": 14.95,
  "helpers_total": 33,
  "usd_by_model": {
-  "opus": 5.71,
-  "sonnet": 4.99,
+  "opus": 5.8,
+  "sonnet": 5.03,
   "haiku": 4.11
  },
- "usd_lead": 5.71
+ "usd_lead": 5.8
 }
