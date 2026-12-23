@@ -13,7 +13,7 @@
     "tool_calls": 76,
     "usd": 4.7675,
     "model": "opus",
-    "minutes": 18.5
+    "minutes": 18.6
    },
    "helpers": [
     {
@@ -131,16 +131,16 @@
     {
      "job": "Small models need what (Haiku)",
      "kind": "scout",
-     "turns": 41,
+     "turns": 42,
      "start_tokens": 7758,
-     "largest": 74420,
-     "fresh": 82,
-     "written": 74418,
-     "reread": 1635581,
-     "out": 25924,
+     "largest": 77699,
+     "fresh": 84,
+     "written": 77697,
+     "reread": 1709999,
+     "out": 26205,
      "searches": 0,
-     "tool_calls": 42,
-     "usd": 0.0386,
+     "tool_calls": 43,
+     "usd": 0.0399,
      "model": "haiku",
      "minutes": 16.0
     },
@@ -371,18 +371,18 @@
     {
      "job": "Read time budgets, variance split, Malena",
      "kind": "reader",
-     "turns": 7,
+     "turns": 8,
      "start_tokens": 7608,
-     "largest": 44776,
-     "fresh": 14,
-     "written": 39141,
-     "reread": 176503,
-     "out": 3371,
+     "largest": 58092,
+     "fresh": 16,
+     "written": 52457,
+     "reread": 221277,
+     "out": 4481,
      "searches": 0,
-     "tool_calls": 14,
-     "usd": 0.1492,
+     "tool_calls": 17,
+     "usd": 0.1981,
      "model": "sonnet",
-     "minutes": 0.4
+     "minutes": 0.6
     },
     {
      "job": "Process packs and their evidence",
@@ -451,16 +451,16 @@
     {
      "job": "Noise and statistics in harness tests",
      "kind": "scout",
-     "turns": 55,
+     "turns": 56,
      "start_tokens": 7756,
-     "largest": 112871,
-     "fresh": 110,
-     "written": 112869,
-     "reread": 3414490,
-     "out": 27181,
+     "largest": 113401,
+     "fresh": 112,
+     "written": 113399,
+     "reread": 3527359,
+     "out": 27467,
      "searches": 3,
-     "tool_calls": 59,
-     "usd": 0.1458,
+     "tool_calls": 60,
+     "usd": 0.1525,
      "model": "haiku",
      "minutes": 16.0
     },
@@ -499,27 +499,27 @@
     {
      "job": "Ablations: verification and retries",
      "kind": "scout",
-     "turns": 63,
+     "turns": 64,
      "start_tokens": 7718,
      "largest": 111104,
-     "fresh": 126,
-     "written": 125566,
-     "reread": 3830270,
-     "out": 31566,
+     "fresh": 128,
+     "written": 127569,
+     "reread": 3850759,
+     "out": 32211,
      "searches": 3,
-     "tool_calls": 67,
-     "usd": 0.1472,
+     "tool_calls": 68,
+     "usd": 0.148,
      "model": "haiku",
      "minutes": 16.0
     }
    ]
   }
  },
- "usd_total": 12.31,
+ "usd_total": 12.37,
  "helpers_total": 31,
  "usd_by_model": {
   "opus": 4.77,
-  "sonnet": 3.67,
+  "sonnet": 3.72,
   "haiku": 3.88
  },
  "usd_lead": 4.77
