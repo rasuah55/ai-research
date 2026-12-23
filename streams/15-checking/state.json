@@ -1,9 +1,10 @@
 {
  "id": "15",
  "title": "Checking our own findings",
- "status": "waiting",
- "step": "",
- "next": "",
+ "status": "running",
+ "step": "drawing the sample",
+ "next": "draw r1, start 8 checkers",
  "headline": "",
- "updated": ""
+ "updated": "2026-12-23 22:49",
+ "started": "2026-12-23 22:49"
 }

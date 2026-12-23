@@ -1,0 +1,27 @@
+{
+ "parts": {
+  "eb26df": {
+   "lead": {
+    "turns": 7,
+    "start_tokens": 84316,
+    "largest": 103692,
+    "fresh": 16,
+    "written": 47755,
+    "reread": 596490,
+    "out": 3300,
+    "searches": 0,
+    "tool_calls": 9,
+    "usd": 0.2837,
+    "model": "sonnet",
+    "minutes": 0.6
+   },
+   "helpers": []
+  }
+ },
+ "usd_total": 0.28,
+ "helpers_total": 0,
+ "usd_by_model": {
+  "sonnet": 0.28
+ },
+ "usd_lead": 0.28
+}
