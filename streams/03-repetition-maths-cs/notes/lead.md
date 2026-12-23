@@ -24,3 +24,8 @@ This session's clone came from before the shared history was rewritten, so saves
   - `compile-evidence`: how much of the strong model's quality survives when it writes rules once for a cheap model (F11, P2).
   - `revision-rates`: measured fix and break rates per round, to test the f/(f+b) prediction (R1, M4).
 - Next: when most are back, take stock, then 2 to 5 readers on claims that carry verdicts, then draft the report.
+
+## Added step: second reading
+- After the skeptic's changes and before finishing: `python3 tools/sample.py report 03`, one `checker` per packet, `score`, fix the lines (protocol step 6).
+- Treat scout findings as leads until the source has been read again. The commonest fault is a finding broader than its source: name the model, task and arm in the report.
+- Back so far: `logic-limits`, `iterative-refinement`, `tiered-jit`.
