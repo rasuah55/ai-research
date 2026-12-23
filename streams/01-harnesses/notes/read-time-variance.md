@@ -11,7 +11,7 @@
 - The slower harness catches up; the faster one hardly moves. Gaps: 20.3 to -0.4, and 29.9 to 5.3 (derived).
 - Only two budgets have numbers. Runs per task are not stated. The error bars (about 1 to 2 points) are not defined. No cost in money. The 32x condition ran on a subset "owing to cost", so it reads as a real rerun. The curves in Figure 5 look like they are cut from finishing times (Our reading).
 - Nothing else is said to change. Both harnesses used xhigh reasoning. Only OpenAI models were swapped this way. Terminus-2 also needs more output tokens (Figure 5, shown only as curves).
-- The claim holds for these two cases. It is not evidence about other large gaps.
+- Two cases only.
 
 ## Model / scaffold / pair (arXiv 2611.41619)
 - 81/14/5 is the split of the spread in fitted ability (not of success) on the crossed SWE-bench core: 35 runs, 10 models, 10 scaffolds. Intervals: model 54-93%, scaffold 2-39%, pair 2-14%. The scaffold term is not significant there (p=.11).
@@ -35,4 +35,4 @@
 - subagents-planning-03: fair, but omits that hardware dominates cost.
 
 ## For the person
-Our reading: before believing any harness gap, compare at a generous time limit and report both. A gap at a tight limit mixes speed with ability. Speed is still a real cost to the person if their limit is tight or tokens are paid.
+Our reading: before believing any harness gap, compare at a generous time limit and report both. A gap at a tight limit mixes speed with ability. Speed still matters if limits are tight.
