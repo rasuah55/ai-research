@@ -13,7 +13,7 @@
     "tool_calls": 34,
     "usd": 1.4538,
     "model": "opus",
-    "minutes": 9.6
+    "minutes": 9.7
    },
    "helpers": [
     {
@@ -30,7 +30,7 @@
      "tool_calls": 10,
      "usd": 0.0058,
      "model": "haiku",
-     "minutes": 6.5
+     "minutes": 6.9
     },
     {
      "job": "Ready optimiser tools: needs and cost",
@@ -62,7 +62,7 @@
      "tool_calls": 44,
      "usd": 0.0438,
      "model": "haiku",
-     "minutes": 6.4
+     "minutes": 6.9
     },
     {
      "job": "Program evolution search against simple baselines",
@@ -110,23 +110,23 @@
      "tool_calls": 8,
      "usd": 0.0138,
      "model": "haiku",
-     "minutes": 6.4
+     "minutes": 6.9
     },
     {
      "job": "Loops that change model weights",
      "kind": "scout",
-     "turns": 3,
+     "turns": 4,
      "start_tokens": 7756,
-     "largest": 19608,
-     "fresh": 6,
-     "written": 13581,
-     "reread": 31180,
-     "out": 1296,
+     "largest": 20627,
+     "fresh": 8,
+     "written": 14600,
+     "reread": 50786,
+     "out": 1623,
      "searches": 0,
-     "tool_calls": 6,
-     "usd": 0.0027,
+     "tool_calls": 9,
+     "usd": 0.0031,
      "model": "haiku",
-     "minutes": 6.8
+     "minutes": 6.9
     },
     {
      "job": "Claude skill tools and evals",
@@ -158,7 +158,7 @@
      "tool_calls": 7,
      "usd": 0.0037,
      "model": "haiku",
-     "minutes": 6.3
+     "minutes": 6.9
     },
     {
      "job": "Bloat, drift, forgetting in loops",
@@ -190,7 +190,7 @@
      "tool_calls": 41,
      "usd": 0.0501,
      "model": "haiku",
-     "minutes": 6.8
+     "minutes": 6.9
     },
     {
      "job": "AI speeding up AI research",
@@ -206,7 +206,7 @@
      "tool_calls": 23,
      "usd": 0.0713,
      "model": "haiku",
-     "minutes": 6.8
+     "minutes": 6.9
     },
     {
      "job": "Gain per round curves",
@@ -270,7 +270,7 @@
      "tool_calls": 12,
      "usd": 0.0071,
      "model": "haiku",
-     "minutes": 6.1
+     "minutes": 6.9
     },
     {
      "job": "Improving the improver, compounding",
@@ -286,7 +286,7 @@
      "tool_calls": 28,
      "usd": 0.0202,
      "model": "haiku",
-     "minutes": 6.6
+     "minutes": 6.9
     },
     {
      "job": "Negative results and failed replications",
