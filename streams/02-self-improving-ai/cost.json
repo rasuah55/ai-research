@@ -13,7 +13,7 @@
     "tool_calls": 69,
     "usd": 3.9156,
     "model": "opus",
-    "minutes": 283.7
+    "minutes": 283.9
    },
    "helpers": [
     {
@@ -30,23 +30,23 @@
      "tool_calls": 14,
      "usd": 0.1297,
      "model": "sonnet",
-     "minutes": 1.9
+     "minutes": 2.1
     },
     {
      "job": "Read prompt optimisers with few cases",
      "kind": "reader",
-     "turns": 6,
+     "turns": 7,
      "start_tokens": 9408,
-     "largest": 87159,
-     "fresh": 12,
-     "written": 81524,
-     "reread": 187125,
-     "out": 5031,
+     "largest": 93618,
+     "fresh": 14,
+     "written": 87983,
+     "reread": 274282,
+     "out": 5322,
      "searches": 0,
-     "tool_calls": 25,
-     "usd": 0.2729,
+     "tool_calls": 26,
+     "usd": 0.3006,
      "model": "sonnet",
-     "minutes": 1.8
+     "minutes": 1.9
     },
     {
      "job": "Harness evolution held-out gains A",
@@ -179,18 +179,18 @@
     {
      "job": "Human-curated against automatic loops",
      "kind": "scout",
-     "turns": 35,
+     "turns": 36,
      "start_tokens": 7793,
      "largest": 66059,
-     "fresh": 70,
-     "written": 82544,
-     "reread": 1180986,
-     "out": 16528,
+     "fresh": 72,
+     "written": 83612,
+     "reread": 1205576,
+     "out": 18175,
      "searches": 2,
-     "tool_calls": 44,
-     "usd": 0.0504,
+     "tool_calls": 45,
+     "usd": 0.0516,
      "model": "haiku",
-     "minutes": 280.9
+     "minutes": 281.1
     },
     {
      "job": "Bloat, drift, forgetting in loops",
@@ -259,18 +259,18 @@
     {
      "job": "Read whether improving the improver compounds",
      "kind": "reader",
-     "turns": 11,
+     "turns": 12,
      "start_tokens": 9233,
-     "largest": 92043,
-     "fresh": 22,
-     "written": 128549,
-     "reread": 473585,
-     "out": 7075,
+     "largest": 95194,
+     "fresh": 24,
+     "written": 131700,
+     "reread": 565626,
+     "out": 9016,
      "searches": 0,
-     "tool_calls": 26,
-     "usd": 0.4395,
+     "tool_calls": 27,
+     "usd": 0.476,
      "model": "sonnet",
-     "minutes": 267.5
+     "minutes": 267.7
     },
     {
      "job": "AI speeding up AI research",
@@ -323,18 +323,18 @@
     {
      "job": "Read human against automatic upkeep",
      "kind": "reader",
-     "turns": 6,
+     "turns": 7,
      "start_tokens": 9356,
-     "largest": 62387,
-     "fresh": 12,
-     "written": 56752,
-     "reread": 134229,
-     "out": 3439,
+     "largest": 64988,
+     "fresh": 14,
+     "written": 59353,
+     "reread": 196614,
+     "out": 6806,
      "searches": 0,
-     "tool_calls": 15,
-     "usd": 0.1897,
+     "tool_calls": 16,
+     "usd": 0.2361,
      "model": "sonnet",
-     "minutes": 1.6
+     "minutes": 1.9
     },
     {
      "job": "Reward hacking and grader gaming",
@@ -403,27 +403,27 @@
     {
      "job": "Negative results and failed replications",
      "kind": "scout",
-     "turns": 19,
+     "turns": 20,
      "start_tokens": 7806,
-     "largest": 46675,
-     "fresh": 38,
-     "written": 79886,
-     "reread": 415803,
-     "out": 11706,
+     "largest": 47492,
+     "fresh": 40,
+     "written": 80703,
+     "reread": 462476,
+     "out": 13361,
      "searches": 2,
-     "tool_calls": 31,
-     "usd": 0.04,
+     "tool_calls": 32,
+     "usd": 0.0414,
      "model": "haiku",
-     "minutes": 280.9
+     "minutes": 281.0
     }
    ]
   }
  },
- "usd_total": 8.51,
+ "usd_total": 8.62,
  "helpers_total": 25,
  "usd_by_model": {
   "opus": 3.92,
-  "sonnet": 2.83,
+  "sonnet": 2.95,
   "haiku": 1.76
  },
  "usd_lead": 3.92
