@@ -2,18 +2,18 @@
  "parts": {
   "610359": {
    "lead": {
-    "turns": 24,
+    "turns": 26,
     "start_tokens": 84094,
     "largest": 172846,
-    "fresh": 50,
-    "written": 155829,
-    "reread": 2746504,
-    "out": 20506,
+    "fresh": 56,
+    "written": 157284,
+    "reread": 2889620,
+    "out": 20683,
     "searches": 0,
-    "tool_calls": 46,
-    "usd": 2.2063,
+    "tool_calls": 47,
+    "usd": 2.2501,
     "model": "opus",
-    "minutes": 9.0
+    "minutes": 9.4
    },
    "helpers": [
     {
@@ -30,23 +30,23 @@
      "tool_calls": 65,
      "usd": 0.1272,
      "model": "haiku",
-     "minutes": 7.3
+     "minutes": 7.8
     },
     {
      "job": "Debriefs, incident reports, HRO",
      "kind": "scout",
-     "turns": 62,
+     "turns": 63,
      "start_tokens": 7773,
      "largest": 98389,
-     "fresh": 124,
-     "written": 109851,
-     "reread": 3356161,
-     "out": 27537,
+     "fresh": 126,
+     "written": 111372,
+     "reread": 3378046,
+     "out": 29578,
      "searches": 13,
-     "tool_calls": 79,
-     "usd": 0.1911,
+     "tool_calls": 81,
+     "usd": 0.1925,
      "model": "haiku",
-     "minutes": 7.5
+     "minutes": 7.6
     },
     {
      "job": "Control theory and cybernetics",
@@ -131,18 +131,18 @@
     {
      "job": "Metrology and bootstrapped precision",
      "kind": "scout",
-     "turns": 21,
+     "turns": 22,
      "start_tokens": 7774,
-     "largest": 66657,
-     "fresh": 42,
-     "written": 60630,
-     "reread": 803445,
-     "out": 17955,
+     "largest": 70432,
+     "fresh": 44,
+     "written": 64405,
+     "reread": 870100,
+     "out": 20306,
      "searches": 8,
-     "tool_calls": 38,
-     "usd": 0.1046,
+     "tool_calls": 39,
+     "usd": 0.1069,
      "model": "haiku",
-     "minutes": 7.5
+     "minutes": 7.6
     },
     {
      "job": "How rulebooks grow and get pruned",
@@ -158,7 +158,7 @@
      "tool_calls": 74,
      "usd": 0.1055,
      "model": "haiku",
-     "minutes": 7.4
+     "minutes": 8.0
     },
     {
      "job": "Biology: proofreading, affinity maturation",
@@ -211,98 +211,98 @@
     {
      "job": "Explore/exploit, organisational learning",
      "kind": "scout",
-     "turns": 31,
+     "turns": 36,
      "start_tokens": 7771,
-     "largest": 79833,
-     "fresh": 62,
-     "written": 73806,
-     "reread": 1492521,
-     "out": 21068,
+     "largest": 84450,
+     "fresh": 72,
+     "written": 78423,
+     "reread": 1903368,
+     "out": 23172,
      "searches": 10,
-     "tool_calls": 52,
-     "usd": 0.1347,
+     "tool_calls": 58,
+     "usd": 0.1404,
      "model": "haiku",
-     "minutes": 7.5
+     "minutes": 7.9
     },
     {
      "job": "Military lessons learned systems",
      "kind": "scout",
-     "turns": 25,
+     "turns": 26,
      "start_tokens": 7767,
-     "largest": 73365,
-     "fresh": 50,
-     "written": 67338,
-     "reread": 1017327,
-     "out": 16117,
-     "searches": 13,
-     "tool_calls": 53,
-     "usd": 0.1567,
+     "largest": 77214,
+     "fresh": 52,
+     "written": 71187,
+     "reread": 1090690,
+     "out": 17804,
+     "searches": 14,
+     "tool_calls": 55,
+     "usd": 0.1687,
      "model": "haiku",
-     "minutes": 7.5
+     "minutes": 7.6
     },
     {
      "job": "Expert ideas tested by experiment",
      "kind": "scout",
-     "turns": 58,
+     "turns": 60,
      "start_tokens": 7755,
-     "largest": 99826,
-     "fresh": 116,
-     "written": 93799,
-     "reread": 3118710,
-     "out": 29924,
+     "largest": 103230,
+     "fresh": 120,
+     "written": 97203,
+     "reread": 3319985,
+     "out": 32370,
      "searches": 9,
-     "tool_calls": 83,
-     "usd": 0.1479,
+     "tool_calls": 85,
+     "usd": 0.1662,
      "model": "haiku",
-     "minutes": 7.5
+     "minutes": 7.7
     },
     {
      "job": "Guideline upkeep and de-implementation",
      "kind": "scout",
-     "turns": 32,
+     "turns": 35,
      "start_tokens": 7742,
-     "largest": 61165,
-     "fresh": 64,
-     "written": 55138,
-     "reread": 1222847,
-     "out": 16382,
+     "largest": 64847,
+     "fresh": 70,
+     "written": 58820,
+     "reread": 1409980,
+     "out": 18486,
      "searches": 3,
-     "tool_calls": 43,
-     "usd": 0.0573,
+     "tool_calls": 46,
+     "usd": 0.0607,
      "model": "haiku",
-     "minutes": 7.5
+     "minutes": 7.7
     },
     {
      "job": "Practice, feedback, expertise reversal",
      "kind": "scout",
-     "turns": 18,
+     "turns": 21,
      "start_tokens": 7787,
-     "largest": 46984,
-     "fresh": 36,
-     "written": 40957,
-     "reread": 558200,
-     "out": 11421,
-     "searches": 4,
-     "tool_calls": 33,
-     "usd": 0.0564,
+     "largest": 52359,
+     "fresh": 42,
+     "written": 46332,
+     "reread": 704906,
+     "out": 13112,
+     "searches": 5,
+     "tool_calls": 37,
+     "usd": 0.0694,
      "model": "haiku",
-     "minutes": 7.5
+     "minutes": 7.8
     },
     {
      "job": "Medicine: audit, PDSA, I-PASS",
      "kind": "scout",
-     "turns": 37,
+     "turns": 43,
      "start_tokens": 7751,
-     "largest": 71754,
-     "fresh": 74,
-     "written": 65727,
-     "reread": 1563425,
-     "out": 18177,
-     "searches": 5,
-     "tool_calls": 47,
-     "usd": 0.0829,
+     "largest": 76803,
+     "fresh": 86,
+     "written": 70776,
+     "reread": 2003650,
+     "out": 19891,
+     "searches": 6,
+     "tool_calls": 54,
+     "usd": 0.0988,
      "model": "haiku",
-     "minutes": 7.5
+     "minutes": 8.0
     },
     {
      "job": "Adaptive, N-of-1, few-case testing",
@@ -355,11 +355,11 @@
    ]
   }
  },
- "usd_total": 4.7,
+ "usd_total": 4.81,
  "helpers_total": 21,
  "usd_by_model": {
-  "opus": 2.21,
-  "haiku": 2.49
+  "opus": 2.25,
+  "haiku": 2.57
  },
- "usd_lead": 2.21
+ "usd_lead": 2.25
 }

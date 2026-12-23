@@ -19,18 +19,18 @@
     {
      "job": "Holdout reuse and Ladder",
      "kind": "scout",
-     "turns": 25,
+     "turns": 26,
      "start_tokens": 7802,
-     "largest": 49678,
-     "fresh": 50,
-     "written": 43651,
-     "reread": 760242,
-     "out": 11267,
+     "largest": 51658,
+     "fresh": 52,
+     "written": 45631,
+     "reread": 809918,
+     "out": 11526,
      "searches": 1,
-     "tool_calls": 32,
-     "usd": 0.0287,
+     "tool_calls": 33,
+     "usd": 0.0296,
      "model": "haiku",
-     "minutes": 7.8
+     "minutes": 7.9
     },
     {
      "job": "Partial evaluation and F11",
@@ -163,18 +163,18 @@
     {
      "job": "Library learning by compression",
      "kind": "scout",
-     "turns": 18,
+     "turns": 19,
      "start_tokens": 7788,
-     "largest": 57453,
-     "fresh": 36,
-     "written": 51426,
-     "reread": 596794,
-     "out": 13106,
+     "largest": 58113,
+     "fresh": 38,
+     "written": 52086,
+     "reread": 654245,
+     "out": 13534,
      "searches": 2,
-     "tool_calls": 28,
-     "usd": 0.039,
+     "tool_calls": 30,
+     "usd": 0.0398,
      "model": "haiku",
-     "minutes": 7.8
+     "minutes": 7.9
     },
     {
      "job": "Boosting and majority votes",
@@ -222,7 +222,7 @@
      "tool_calls": 40,
      "usd": 0.0866,
      "model": "haiku",
-     "minutes": 7.8
+     "minutes": 7.9
     },
     {
      "job": "Self-reference limits: L\u00f6b, Rice",
@@ -286,7 +286,7 @@
      "tool_calls": 24,
      "usd": 0.0113,
      "model": "haiku",
-     "minutes": 7.8
+     "minutes": 7.9
     },
     {
      "job": "Iterative refinement limits",
@@ -318,23 +318,23 @@
      "tool_calls": 34,
      "usd": 0.0796,
      "model": "haiku",
-     "minutes": 7.8
+     "minutes": 7.9
     },
     {
      "job": "Fixed points and convergence",
      "kind": "scout",
-     "turns": 12,
+     "turns": 13,
      "start_tokens": 7821,
-     "largest": 38587,
-     "fresh": 24,
-     "written": 32560,
-     "reread": 260994,
-     "out": 4885,
+     "largest": 39144,
+     "fresh": 26,
+     "written": 33117,
+     "reread": 299579,
+     "out": 5933,
      "searches": 0,
-     "tool_calls": 19,
-     "usd": 0.0091,
+     "tool_calls": 20,
+     "usd": 0.0101,
      "model": "haiku",
-     "minutes": 7.8
+     "minutes": 7.9
     },
     {
      "job": "Cascades with real imperfect checks",
