@@ -147,18 +147,18 @@
     {
      "job": "Finish-too-early and missed evidence",
      "kind": "scout",
-     "turns": 18,
+     "turns": 19,
      "start_tokens": 7752,
-     "largest": 60094,
-     "fresh": 36,
-     "written": 61817,
-     "reread": 609380,
-     "out": 12336,
-     "searches": 2,
-     "tool_calls": 30,
-     "usd": 0.04,
+     "largest": 64491,
+     "fresh": 38,
+     "written": 66214,
+     "reread": 669472,
+     "out": 14000,
+     "searches": 4,
+     "tool_calls": 33,
+     "usd": 0.062,
      "model": "haiku",
-     "minutes": 12.4
+     "minutes": 12.5
     },
     {
      "job": "Long-running work evidence",
@@ -243,16 +243,16 @@
     {
      "job": "Instruction and memory files evidence",
      "kind": "scout",
-     "turns": 29,
+     "turns": 30,
      "start_tokens": 7723,
-     "largest": 57347,
-     "fresh": 58,
-     "written": 57345,
-     "reread": 942106,
-     "out": 14140,
+     "largest": 58229,
+     "fresh": 60,
+     "written": 58227,
+     "reread": 999451,
+     "out": 14382,
      "searches": 1,
-     "tool_calls": 32,
-     "usd": 0.0337,
+     "tool_calls": 33,
+     "usd": 0.0345,
      "model": "haiku",
      "minutes": 12.5
     },
@@ -446,7 +446,7 @@
      "tool_calls": 67,
      "usd": 0.2315,
      "model": "haiku",
-     "minutes": 12.2
+     "minutes": 12.5
     },
     {
      "job": "Ablations: verification and retries",
@@ -467,12 +467,12 @@
    ]
   }
  },
- "usd_total": 8.6,
+ "usd_total": 8.62,
  "helpers_total": 28,
  "usd_by_model": {
   "opus": 3.22,
   "sonnet": 2.53,
-  "haiku": 2.86
+  "haiku": 2.88
  },
  "usd_lead": 3.22
 }
