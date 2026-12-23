@@ -2,18 +2,18 @@
  "parts": {
   "56077e": {
    "lead": {
-    "turns": 42,
+    "turns": 45,
     "start_tokens": 84119,
     "largest": 171551,
-    "fresh": 85,
-    "written": 318548,
-    "reread": 5144146,
-    "out": 42598,
+    "fresh": 91,
+    "written": 336669,
+    "reread": 5340013,
+    "out": 45372,
     "searches": 0,
-    "tool_calls": 72,
-    "usd": 4.4295,
+    "tool_calls": 76,
+    "usd": 4.6692,
     "model": "opus",
-    "minutes": 289.4
+    "minutes": 289.9
    },
    "helpers": [
     {
@@ -113,6 +113,22 @@
      "minutes": 2.9
     },
     {
+     "job": "Attack cost and long-session conclusions",
+     "kind": "skeptic",
+     "turns": 1,
+     "start_tokens": 9213,
+     "largest": 9213,
+     "fresh": 2,
+     "written": 3767,
+     "reread": 5444,
+     "out": 384,
+     "searches": 0,
+     "tool_calls": 3,
+     "usd": 0.0138,
+     "model": "sonnet",
+     "minutes": 0.0
+    },
+    {
      "job": "Shorter reasoning: effort and brevity",
      "kind": "scout",
      "turns": 38,
@@ -175,6 +191,22 @@
      "usd": 0.0113,
      "model": "haiku",
      "minutes": 13.3
+    },
+    {
+     "job": "Attack quality conclusions",
+     "kind": "skeptic",
+     "turns": 1,
+     "start_tokens": 9251,
+     "largest": 9251,
+     "fresh": 2,
+     "written": 3805,
+     "reread": 5444,
+     "out": 197,
+     "searches": 0,
+     "tool_calls": 2,
+     "usd": 0.012,
+     "model": "sonnet",
+     "minutes": 0.0
     },
     {
      "job": "Negative results only",
@@ -435,12 +467,12 @@
    ]
   }
  },
- "usd_total": 10.02,
- "helpers_total": 26,
+ "usd_total": 10.28,
+ "helpers_total": 28,
  "usd_by_model": {
-  "opus": 4.43,
-  "sonnet": 4.02,
+  "opus": 4.67,
+  "sonnet": 4.04,
   "haiku": 1.56
  },
- "usd_lead": 4.43
+ "usd_lead": 4.67
 }
