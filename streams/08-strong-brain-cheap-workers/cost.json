@@ -2,18 +2,18 @@
  "parts": {
   "2284cf": {
    "lead": {
-    "turns": 53,
+    "turns": 54,
     "start_tokens": 84180,
     "largest": 174851,
-    "fresh": 104,
-    "written": 266477,
-    "reread": 6957551,
-    "out": 34757,
+    "fresh": 106,
+    "written": 276342,
+    "reread": 7011109,
+    "out": 37952,
     "searches": 0,
-    "tool_calls": 71,
-    "usd": 4.2189,
+    "tool_calls": 75,
+    "usd": 4.3724,
     "model": "opus",
-    "minutes": 283.1
+    "minutes": 283.6
    },
    "helpers": [
     {
@@ -371,11 +371,11 @@
    ]
   }
  },
- "usd_total": 6.8,
+ "usd_total": 6.95,
  "helpers_total": 22,
  "usd_by_model": {
-  "opus": 4.22,
+  "opus": 4.37,
   "haiku": 2.57
  },
- "usd_lead": 4.22
+ "usd_lead": 4.37
 }
