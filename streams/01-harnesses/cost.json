@@ -13,7 +13,7 @@
     "tool_calls": 134,
     "usd": 9.0117,
     "model": "opus",
-    "minutes": 298.0
+    "minutes": 298.1
    },
    "helpers": [
     {
@@ -35,18 +35,18 @@
     {
      "job": "Check packet 5",
      "kind": "checker",
-     "turns": 2,
+     "turns": 3,
      "start_tokens": 7752,
-     "largest": 11115,
-     "fresh": 4,
-     "written": 11113,
-     "reread": 7750,
-     "out": 407,
+     "largest": 13878,
+     "fresh": 6,
+     "written": 13876,
+     "reread": 18863,
+     "out": 618,
      "searches": 0,
-     "tool_calls": 3,
-     "usd": 0.0326,
+     "tool_calls": 4,
+     "usd": 0.0428,
      "model": "sonnet",
-     "minutes": 0.4
+     "minutes": 0.5
     },
     {
      "job": "Base for brain plus DeepSeek workers",
@@ -403,18 +403,18 @@
     {
      "job": "Check packet 4",
      "kind": "checker",
-     "turns": 2,
+     "turns": 3,
      "start_tokens": 7746,
-     "largest": 12085,
-     "fresh": 4,
-     "written": 12083,
-     "reread": 7744,
-     "out": 215,
+     "largest": 15689,
+     "fresh": 6,
+     "written": 15687,
+     "reread": 19827,
+     "out": 598,
      "searches": 0,
-     "tool_calls": 2,
-     "usd": 0.0331,
+     "tool_calls": 4,
+     "usd": 0.0472,
      "model": "sonnet",
-     "minutes": 0.4
+     "minutes": 0.5
     },
     {
      "job": "Map vendor coding harnesses",
@@ -467,18 +467,18 @@
     {
      "job": "Check packet 1",
      "kind": "checker",
-     "turns": 2,
+     "turns": 3,
      "start_tokens": 7750,
-     "largest": 11939,
-     "fresh": 4,
-     "written": 11937,
-     "reread": 7748,
-     "out": 354,
+     "largest": 19291,
+     "fresh": 6,
+     "written": 19289,
+     "reread": 19685,
+     "out": 749,
      "searches": 0,
-     "tool_calls": 3,
-     "usd": 0.0342,
+     "tool_calls": 6,
+     "usd": 0.0577,
      "model": "sonnet",
-     "minutes": 0.4
+     "minutes": 0.5
     },
     {
      "job": "Process packs and their evidence",
@@ -579,18 +579,18 @@
     {
      "job": "Check packet 2",
      "kind": "checker",
-     "turns": 2,
+     "turns": 3,
      "start_tokens": 7754,
-     "largest": 12021,
-     "fresh": 4,
-     "written": 12019,
-     "reread": 7752,
-     "out": 362,
+     "largest": 17045,
+     "fresh": 6,
+     "written": 17043,
+     "reread": 19771,
+     "out": 629,
      "searches": 0,
-     "tool_calls": 3,
-     "usd": 0.0345,
+     "tool_calls": 5,
+     "usd": 0.0509,
      "model": "sonnet",
-     "minutes": 0.4
+     "minutes": 0.5
     },
     {
      "job": "Harness effects outside coding",
@@ -643,11 +643,11 @@
    ]
   }
  },
- "usd_total": 19.38,
+ "usd_total": 19.44,
  "helpers_total": 39,
  "usd_by_model": {
   "opus": 9.01,
-  "sonnet": 6.23,
+  "sonnet": 6.31,
   "haiku": 4.12
  },
  "usd_lead": 9.01
