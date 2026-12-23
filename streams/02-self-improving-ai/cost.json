@@ -19,18 +19,18 @@
     {
      "job": "Settle self-correction without outside signal",
      "kind": "digger",
-     "turns": 3,
+     "turns": 4,
      "start_tokens": 9911,
-     "largest": 29973,
-     "fresh": 6,
-     "written": 25576,
-     "reread": 33921,
-     "out": 1300,
+     "largest": 32979,
+     "fresh": 8,
+     "written": 28582,
+     "reread": 63892,
+     "out": 1612,
      "searches": 0,
-     "tool_calls": 8,
-     "usd": 0.0803,
+     "tool_calls": 10,
+     "usd": 0.094,
      "model": "sonnet",
-     "minutes": 1.5
+     "minutes": 1.6
     },
     {
      "job": "Read prompt optimisers with few cases",
@@ -419,11 +419,11 @@
    ]
   }
  },
- "usd_total": 8.19,
+ "usd_total": 8.2,
  "helpers_total": 25,
  "usd_by_model": {
   "opus": 3.72,
-  "sonnet": 2.7,
+  "sonnet": 2.71,
   "haiku": 1.76
  },
  "usd_lead": 3.72
