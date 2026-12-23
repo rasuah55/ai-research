@@ -2,18 +2,18 @@
  "parts": {
   "56077e": {
    "lead": {
-    "turns": 47,
+    "turns": 53,
     "start_tokens": 84119,
     "largest": 171551,
-    "fresh": 97,
-    "written": 338274,
-    "reread": 5490835,
-    "out": 45620,
+    "fresh": 109,
+    "written": 355635,
+    "reread": 5985211,
+    "out": 47561,
     "searches": 0,
-    "tool_calls": 78,
-    "usd": 4.7171,
+    "tool_calls": 82,
+    "usd": 4.9938,
     "model": "opus",
-    "minutes": 291.1
+    "minutes": 293.4
    },
    "helpers": [
     {
@@ -115,18 +115,18 @@
     {
      "job": "Attack cost and long-session conclusions",
      "kind": "skeptic",
-     "turns": 6,
+     "turns": 13,
      "start_tokens": 9213,
-     "largest": 79299,
-     "fresh": 12,
-     "written": 73853,
-     "reread": 144553,
-     "out": 4125,
-     "searches": 2,
-     "tool_calls": 25,
-     "usd": 0.2604,
+     "largest": 136147,
+     "fresh": 26,
+     "written": 130701,
+     "reread": 954275,
+     "out": 19861,
+     "searches": 4,
+     "tool_calls": 39,
+     "usd": 0.6608,
      "model": "sonnet",
-     "minutes": 0.8
+     "minutes": 3.2
     },
     {
      "job": "Shorter reasoning: effort and brevity",
@@ -195,18 +195,18 @@
     {
      "job": "Attack quality conclusions",
      "kind": "skeptic",
-     "turns": 10,
+     "turns": 31,
      "start_tokens": 9251,
-     "largest": 72176,
-     "fresh": 20,
-     "written": 66730,
-     "reread": 360776,
-     "out": 7151,
-     "searches": 1,
-     "tool_calls": 22,
-     "usd": 0.2845,
+     "largest": 173955,
+     "fresh": 62,
+     "written": 197757,
+     "reread": 2328609,
+     "out": 19045,
+     "searches": 2,
+     "tool_calls": 59,
+     "usd": 0.9378,
      "model": "sonnet",
-     "minutes": 1.1
+     "minutes": 3.4
     },
     {
      "job": "Negative results only",
@@ -467,12 +467,12 @@
    ]
   }
  },
- "usd_total": 10.85,
+ "usd_total": 12.18,
  "helpers_total": 28,
  "usd_by_model": {
-  "opus": 4.72,
-  "sonnet": 4.56,
+  "opus": 4.99,
+  "sonnet": 5.62,
   "haiku": 1.56
  },
- "usd_lead": 4.72
+ "usd_lead": 4.99
 }
