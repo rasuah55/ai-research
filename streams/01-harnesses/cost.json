@@ -62,7 +62,7 @@
      "tool_calls": 49,
      "usd": 0.122,
      "model": "haiku",
-     "minutes": 11.5
+     "minutes": 11.7
     },
     {
      "job": "Big harness swings (Sonnet)",
@@ -147,16 +147,16 @@
     {
      "job": "Finish-too-early and missed evidence",
      "kind": "scout",
-     "turns": 16,
+     "turns": 17,
      "start_tokens": 7752,
-     "largest": 55470,
-     "fresh": 32,
-     "written": 57193,
-     "reread": 496832,
-     "out": 11650,
-     "searches": 1,
-     "tool_calls": 26,
-     "usd": 0.0279,
+     "largest": 57082,
+     "fresh": 34,
+     "written": 58805,
+     "reread": 552300,
+     "out": 11902,
+     "searches": 2,
+     "tool_calls": 28,
+     "usd": 0.0388,
      "model": "haiku",
      "minutes": 11.7
     },
@@ -227,18 +227,18 @@
     {
      "job": "Ablations: subagents and planning",
      "kind": "scout",
-     "turns": 17,
+     "turns": 18,
      "start_tokens": 7767,
-     "largest": 36630,
-     "fresh": 34,
-     "written": 42899,
-     "reread": 351146,
-     "out": 6843,
+     "largest": 37891,
+     "fresh": 36,
+     "written": 44160,
+     "reread": 387774,
+     "out": 7567,
      "searches": 0,
-     "tool_calls": 19,
-     "usd": 0.0123,
+     "tool_calls": 20,
+     "usd": 0.0132,
      "model": "haiku",
-     "minutes": 11.6
+     "minutes": 11.7
     },
     {
      "job": "Instruction and memory files evidence",
@@ -286,7 +286,7 @@
      "tool_calls": 43,
      "usd": 0.0891,
      "model": "haiku",
-     "minutes": 11.2
+     "minutes": 11.7
     },
     {
      "job": "Map vendor coding harnesses",
@@ -451,12 +451,12 @@
    ]
   }
  },
- "usd_total": 7.78,
+ "usd_total": 7.79,
  "helpers_total": 27,
  "usd_by_model": {
   "opus": 2.99,
   "sonnet": 2.2,
-  "haiku": 2.59
+  "haiku": 2.6
  },
  "usd_lead": 2.99
 }
