@@ -13,7 +13,7 @@
     "tool_calls": 64,
     "usd": 3.6161,
     "model": "opus",
-    "minutes": 15.9
+    "minutes": 16.0
    },
    "helpers": [
     {
@@ -174,7 +174,7 @@
      "tool_calls": 38,
      "usd": 0.0852,
      "model": "haiku",
-     "minutes": 13.3
+     "minutes": 13.5
     },
     {
      "job": "Long-running work evidence",
@@ -243,34 +243,34 @@
     {
      "job": "Ablations: subagents and planning",
      "kind": "scout",
-     "turns": 30,
+     "turns": 31,
      "start_tokens": 7767,
-     "largest": 57293,
-     "fresh": 60,
-     "written": 63562,
-     "reread": 944229,
-     "out": 13060,
+     "largest": 58560,
+     "fresh": 62,
+     "written": 64829,
+     "reread": 1001520,
+     "out": 13742,
      "searches": 2,
-     "tool_calls": 34,
-     "usd": 0.0439,
+     "tool_calls": 35,
+     "usd": 0.045,
      "model": "haiku",
      "minutes": 13.5
     },
     {
      "job": "Instruction and memory files evidence",
      "kind": "scout",
-     "turns": 36,
+     "turns": 37,
      "start_tokens": 7723,
-     "largest": 65590,
-     "fresh": 72,
-     "written": 65588,
-     "reread": 1368867,
-     "out": 18275,
+     "largest": 66302,
+     "fresh": 74,
+     "written": 66300,
+     "reread": 1434455,
+     "out": 18452,
      "searches": 1,
-     "tool_calls": 39,
-     "usd": 0.041,
+     "tool_calls": 40,
+     "usd": 0.0419,
      "model": "haiku",
-     "minutes": 13.2
+     "minutes": 13.6
     },
     {
      "job": "What Claude Code gives by configuration",
@@ -366,21 +366,21 @@
      "tool_calls": 57,
      "usd": 0.1078,
      "model": "haiku",
-     "minutes": 13.3
+     "minutes": 13.5
     },
     {
      "job": "Negative results on harnesses",
      "kind": "scout",
-     "turns": 14,
+     "turns": 15,
      "start_tokens": 7795,
-     "largest": 62658,
-     "fresh": 28,
-     "written": 64424,
-     "reread": 500572,
-     "out": 13119,
+     "largest": 64724,
+     "fresh": 30,
+     "written": 66490,
+     "reread": 563228,
+     "out": 13433,
      "searches": 2,
-     "tool_calls": 31,
-     "usd": 0.0396,
+     "tool_calls": 32,
+     "usd": 0.0407,
      "model": "haiku",
      "minutes": 13.5
     },
@@ -483,7 +483,7 @@
    ]
   }
  },
- "usd_total": 9.87,
+ "usd_total": 9.88,
  "helpers_total": 29,
  "usd_by_model": {
   "opus": 3.62,
