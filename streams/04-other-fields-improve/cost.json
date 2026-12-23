@@ -2,18 +2,18 @@
  "parts": {
   "610359": {
    "lead": {
-    "turns": 29,
+    "turns": 32,
     "start_tokens": 84094,
     "largest": 172846,
-    "fresh": 63,
-    "written": 162411,
-    "reread": 3110772,
-    "out": 21144,
+    "fresh": 71,
+    "written": 166703,
+    "reread": 3346782,
+    "out": 21343,
     "searches": 0,
-    "tool_calls": 49,
-    "usd": 2.3446,
+    "tool_calls": 51,
+    "usd": 2.4301,
     "model": "opus",
-    "minutes": 10.2
+    "minutes": 10.4
    },
    "helpers": [
     {
@@ -51,18 +51,18 @@
     {
      "job": "Control theory and cybernetics",
      "kind": "scout",
-     "turns": 20,
+     "turns": 21,
      "start_tokens": 7737,
-     "largest": 51787,
-     "fresh": 40,
-     "written": 45760,
-     "reread": 606561,
-     "out": 12151,
+     "largest": 52505,
+     "fresh": 42,
+     "written": 46478,
+     "reread": 658346,
+     "out": 12383,
      "searches": 6,
-     "tool_calls": 34,
-     "usd": 0.0779,
+     "tool_calls": 35,
+     "usd": 0.0786,
      "model": "haiku",
-     "minutes": 7.5
+     "minutes": 8.9
     },
     {
      "job": "Biology: error threshold, selection",
@@ -131,16 +131,16 @@
     {
      "job": "Metrology and bootstrapped precision",
      "kind": "scout",
-     "turns": 23,
+     "turns": 24,
      "start_tokens": 7774,
-     "largest": 73268,
-     "fresh": 46,
-     "written": 67241,
-     "reread": 940530,
-     "out": 20917,
+     "largest": 75426,
+     "fresh": 48,
+     "written": 69399,
+     "reread": 1013796,
+     "out": 21804,
      "searches": 9,
-     "tool_calls": 41,
-     "usd": 0.1183,
+     "tool_calls": 43,
+     "usd": 0.1197,
      "model": "haiku",
      "minutes": 8.8
     },
@@ -227,18 +227,18 @@
     {
      "job": "Military lessons learned systems",
      "kind": "scout",
-     "turns": 29,
+     "turns": 30,
      "start_tokens": 7767,
-     "largest": 83730,
-     "fresh": 58,
-     "written": 77703,
-     "reread": 1331837,
-     "out": 20811,
+     "largest": 85584,
+     "fresh": 60,
+     "written": 79557,
+     "reread": 1415565,
+     "out": 21421,
      "searches": 14,
-     "tool_calls": 58,
-     "usd": 0.1734,
+     "tool_calls": 59,
+     "usd": 0.1748,
      "model": "haiku",
-     "minutes": 8.7
+     "minutes": 8.8
     },
     {
      "job": "Expert ideas tested by experiment",
@@ -259,50 +259,50 @@
     {
      "job": "Guideline upkeep and de-implementation",
      "kind": "scout",
-     "turns": 36,
+     "turns": 39,
      "start_tokens": 7742,
-     "largest": 66138,
-     "fresh": 72,
-     "written": 60111,
-     "reread": 1474825,
-     "out": 19279,
+     "largest": 68737,
+     "fresh": 78,
+     "written": 62710,
+     "reread": 1676135,
+     "out": 20452,
      "searches": 3,
-     "tool_calls": 47,
-     "usd": 0.0619,
+     "tool_calls": 50,
+     "usd": 0.0648,
      "model": "haiku",
-     "minutes": 8.8
+     "minutes": 8.9
     },
     {
      "job": "Practice, feedback, expertise reversal",
      "kind": "scout",
-     "turns": 27,
+     "turns": 28,
      "start_tokens": 7787,
-     "largest": 58282,
-     "fresh": 54,
-     "written": 52255,
-     "reread": 1031329,
-     "out": 16189,
+     "largest": 59900,
+     "fresh": 56,
+     "written": 53873,
+     "reread": 1089609,
+     "out": 16507,
      "searches": 5,
-     "tool_calls": 44,
-     "usd": 0.0749,
+     "tool_calls": 45,
+     "usd": 0.0759,
      "model": "haiku",
-     "minutes": 8.8
+     "minutes": 8.9
     },
     {
      "job": "Medicine: audit, PDSA, I-PASS",
      "kind": "scout",
-     "turns": 46,
+     "turns": 48,
      "start_tokens": 7751,
-     "largest": 80305,
-     "fresh": 92,
-     "written": 74278,
-     "reread": 2237078,
-     "out": 21626,
+     "largest": 83956,
+     "fresh": 96,
+     "written": 77929,
+     "reread": 2400972,
+     "out": 22112,
      "searches": 7,
-     "tool_calls": 58,
-     "usd": 0.1125,
+     "tool_calls": 60,
+     "usd": 0.1148,
      "model": "haiku",
-     "minutes": 8.7
+     "minutes": 8.9
     },
     {
      "job": "Adaptive, N-of-1, few-case testing",
@@ -339,27 +339,27 @@
     {
      "job": "Quality programme failure rates",
      "kind": "scout",
-     "turns": 52,
+     "turns": 53,
      "start_tokens": 7756,
-     "largest": 90908,
-     "fresh": 104,
-     "written": 84881,
-     "reread": 2864807,
-     "out": 27072,
-     "searches": 5,
-     "tool_calls": 62,
-     "usd": 0.1028,
+     "largest": 91386,
+     "fresh": 106,
+     "written": 85359,
+     "reread": 2955713,
+     "out": 27623,
+     "searches": 6,
+     "tool_calls": 64,
+     "usd": 0.114,
      "model": "haiku",
-     "minutes": 8.7
+     "minutes": 8.9
     }
    ]
   }
  },
- "usd_total": 4.95,
+ "usd_total": 5.05,
  "helpers_total": 21,
  "usd_by_model": {
-  "opus": 2.34,
-  "haiku": 2.59
+  "opus": 2.43,
+  "haiku": 2.61
  },
- "usd_lead": 2.34
+ "usd_lead": 2.43
 }
