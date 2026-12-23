@@ -46,21 +46,21 @@
      "tool_calls": 77,
      "usd": 0.1885,
      "model": "haiku",
-     "minutes": 7.1
+     "minutes": 7.4
     },
     {
      "job": "Control theory and cybernetics",
      "kind": "scout",
-     "turns": 18,
+     "turns": 19,
      "start_tokens": 7737,
-     "largest": 49052,
-     "fresh": 36,
-     "written": 43025,
-     "reread": 507210,
-     "out": 11474,
+     "largest": 50303,
+     "fresh": 38,
+     "written": 44276,
+     "reread": 556260,
+     "out": 11664,
      "searches": 6,
-     "tool_calls": 32,
-     "usd": 0.0762,
+     "tool_calls": 33,
+     "usd": 0.0769,
      "model": "haiku",
      "minutes": 7.4
     },
@@ -211,16 +211,16 @@
     {
      "job": "Explore/exploit, organisational learning",
      "kind": "scout",
-     "turns": 29,
+     "turns": 30,
      "start_tokens": 7771,
-     "largest": 76185,
-     "fresh": 58,
-     "written": 70158,
-     "reread": 1338108,
-     "out": 20075,
+     "largest": 78232,
+     "fresh": 60,
+     "written": 72205,
+     "reread": 1414291,
+     "out": 20493,
      "searches": 10,
-     "tool_calls": 50,
-     "usd": 0.1322,
+     "tool_calls": 51,
+     "usd": 0.1334,
      "model": "haiku",
      "minutes": 7.4
     },
@@ -243,16 +243,16 @@
     {
      "job": "Expert ideas tested by experiment",
      "kind": "scout",
-     "turns": 56,
+     "turns": 57,
      "start_tokens": 7755,
-     "largest": 94123,
-     "fresh": 112,
-     "written": 88096,
-     "reread": 2929294,
-     "out": 28342,
+     "largest": 95297,
+     "fresh": 114,
+     "written": 89270,
+     "reread": 3023415,
+     "out": 28948,
      "searches": 9,
-     "tool_calls": 81,
-     "usd": 0.1445,
+     "tool_calls": 82,
+     "usd": 0.1459,
      "model": "haiku",
      "minutes": 7.4
     },
@@ -286,7 +286,7 @@
      "tool_calls": 32,
      "usd": 0.0553,
      "model": "haiku",
-     "minutes": 7.3
+     "minutes": 7.4
     },
     {
      "job": "Medicine: audit, PDSA, I-PASS",
@@ -302,7 +302,7 @@
      "tool_calls": 46,
      "usd": 0.0816,
      "model": "haiku",
-     "minutes": 7.3
+     "minutes": 7.4
     },
     {
      "job": "Adaptive, N-of-1, few-case testing",
@@ -359,7 +359,7 @@
  "helpers_total": 21,
  "usd_by_model": {
   "opus": 2.18,
-  "haiku": 2.48
+  "haiku": 2.49
  },
  "usd_lead": 2.18
 }
