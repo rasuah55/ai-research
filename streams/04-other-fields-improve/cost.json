@@ -291,16 +291,16 @@
     {
      "job": "Medicine: audit, PDSA, I-PASS",
      "kind": "scout",
-     "turns": 45,
+     "turns": 46,
      "start_tokens": 7751,
-     "largest": 79355,
-     "fresh": 90,
-     "written": 73328,
-     "reread": 2157725,
-     "out": 20640,
-     "searches": 6,
-     "tool_calls": 56,
-     "usd": 0.1011,
+     "largest": 80305,
+     "fresh": 92,
+     "written": 74278,
+     "reread": 2237078,
+     "out": 21626,
+     "searches": 7,
+     "tool_calls": 58,
+     "usd": 0.1125,
      "model": "haiku",
      "minutes": 8.7
     },
@@ -355,11 +355,11 @@
    ]
   }
  },
- "usd_total": 4.94,
+ "usd_total": 4.95,
  "helpers_total": 21,
  "usd_by_model": {
   "opus": 2.34,
-  "haiku": 2.58
+  "haiku": 2.59
  },
  "usd_lead": 2.34
 }
