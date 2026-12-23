@@ -13,7 +13,7 @@
     "tool_calls": 89,
     "usd": 5.3026,
     "model": "opus",
-    "minutes": 294.3
+    "minutes": 295.7
    },
    "helpers": [
     {
@@ -307,18 +307,18 @@
     {
      "job": "Second reading, packet 4",
      "kind": "checker",
-     "turns": 1,
+     "turns": 22,
      "start_tokens": 7733,
-     "largest": 7733,
-     "fresh": 2,
-     "written": 3306,
-     "reread": 4425,
-     "out": 73,
+     "largest": 84610,
+     "fresh": 44,
+     "written": 80183,
+     "reread": 808027,
+     "out": 10983,
      "searches": 0,
-     "tool_calls": 1,
-     "usd": 0.0094,
+     "tool_calls": 29,
+     "usd": 0.3912,
      "model": "sonnet",
-     "minutes": 3.3
+     "minutes": 4.7
     },
     {
      "job": "Long sessions and self-managed context",
@@ -403,34 +403,34 @@
     {
      "job": "Second reading, packet 2",
      "kind": "checker",
-     "turns": 1,
+     "turns": 26,
      "start_tokens": 7735,
-     "largest": 7735,
-     "fresh": 2,
-     "written": 3308,
-     "reread": 4425,
-     "out": 87,
+     "largest": 94931,
+     "fresh": 52,
+     "written": 90504,
+     "reread": 1365951,
+     "out": 12317,
      "searches": 0,
-     "tool_calls": 1,
-     "usd": 0.0096,
+     "tool_calls": 30,
+     "usd": 0.4861,
      "model": "sonnet",
-     "minutes": 3.3
+     "minutes": 4.7
     },
     {
      "job": "Second reading, packet 3",
      "kind": "checker",
-     "turns": 1,
+     "turns": 26,
      "start_tokens": 7739,
-     "largest": 7739,
-     "fresh": 2,
-     "written": 3312,
-     "reread": 4425,
-     "out": 87,
+     "largest": 116044,
+     "fresh": 52,
+     "written": 111617,
+     "reread": 1510672,
+     "out": 10573,
      "searches": 0,
-     "tool_calls": 1,
-     "usd": 0.0096,
+     "tool_calls": 32,
+     "usd": 0.5359,
      "model": "sonnet",
-     "minutes": 3.3
+     "minutes": 4.7
     },
     {
      "job": "WHISPER prompt endings",
@@ -515,27 +515,27 @@
     {
      "job": "Second reading, packet 1",
      "kind": "checker",
-     "turns": 1,
+     "turns": 20,
      "start_tokens": 7733,
-     "largest": 7733,
-     "fresh": 2,
-     "written": 3306,
-     "reread": 4425,
-     "out": 73,
+     "largest": 80167,
+     "fresh": 40,
+     "written": 75740,
+     "reread": 841987,
+     "out": 9066,
      "searches": 0,
-     "tool_calls": 1,
-     "usd": 0.0094,
+     "tool_calls": 24,
+     "usd": 0.3643,
      "model": "sonnet",
-     "minutes": 3.3
+     "minutes": 4.7
     }
    ]
   }
  },
- "usd_total": 12.58,
+ "usd_total": 14.32,
  "helpers_total": 32,
  "usd_by_model": {
   "opus": 5.3,
-  "sonnet": 5.71,
+  "sonnet": 7.45,
   "haiku": 1.56
  },
  "usd_lead": 5.3
