@@ -4,18 +4,18 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Where it stands
 
-0 of 14 topics done, 4 running, 0 paused, 10 waiting. 2208 findings saved, 2163 with the quote found in its source by a script. So far 106 helpers have worked on it; at list price all of it would have cost $38. Times are UTC.
+0 of 14 topics done, 4 running, 0 paused, 10 waiting. 2287 findings saved, 2241 with the quote found in its source by a script. So far 110 helpers have worked on it; at list price all of it would have cost $43. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
-| 01 | [Harnesses people have built](streams/01-harnesses/) | **Running** | second reader wave running (time limits; finish checks) | 751 of 790 |  | 2026-12-23 18:16 |
-| 02 | [AI that improves itself](streams/02-self-improving-ai/) | **Running** | 5 readers in, 3 readers and 1 digger out | 492 of 492 |  | 2026-12-23 22:46 |
+| 01 | [Harnesses people have built](streams/01-harnesses/) | **Running** | skeptic on draft | 751 of 790 | [report](streams/01-harnesses/report.md) | 2026-12-23 22:47 |
+| 02 | [AI that improves itself](streams/02-self-improving-ai/) | **Running** | 5 readers in, 3 readers and 1 digger out | 511 of 511 |  | 2026-12-23 22:46 |
 | 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | Waiting |  |  |  |  |
 | 04 | [How every other field improves itself](streams/04-other-fields-improve/) | Waiting |  |  |  |  |
-| 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | **Running** | wave 2 running: 1 digger, 5 readers | 396 of 397 |  | 2026-12-23 22:45 |
+| 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | **Running** | wave 2 running: 1 digger, 5 readers | 452 of 454 |  | 2026-12-23 22:45 |
 | 06 | [Compression everywhere else](streams/06-compression-elsewhere/) | Waiting |  |  |  |  |
 | 07 | [Several models on one job](streams/07-several-models/) | Waiting |  |  |  |  |
-| 08 | [A strong brain directing cheap workers](streams/08-strong-brain-cheap-workers/) | **Running** | reading | 524 of 529 |  | 2026-12-23 22:46 |
+| 08 | [A strong brain directing cheap workers](streams/08-strong-brain-cheap-workers/) | **Running** | reading | 527 of 532 |  | 2026-12-23 22:46 |
 | 09 | [Skills: choosing, loading, indexing, ordering](streams/09-skills-choosing-indexing/) | Waiting |  |  |  |  |
 | 10 | [Decision models and cheap scoring](streams/10-decision-models/) | Waiting |  |  |  |  |
 | 11 | [Psychology and sociology](streams/11-psychology-sociology/) | Waiting |  |  |  |  |
@@ -25,7 +25,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Latest finding per topic
 
-- **Harnesses people have built:** Swapping one mature harness for another moves cost, rarely success; big swings come from weak baselines, broken parts or tuning on the test
+- **Harnesses people have built:** Swapping one finished harness for another mostly changes cost; big success gains come from fixing a broken or bare setup
 - **AI that improves itself:** Roughly half of a tuned gain survives on new tasks, very unevenly; edits tied to real failures and checked on past cases matter more than a clever optimiser
 - **Shrinking what AI models carry:** Our sums: cut documents before the strong model first reads them (about 9x cheaper on Fable), not after they are cached (almost nothing saved)
 - **A strong brain directing cheap workers:** On one public index, Opus 5.6 at low effort scores 59 for $1.42 a task and Sonnet 5.6 at high effort 54 for $1.40, so the rival to beat is the strong model alone at low effort.

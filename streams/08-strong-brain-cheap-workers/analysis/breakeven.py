@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Break-even sums: strong brain + cheap workers against one model alone.
-Prices: vendor pages, 23 Dec 2026, $ per million tokens. Token counts are ASSUMPTIONS, change them at the top of job().
+Prices: vendor pages, 23 Dec 2026, $ per million tokens. Token counts are ASSUMPTIONS, change them in the jobs table at the bottom.
 Run: python3 breakeven.py
 """
 # name: (fresh input, 5-minute cache write, cache read, output)
@@ -33,11 +33,23 @@ def split(b, w, n, raw, calls, bout, wout, rec, overlap=1.0):
     B = brain(b, calls, bout, n * rec); W = workers(w, n, raw, wout, overlap)
     return B, W
 
+def alone_notes(m, raw, turns, out, chunk=100_000, note=3_000, base=10_000):
+    """One model that starts a fresh session every `chunk` tokens and carries a note forward. The fair rival on wide jobs."""
+    k = max(1, round(raw / chunk))
+    if k == 1: return alone(m, raw, turns, out, base)
+    return k * alone(m, raw / k + note, max(2, round(turns / k)), out / k + note, base)
+
+def per_success(cost, q, review=0.0):
+    """Money per right answer if wrong ones are thrown away and redone. Only fair when wrong answers are noticed."""
+    return (cost + review) / q
+
 def show(title, raw, turns, out, n, calls, bout, wout, rec):
     print(f"\n## {title}: {raw:,} raw tokens; alone = {turns} turns, {out:,} output; split = {n} workers, brain {calls} calls, {bout:,} output")
     for m in ("Fable 5.2", "Opus 5.6", "Sonnet 5.6", "Haiku 5.5", "DS Flash off-peak"):
         print(f"  alone  {m:32s} ${alone(m, raw, turns, out):.3f}")
-    for b in ("Fable 5.2", "Opus 5.6"):
+    for m in ("Opus 5.6", "Sonnet 5.6"):
+        print(f"  alone, fresh session per 100k + notes  {m:11s} ${alone_notes(m, raw, turns, out):.3f}")
+    for b in ("Fable 5.2", "Opus 5.6", "Sonnet 5.6"):
         for w in ("Haiku 5.5", "DS Flash off-peak"):
             B, W = split(b, w, n, raw, calls, bout, wout, rec)
             print(f"  split  {b+' + '+w:32s} ${B+W:.3f}   brain is {B/(B+W):.0%}")
@@ -69,7 +81,20 @@ if __name__ == "__main__":
             for rival in ("Sonnet 5.6", "Opus 5.6"):
                 x = max_brain_out(b, "Haiku 5.5", rival, j["raw"], j["turns"], j["out"], j["n"], j["calls"], j["wout"], j["rec"])
                 print(f"  {b} + Haiku stays under {rival} alone up to {x if x is None else format(x, ',')} brain output tokens")
+        for ov in (1.0, 2.0):   # workers often read the same page twice
+            c = sum(split("Opus 5.6", "Haiku 5.5", j["n"], j["raw"], j["calls"], j["bout"], j["wout"], j["rec"], ov))
+            print(f"  Opus + Haiku with pages read {ov:.0f}x: ${c:.3f}")
         cs = sum(split("Opus 5.6", "Haiku 5.5", j["n"], j["raw"], j["calls"], j["bout"], j["wout"], j["rec"]))
         cr = alone("Sonnet 5.6", j["raw"], j["turns"], j["out"])
         for loss in (1, 5, 20):
-            print(f"  if a wrong result costs ${loss}: Opus+Haiku may be {-(needed_quality(cs, cr, 0, loss)):+.1%} points worse than Sonnet alone before it loses")
+            gap = min(1.0, (cr - cs) / loss)
+            print(f"  if a wrong result costs ${loss}: Opus + Haiku still wins while it is right up to {gap:.1%} of the time less often than Sonnet alone")
+        print("  Opus 5.6 at low effort: same dollars as Sonnet 5.6 at high effort on the Artificial Analysis index ($1.42, $1.40), so use the Sonnet line for it")
+
+    print("\n## Published scores turned into dollars per right answer (derived, assumes a wrong answer is noticed and redone)")
+    for name, c, q in [
+        ("Sonnet 5 lead + Haiku 4.5, 1x budget (2612.28759)", 0.49, .500),
+        ("Sonnet 5 lead + Haiku 4.5, 2x budget (2612.28759)", 1.51, .668),
+        ("Sonnet 5 alone (2612.28759)", 1.25, .796),
+        ("Haiku 4.5 alone, 2x budget (2612.28759)", 1.25, .465)]:
+        print(f"  {name:52s} ${per_success(c, q):.2f}")
