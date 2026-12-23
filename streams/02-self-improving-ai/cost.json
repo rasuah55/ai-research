@@ -2,16 +2,16 @@
  "parts": {
   "3c7893": {
    "lead": {
-    "turns": 13,
+    "turns": 14,
     "start_tokens": 84043,
-    "largest": 165846,
-    "fresh": 26,
-    "written": 104578,
-    "reread": 1635141,
-    "out": 17011,
+    "largest": 167305,
+    "fresh": 30,
+    "written": 106035,
+    "reread": 1800985,
+    "out": 17244,
     "searches": 0,
     "tool_calls": 34,
-    "usd": 1.504,
+    "usd": 1.5535,
     "model": "opus",
     "minutes": 11.1
    },
@@ -19,18 +19,18 @@
     {
      "job": "Harness evolution held-out gains A",
      "kind": "scout",
-     "turns": 32,
+     "turns": 33,
      "start_tokens": 7818,
-     "largest": 63574,
-     "fresh": 64,
-     "written": 57547,
-     "reread": 1169547,
-     "out": 16463,
+     "largest": 64588,
+     "fresh": 66,
+     "written": 58561,
+     "reread": 1233119,
+     "out": 18092,
      "searches": 0,
-     "tool_calls": 33,
-     "usd": 0.0271,
+     "tool_calls": 34,
+     "usd": 0.0287,
      "model": "haiku",
-     "minutes": 8.2
+     "minutes": 8.3
     },
     {
      "job": "Ready optimiser tools: needs and cost",
@@ -78,7 +78,7 @@
      "tool_calls": 19,
      "usd": 0.0106,
      "model": "haiku",
-     "minutes": 7.9
+     "minutes": 8.3
     },
     {
      "job": "Memory and playbook loops",
@@ -110,7 +110,7 @@
      "tool_calls": 27,
      "usd": 0.029,
      "model": "haiku",
-     "minutes": 7.9
+     "minutes": 8.3
     },
     {
      "job": "Loops that change model weights",
@@ -174,7 +174,7 @@
      "tool_calls": 15,
      "usd": 0.0113,
      "model": "haiku",
-     "minutes": 7.8
+     "minutes": 8.3
     },
     {
      "job": "Automatic prompt optimisers evidence",
@@ -238,7 +238,7 @@
      "tool_calls": 36,
      "usd": 0.0556,
      "model": "haiku",
-     "minutes": 8.2
+     "minutes": 8.3
     },
     {
      "job": "Few-case optimisation evidence",
@@ -254,7 +254,7 @@
      "tool_calls": 7,
      "usd": 0.0026,
      "model": "haiku",
-     "minutes": 8.2
+     "minutes": 8.3
     },
     {
      "job": "Self-correction without outside signal",
@@ -270,7 +270,7 @@
      "tool_calls": 12,
      "usd": 0.0071,
      "model": "haiku",
-     "minutes": 6.9
+     "minutes": 8.3
     },
     {
      "job": "Improving the improver, compounding",
@@ -286,7 +286,7 @@
      "tool_calls": 44,
      "usd": 0.0395,
      "model": "haiku",
-     "minutes": 7.9
+     "minutes": 8.3
     },
     {
      "job": "Negative results and failed replications",
@@ -307,11 +307,11 @@
    ]
   }
  },
- "usd_total": 2.45,
+ "usd_total": 2.51,
  "helpers_total": 18,
  "usd_by_model": {
-  "opus": 1.5,
+  "opus": 1.55,
   "haiku": 0.95
  },
- "usd_lead": 1.5
+ "usd_lead": 1.55
 }
