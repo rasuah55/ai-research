@@ -2,9 +2,9 @@
  "id": "05",
  "title": "Shrinking what AI models carry",
  "status": "running",
- "step": "scouting",
- "next": "first wave of scouts, then readers",
- "headline": "",
- "updated": "2026-12-23 18:03",
+ "step": "wave 1 running: 18 scouts, 2 readers",
+ "next": "take stock of claims, fill gaps, draft",
+ "headline": "Our sums: cut documents before the strong model first reads them (about 9x cheaper on Fable), not after they are cached (almost nothing saved)",
+ "updated": "2026-12-23 18:07",
  "started": "2026-12-23 18:03"
 }
