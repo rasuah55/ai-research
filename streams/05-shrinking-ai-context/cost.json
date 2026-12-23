@@ -2,18 +2,18 @@
  "parts": {
   "56077e": {
    "lead": {
-    "turns": 47,
+    "turns": 48,
     "start_tokens": 84119,
     "largest": 171551,
-    "fresh": 97,
-    "written": 338274,
-    "reread": 5490835,
-    "out": 45620,
+    "fresh": 99,
+    "written": 340669,
+    "reread": 5567692,
+    "out": 45710,
     "searches": 0,
     "tool_calls": 78,
-    "usd": 4.7171,
+    "usd": 4.7535,
     "model": "opus",
-    "minutes": 291.1
+    "minutes": 292.1
    },
    "helpers": [
     {
@@ -115,18 +115,18 @@
     {
      "job": "Attack cost and long-session conclusions",
      "kind": "skeptic",
-     "turns": 6,
+     "turns": 12,
      "start_tokens": 9213,
-     "largest": 79299,
-     "fresh": 12,
-     "written": 73853,
-     "reread": 144553,
-     "out": 4125,
-     "searches": 2,
-     "tool_calls": 25,
-     "usd": 0.2604,
+     "largest": 134809,
+     "fresh": 24,
+     "written": 129363,
+     "reread": 819468,
+     "out": 14005,
+     "searches": 4,
+     "tool_calls": 37,
+     "usd": 0.5855,
      "model": "sonnet",
-     "minutes": 0.8
+     "minutes": 2.0
     },
     {
      "job": "Shorter reasoning: effort and brevity",
@@ -195,18 +195,18 @@
     {
      "job": "Attack quality conclusions",
      "kind": "skeptic",
-     "turns": 10,
+     "turns": 26,
      "start_tokens": 9251,
-     "largest": 72176,
-     "fresh": 20,
-     "written": 66730,
-     "reread": 360776,
-     "out": 7151,
-     "searches": 1,
-     "tool_calls": 22,
-     "usd": 0.2845,
+     "largest": 173955,
+     "fresh": 52,
+     "written": 168509,
+     "reread": 2215855,
+     "out": 16693,
+     "searches": 2,
+     "tool_calls": 52,
+     "usd": 0.8299,
      "model": "sonnet",
-     "minutes": 1.1
+     "minutes": 2.4
     },
     {
      "job": "Negative results only",
@@ -467,12 +467,12 @@
    ]
   }
  },
- "usd_total": 10.85,
+ "usd_total": 11.76,
  "helpers_total": 28,
  "usd_by_model": {
-  "opus": 4.72,
-  "sonnet": 4.56,
+  "opus": 4.75,
+  "sonnet": 5.44,
   "haiku": 1.56
  },
- "usd_lead": 4.72
+ "usd_lead": 4.75
 }
