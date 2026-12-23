@@ -382,7 +382,7 @@
      "tool_calls": 32,
      "usd": 0.0407,
      "model": "haiku",
-     "minutes": 13.5
+     "minutes": 13.6
     },
     {
      "job": "Small models need what (Sonnet)",
