@@ -13,7 +13,7 @@
     "tool_calls": 80,
     "usd": 4.7236,
     "model": "opus",
-    "minutes": 286.0
+    "minutes": 286.4
    },
    "helpers": [
     {
@@ -35,18 +35,18 @@
     {
      "job": "Read AgentCARD and two team papers",
      "kind": "reader",
-     "turns": 18,
+     "turns": 21,
      "start_tokens": 9438,
-     "largest": 127503,
-     "fresh": 38,
-     "written": 121868,
-     "reread": 1423261,
-     "out": 15003,
+     "largest": 134917,
+     "fresh": 44,
+     "written": 129282,
+     "reread": 1812814,
+     "out": 21222,
      "searches": 1,
-     "tool_calls": 37,
-     "usd": 0.6071,
+     "tool_calls": 40,
+     "usd": 0.7268,
      "model": "sonnet",
-     "minutes": 2.8
+     "minutes": 3.5
     },
     {
      "job": "Orchestrator with cheap workers papers",
@@ -419,12 +419,12 @@
    ]
   }
  },
- "usd_total": 8.8,
+ "usd_total": 8.92,
  "helpers_total": 25,
  "usd_by_model": {
   "opus": 4.72,
   "haiku": 2.57,
-  "sonnet": 1.51
+  "sonnet": 1.63
  },
  "usd_lead": 4.72
 }
