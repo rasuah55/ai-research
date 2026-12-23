@@ -13,24 +13,24 @@
     "tool_calls": 61,
     "usd": 3.4232,
     "model": "opus",
-    "minutes": 285.7
+    "minutes": 285.9
    },
    "helpers": [
     {
      "job": "Worker reports: quotes versus summaries",
      "kind": "digger",
-     "turns": 10,
+     "turns": 11,
      "start_tokens": 9943,
-     "largest": 64704,
-     "fresh": 20,
-     "written": 58523,
-     "reread": 296158,
-     "out": 7347,
+     "largest": 72432,
+     "fresh": 22,
+     "written": 66251,
+     "reread": 360860,
+     "out": 8424,
      "searches": 6,
-     "tool_calls": 27,
-     "usd": 0.3094,
+     "tool_calls": 28,
+     "usd": 0.346,
      "model": "sonnet",
-     "minutes": 3.8
+     "minutes": 3.9
     },
     {
      "job": "Soft prompts and gist tokens",
@@ -275,18 +275,18 @@
     {
      "job": "Long sessions and self-managed context",
      "kind": "reader",
-     "turns": 15,
+     "turns": 17,
      "start_tokens": 9360,
-     "largest": 122489,
-     "fresh": 30,
-     "written": 116854,
-     "reread": 909511,
-     "out": 12309,
+     "largest": 129269,
+     "fresh": 34,
+     "written": 123634,
+     "reread": 1159020,
+     "out": 15124,
      "searches": 1,
-     "tool_calls": 34,
-     "usd": 0.5162,
+     "tool_calls": 36,
+     "usd": 0.5863,
      "model": "sonnet",
-     "minutes": 3.8
+     "minutes": 4.0
     },
     {
      "job": "Rules lost when context is shortened",
@@ -435,11 +435,11 @@
    ]
   }
  },
- "usd_total": 8.67,
+ "usd_total": 8.78,
  "helpers_total": 26,
  "usd_by_model": {
   "opus": 3.42,
-  "sonnet": 3.68,
+  "sonnet": 3.79,
   "haiku": 1.56
  },
  "usd_lead": 3.42
