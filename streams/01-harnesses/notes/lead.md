@@ -19,3 +19,11 @@ Leads found by the lead, given to scouts: 2609.40303, 2610.04178, 2609.05736, 26
 - It cannot see gaps under 8 to 14 points for one model. "No difference" means "no large difference".
 - Warning for F1: same-model subagents cost 3 to 24 times more and gained nothing. Cheap-model subagents are untested there.
 - Working explanation of the 0 vs 20 point conflict, to be tested against the scouts' findings: (a) mature general harness vs crippled or missing one, (b) tuned on the test tasks, (c) weak models, (d) task kind not trained for, (e) noise and best-of-many.
+
+## Working ideas
+- Base option nobody listed: Claude Code stays the planner on its own login, and calls a headless cheap harness (`pi -p`, `opencode run`, DeepSeek's `dsh`) as a shell command or MCP tool. No gateway, each side keeps its own cache. Needs a check: exact headless flags, JSON output, and that the terms allow it.
+- vendor-map-20: the 2.1x is Fable 5 on TB4 only; the mean over models is 1.31x.
+- Claude Code's advisor is deprecated, off on 5 Jan 2027 (cfg-02). Check the exact words before use in the report.
+- Tool note: scout `survey-anatomy` hit its 60-turn limit before writing notes; its claims were safe. The scout rule "stop after about 40 tool calls" is not followed by all.
+- Correction: `survey-anatomy` had saved 28 claims, under the name `anatomy`. Several scouts shorten or change their helper name (`cfg`, `anatomy`, `scout01`, `harnesses-h1`), so claims are hard to match to a helper. Fix: say "NAME is exactly ..." in the agent file.
+- A scout saved raw downloads (READMEs, npm records) in `notes/`. They held strangers' email addresses, so **every save was refused for the whole session until they were moved out**. One helper can block all saving. Fix: tell scouts to keep downloads out of the repository, and let `save.sh` leave out a bad file instead of refusing everything.

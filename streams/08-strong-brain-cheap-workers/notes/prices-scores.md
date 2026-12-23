@@ -10,14 +10,14 @@ Claims are saved as 08-prices-scores-01 to -40 (`python3 tools/claim.py list 08 
 
 ## What works, what does not
 
-- Scores and cost per task on one yardstick, at Max effort, from one AA snapshot: Haiku 5.5 34 at $2.28; Sonnet 5.6 59 at $7.89; Opus 5.6 65 at $11.56; Fable 5.2 62 at $32.63; DeepSeek V4.1 Flash 1214 38 at $0.97 (claims 09, 13-18).
+- Scores and cost per task on one yardstick, at Max effort, from one AA snapshot: Haiku 5.5 34 at $2.28; Sonnet 5.6 59 at $7.89; Opus 5.6 65 at $11.56; Fable 5.2 62 at $32.63; DeepSeek V4.1 Flash 1214 38 at $0.97 (claims 09, 12-18; claim 12 is a composite, so its Sonnet and Fable numbers come from claims 13, 16 and 17).
 - Effort matters more than model choice for Opus. Opus 5.6 at xhigh gives Fable 5.2 (max) level intelligence at $3.35 against $32.63 per task; Opus 5.6 at low scores 4 points above Opus 5.5 (max) at $1.42 against $12.22 (claims 35-36). Sonnet 5.6 at high scores 54 for $1.40 (claim 37). These are AA's figures, not ours.
 - Vendor and AA tables do not give a Haiku 5.5 score at each effort level in the text I could read. AA's Oct article gives high = 38 with ~55k tokens (claim 40).
 
 ## What surprised us
 
 - Haiku 5.5's AA score is 43 in the launch article (7 Oct 2026) and 34 on the cached model page. The model page is later and uses index v5.1. The token count also changed: ~162k at max in the article vs 281k on the page. The cause is not stated. Do not mix the two.
-- The AA cost figure for Haiku 5.5 leaves out the over-100k step-up, which AA says it does not yet model (claim 11). Our reading: the $2.28 is a floor for workloads with long prompts.
+- The AA cost figure for Haiku 5.5 leaves out the over-100k step-up, which AA says it does not yet model (claim 10). Our reading: the $2.28 is a floor for workloads with long prompts.
 - DeepSeek's AA cost uses $0.30/$1.20, which is DeepSeek's peak list price. Off-peak is half. Our reading: at off-peak the same run would cost about $0.49 (derived, not in a source).
 - DeepSeek's terms let users train other models on outputs, including distillation (claim 25). DeepSeek's privacy policy says it stores personal data in the PRC (claim 22) and lists training as a purpose (claim 23). Its privacy policy does not cover end-user data in developer apps (claim 24). I found no API-specific retention period or no-training promise. Secondary reviews say the same (search only, not opened).
 - Anthropic's Opus 5.6 page says ZDR is available to enterprise customers and that self-serve accounts keep data 30 days (claim 32). This was not stated for Haiku or Sonnet.
