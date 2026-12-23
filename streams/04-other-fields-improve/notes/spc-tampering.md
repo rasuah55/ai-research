@@ -2,7 +2,7 @@
 
 ## What exists
 - Funnel demo (Deming 1986, cited by Minitab): fixed funnel (Rule 1) has variance sigma^2; moving the funnel by the negative of the last error (Rule 2) has variance 2 sigma^2; Rules 3 and 4 are unstable and wander off. Minitab states this without a derivation (claims 04, 04-spc-tampering-04/05).
-- Our reading: with aim moved by gain g times the last error, Var = sigma^2 (1 + g^2), so Rule 2 is exactly the doubling and the increase is always >= 1 for iid stable errors. Derived here, not quoted (claim 04-spc-tampering-06 area; see the claim file for the derived entry).
+- Our reading: with aim moved by gain g times the last error, Var = sigma^2 (1 + g^2), so Rule 2 is exactly the doubling and the increase is always >= 1 for iid stable errors. Derived here, not quoted (saved as a separate derived claim, see the claim file).
 - Not opened: MacGregor 1990 (JQT 22(4):255-259; HTTP 403, abstract only via search: active control inflates variance, but control toward a target can improve results in some situations); Box and Luceno 1997 book (no chapter text reached); Grubbs 1954 (only secondary sources); Woodall 2000 "Controversies..." (no tampering text reached); Box and Kramer 1992 (only index).
 
 ## What works, what does not, when
@@ -32,4 +32,4 @@
 - Hooftman/Smeds Linkoping dissertation (open): https://liu.diva-portal.org/smash/get/diva2:1639821/FULLTEXT01
 - Champ and Woodall 1987 Technometrics 29:393-399.
 
-Note: claim 04-spc-tampering-07 duplicates 06 (same Shewhart number); its number was checked against "0. 0027" in the source.
+Note: claim 04-spc-tampering-07 duplicates 06 (same Shewhart number); its number was checked against "0. 0027" in the source. Claim 04-spc-tampering-14 has a derived number range from table cells.

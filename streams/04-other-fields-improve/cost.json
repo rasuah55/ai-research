@@ -13,7 +13,7 @@
     "tool_calls": 44,
     "usd": 1.7758,
     "model": "opus",
-    "minutes": 7.9
+    "minutes": 8.0
    },
    "helpers": [
     {
@@ -35,18 +35,18 @@
     {
      "job": "Debriefs, incident reports, HRO",
      "kind": "scout",
-     "turns": 54,
+     "turns": 56,
      "start_tokens": 7773,
-     "largest": 89568,
-     "fresh": 108,
-     "written": 83541,
-     "reread": 2779570,
-     "out": 24956,
-     "searches": 10,
-     "tool_calls": 68,
-     "usd": 0.1507,
+     "largest": 90990,
+     "fresh": 112,
+     "written": 84963,
+     "reread": 2959290,
+     "out": 25762,
+     "searches": 12,
+     "tool_calls": 72,
+     "usd": 0.1731,
      "model": "haiku",
-     "minutes": 6.4
+     "minutes": 6.5
     },
     {
      "job": "Control theory and cybernetics",
@@ -83,18 +83,18 @@
     {
      "job": "Economics: ideas, recombination",
      "kind": "scout",
-     "turns": 46,
+     "turns": 48,
      "start_tokens": 7780,
-     "largest": 87045,
-     "fresh": 92,
-     "written": 81018,
-     "reread": 2406579,
-     "out": 25740,
+     "largest": 92927,
+     "fresh": 96,
+     "written": 86900,
+     "reread": 2584584,
+     "out": 28306,
      "searches": 9,
-     "tool_calls": 61,
-     "usd": 0.1371,
+     "tool_calls": 63,
+     "usd": 0.1409,
      "model": "haiku",
-     "minutes": 6.3
+     "minutes": 6.5
     },
     {
      "job": "Targets, Goodhart, drift in rules",
@@ -115,18 +115,18 @@
     {
      "job": "SPC, tampering, funnel",
      "kind": "scout",
-     "turns": 42,
+     "turns": 43,
      "start_tokens": 7753,
-     "largest": 89638,
-     "fresh": 84,
-     "written": 83611,
-     "reread": 2321654,
-     "out": 29453,
+     "largest": 91541,
+     "fresh": 86,
+     "written": 85514,
+     "reread": 2411290,
+     "out": 30894,
      "searches": 10,
-     "tool_calls": 61,
-     "usd": 0.1484,
+     "tool_calls": 62,
+     "usd": 0.1503,
      "model": "haiku",
-     "minutes": 6.4
+     "minutes": 6.5
     },
     {
      "job": "Metrology and bootstrapped precision",
@@ -147,18 +147,18 @@
     {
      "job": "How rulebooks grow and get pruned",
      "kind": "scout",
-     "turns": 49,
+     "turns": 50,
      "start_tokens": 7794,
-     "largest": 85781,
-     "fresh": 98,
-     "written": 79754,
-     "reread": 2440611,
-     "out": 23282,
+     "largest": 87630,
+     "fresh": 100,
+     "written": 81603,
+     "reread": 2526390,
+     "out": 23761,
      "searches": 2,
-     "tool_calls": 61,
-     "usd": 0.066,
+     "tool_calls": 62,
+     "usd": 0.0674,
      "model": "haiku",
-     "minutes": 6.3
+     "minutes": 6.5
     },
     {
      "job": "Biology: proofreading, affinity maturation",
@@ -259,18 +259,18 @@
     {
      "job": "Guideline upkeep and de-implementation",
      "kind": "scout",
-     "turns": 23,
+     "turns": 24,
      "start_tokens": 7742,
-     "largest": 49510,
-     "fresh": 46,
-     "written": 43483,
-     "reread": 730699,
-     "out": 10643,
+     "largest": 51349,
+     "fresh": 48,
+     "written": 45322,
+     "reread": 780207,
+     "out": 10993,
      "searches": 3,
-     "tool_calls": 33,
-     "usd": 0.0481,
+     "tool_calls": 35,
+     "usd": 0.049,
      "model": "haiku",
-     "minutes": 6.3
+     "minutes": 6.5
     },
     {
      "job": "Practice, feedback, expertise reversal",
@@ -323,43 +323,43 @@
     {
      "job": "Science correcting itself",
      "kind": "scout",
-     "turns": 27,
+     "turns": 28,
      "start_tokens": 7740,
-     "largest": 70622,
-     "fresh": 54,
-     "written": 64595,
-     "reread": 1000029,
-     "out": 19273,
+     "largest": 71221,
+     "fresh": 56,
+     "written": 65194,
+     "reread": 1070649,
+     "out": 21235,
      "searches": 13,
-     "tool_calls": 50,
-     "usd": 0.1577,
+     "tool_calls": 51,
+     "usd": 0.1595,
      "model": "haiku",
-     "minutes": 6.4
+     "minutes": 6.5
     },
     {
      "job": "Quality programme failure rates",
      "kind": "scout",
-     "turns": 47,
+     "turns": 48,
      "start_tokens": 7756,
-     "largest": 83670,
-     "fresh": 94,
-     "written": 77643,
-     "reread": 2428157,
-     "out": 24853,
+     "largest": 84472,
+     "fresh": 96,
+     "written": 78445,
+     "reread": 2511825,
+     "out": 25375,
      "searches": 5,
-     "tool_calls": 57,
-     "usd": 0.0964,
+     "tool_calls": 58,
+     "usd": 0.0976,
      "model": "haiku",
-     "minutes": 6.4
+     "minutes": 6.5
     }
    ]
   }
  },
- "usd_total": 3.99,
+ "usd_total": 4.03,
  "helpers_total": 21,
  "usd_by_model": {
   "opus": 1.78,
-  "haiku": 2.22
+  "haiku": 2.24
  },
  "usd_lead": 1.78
 }
