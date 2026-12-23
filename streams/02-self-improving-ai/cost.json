@@ -2,18 +2,18 @@
  "parts": {
   "3c7893": {
    "lead": {
-    "turns": 50,
+    "turns": 51,
     "start_tokens": 84043,
     "largest": 175943,
-    "fresh": 111,
-    "written": 399286,
-    "reread": 6009170,
-    "out": 44519,
+    "fresh": 113,
+    "written": 403680,
+    "reread": 6099052,
+    "out": 44661,
     "searches": 0,
     "tool_calls": 87,
-    "usd": 5.2869,
+    "usd": 5.3429,
     "model": "opus",
-    "minutes": 292.2
+    "minutes": 293.0
    },
    "helpers": [
     {
@@ -35,18 +35,18 @@
     {
      "job": "Skeptic on gains, gates, design",
      "kind": "skeptic",
-     "turns": 13,
+     "turns": 18,
      "start_tokens": 9476,
-     "largest": 111404,
-     "fresh": 26,
-     "written": 105958,
-     "reread": 676872,
-     "out": 7919,
-     "searches": 2,
-     "tool_calls": 32,
-     "usd": 0.4318,
+     "largest": 157717,
+     "fresh": 36,
+     "written": 152271,
+     "reread": 1329212,
+     "out": 12300,
+     "searches": 3,
+     "tool_calls": 45,
+     "usd": 0.6667,
      "model": "sonnet",
-     "minutes": 1.1
+     "minutes": 2.0
     },
     {
      "job": "Read prompt optimisers with few cases",
@@ -99,18 +99,18 @@
     {
      "job": "Skeptic on scout-only facts",
      "kind": "skeptic",
-     "turns": 13,
+     "turns": 20,
      "start_tokens": 9490,
-     "largest": 123721,
-     "fresh": 26,
-     "written": 118275,
-     "reread": 604282,
-     "out": 8534,
+     "largest": 175340,
+     "fresh": 40,
+     "written": 169894,
+     "reread": 1669303,
+     "out": 16071,
      "searches": 0,
-     "tool_calls": 30,
-     "usd": 0.4415,
+     "tool_calls": 42,
+     "usd": 0.7525,
      "model": "sonnet",
-     "minutes": 1.1
+     "minutes": 2.0
     },
     {
      "job": "Skill library evolution methods",
@@ -451,12 +451,12 @@
    ]
   }
  },
- "usd_total": 11.38,
+ "usd_total": 11.98,
  "helpers_total": 27,
  "usd_by_model": {
-  "opus": 5.29,
-  "sonnet": 4.32,
+  "opus": 5.34,
+  "sonnet": 4.88,
   "haiku": 1.76
  },
- "usd_lead": 5.29
+ "usd_lead": 5.34
 }

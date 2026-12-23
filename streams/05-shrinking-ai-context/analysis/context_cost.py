@@ -67,6 +67,12 @@ def main():
         print(f"   {n:<27}{v[0]:>19,.0f}{v[1]:>11,.0f}{v[2]:>12,.0f}{v[3]:>13,.0f}{v[4]:>12,.0f}")
     print("   Haiku: never let the whole prompt pass 100,000 tokens; every later call then costs five times as much.")
 
+    print("   Best WHOLE prompt size (fixed 20,000 included) if a call adds 1,000 / 3,000 / 10,000 tokens, and how flat the curve is:")
+    for n, m in P.items():
+        g = [20000 + best(m, S=10000, d=d, F=20000) for d in (1000, 3000, 10000)]
+        c = [per_call(n, L, 10000, 3000, 20000, tiers=False) for L in (70000, 100000, 150000)]
+        print(f"   {n:<27}" + " / ".join(f"{x:,.0f}" for x in g) + "   cost per call at 70k, 100k, 150k history: " + ", ".join(f"${x:.5f}" for x in c))
+
     print("\n2. Calls still to come before one shortening pays back (down to 10,000; 20,000 fixed front)")
     print(f"   {'':<27}" + "".join(f"{f'from {N//1000}k':>11}" for N in (50000, 100000, 150000, 300000)))
     for n, m in P.items():
@@ -103,6 +109,10 @@ def main():
     for n in ("Fable 5.2", "Opus 5.6", "Sonnet 5.6", "Haiku 5.5"):
         m = P[n]; raw = 50000 * (m.write + 30 * m.read); small = 5000 * (m.write + 30 * m.read)
         print(f"   {n:<14} full text {raw/1e6:.4f} | cut by Haiku 5.5 {(50000*h.inp+5000*h.out+small)/1e6:.4f} | cut by itself {(50000*m.inp+5000*m.out+small)/1e6:.4f} | cutting it after it is already cached saves {(45000*30*m.read-5000*(m.out+m.write)-50000*m.read)/1e6:+.4f}")
+
+    for n in ("Fable 5.2", "Opus 5.6"):
+        m = P[n]; k = 50000 / 3
+        print(f"   {n}: cut only 3 times smaller by Haiku 5.5: ${(50000*h.inp+k*h.out+k*(m.write+30*m.read))/1e6:.3f}")
 
     print("\n7. What one written token is worth")
     for n, m in P.items():
