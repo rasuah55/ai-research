@@ -4,11 +4,11 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Where it stands
 
-0 of 14 topics done, 1 running, 0 paused, 13 waiting. 0 findings saved, 0 with the quote found in its source by a script. Times are UTC.
+0 of 14 topics done, 1 running, 0 paused, 13 waiting. 27 findings saved, 27 with the quote found in its source by a script. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
-| 01 | [Harnesses people have built](streams/01-harnesses/) | **Running** | scouting |  |  | 2026-12-23 17:58 |
+| 01 | [Harnesses people have built](streams/01-harnesses/) | **Running** | scouting | 27 of 27 |  | 2026-12-23 17:58 |
 | 02 | [AI that improves itself](streams/02-self-improving-ai/) | Waiting |  |  |  |  |
 | 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | Waiting |  |  |  |  |
 | 04 | [How every other field improves itself](streams/04-other-fields-improve/) | Waiting |  |  |  |  |
