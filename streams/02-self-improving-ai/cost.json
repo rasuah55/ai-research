@@ -2,18 +2,18 @@
  "parts": {
   "3c7893": {
    "lead": {
-    "turns": 47,
+    "turns": 50,
     "start_tokens": 84043,
     "largest": 175943,
-    "fresh": 105,
-    "written": 394359,
-    "reread": 5747482,
-    "out": 44183,
+    "fresh": 111,
+    "written": 399286,
+    "reread": 6009170,
+    "out": 44519,
     "searches": 0,
-    "tool_calls": 85,
-    "usd": 5.1884,
+    "tool_calls": 87,
+    "usd": 5.2869,
     "model": "opus",
-    "minutes": 290.9
+    "minutes": 292.2
    },
    "helpers": [
     {
@@ -31,6 +31,22 @@
      "usd": 0.4381,
      "model": "sonnet",
      "minutes": 4.7
+    },
+    {
+     "job": "Skeptic on gains, gates, design",
+     "kind": "skeptic",
+     "turns": 13,
+     "start_tokens": 9476,
+     "largest": 111404,
+     "fresh": 26,
+     "written": 105958,
+     "reread": 676872,
+     "out": 7919,
+     "searches": 2,
+     "tool_calls": 32,
+     "usd": 0.4318,
+     "model": "sonnet",
+     "minutes": 1.1
     },
     {
      "job": "Read prompt optimisers with few cases",
@@ -79,6 +95,22 @@
      "usd": 0.2224,
      "model": "haiku",
      "minutes": 6.1
+    },
+    {
+     "job": "Skeptic on scout-only facts",
+     "kind": "skeptic",
+     "turns": 13,
+     "start_tokens": 9490,
+     "largest": 123721,
+     "fresh": 26,
+     "written": 118275,
+     "reread": 604282,
+     "out": 8534,
+     "searches": 0,
+     "tool_calls": 30,
+     "usd": 0.4415,
+     "model": "sonnet",
+     "minutes": 1.1
     },
     {
      "job": "Skill library evolution methods",
@@ -419,12 +451,12 @@
    ]
   }
  },
- "usd_total": 10.41,
- "helpers_total": 25,
+ "usd_total": 11.38,
+ "helpers_total": 27,
  "usd_by_model": {
-  "opus": 5.19,
-  "sonnet": 3.45,
+  "opus": 5.29,
+  "sonnet": 4.32,
   "haiku": 1.76
  },
- "usd_lead": 5.19
+ "usd_lead": 5.29
 }

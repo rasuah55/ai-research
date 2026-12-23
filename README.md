@@ -4,7 +4,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Where it stands
 
-2 of 15 topics done, 5 running, 0 paused, 8 waiting. 2921 findings saved, 2856 with the quote found in its source by a script. So far 163 helpers have worked on it; at list price all of it would have cost $64. Times are UTC.
+2 of 15 topics done, 5 running, 0 paused, 8 waiting. 2921 findings saved, 2856 with the quote found in its source by a script. So far 165 helpers have worked on it; at list price all of it would have cost $65. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
