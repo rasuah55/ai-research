@@ -13,7 +13,7 @@
     "tool_calls": 80,
     "usd": 4.6955,
     "model": "opus",
-    "minutes": 284.8
+    "minutes": 285.0
    },
    "helpers": [
     {
@@ -35,18 +35,18 @@
     {
      "job": "Read AgentCARD and two team papers",
      "kind": "reader",
-     "turns": 11,
+     "turns": 13,
      "start_tokens": 9438,
-     "largest": 106895,
-     "fresh": 22,
-     "written": 101260,
-     "reread": 637512,
-     "out": 7887,
+     "largest": 107868,
+     "fresh": 26,
+     "written": 102233,
+     "reread": 851535,
+     "out": 8114,
      "searches": 1,
-     "tool_calls": 28,
-     "usd": 0.4058,
+     "tool_calls": 30,
+     "usd": 0.4319,
      "model": "sonnet",
-     "minutes": 1.9
+     "minutes": 2.0
     },
     {
      "job": "Orchestrator with cheap workers papers",
@@ -259,18 +259,18 @@
     {
      "job": "Read Cursor, adviser and RLM sources",
      "kind": "reader",
-     "turns": 14,
+     "turns": 15,
      "start_tokens": 9412,
-     "largest": 133001,
-     "fresh": 30,
-     "written": 127366,
-     "reread": 943285,
-     "out": 8812,
+     "largest": 144123,
+     "fresh": 34,
+     "written": 138486,
+     "reread": 1076284,
+     "out": 10541,
      "searches": 0,
-     "tool_calls": 37,
-     "usd": 0.5009,
+     "tool_calls": 38,
+     "usd": 0.5593,
      "model": "sonnet",
-     "minutes": 1.8
+     "minutes": 2.0
     },
     {
      "job": "Anthropic multi-agent and long-running posts",
@@ -419,12 +419,12 @@
    ]
   }
  },
- "usd_total": 8.3,
+ "usd_total": 8.38,
  "helpers_total": 25,
  "usd_by_model": {
   "opus": 4.7,
   "haiku": 2.57,
-  "sonnet": 1.03
+  "sonnet": 1.11
  },
  "usd_lead": 4.7
 }
