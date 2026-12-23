@@ -2,18 +2,18 @@
  "parts": {
   "2284cf": {
    "lead": {
-    "turns": 33,
+    "turns": 34,
     "start_tokens": 84180,
     "largest": 174484,
-    "fresh": 64,
-    "written": 174244,
-    "reread": 4431283,
-    "out": 24744,
+    "fresh": 66,
+    "written": 175769,
+    "reread": 4554490,
+    "out": 25394,
     "searches": 0,
-    "tool_calls": 49,
-    "usd": 2.7753,
+    "tool_calls": 50,
+    "usd": 2.8252,
     "model": "opus",
-    "minutes": 12.2
+    "minutes": 12.3
    },
    "helpers": [
     {
@@ -67,18 +67,18 @@
     {
      "job": "Escalation: checks vs confidence",
      "kind": "scout",
-     "turns": 14,
+     "turns": 15,
      "start_tokens": 7754,
-     "largest": 49441,
-     "fresh": 28,
-     "written": 43414,
-     "reread": 343008,
-     "out": 10880,
+     "largest": 52578,
+     "fresh": 30,
+     "written": 46551,
+     "reread": 392447,
+     "out": 12490,
      "searches": 0,
-     "tool_calls": 25,
-     "usd": 0.0143,
+     "tool_calls": 27,
+     "usd": 0.016,
      "model": "haiku",
-     "minutes": 10.5
+     "minutes": 10.6
     },
     {
      "job": "Negative results on the split",
@@ -211,18 +211,18 @@
     {
      "job": "Strong model as offline compiler",
      "kind": "scout",
-     "turns": 21,
+     "turns": 22,
      "start_tokens": 7747,
-     "largest": 64760,
-     "fresh": 42,
-     "written": 58733,
-     "reread": 710394,
-     "out": 14948,
+     "largest": 67562,
+     "fresh": 44,
+     "written": 61535,
+     "reread": 775152,
+     "out": 15584,
      "searches": 2,
-     "tool_calls": 38,
-     "usd": 0.0419,
+     "tool_calls": 40,
+     "usd": 0.0432,
      "model": "haiku",
-     "minutes": 10.5
+     "minutes": 10.7
     },
     {
      "job": "Management, delegation, span of control",
@@ -270,7 +270,7 @@
      "tool_calls": 38,
      "usd": 0.0823,
      "model": "haiku",
-     "minutes": 10.1
+     "minutes": 10.6
     },
     {
      "job": "Effort setting vs output caps",
@@ -318,7 +318,7 @@
      "tool_calls": 47,
      "usd": 0.0907,
      "model": "haiku",
-     "minutes": 10.5
+     "minutes": 10.7
     },
     {
      "job": "Advisor strategy evidence",
@@ -371,11 +371,11 @@
    ]
   }
  },
- "usd_total": 4.89,
+ "usd_total": 4.95,
  "helpers_total": 22,
  "usd_by_model": {
-  "opus": 2.78,
-  "haiku": 2.1
+  "opus": 2.83,
+  "haiku": 2.11
  },
- "usd_lead": 2.78
+ "usd_lead": 2.83
 }
