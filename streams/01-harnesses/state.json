@@ -1,10 +1,11 @@
 {
  "id": "01",
  "title": "Harnesses people have built",
- "status": "running",
- "step": "skeptic on draft",
- "next": "fix report.md from skeptic, claim.py check 01, state done, closing message",
- "headline": "Swapping one finished harness for another mostly changes cost; big success gains come from fixing a broken or bare setup",
- "updated": "2026-12-23 22:47",
- "started": "2026-12-23 17:58"
+ "status": "done",
+ "step": "report finished, skeptic applied",
+ "next": "nothing; tests in the report wait for the person",
+ "headline": "Reuse a finished harness; cheap workers under a strong brain look promising for search but are unproven once workers are paid for",
+ "updated": "2026-12-23 22:54",
+ "started": "2026-12-23 17:58",
+ "finished": "2026-12-23 22:54"
 }
