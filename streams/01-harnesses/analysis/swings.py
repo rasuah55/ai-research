@@ -25,8 +25,8 @@ ROWS = [  # gap, kind, what, source
  (5.1, "weak", "V4.1 Flash, DeepSeek Harness over shell only, no test given", "2612.02442"),
  (13.7, "tuned", "LangChain, Terminal-Bench 2", "langchain.com"),
  (7.3, "tuned", "AHE where tuned", "AHE paper"),
- (13.8, "tuned", "Parthenon, legal, largest of three; one skill file per scored case", "2606.04602"),
- (23.6, "tuned", "Beaver, science curation; 8 of 23 scored papers used in tuning", "2606.21005"),
+ (13.8, "tuned", "Parthenon, legal, largest of four (6.2 to 13.8); one skill file per scored case", "2606.04602"),
+ (23.6, "tuned", "Beaver, science curation, over its own base agent (22.4 over the best rival); 8 of 23 scored papers used in tuning", "2606.21005"),
 ]
 for k in ("mature", "weak", "tuned"):
     g = sorted(r[0] for r in ROWS if r[1] == k)
