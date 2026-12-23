@@ -2,16 +2,16 @@
  "parts": {
   "6b56c5": {
    "lead": {
-    "turns": 30,
+    "turns": 31,
     "start_tokens": 84206,
     "largest": 210044,
-    "fresh": 64,
-    "written": 265499,
-    "reread": 4344377,
-    "out": 31148,
+    "fresh": 66,
+    "written": 307367,
+    "reread": 4405367,
+    "out": 31893,
     "searches": 0,
-    "tool_calls": 64,
-    "usd": 3.6161,
+    "tool_calls": 65,
+    "usd": 3.9781,
     "model": "opus",
     "minutes": 17.1
    },
@@ -243,16 +243,16 @@
     {
      "job": "Ablations: subagents and planning",
      "kind": "scout",
-     "turns": 33,
+     "turns": 34,
      "start_tokens": 7767,
-     "largest": 76846,
-     "fresh": 66,
-     "written": 83115,
-     "reread": 1119365,
-     "out": 14972,
+     "largest": 77553,
+     "fresh": 68,
+     "written": 83822,
+     "reread": 1196209,
+     "out": 15398,
      "searches": 2,
-     "tool_calls": 38,
-     "usd": 0.0491,
+     "tool_calls": 39,
+     "usd": 0.0501,
      "model": "haiku",
      "minutes": 14.6
     },
@@ -435,16 +435,16 @@
     {
      "job": "Harness effects outside coding",
      "kind": "scout",
-     "turns": 45,
+     "turns": 46,
      "start_tokens": 7767,
-     "largest": 102755,
-     "fresh": 90,
-     "written": 102753,
-     "reread": 2494303,
-     "out": 27148,
+     "largest": 107377,
+     "fresh": 92,
+     "written": 107375,
+     "reread": 2597056,
+     "out": 27687,
      "searches": 7,
-     "tool_calls": 58,
-     "usd": 0.1391,
+     "tool_calls": 60,
+     "usd": 0.1485,
      "model": "haiku",
      "minutes": 14.6
     },
@@ -483,12 +483,12 @@
    ]
   }
  },
- "usd_total": 10.42,
+ "usd_total": 10.79,
  "helpers_total": 29,
  "usd_by_model": {
-  "opus": 3.62,
+  "opus": 3.98,
   "sonnet": 3.31,
-  "haiku": 3.48
+  "haiku": 3.49
  },
- "usd_lead": 3.62
+ "usd_lead": 3.98
 }
