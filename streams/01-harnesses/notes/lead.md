@@ -28,10 +28,12 @@ Leads found by the lead, given to scouts: 2609.40303, 2610.04178, 2609.05736, 26
 - Correction: `survey-anatomy` had saved 28 claims, under the name `anatomy`. Several scouts shorten or change their helper name (`cfg`, `anatomy`, `scout01`, `harnesses-h1`), so claims are hard to match to a helper. Fix: say "NAME is exactly ..." in the agent file.
 - A scout saved raw downloads (READMEs, npm records) in `notes/`. They held strangers' email addresses, so **every save was refused for the whole session until they were moved out**. One helper can block all saving. Fix: tell scouts to keep downloads out of the repository, and let `save.sh` leave out a bad file instead of refusing everything.
 
-## Haiku against Sonnet: harness swings question (first look)
-- Same key papers found by both (2603.28052, 2609.05736, 2605.15184, LangChain, 2605.23950). Haiku 8 claims, Sonnet 27.
-- Only Sonnet found the evidence that decides the conflict: METR's null result, reruns against swaps (2610.04433), 35 releases with no gain (2607.03691), the evolved harness that gained 7.3 where tuned and 0.4 elsewhere, and the leaderboard entry with answer files (81.8 to 71.7).
-- Only Haiku found HAL (2510.11977). It also put figures in a claim that it had seen only in a search snippet (68 against 34), which breaks the rule; it did say so.
+## Haiku against Sonnet, final (two questions, each asked twice)
+1. **Swings:** only Sonnet found what settles the conflict: METR's null result, reruns against swaps (2610.04433), 35 releases with no gain (2607.03691), the harness that gained 7.3 where tuned and 0.4 elsewhere, and the leaderboard entry with answer files.
+2. **Swings:** Haiku found things Sonnet missed: HAL, the Terminal-Bench 2 paper's own table, and scaffold at 0.3% of the variance. It also read GAIA rightly as 14 points, where Sonnet reported 28.
+3. **Small models:** Sonnet found the three papers that bear on DeepSeek Flash (2612.02442, 2609.24974, 2609.32459). Haiku went to models under 5B, which matter less here, but found the best part-by-part study (2609.20804) and Terminus-4B.
+4. **Mistakes:** both accepted 2605.15184, whose tables disagree. Haiku put search-snippet figures in a claim (and said so). Sonnet mixed up model order once (small-models-s-23) and overstated -10 and -22.
+5. **Working habits:** Haiku hit its turn limit before writing notes on small models and drifted from its brief; Sonnet finished both. Use Haiku for width, Sonnet for what decides a verdict, and a second reader for either.
 
 ## Corrections to my own HarnessTax claims (second reader, 01-read-harness-null)
 Use these wordings in the report:
@@ -60,3 +62,8 @@ Use these wordings in the report:
 
 ## Tool notes, more
 - Several scouts hit the 60-turn cap before writing notes; "open nothing new, write up" by SendMessage worked. One saved under the name `scout01` instead of its given name. Claims are safe either way because they are saved as found.
+
+## Drafting
+- Everyday spread reader stopped at the usage limit after saving 10 claims, which answer its question. Not restarted. small-models-h and subagents-planning have claims but no notes file.
+- The coordinator asked for a raw git command to move onto the cleaned history. CLAUDE.md allows only save.sh, and save.sh had already done the move (new protocol and digger present), so it was not run.
+- Verdict claims with one opener only: memory-files-08 (2612.09551), small-models-h-35/-36 (2609.20804), long-running-26. Sent to the skeptic.
