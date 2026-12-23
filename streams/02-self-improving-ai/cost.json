@@ -2,18 +2,18 @@
  "parts": {
   "3c7893": {
    "lead": {
-    "turns": 26,
+    "turns": 30,
     "start_tokens": 84043,
     "largest": 175943,
-    "fresh": 63,
-    "written": 174862,
-    "reread": 3499325,
-    "out": 23245,
+    "fresh": 71,
+    "written": 254988,
+    "reread": 3791800,
+    "out": 25887,
     "searches": 0,
-    "tool_calls": 48,
-    "usd": 2.5639,
+    "tool_calls": 63,
+    "usd": 3.3163,
     "model": "opus",
-    "minutes": 17.9
+    "minutes": 282.6
    },
    "helpers": [
     {
@@ -158,7 +158,7 @@
      "tool_calls": 37,
      "usd": 0.0451,
      "model": "haiku",
-     "minutes": 13.7
+     "minutes": 280.1
     },
     {
      "job": "Bloat, drift, forgetting in loops",
@@ -195,18 +195,18 @@
     {
      "job": "Read where harness gains come from",
      "kind": "reader",
-     "turns": 14,
+     "turns": 16,
      "start_tokens": 9202,
-     "largest": 91716,
-     "fresh": 28,
-     "written": 86081,
-     "reread": 630105,
-     "out": 12989,
+     "largest": 98855,
+     "fresh": 32,
+     "written": 184934,
+     "reread": 726422,
+     "out": 14166,
      "searches": 0,
-     "tool_calls": 28,
-     "usd": 0.4082,
+     "tool_calls": 30,
+     "usd": 0.6767,
      "model": "sonnet",
-     "minutes": 2.8
+     "minutes": 267.7
     },
     {
      "job": "Read skill self-improvement evidence",
@@ -227,18 +227,18 @@
     {
      "job": "Read whether improving the improver compounds",
      "kind": "reader",
-     "turns": 5,
+     "turns": 9,
      "start_tokens": 9233,
-     "largest": 42143,
-     "fresh": 10,
-     "written": 36508,
-     "reread": 79516,
-     "out": 1782,
+     "largest": 89706,
+     "fresh": 18,
+     "written": 126212,
+     "reread": 293852,
+     "out": 3969,
      "searches": 0,
-     "tool_calls": 14,
-     "usd": 0.1171,
+     "tool_calls": 23,
+     "usd": 0.3846,
      "model": "sonnet",
-     "minutes": 0.3
+     "minutes": 266.7
     },
     {
      "job": "AI speeding up AI research",
@@ -259,18 +259,18 @@
     {
      "job": "Read accept rules and winner's curse",
      "kind": "reader",
-     "turns": 9,
+     "turns": 11,
      "start_tokens": 9199,
-     "largest": 90915,
-     "fresh": 18,
-     "written": 85280,
-     "reread": 362573,
-     "out": 10033,
+     "largest": 100705,
+     "fresh": 22,
+     "written": 185983,
+     "reread": 460862,
+     "out": 12837,
      "searches": 0,
-     "tool_calls": 26,
-     "usd": 0.3498,
+     "tool_calls": 28,
+     "usd": 0.6395,
      "model": "sonnet",
-     "minutes": 2.7
+     "minutes": 267.8
     },
     {
      "job": "Gain per round curves",
@@ -318,7 +318,7 @@
      "tool_calls": 40,
      "usd": 0.0681,
      "model": "haiku",
-     "minutes": 14.1
+     "minutes": 279.8
     },
     {
      "job": "Self-correction without outside signal",
@@ -334,7 +334,7 @@
      "tool_calls": 35,
      "usd": 0.0253,
      "model": "haiku",
-     "minutes": 14.5
+     "minutes": 279.8
     },
     {
      "job": "Improving the improver, compounding",
@@ -355,28 +355,28 @@
     {
      "job": "Negative results and failed replications",
      "kind": "scout",
-     "turns": 17,
+     "turns": 18,
      "start_tokens": 7806,
-     "largest": 39240,
-     "fresh": 34,
-     "written": 33213,
+     "largest": 42378,
+     "fresh": 36,
+     "written": 75589,
      "reread": 373427,
-     "out": 10190,
-     "searches": 1,
-     "tool_calls": 27,
-     "usd": 0.023,
+     "out": 10952,
+     "searches": 2,
+     "tool_calls": 30,
+     "usd": 0.0387,
      "model": "haiku",
-     "minutes": 14.9
+     "minutes": 280.0
     }
    ]
   }
  },
- "usd_total": 5.58,
+ "usd_total": 7.18,
  "helpers_total": 22,
  "usd_by_model": {
-  "opus": 2.56,
-  "haiku": 1.74,
-  "sonnet": 1.29
+  "opus": 3.32,
+  "haiku": 1.76,
+  "sonnet": 2.11
  },
- "usd_lead": 2.56
+ "usd_lead": 3.32
 }
