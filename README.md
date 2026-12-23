@@ -9,10 +9,10 @@ What the world already knows about getting top-tier judgment from AI at low cost
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
 | 01 | [Harnesses people have built](streams/01-harnesses/) | **Running** | second reader wave running (time limits; finish checks) | 751 of 790 |  | 2026-12-23 18:16 |
-| 02 | [AI that improves itself](streams/02-self-improving-ai/) | **Running** | after reset: 5 readers, 1 digger, 4 scouts finishing | 475 of 475 |  | 2026-12-23 22:45 |
+| 02 | [AI that improves itself](streams/02-self-improving-ai/) | **Running** | 4 readers and 8 scouts out | 475 of 475 |  | 2026-12-23 18:19 |
 | 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | Waiting |  |  |  |  |
 | 04 | [How every other field improves itself](streams/04-other-fields-improve/) | Waiting |  |  |  |  |
-| 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | **Running** | wave 1 mostly in; taking stock | 396 of 397 |  | 2026-12-23 22:45 |
+| 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | **Running** | wave 2 running: 1 digger, 5 readers | 396 of 397 |  | 2026-12-23 22:45 |
 | 06 | [Compression everywhere else](streams/06-compression-elsewhere/) | Waiting |  |  |  |  |
 | 07 | [Several models on one job](streams/07-several-models/) | Waiting |  |  |  |  |
 | 08 | [A strong brain directing cheap workers](streams/08-strong-brain-cheap-workers/) | **Running** | scouting | 524 of 529 |  | 2026-12-23 18:08 |
