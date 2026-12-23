@@ -2,35 +2,35 @@
  "parts": {
   "3c7893": {
    "lead": {
-    "turns": 40,
+    "turns": 41,
     "start_tokens": 84043,
     "largest": 175943,
-    "fresh": 91,
-    "written": 326052,
-    "reread": 5242448,
-    "out": 31047,
+    "fresh": 93,
+    "written": 327502,
+    "reread": 5411968,
+    "out": 31596,
     "searches": 0,
-    "tool_calls": 73,
-    "usd": 4.2782,
+    "tool_calls": 75,
+    "usd": 4.3347,
     "model": "opus",
-    "minutes": 285.2
+    "minutes": 286.7
    },
    "helpers": [
     {
      "job": "Settle self-correction without outside signal",
      "kind": "digger",
-     "turns": 8,
+     "turns": 14,
      "start_tokens": 9911,
-     "largest": 55840,
-     "fresh": 16,
-     "written": 51443,
-     "reread": 224750,
-     "out": 5471,
-     "searches": 4,
-     "tool_calls": 22,
-     "usd": 0.2458,
+     "largest": 83563,
+     "fresh": 28,
+     "written": 79166,
+     "reread": 649722,
+     "out": 11511,
+     "searches": 6,
+     "tool_calls": 35,
+     "usd": 0.4381,
      "model": "sonnet",
-     "minutes": 3.0
+     "minutes": 4.7
     },
     {
      "job": "Read prompt optimisers with few cases",
@@ -419,12 +419,12 @@
    ]
   }
  },
- "usd_total": 9.31,
+ "usd_total": 9.56,
  "helpers_total": 25,
  "usd_by_model": {
-  "opus": 4.28,
-  "sonnet": 3.27,
+  "opus": 4.33,
+  "sonnet": 3.45,
   "haiku": 1.76
  },
- "usd_lead": 4.28
+ "usd_lead": 4.33
 }
