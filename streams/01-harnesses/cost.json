@@ -2,18 +2,18 @@
  "parts": {
   "6b56c5": {
    "lead": {
-    "turns": 58,
+    "turns": 60,
     "start_tokens": 84206,
     "largest": 210044,
-    "fresh": 121,
-    "written": 646163,
-    "reread": 7644177,
-    "out": 58675,
+    "fresh": 125,
+    "written": 649823,
+    "reread": 7975398,
+    "out": 59644,
     "searches": 0,
-    "tool_calls": 112,
-    "usd": 7.8721,
+    "tool_calls": 115,
+    "usd": 7.987,
     "model": "opus",
-    "minutes": 293.9
+    "minutes": 294.0
    },
    "helpers": [
     {
@@ -563,12 +563,12 @@
    ]
   }
  },
- "usd_total": 18.07,
+ "usd_total": 18.18,
  "helpers_total": 34,
  "usd_by_model": {
-  "opus": 7.87,
+  "opus": 7.99,
   "sonnet": 6.07,
   "haiku": 4.12
  },
- "usd_lead": 7.87
+ "usd_lead": 7.99
 }
