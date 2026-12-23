@@ -2,18 +2,18 @@
  "parts": {
   "3c7893": {
    "lead": {
-    "turns": 34,
+    "turns": 35,
     "start_tokens": 84043,
     "largest": 175943,
-    "fresh": 79,
-    "written": 306947,
-    "reread": 4303275,
-    "out": 29955,
+    "fresh": 81,
+    "written": 307951,
+    "reread": 4453533,
+    "out": 29990,
     "searches": 0,
     "tool_calls": 69,
-    "usd": 3.9156,
+    "usd": 3.9544,
     "model": "opus",
-    "minutes": 283.9
+    "minutes": 284.0
    },
    "helpers": [
     {
@@ -179,18 +179,18 @@
     {
      "job": "Human-curated against automatic loops",
      "kind": "scout",
-     "turns": 36,
+     "turns": 37,
      "start_tokens": 7793,
      "largest": 66059,
-     "fresh": 72,
-     "written": 83612,
-     "reread": 1205576,
-     "out": 18175,
+     "fresh": 74,
+     "written": 85344,
+     "reread": 1231234,
+     "out": 18762,
      "searches": 2,
-     "tool_calls": 45,
-     "usd": 0.0516,
+     "tool_calls": 46,
+     "usd": 0.0524,
      "model": "haiku",
-     "minutes": 281.1
+     "minutes": 281.2
     },
     {
      "job": "Bloat, drift, forgetting in loops",
@@ -403,28 +403,28 @@
     {
      "job": "Negative results and failed replications",
      "kind": "scout",
-     "turns": 20,
+     "turns": 21,
      "start_tokens": 7806,
-     "largest": 47492,
-     "fresh": 40,
-     "written": 80703,
-     "reread": 462476,
-     "out": 13361,
+     "largest": 49231,
+     "fresh": 42,
+     "written": 82442,
+     "reread": 509966,
+     "out": 14672,
      "searches": 2,
-     "tool_calls": 32,
-     "usd": 0.0414,
+     "tool_calls": 33,
+     "usd": 0.0427,
      "model": "haiku",
-     "minutes": 281.0
+     "minutes": 281.2
     }
    ]
   }
  },
- "usd_total": 8.62,
+ "usd_total": 8.66,
  "helpers_total": 25,
  "usd_by_model": {
-  "opus": 3.92,
+  "opus": 3.95,
   "sonnet": 2.95,
   "haiku": 1.76
  },
- "usd_lead": 3.92
+ "usd_lead": 3.95
 }
