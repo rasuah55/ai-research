@@ -13,7 +13,7 @@
     "tool_calls": 89,
     "usd": 5.3312,
     "model": "opus",
-    "minutes": 295.7
+    "minutes": 295.9
    },
    "helpers": [
     {
@@ -307,18 +307,18 @@
     {
      "job": "Second reading, packet 4",
      "kind": "checker",
-     "turns": 24,
+     "turns": 26,
      "start_tokens": 7733,
-     "largest": 97146,
-     "fresh": 48,
-     "written": 92719,
-     "reread": 983996,
-     "out": 12872,
+     "largest": 100235,
+     "fresh": 52,
+     "written": 95808,
+     "reread": 1180987,
+     "out": 13571,
      "searches": 0,
-     "tool_calls": 32,
-     "usd": 0.459,
+     "tool_calls": 34,
+     "usd": 0.4934,
      "model": "sonnet",
-     "minutes": 4.8
+     "minutes": 4.9
     },
     {
      "job": "Long sessions and self-managed context",
@@ -515,27 +515,27 @@
     {
      "job": "Second reading, packet 1",
      "kind": "checker",
-     "turns": 22,
+     "turns": 23,
      "start_tokens": 7733,
-     "largest": 91841,
-     "fresh": 44,
-     "written": 87414,
-     "reread": 1009911,
-     "out": 10418,
+     "largest": 94118,
+     "fresh": 46,
+     "written": 89691,
+     "reread": 1101750,
+     "out": 10727,
      "searches": 0,
-     "tool_calls": 26,
-     "usd": 0.4238,
+     "tool_calls": 27,
+     "usd": 0.4418,
      "model": "sonnet",
-     "minutes": 4.8
+     "minutes": 4.9
     }
    ]
   }
  },
- "usd_total": 14.54,
+ "usd_total": 14.6,
  "helpers_total": 32,
  "usd_by_model": {
   "opus": 5.33,
-  "sonnet": 7.65,
+  "sonnet": 7.7,
   "haiku": 1.56
  },
  "usd_lead": 5.33
