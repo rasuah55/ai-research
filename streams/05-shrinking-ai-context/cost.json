@@ -2,33 +2,33 @@
  "parts": {
   "56077e": {
    "lead": {
-    "turns": 33,
+    "turns": 34,
     "start_tokens": 84119,
     "largest": 170432,
-    "fresh": 67,
-    "written": 245582,
-    "reread": 4023151,
-    "out": 30639,
+    "fresh": 69,
+    "written": 247197,
+    "reread": 4160671,
+    "out": 30662,
     "searches": 0,
     "tool_calls": 61,
-    "usd": 3.3823,
+    "usd": 3.4232,
     "model": "opus",
-    "minutes": 285.5
+    "minutes": 285.6
    },
    "helpers": [
     {
      "job": "Worker reports: quotes versus summaries",
      "kind": "digger",
-     "turns": 9,
+     "turns": 10,
      "start_tokens": 9943,
-     "largest": 56379,
-     "fresh": 18,
-     "written": 50198,
-     "reread": 239781,
-     "out": 6562,
+     "largest": 64704,
+     "fresh": 20,
+     "written": 58523,
+     "reread": 296158,
+     "out": 7347,
      "searches": 6,
-     "tool_calls": 25,
-     "usd": 0.2751,
+     "tool_calls": 27,
+     "usd": 0.3094,
      "model": "sonnet",
      "minutes": 3.7
     },
@@ -195,16 +195,16 @@
     {
      "job": "Fewer tokens versus real bills",
      "kind": "reader",
-     "turns": 14,
+     "turns": 15,
      "start_tokens": 9326,
-     "largest": 117238,
-     "fresh": 28,
-     "written": 111603,
-     "reread": 844893,
-     "out": 14004,
+     "largest": 120859,
+     "fresh": 30,
+     "written": 115224,
+     "reread": 962129,
+     "out": 14594,
      "searches": 0,
-     "tool_calls": 34,
-     "usd": 0.5036,
+     "tool_calls": 35,
+     "usd": 0.5303,
      "model": "sonnet",
      "minutes": 3.7
     },
@@ -435,12 +435,12 @@
    ]
   }
  },
- "usd_total": 8.57,
+ "usd_total": 8.67,
  "helpers_total": 26,
  "usd_by_model": {
-  "opus": 3.38,
-  "sonnet": 3.62,
+  "opus": 3.42,
+  "sonnet": 3.68,
   "haiku": 1.56
  },
- "usd_lead": 3.38
+ "usd_lead": 3.42
 }
