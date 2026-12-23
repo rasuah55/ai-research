@@ -13,7 +13,7 @@
     "tool_calls": 49,
     "usd": 2.7753,
     "model": "opus",
-    "minutes": 12.1
+    "minutes": 12.2
    },
    "helpers": [
     {
@@ -78,7 +78,7 @@
      "tool_calls": 25,
      "usd": 0.0143,
      "model": "haiku",
-     "minutes": 10.4
+     "minutes": 10.5
     },
     {
      "job": "Negative results on the split",
@@ -355,18 +355,18 @@
     {
      "job": "Scaling agent systems and equal-budget tests",
      "kind": "scout",
-     "turns": 28,
+     "turns": 29,
      "start_tokens": 7723,
-     "largest": 91699,
-     "fresh": 56,
-     "written": 85672,
-     "reread": 1488680,
-     "out": 27274,
+     "largest": 93410,
+     "fresh": 58,
+     "written": 87383,
+     "reread": 1580377,
+     "out": 28031,
      "searches": 0,
-     "tool_calls": 36,
-     "usd": 0.0392,
+     "tool_calls": 37,
+     "usd": 0.0407,
      "model": "haiku",
-     "minutes": 10.5
+     "minutes": 10.6
     }
    ]
   }
