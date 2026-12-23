@@ -2,18 +2,18 @@
  "parts": {
   "2284cf": {
    "lead": {
-    "turns": 58,
+    "turns": 60,
     "start_tokens": 84180,
     "largest": 174851,
-    "fresh": 114,
-    "written": 294100,
-    "reread": 7300440,
-    "out": 40989,
+    "fresh": 118,
+    "written": 296873,
+    "reread": 7464515,
+    "out": 41355,
     "searches": 0,
-    "tool_calls": 79,
-    "usd": 4.6331,
+    "tool_calls": 80,
+    "usd": 4.6955,
     "model": "opus",
-    "minutes": 284.5
+    "minutes": 284.8
    },
    "helpers": [
     {
@@ -35,18 +35,18 @@
     {
      "job": "Read AgentCARD and two team papers",
      "kind": "reader",
-     "turns": 8,
+     "turns": 11,
      "start_tokens": 9438,
-     "largest": 99190,
-     "fresh": 16,
-     "written": 93555,
-     "reread": 328440,
-     "out": 6157,
+     "largest": 106895,
+     "fresh": 22,
+     "written": 101260,
+     "reread": 637512,
+     "out": 7887,
      "searches": 1,
-     "tool_calls": 24,
-     "usd": 0.3383,
+     "tool_calls": 28,
+     "usd": 0.4058,
      "model": "sonnet",
-     "minutes": 1.5
+     "minutes": 1.9
     },
     {
      "job": "Orchestrator with cheap workers papers",
@@ -259,18 +259,18 @@
     {
      "job": "Read Cursor, adviser and RLM sources",
      "kind": "reader",
-     "turns": 11,
+     "turns": 14,
      "start_tokens": 9412,
-     "largest": 96901,
-     "fresh": 22,
-     "written": 91266,
-     "reread": 589031,
-     "out": 5970,
+     "largest": 133001,
+     "fresh": 30,
+     "written": 127366,
+     "reread": 943285,
+     "out": 8812,
      "searches": 0,
-     "tool_calls": 30,
-     "usd": 0.3468,
+     "tool_calls": 37,
+     "usd": 0.5009,
      "model": "sonnet",
-     "minutes": 1.5
+     "minutes": 1.8
     },
     {
      "job": "Anthropic multi-agent and long-running posts",
@@ -419,12 +419,12 @@
    ]
   }
  },
- "usd_total": 8.01,
+ "usd_total": 8.3,
  "helpers_total": 25,
  "usd_by_model": {
-  "opus": 4.63,
+  "opus": 4.7,
   "haiku": 2.57,
-  "sonnet": 0.81
+  "sonnet": 1.03
  },
- "usd_lead": 4.63
+ "usd_lead": 4.7
 }
