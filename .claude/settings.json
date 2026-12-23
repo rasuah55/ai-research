@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 tools/src.py *)",
+      "Bash(python3 tools/claim.py *)",
+      "Bash(python3 tools/track.py *)",
+      "Bash(bash tools/save.sh *)",
+      "WebSearch",
+      "WebFetch"
+    ]
+  },
+  "hooks": {
+    "SessionStart": [
+      { "hooks": [{ "type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/tools/autosave.sh\"", "timeout": 20 }] }
+    ],
+    "SubagentStop": [
+      { "hooks": [{ "type": "command", "command": "SAVE_FAIL_CODE=0 bash \"$CLAUDE_PROJECT_DIR/tools/save.sh\" \"Save after a helper finished\"", "timeout": 150, "async": true }] }
+    ],
+    "Stop": [
+      { "hooks": [{ "type": "command", "command": "SAVE_FAIL_CODE=0 bash \"$CLAUDE_PROJECT_DIR/tools/save.sh\" \"Save at the end of a turn\"", "timeout": 120 }] }
+    ],
+    "StopFailure": [
+      { "hooks": [{ "type": "command", "command": "SAVE_FAIL_CODE=0 bash \"$CLAUDE_PROJECT_DIR/tools/save.sh\" \"Save after the session was cut off\"", "timeout": 120 }] }
+    ],
+    "PreCompact": [
+      { "hooks": [{ "type": "command", "command": "SAVE_FAIL_CODE=0 bash \"$CLAUDE_PROJECT_DIR/tools/save.sh\" \"Save before the context is shortened\"", "timeout": 120, "async": true }] }
+    ]
+  }
+}

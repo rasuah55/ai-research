@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.src_cache/
+*.tmp
+.claude/settings.local.json
