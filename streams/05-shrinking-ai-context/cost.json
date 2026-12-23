@@ -2,18 +2,18 @@
  "parts": {
   "56077e": {
    "lead": {
-    "turns": 53,
+    "turns": 58,
     "start_tokens": 84119,
     "largest": 171551,
-    "fresh": 109,
-    "written": 355635,
-    "reread": 5985211,
-    "out": 47561,
+    "fresh": 119,
+    "written": 368785,
+    "reread": 6483210,
+    "out": 52760,
     "searches": 0,
-    "tool_calls": 82,
-    "usd": 4.9938,
+    "tool_calls": 89,
+    "usd": 5.3026,
     "model": "opus",
-    "minutes": 293.6
+    "minutes": 294.3
    },
    "helpers": [
     {
@@ -305,6 +305,22 @@
      "minutes": 5.8
     },
     {
+     "job": "Second reading, packet 4",
+     "kind": "checker",
+     "turns": 1,
+     "start_tokens": 7733,
+     "largest": 7733,
+     "fresh": 2,
+     "written": 3306,
+     "reread": 4425,
+     "out": 73,
+     "searches": 0,
+     "tool_calls": 1,
+     "usd": 0.0094,
+     "model": "sonnet",
+     "minutes": 3.3
+    },
+    {
      "job": "Long sessions and self-managed context",
      "kind": "reader",
      "turns": 17,
@@ -385,6 +401,38 @@
      "minutes": 2.2
     },
     {
+     "job": "Second reading, packet 2",
+     "kind": "checker",
+     "turns": 1,
+     "start_tokens": 7735,
+     "largest": 7735,
+     "fresh": 2,
+     "written": 3308,
+     "reread": 4425,
+     "out": 87,
+     "searches": 0,
+     "tool_calls": 1,
+     "usd": 0.0096,
+     "model": "sonnet",
+     "minutes": 3.3
+    },
+    {
+     "job": "Second reading, packet 3",
+     "kind": "checker",
+     "turns": 1,
+     "start_tokens": 7739,
+     "largest": 7739,
+     "fresh": 2,
+     "written": 3312,
+     "reread": 4425,
+     "out": 87,
+     "searches": 0,
+     "tool_calls": 1,
+     "usd": 0.0096,
+     "model": "sonnet",
+     "minutes": 3.3
+    },
+    {
      "job": "WHISPER prompt endings",
      "kind": "scout",
      "turns": 32,
@@ -463,16 +511,32 @@
      "usd": 0.1369,
      "model": "haiku",
      "minutes": 12.9
+    },
+    {
+     "job": "Second reading, packet 1",
+     "kind": "checker",
+     "turns": 1,
+     "start_tokens": 7733,
+     "largest": 7733,
+     "fresh": 2,
+     "written": 3306,
+     "reread": 4425,
+     "out": 73,
+     "searches": 0,
+     "tool_calls": 1,
+     "usd": 0.0094,
+     "model": "sonnet",
+     "minutes": 3.3
     }
    ]
   }
  },
- "usd_total": 12.23,
- "helpers_total": 28,
+ "usd_total": 12.58,
+ "helpers_total": 32,
  "usd_by_model": {
-  "opus": 4.99,
-  "sonnet": 5.67,
+  "opus": 5.3,
+  "sonnet": 5.71,
   "haiku": 1.56
  },
- "usd_lead": 4.99
+ "usd_lead": 5.3
 }
