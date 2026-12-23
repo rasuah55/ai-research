@@ -13,7 +13,7 @@
     "tool_calls": 80,
     "usd": 4.7572,
     "model": "opus",
-    "minutes": 286.5
+    "minutes": 290.9
    },
    "helpers": [
     {
@@ -387,18 +387,18 @@
     {
      "job": "Hunt for matched tests that flip the verdict",
      "kind": "digger",
-     "turns": 5,
+     "turns": 29,
      "start_tokens": 10030,
-     "largest": 27995,
-     "fresh": 10,
-     "written": 21814,
-     "reread": 71795,
-     "out": 2387,
-     "searches": 3,
-     "tool_calls": 14,
-     "usd": 0.1156,
+     "largest": 113629,
+     "fresh": 58,
+     "written": 107448,
+     "reread": 1718857,
+     "out": 19472,
+     "searches": 8,
+     "tool_calls": 61,
+     "usd": 0.7153,
      "model": "sonnet",
-     "minutes": 3.5
+     "minutes": 8.0
     },
     {
      "job": "Scaling agent systems and equal-budget tests",
@@ -419,12 +419,12 @@
    ]
   }
  },
- "usd_total": 8.95,
+ "usd_total": 9.55,
  "helpers_total": 25,
  "usd_by_model": {
   "opus": 4.76,
   "haiku": 2.57,
-  "sonnet": 1.63
+  "sonnet": 2.23
  },
  "usd_lead": 4.76
 }
