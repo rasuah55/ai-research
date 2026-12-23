@@ -2,18 +2,18 @@
  "parts": {
   "610359": {
    "lead": {
-    "turns": 42,
+    "turns": 44,
     "start_tokens": 84094,
     "largest": 172846,
-    "fresh": 93,
-    "written": 201580,
-    "reread": 4308400,
-    "out": 27616,
+    "fresh": 97,
+    "written": 208805,
+    "reread": 4546413,
+    "out": 28958,
     "searches": 0,
-    "tool_calls": 64,
-    "usd": 3.027,
+    "tool_calls": 66,
+    "usd": 3.1593,
     "model": "opus",
-    "minutes": 13.2
+    "minutes": 13.7
    },
    "helpers": [
     {
@@ -30,7 +30,7 @@
      "tool_calls": 12,
      "usd": 0.1334,
      "model": "sonnet",
-     "minutes": 2.8
+     "minutes": 3.3
     },
     {
      "job": "Learning curves and forgetting",
@@ -67,16 +67,16 @@
     {
      "job": "Control theory and cybernetics",
      "kind": "scout",
-     "turns": 45,
+     "turns": 46,
      "start_tokens": 7737,
-     "largest": 90937,
-     "fresh": 90,
-     "written": 84910,
-     "reread": 2347438,
-     "out": 27339,
+     "largest": 93207,
+     "fresh": 92,
+     "written": 87180,
+     "reread": 2438373,
+     "out": 27759,
      "searches": 8,
-     "tool_calls": 62,
-     "usd": 0.1278,
+     "tool_calls": 63,
+     "usd": 0.1292,
      "model": "haiku",
      "minutes": 11.8
     },
@@ -147,18 +147,18 @@
     {
      "job": "Metrology and bootstrapped precision",
      "kind": "scout",
-     "turns": 27,
+     "turns": 29,
      "start_tokens": 7774,
-     "largest": 81745,
-     "fresh": 54,
-     "written": 75718,
-     "reread": 1248753,
-     "out": 23619,
-     "searches": 10,
-     "tool_calls": 48,
-     "usd": 0.1338,
+     "largest": 85489,
+     "fresh": 58,
+     "written": 79462,
+     "reread": 1413803,
+     "out": 25629,
+     "searches": 11,
+     "tool_calls": 51,
+     "usd": 0.1469,
      "model": "haiku",
-     "minutes": 11.8
+     "minutes": 12.1
     },
     {
      "job": "Read: checklist trials, controlled against uncontrolled",
@@ -211,18 +211,18 @@
     {
      "job": "Read: do lessons libraries get used",
      "kind": "reader",
-     "turns": 19,
+     "turns": 20,
      "start_tokens": 9610,
-     "largest": 104068,
-     "fresh": 38,
-     "written": 99671,
-     "reread": 1083078,
-     "out": 10950,
+     "largest": 105557,
+     "fresh": 40,
+     "written": 101160,
+     "reread": 1187144,
+     "out": 11715,
      "searches": 0,
-     "tool_calls": 29,
-     "usd": 0.4671,
+     "tool_calls": 30,
+     "usd": 0.4888,
      "model": "sonnet",
-     "minutes": 2.9
+     "minutes": 3.0
     },
     {
      "job": "Negative results across improvement",
@@ -239,6 +239,22 @@
      "usd": 0.1731,
      "model": "haiku",
      "minutes": 4.3
+    },
+    {
+     "job": "Read: improvement cycles, feedback, guideline ageing",
+     "kind": "reader",
+     "turns": 1,
+     "start_tokens": 9565,
+     "largest": 9565,
+     "fresh": 2,
+     "written": 3729,
+     "reread": 5834,
+     "out": 137,
+     "searches": 0,
+     "tool_calls": 1,
+     "usd": 0.0113,
+     "model": "sonnet",
+     "minutes": 3.4
     },
     {
      "job": "Checklists evidence both ways",
@@ -275,18 +291,18 @@
     {
      "job": "Read: how often ideas win, when to keep",
      "kind": "reader",
-     "turns": 14,
+     "turns": 15,
      "start_tokens": 9676,
-     "largest": 76660,
-     "fresh": 28,
-     "written": 72263,
-     "reread": 600122,
-     "out": 10606,
+     "largest": 77649,
+     "fresh": 30,
+     "written": 73252,
+     "reread": 676780,
+     "out": 11145,
      "searches": 0,
-     "tool_calls": 25,
-     "usd": 0.3468,
+     "tool_calls": 26,
+     "usd": 0.3623,
      "model": "sonnet",
-     "minutes": 2.9
+     "minutes": 3.0
     },
     {
      "job": "Military lessons learned systems",
@@ -323,34 +339,34 @@
     {
      "job": "Read: debriefs and root cause analysis",
      "kind": "reader",
-     "turns": 13,
+     "turns": 16,
      "start_tokens": 9606,
-     "largest": 88955,
-     "fresh": 26,
-     "written": 84558,
-     "reread": 618252,
-     "out": 8193,
+     "largest": 98787,
+     "fresh": 32,
+     "written": 94390,
+     "reread": 891939,
+     "out": 13729,
      "searches": 2,
-     "tool_calls": 32,
-     "usd": 0.3752,
+     "tool_calls": 35,
+     "usd": 0.4825,
      "model": "sonnet",
-     "minutes": 2.7
+     "minutes": 3.3
     },
     {
      "job": "Dig: does tracing to the first break work",
      "kind": "digger",
-     "turns": 6,
+     "turns": 7,
      "start_tokens": 10100,
-     "largest": 44605,
-     "fresh": 12,
-     "written": 40208,
-     "reread": 122731,
-     "out": 5533,
+     "largest": 51206,
+     "fresh": 14,
+     "written": 46809,
+     "reread": 167334,
+     "out": 7809,
      "searches": 3,
-     "tool_calls": 25,
-     "usd": 0.1981,
+     "tool_calls": 26,
+     "usd": 0.2419,
      "model": "sonnet",
-     "minutes": 2.9
+     "minutes": 3.4
     },
     {
      "job": "Guideline upkeep and de-implementation",
@@ -371,18 +387,18 @@
     {
      "job": "Practice, feedback, expertise reversal",
      "kind": "scout",
-     "turns": 44,
+     "turns": 46,
      "start_tokens": 7787,
-     "largest": 95252,
-     "fresh": 88,
-     "written": 89225,
-     "reread": 2317786,
-     "out": 29421,
+     "largest": 98862,
+     "fresh": 92,
+     "written": 92835,
+     "reread": 2510231,
+     "out": 31159,
      "searches": 10,
-     "tool_calls": 69,
-     "usd": 0.1491,
+     "tool_calls": 72,
+     "usd": 0.1523,
      "model": "haiku",
-     "minutes": 11.8
+     "minutes": 12.1
     },
     {
      "job": "Medicine: audit, PDSA, I-PASS",
@@ -451,12 +467,12 @@
    ]
   }
  },
- "usd_total": 7.58,
- "helpers_total": 27,
+ "usd_total": 7.93,
+ "helpers_total": 28,
  "usd_by_model": {
-  "opus": 3.03,
-  "sonnet": 1.66,
-  "haiku": 2.88
+  "opus": 3.16,
+  "sonnet": 1.84,
+  "haiku": 2.9
  },
- "usd_lead": 3.03
+ "usd_lead": 3.16
 }
