@@ -334,7 +334,7 @@
      "tool_calls": 30,
      "usd": 0.3055,
      "model": "sonnet",
-     "minutes": 2.2
+     "minutes": 2.3
     },
     {
      "job": "Dig: does tracing to the first break work",
@@ -350,23 +350,23 @@
      "tool_calls": 16,
      "usd": 0.1276,
      "model": "sonnet",
-     "minutes": 2.2
+     "minutes": 2.3
     },
     {
      "job": "Guideline upkeep and de-implementation",
      "kind": "scout",
-     "turns": 49,
+     "turns": 50,
      "start_tokens": 7742,
-     "largest": 83552,
-     "fresh": 98,
-     "written": 77525,
-     "reread": 2431398,
-     "out": 25509,
+     "largest": 84252,
+     "fresh": 100,
+     "written": 78225,
+     "reread": 2514948,
+     "out": 26418,
      "searches": 3,
-     "tool_calls": 60,
-     "usd": 0.0768,
+     "tool_calls": 61,
+     "usd": 0.0781,
      "model": "haiku",
-     "minutes": 11.0
+     "minutes": 11.1
     },
     {
      "job": "Practice, feedback, expertise reversal",
