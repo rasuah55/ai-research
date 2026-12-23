@@ -13,7 +13,7 @@
     "tool_calls": 48,
     "usd": 2.5639,
     "model": "opus",
-    "minutes": 17.8
+    "minutes": 17.9
    },
    "helpers": [
     {
@@ -206,7 +206,7 @@
      "tool_calls": 28,
      "usd": 0.4082,
      "model": "sonnet",
-     "minutes": 1.7
+     "minutes": 2.8
     },
     {
      "job": "Read skill self-improvement evidence",
