@@ -10,7 +10,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 |---|---|---|---|---|---|---|
 | 01 | [Harnesses people have built](streams/01-harnesses/) | **Running** | skeptic on draft | 762 of 801 | [report](streams/01-harnesses/report.md) | 2026-12-23 22:47 |
 | 02 | [AI that improves itself](streams/02-self-improving-ai/) | **Running** | draft report written | 520 of 520 | [report](streams/02-self-improving-ai/report.md) | 2026-12-23 22:52 |
-| 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | **Running** | Wave 1 scouts and three diggers running | 207 of 210 |  | 2026-12-23 22:50 |
+| 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | **Running** | Wave 1: 3 scouts back, 16 scouts and 3 diggers running | 207 of 210 |  | 2026-12-23 22:54 |
 | 04 | [How every other field improves itself](streams/04-other-fields-improve/) | **Running** | scouting | 291 of 306 |  | 2026-12-23 22:51 |
 | 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | **Running** | report drafted | 490 of 492 | [report](streams/05-shrinking-ai-context/report.md) | 2026-12-23 22:52 |
 | 06 | [Compression everywhere else](streams/06-compression-elsewhere/) | Waiting |  |  |  |  |
