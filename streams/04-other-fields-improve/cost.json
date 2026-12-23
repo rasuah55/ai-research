@@ -2,18 +2,18 @@
  "parts": {
   "610359": {
    "lead": {
-    "turns": 34,
+    "turns": 37,
     "start_tokens": 84094,
     "largest": 172846,
-    "fresh": 75,
-    "written": 169446,
-    "reread": 3511547,
-    "out": 21522,
+    "fresh": 82,
+    "written": 174197,
+    "reread": 3769271,
+    "out": 22316,
     "searches": 0,
-    "tool_calls": 51,
-    "usd": 2.4886,
+    "tool_calls": 56,
+    "usd": 2.5941,
     "model": "opus",
-    "minutes": 11.0
+    "minutes": 11.2
    },
    "helpers": [
     {
@@ -51,18 +51,18 @@
     {
      "job": "Control theory and cybernetics",
      "kind": "scout",
-     "turns": 27,
+     "turns": 29,
      "start_tokens": 7737,
-     "largest": 60714,
-     "fresh": 54,
-     "written": 54687,
-     "reread": 993184,
-     "out": 15081,
+     "largest": 65018,
+     "fresh": 58,
+     "written": 58991,
+     "reread": 1115906,
+     "out": 17066,
      "searches": 6,
-     "tool_calls": 42,
-     "usd": 0.0843,
+     "tool_calls": 44,
+     "usd": 0.0871,
      "model": "haiku",
-     "minutes": 9.5
+     "minutes": 9.7
     },
     {
      "job": "Biology: error threshold, selection",
@@ -211,18 +211,18 @@
     {
      "job": "Explore/exploit, organisational learning",
      "kind": "scout",
-     "turns": 39,
+     "turns": 41,
      "start_tokens": 7771,
-     "largest": 88802,
-     "fresh": 78,
-     "written": 82775,
-     "reread": 2161045,
-     "out": 24392,
+     "largest": 91442,
+     "fresh": 82,
+     "written": 85415,
+     "reread": 2339257,
+     "out": 26925,
      "searches": 12,
-     "tool_calls": 62,
-     "usd": 0.1642,
+     "tool_calls": 64,
+     "usd": 0.1675,
      "model": "haiku",
-     "minutes": 9.5
+     "minutes": 9.7
     },
     {
      "job": "Military lessons learned systems",
@@ -259,50 +259,50 @@
     {
      "job": "Guideline upkeep and de-implementation",
      "kind": "scout",
-     "turns": 45,
+     "turns": 49,
      "start_tokens": 7742,
-     "largest": 78610,
-     "fresh": 90,
-     "written": 72583,
-     "reread": 2110638,
-     "out": 23385,
+     "largest": 83552,
+     "fresh": 98,
+     "written": 77525,
+     "reread": 2431398,
+     "out": 25509,
      "searches": 3,
-     "tool_calls": 56,
-     "usd": 0.0719,
+     "tool_calls": 60,
+     "usd": 0.0768,
      "model": "haiku",
-     "minutes": 9.5
+     "minutes": 9.7
     },
     {
      "job": "Practice, feedback, expertise reversal",
      "kind": "scout",
-     "turns": 32,
+     "turns": 33,
      "start_tokens": 7787,
-     "largest": 68759,
-     "fresh": 64,
-     "written": 62732,
-     "reread": 1340732,
-     "out": 19983,
+     "largest": 71424,
+     "fresh": 66,
+     "written": 65397,
+     "reread": 1409489,
+     "out": 21558,
      "searches": 6,
-     "tool_calls": 51,
-     "usd": 0.0912,
+     "tool_calls": 52,
+     "usd": 0.0931,
      "model": "haiku",
-     "minutes": 9.5
+     "minutes": 9.7
     },
     {
      "job": "Medicine: audit, PDSA, I-PASS",
      "kind": "scout",
-     "turns": 50,
+     "turns": 55,
      "start_tokens": 7751,
-     "largest": 86654,
-     "fresh": 100,
-     "written": 80627,
-     "reread": 2569413,
-     "out": 22921,
-     "searches": 7,
-     "tool_calls": 62,
-     "usd": 0.1172,
+     "largest": 91908,
+     "fresh": 110,
+     "written": 85881,
+     "reread": 3013544,
+     "out": 24561,
+     "searches": 8,
+     "tool_calls": 67,
+     "usd": 0.1332,
      "model": "haiku",
-     "minutes": 9.5
+     "minutes": 9.9
     },
     {
      "job": "Adaptive, N-of-1, few-case testing",
@@ -350,16 +350,16 @@
      "tool_calls": 71,
      "usd": 0.14,
      "model": "haiku",
-     "minutes": 9.4
+     "minutes": 9.6
     }
    ]
   }
  },
- "usd_total": 5.2,
+ "usd_total": 5.34,
  "helpers_total": 21,
  "usd_by_model": {
-  "opus": 2.49,
-  "haiku": 2.69
+  "opus": 2.59,
+  "haiku": 2.73
  },
- "usd_lead": 2.49
+ "usd_lead": 2.59
 }
