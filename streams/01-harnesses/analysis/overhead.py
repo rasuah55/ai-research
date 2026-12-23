@@ -5,7 +5,7 @@ not the growing history, not output, not extra turns.
 PRE = {"Claude Code (about 33,000)": 33000, "OpenCode (about 7,000)": 7000}  # systima.ai, 3 runs
 PRICE = {  # dollars per million tokens: first send, later send if cached, later send if not cached
     "DeepSeek Flash off-peak": (0.15, 0.003, 0.15),
-    "DeepSeek Flash peak": (0.30, 0.006, 0.30),  # peak = double; cached price doubled too (assumed)
+    "DeepSeek Flash peak": (0.30, 0.006, 0.30),  # peak = double, cached price too (pricing page)
     "Opus 5.6": (5.00, 0.20, 4.00),  # first send = 5-minute cache write
 }
 print("Dollars per job for the fixed text alone")
