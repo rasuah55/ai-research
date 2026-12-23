@@ -13,7 +13,7 @@
     "tool_calls": 87,
     "usd": 5.3429,
     "model": "opus",
-    "minutes": 293.0
+    "minutes": 294.7
    },
    "helpers": [
     {
@@ -99,18 +99,18 @@
     {
      "job": "Skeptic on scout-only facts",
      "kind": "skeptic",
-     "turns": 20,
+     "turns": 23,
      "start_tokens": 9490,
      "largest": 175340,
-     "fresh": 40,
-     "written": 169894,
-     "reread": 1669303,
-     "out": 16071,
+     "fresh": 46,
+     "written": 188755,
+     "reread": 1719846,
+     "out": 19718,
      "searches": 0,
-     "tool_calls": 42,
-     "usd": 0.7525,
+     "tool_calls": 45,
+     "usd": 0.8411,
      "model": "sonnet",
-     "minutes": 2.7
+     "minutes": 3.6
     },
     {
      "job": "Skill library evolution methods",
@@ -451,11 +451,11 @@
    ]
   }
  },
- "usd_total": 12.06,
+ "usd_total": 12.15,
  "helpers_total": 27,
  "usd_by_model": {
   "opus": 5.34,
-  "sonnet": 4.95,
+  "sonnet": 5.04,
   "haiku": 1.76
  },
  "usd_lead": 5.34
