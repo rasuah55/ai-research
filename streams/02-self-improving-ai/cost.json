@@ -1,0 +1,27 @@
+{
+ "parts": {
+  "3c7893": {
+   "lead": {
+    "turns": 6,
+    "start_tokens": 84043,
+    "largest": 133192,
+    "fresh": 13,
+    "written": 72201,
+    "reread": 547819,
+    "out": 12169,
+    "searches": 0,
+    "tool_calls": 30,
+    "usd": 0.9306,
+    "model": "opus",
+    "minutes": 2.8
+   },
+   "helpers": []
+  }
+ },
+ "usd_total": 0.93,
+ "helpers_total": 0,
+ "usd_by_model": {
+  "opus": 0.93
+ },
+ "usd_lead": 0.93
+}
