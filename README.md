@@ -4,14 +4,14 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Where it stands
 
-2 of 15 topics done, 5 running, 0 paused, 8 waiting. 2905 findings saved, 2841 with the quote found in its source by a script. So far 163 helpers have worked on it; at list price all of it would have cost $63. Times are UTC.
+2 of 15 topics done, 5 running, 0 paused, 8 waiting. 2907 findings saved, 2843 with the quote found in its source by a script. So far 163 helpers have worked on it; at list price all of it would have cost $63. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
 | 01 | [Harnesses people have built](streams/01-harnesses/) | Done | report finished, skeptic applied | 762 of 801 | [report](streams/01-harnesses/report.md) | 2026-12-23 22:54 |
 | 02 | [AI that improves itself](streams/02-self-improving-ai/) | **Running** | draft report written | 520 of 520 | [report](streams/02-self-improving-ai/report.md) | 2026-12-23 22:52 |
 | 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | **Running** | Wave 1: 3 scouts back, 16 scouts and 3 diggers running | 223 of 226 |  | 2026-12-23 22:54 |
-| 04 | [How every other field improves itself](streams/04-other-fields-improve/) | **Running** | scouting | 294 of 309 |  | 2026-12-23 22:51 |
+| 04 | [How every other field improves itself](streams/04-other-fields-improve/) | **Running** | scouting | 296 of 311 |  | 2026-12-23 22:51 |
 | 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | **Running** | report drafted | 490 of 492 | [report](streams/05-shrinking-ai-context/report.md) | 2026-12-23 22:52 |
 | 06 | [Compression everywhere else](streams/06-compression-elsewhere/) | Waiting |  |  |  |  |
 | 07 | [Several models on one job](streams/07-several-models/) | Waiting |  |  |  |  |
