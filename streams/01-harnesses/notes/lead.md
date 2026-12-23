@@ -50,3 +50,13 @@ Use these wordings in the report:
 
 ## Turn in the story: outside coding
 - The non-coding scout (its claims are filed under `scout01`) found same-model gaps against finished products: legal +7 to +14 (2606.04602), science curation +23.6 (2606.21005), office work 42 vs 25 (2610.14828), and Claude Code and Codex at 0.00 on DeepSeek V4.1 Flash where OpenCode got 0.54 (2610.36405). So "mature swaps move only cost" may hold for coding only. Two readers sent: read-noncoding-gains, read-everyday-spread. Do not write the headline before they report. `analysis/swings.py` needs these rows.
+
+## Second readings in, continued (lead)
+- **Time limits** (read-time-variance): on Terminal-Bench 2.1 the Codex vs Terminus-2 gap goes 20.3 to -0.4 (GPT-5.4) and 29.9 to 5.3 (mini) with up to 32x time. Read off a figure; runs per task not given; OpenAI models only. Explains those gaps, not all big ones: Malena beat four harnesses by 15 to 38 medal points at equal 24 h.
+- **Checks** (read-checks): a check pays when the checker knows something the worker does not (test, script, quote match, clearly stronger model). GPT checker on a weaker agent +3.4 to +6.5; same-model critic +0.7 to +6.2. "84 to 86%" is a share of logged incidents, NOT a rule-break rate. Search-first rule: +5 to +8 on Claude, intervals touch zero; "5 to 47" must not be used for Claude. Nobody tested a check that catches missed evidence.
+- **Do not cite:** verify-retry-02, -04, -05; missed-evidence-02, -05. Reworded only: verify-retry-11, -12, -13; missed-evidence-01, -09, -10; negatives-01, -02; subagents-planning-02.
+- **Memory files:** rule just before the task broken 1.7%, in AGENTS.md 38.1%, about 90% with no rule (memory-files-08). Model-written files: no gain, cost +20 to 23%.
+- **Tuning on the test:** 54% of the gains harness search found on its own tasks were overfitting (negatives-15).
+
+## Tool notes, more
+- Several scouts hit the 60-turn cap before writing notes; "open nothing new, write up" by SendMessage worked. One saved under the name `scout01` instead of its given name. Claims are safe either way because they are saved as found.
