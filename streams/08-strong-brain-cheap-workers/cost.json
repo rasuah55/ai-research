@@ -19,16 +19,16 @@
     {
      "job": "Supervision studies in human fields",
      "kind": "scout",
-     "turns": 14,
+     "turns": 15,
      "start_tokens": 7701,
-     "largest": 40866,
-     "fresh": 28,
-     "written": 34839,
-     "reread": 352774,
-     "out": 8288,
+     "largest": 41925,
+     "fresh": 30,
+     "written": 35898,
+     "reread": 393638,
+     "out": 8448,
      "searches": 3,
-     "tool_calls": 24,
-     "usd": 0.042,
+     "tool_calls": 25,
+     "usd": 0.0427,
      "model": "haiku",
      "minutes": 5.4
     },
@@ -46,7 +46,7 @@
      "tool_calls": 12,
      "usd": 0.0063,
      "model": "haiku",
-     "minutes": 4.9
+     "minutes": 5.4
     },
     {
      "job": "Prose-first vs strict JSON workers",
@@ -99,18 +99,18 @@
     {
      "job": "Minions matched comparisons",
      "kind": "scout",
-     "turns": 20,
+     "turns": 21,
      "start_tokens": 7733,
-     "largest": 65995,
-     "fresh": 40,
-     "written": 59968,
-     "reread": 691269,
-     "out": 14980,
+     "largest": 67477,
+     "fresh": 42,
+     "written": 61450,
+     "reread": 757262,
+     "out": 17546,
      "searches": 2,
-     "tool_calls": 25,
-     "usd": 0.0419,
+     "tool_calls": 26,
+     "usd": 0.044,
      "model": "haiku",
-     "minutes": 5.3
+     "minutes": 5.4
     },
     {
      "job": "Cursor planner-worker posts",
@@ -158,7 +158,7 @@
      "tool_calls": 30,
      "usd": 0.04,
      "model": "haiku",
-     "minutes": 5.3
+     "minutes": 5.4
     },
     {
      "job": "Recursive language models evidence",
@@ -227,48 +227,48 @@
     {
      "job": "Management, delegation, span of control",
      "kind": "scout",
-     "turns": 20,
+     "turns": 21,
      "start_tokens": 7725,
-     "largest": 49473,
-     "fresh": 40,
-     "written": 43446,
-     "reread": 608211,
-     "out": 11396,
+     "largest": 50472,
+     "fresh": 42,
+     "written": 44445,
+     "reread": 657682,
+     "out": 11846,
      "searches": 0,
-     "tool_calls": 26,
-     "usd": 0.0172,
+     "tool_calls": 27,
+     "usd": 0.0181,
      "model": "haiku",
      "minutes": 5.4
     },
     {
      "job": "Anthropic multi-agent and long-running posts",
      "kind": "scout",
-     "turns": 13,
+     "turns": 14,
      "start_tokens": 7742,
-     "largest": 56540,
-     "fresh": 26,
-     "written": 50513,
-     "reread": 362522,
-     "out": 13061,
+     "largest": 58415,
+     "fresh": 28,
+     "written": 52388,
+     "reread": 419060,
+     "out": 14130,
      "searches": 6,
-     "tool_calls": 26,
-     "usd": 0.0765,
+     "tool_calls": 27,
+     "usd": 0.0778,
      "model": "haiku",
      "minutes": 5.4
     },
     {
      "job": "Task briefs and handoff failures",
      "kind": "scout",
-     "turns": 3,
+     "turns": 4,
      "start_tokens": 7739,
-     "largest": 19602,
-     "fresh": 6,
-     "written": 13575,
-     "reread": 27659,
-     "out": 2761,
-     "searches": 1,
-     "tool_calls": 7,
-     "usd": 0.0134,
+     "largest": 23387,
+     "fresh": 8,
+     "written": 17360,
+     "reread": 47259,
+     "out": 3417,
+     "searches": 2,
+     "tool_calls": 10,
+     "usd": 0.0244,
      "model": "haiku",
      "minutes": 5.4
     },
@@ -286,7 +286,7 @@
      "tool_calls": 33,
      "usd": 0.0807,
      "model": "haiku",
-     "minutes": 5.1
+     "minutes": 5.4
     },
     {
      "job": "Prices, DeepSeek data handling, model scores",
@@ -339,16 +339,16 @@
     {
      "job": "Architect/editor splits in coding",
      "kind": "scout",
-     "turns": 31,
+     "turns": 32,
      "start_tokens": 7746,
-     "largest": 65058,
-     "fresh": 62,
-     "written": 59031,
-     "reread": 984018,
-     "out": 23172,
-     "searches": 1,
-     "tool_calls": 35,
-     "usd": 0.0388,
+     "largest": 68319,
+     "fresh": 64,
+     "written": 62292,
+     "reread": 1049074,
+     "out": 23546,
+     "searches": 3,
+     "tool_calls": 37,
+     "usd": 0.0601,
      "model": "haiku",
      "minutes": 5.4
     },
@@ -371,11 +371,11 @@
    ]
   }
  },
- "usd_total": 2.88,
+ "usd_total": 2.92,
  "helpers_total": 22,
  "usd_by_model": {
   "opus": 1.76,
-  "haiku": 1.12
+  "haiku": 1.15
  },
  "usd_lead": 1.76
 }
