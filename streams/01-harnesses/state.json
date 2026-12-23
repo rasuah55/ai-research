@@ -2,9 +2,9 @@
  "id": "01",
  "title": "Harnesses people have built",
  "status": "running",
- "step": "scouting",
- "next": "start wave 1 scouts, then take stock with claim.py list 01",
- "headline": "",
- "updated": "2026-12-23 17:58",
+ "step": "wave 1 scouts reporting; first readers",
+ "next": "collect wave 1 (claim.py list 01, notes/), then readers on HarnessTax, 2610.04433, small models; then draft report.md",
+ "headline": "Swapping one good harness for another moves cost more than success; big swings come from weak baselines, broken parts or tuning on the test",
+ "updated": "2026-12-23 18:10",
  "started": "2026-12-23 17:58"
 }
