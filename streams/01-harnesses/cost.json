@@ -2,18 +2,18 @@
  "parts": {
   "6b56c5": {
    "lead": {
-    "turns": 41,
+    "turns": 42,
     "start_tokens": 84206,
     "largest": 210044,
-    "fresh": 88,
-    "written": 373866,
-    "reread": 5847631,
-    "out": 37188,
+    "fresh": 90,
+    "written": 378737,
+    "reread": 6016988,
+    "out": 39274,
     "searches": 0,
-    "tool_calls": 79,
-    "usd": 4.9046,
+    "tool_calls": 82,
+    "usd": 5.0191,
     "model": "opus",
-    "minutes": 18.9
+    "minutes": 19.1
    },
    "helpers": [
     {
@@ -142,7 +142,7 @@
      "tool_calls": 47,
      "usd": 0.0457,
      "model": "haiku",
-     "minutes": 16.3
+     "minutes": 16.5
     },
     {
      "job": "Ablations: system prompt and tools",
@@ -243,34 +243,34 @@
     {
      "job": "Ablations: subagents and planning",
      "kind": "scout",
-     "turns": 49,
+     "turns": 50,
      "start_tokens": 7767,
-     "largest": 98481,
-     "fresh": 98,
-     "written": 104750,
-     "reread": 2517782,
-     "out": 22537,
+     "largest": 99227,
+     "fresh": 100,
+     "written": 105496,
+     "reread": 2616261,
+     "out": 23003,
      "searches": 2,
-     "tool_calls": 54,
-     "usd": 0.0695,
+     "tool_calls": 55,
+     "usd": 0.0709,
      "model": "haiku",
-     "minutes": 16.5
+     "minutes": 16.6
     },
     {
      "job": "Instruction and memory files evidence",
      "kind": "scout",
-     "turns": 62,
+     "turns": 63,
      "start_tokens": 7723,
      "largest": 90129,
-     "fresh": 124,
-     "written": 113406,
-     "reread": 3272764,
-     "out": 27326,
+     "fresh": 126,
+     "written": 116894,
+     "reread": 3302068,
+     "out": 29353,
      "searches": 1,
-     "tool_calls": 65,
-     "usd": 0.0706,
+     "tool_calls": 66,
+     "usd": 0.0723,
      "model": "haiku",
-     "minutes": 16.4
+     "minutes": 16.6
     },
     {
      "job": "What Claude Code gives by configuration",
@@ -371,18 +371,18 @@
     {
      "job": "Read time budgets, variance split, Malena",
      "kind": "reader",
-     "turns": 10,
+     "turns": 11,
      "start_tokens": 7608,
-     "largest": 82458,
-     "fresh": 20,
-     "written": 76823,
-     "reread": 354984,
-     "out": 6584,
+     "largest": 85737,
+     "fresh": 22,
+     "written": 80102,
+     "reread": 437440,
+     "out": 8968,
      "searches": 0,
-     "tool_calls": 19,
-     "usd": 0.2934,
+     "tool_calls": 20,
+     "usd": 0.3337,
      "model": "sonnet",
-     "minutes": 0.8
+     "minutes": 1.1
     },
     {
      "job": "Process packs and their evidence",
@@ -403,16 +403,16 @@
     {
      "job": "Negative results on harnesses",
      "kind": "scout",
-     "turns": 24,
+     "turns": 25,
      "start_tokens": 7795,
-     "largest": 90889,
-     "fresh": 48,
-     "written": 92655,
-     "reread": 1241412,
-     "out": 19897,
+     "largest": 93905,
+     "fresh": 50,
+     "written": 95671,
+     "reread": 1332299,
+     "out": 20273,
      "searches": 4,
-     "tool_calls": 49,
-     "usd": 0.0739,
+     "tool_calls": 51,
+     "usd": 0.0754,
      "model": "haiku",
      "minutes": 16.5
     },
@@ -515,12 +515,12 @@
    ]
   }
  },
- "usd_total": 12.81,
+ "usd_total": 12.97,
  "helpers_total": 31,
  "usd_by_model": {
-  "opus": 4.9,
-  "sonnet": 3.97,
-  "haiku": 3.93
+  "opus": 5.02,
+  "sonnet": 4.01,
+  "haiku": 3.94
  },
- "usd_lead": 4.9
+ "usd_lead": 5.02
 }
