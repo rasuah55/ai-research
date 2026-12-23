@@ -2,33 +2,33 @@
  "parts": {
   "eb26df": {
    "lead": {
-    "turns": 14,
+    "turns": 15,
     "start_tokens": 84316,
-    "largest": 120273,
-    "fresh": 28,
-    "written": 64009,
-    "reread": 1368327,
-    "out": 7804,
+    "largest": 121704,
+    "fresh": 30,
+    "written": 65440,
+    "reread": 1488598,
+    "out": 7913,
     "searches": 0,
-    "tool_calls": 27,
-    "usd": 0.471,
+    "tool_calls": 28,
+    "usd": 0.4898,
     "model": "sonnet",
-    "minutes": 2.4
+    "minutes": 2.6
    },
    "helpers": [
     {
      "job": "Check packet 1",
      "kind": "general-purpose",
-     "turns": 34,
+     "turns": 35,
      "start_tokens": 18748,
-     "largest": 121801,
-     "fresh": 68,
-     "written": 121799,
-     "reread": 2488362,
-     "out": 10971,
+     "largest": 124927,
+     "fresh": 70,
+     "written": 124925,
+     "reread": 2610161,
+     "out": 11150,
      "searches": 0,
-     "tool_calls": 37,
-     "usd": 0.6632,
+     "tool_calls": 38,
+     "usd": 0.685,
      "model": "sonnet",
      "minutes": 1.5
     },
@@ -51,18 +51,18 @@
     {
      "job": "Check packet 3",
      "kind": "general-purpose",
-     "turns": 25,
+     "turns": 26,
      "start_tokens": 18748,
-     "largest": 108008,
-     "fresh": 50,
-     "written": 108006,
-     "reread": 1510599,
-     "out": 7905,
+     "largest": 109802,
+     "fresh": 52,
+     "written": 109800,
+     "reread": 1618605,
+     "out": 10820,
      "searches": 0,
-     "tool_calls": 30,
-     "usd": 0.5002,
+     "tool_calls": 31,
+     "usd": 0.5447,
      "model": "sonnet",
-     "minutes": 1.4
+     "minutes": 1.6
     },
     {
      "job": "Check packet 5",
@@ -83,18 +83,18 @@
     {
      "job": "Check packet 7",
      "kind": "general-purpose",
-     "turns": 23,
+     "turns": 25,
      "start_tokens": 18748,
-     "largest": 92497,
-     "fresh": 46,
-     "written": 92495,
-     "reread": 1362401,
-     "out": 8077,
+     "largest": 97513,
+     "fresh": 50,
+     "written": 97511,
+     "reread": 1549951,
+     "out": 10748,
      "searches": 0,
-     "tool_calls": 34,
-     "usd": 0.4483,
+     "tool_calls": 36,
+     "usd": 0.5064,
      "model": "sonnet",
-     "minutes": 1.3
+     "minutes": 1.5
     },
     {
      "job": "Check packet 8",
@@ -147,10 +147,10 @@
    ]
   }
  },
- "usd_total": 4.11,
+ "usd_total": 4.25,
  "helpers_total": 8,
  "usd_by_model": {
-  "sonnet": 4.11
+  "sonnet": 4.26
  },
- "usd_lead": 0.47
+ "usd_lead": 0.49
 }
