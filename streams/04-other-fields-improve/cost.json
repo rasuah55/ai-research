@@ -51,18 +51,18 @@
     {
      "job": "Control theory and cybernetics",
      "kind": "scout",
-     "turns": 29,
+     "turns": 30,
      "start_tokens": 7737,
-     "largest": 65018,
-     "fresh": 58,
-     "written": 58991,
-     "reread": 1115906,
-     "out": 17066,
+     "largest": 66021,
+     "fresh": 60,
+     "written": 59994,
+     "reread": 1180922,
+     "out": 17236,
      "searches": 6,
-     "tool_calls": 44,
-     "usd": 0.0871,
+     "tool_calls": 45,
+     "usd": 0.0879,
      "model": "haiku",
-     "minutes": 9.7
+     "minutes": 10.0
     },
     {
      "job": "Biology: error threshold, selection",
@@ -286,7 +286,7 @@
      "tool_calls": 52,
      "usd": 0.0931,
      "model": "haiku",
-     "minutes": 9.7
+     "minutes": 10.0
     },
     {
      "job": "Medicine: audit, PDSA, I-PASS",
@@ -302,7 +302,7 @@
      "tool_calls": 67,
      "usd": 0.1332,
      "model": "haiku",
-     "minutes": 9.9
+     "minutes": 10.0
     },
     {
      "job": "Adaptive, N-of-1, few-case testing",
@@ -350,7 +350,7 @@
      "tool_calls": 71,
      "usd": 0.14,
      "model": "haiku",
-     "minutes": 9.6
+     "minutes": 10.0
     }
    ]
   }
