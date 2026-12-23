@@ -2,51 +2,51 @@
  "parts": {
   "3c7893": {
    "lead": {
-    "turns": 36,
+    "turns": 39,
     "start_tokens": 84043,
     "largest": 175943,
-    "fresh": 83,
-    "written": 311158,
-    "reread": 4604795,
-    "out": 30045,
+    "fresh": 89,
+    "written": 324949,
+    "reread": 5074082,
+    "out": 30996,
     "searches": 0,
-    "tool_calls": 69,
-    "usd": 4.0115,
+    "tool_calls": 73,
+    "usd": 4.2347,
     "model": "opus",
-    "minutes": 284.2
+    "minutes": 284.6
    },
    "helpers": [
     {
      "job": "Settle self-correction without outside signal",
      "kind": "digger",
-     "turns": 6,
+     "turns": 7,
      "start_tokens": 9911,
-     "largest": 43395,
-     "fresh": 12,
-     "written": 38998,
-     "reread": 133092,
-     "out": 3676,
-     "searches": 2,
-     "tool_calls": 16,
-     "usd": 0.1676,
+     "largest": 48267,
+     "fresh": 14,
+     "written": 43870,
+     "reread": 176485,
+     "out": 4275,
+     "searches": 4,
+     "tool_calls": 20,
+     "usd": 0.2101,
      "model": "sonnet",
-     "minutes": 2.2
+     "minutes": 2.7
     },
     {
      "job": "Read prompt optimisers with few cases",
      "kind": "reader",
-     "turns": 8,
+     "turns": 9,
      "start_tokens": 9408,
-     "largest": 94648,
-     "fresh": 16,
-     "written": 89013,
-     "reread": 367898,
-     "out": 8607,
+     "largest": 98208,
+     "fresh": 18,
+     "written": 92573,
+     "reread": 462544,
+     "out": 10746,
      "searches": 0,
-     "tool_calls": 27,
-     "usd": 0.3454,
+     "tool_calls": 28,
+     "usd": 0.3852,
      "model": "sonnet",
-     "minutes": 2.2
+     "minutes": 2.6
     },
     {
      "job": "Harness evolution held-out gains A",
@@ -323,18 +323,18 @@
     {
      "job": "Read human against automatic upkeep",
      "kind": "reader",
-     "turns": 7,
+     "turns": 9,
      "start_tokens": 9356,
-     "largest": 64988,
-     "fresh": 14,
-     "written": 59353,
-     "reread": 196614,
-     "out": 6806,
+     "largest": 70675,
+     "fresh": 18,
+     "written": 65040,
+     "reread": 330167,
+     "out": 9348,
      "searches": 0,
-     "tool_calls": 16,
-     "usd": 0.2361,
+     "tool_calls": 18,
+     "usd": 0.2891,
      "model": "sonnet",
-     "minutes": 2.3
+     "minutes": 2.6
     },
     {
      "job": "Reward hacking and grader gaming",
@@ -419,12 +419,12 @@
    ]
   }
  },
- "usd_total": 8.83,
+ "usd_total": 9.19,
  "helpers_total": 25,
  "usd_by_model": {
-  "opus": 4.01,
-  "sonnet": 3.06,
+  "opus": 4.23,
+  "sonnet": 3.19,
   "haiku": 1.76
  },
- "usd_lead": 4.01
+ "usd_lead": 4.23
 }
