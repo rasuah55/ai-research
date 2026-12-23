@@ -1,0 +1,3 @@
+{"n": 1, "verdict": "right", "found": "Abstract: 'With only that context scored 22-35%... With the full record in CtrlB Recall and a one-line instruction to search it, four models in two families scored 81-94%'. Table 4 Detail: summary 23/22/29/35, CtrlB 85/89/81/94. The search instruction is named in the finding's own lead."}
+{"n": 2, "verdict": "right", "found": "'Cache writes were only 9.3% of prompt tokens, yet they accounted for 54-68% of input spend'; 'invalidated:* 11% ... primarily the tools array' listed among 'the three main causes'; 'full-history context compaction (0.8%, rounded to 1%)' of writes."}
+{"n": 11, "verdict": "right", "found": "Table 6 gains: +8 (0,+16), +5 (-2,+13), +22, +47, +5 (0,+10), +22; three of six intervals reach zero; range 5-47."}
