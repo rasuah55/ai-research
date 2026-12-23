@@ -43,3 +43,4 @@
 - For memory: tokens (26,751 v 681) and cost from about 10 turns (07). OUR POINT: with cached input at 2-5% of fresh that break-even moves out; check whether 07 priced caching.
 - Leaning: do not build a memory layer. Keep the full record, pass it whole if it fits, plain search if not.
 - Open: no full-context baseline on histories too big to fit.
+- Checked: 07 DID price caching, at a 90% discount. At today's 95 to 97.5% discount the break-even of ~10 turns moves later (rerun in our model, don't assert). Counter-evidence: BEAM (17), 100K to 10M tokens, weaker models: a memory framework by its own authors beats full context and RAG, more so with length. So "no memory layer" is limited to records that fit; strong models close the gap (10: Opus 5.5 95 v 95, one conversation only). ZenBrain (16) close to full context at 1/110 of answer tokens, self-test.
