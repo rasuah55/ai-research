@@ -1,0 +1,11 @@
+{"n": 1, "verdict": "right", "found": "Table 15 Pooled: success SD 1.8 harness vs 15.9 models (ratio 0.11); cost SD of log cost 0.40 vs 1.11 (ratio 0.36)"}
+{"n": 3, "verdict": "right", "found": "Section 5: 'We do not explicitly optimize for retention'; 'performance on earlier tasks gradually declines as the number of edits increases'"}
+{"n": 4, "verdict": "right", "found": "5.3: GPT-4o-mini hits limit on 0%, still loses 28pp; no recovery at 8192 (34% -> 36%)"}
+{"n": 2, "verdict": "right", "found": "Table 32 All seven pooled -1.9 [-5.0,+1.0], rules out >5% average change; bands allow a single change up to 15.5%"}
+{"n": 5, "verdict": "right", "found": "Chart image: Haiku solo/+advisor 19.7/41.2, $0.20/$1.07; TB2 35.7/49.0, $0.35/$0.55; Sonnet solo 58.1, 59.6 at $7.00, $0.94"}
+{"n": 6, "verdict": "overstated", "found": "'It has defects, but these are identifiable and resolvable through various styles of prompts. That's the beauty of Ralph - the technique is deterministically bad in an undeterministic world.'", "why": "Cuts off 'but these are identifiable and resolvable', so a point made in the technique's favour reads as a criticism", "fix": "Huntley says Ralph has defects but that they are identifiable and resolvable through prompting ('deterministically bad in an undeterministic world' is meant as a strength); they would not use it in an existing code base."}
+{"n": 7, "verdict": "wrong", "found": "Table 20 L2: opus s1 144 correct, $81.57, cpc 0.566; opus s2 180 correct, $155.06, cpc 0.861", "why": "Ratios are swapped: total cost is 1.90x, cost per correct 1.52x", "fix": "...the planner-actor-rater scaffold cost about 1.9 times as much in total and 1.5 times as much per correct answer as ReAct."}
+{"n": 8, "verdict": "right", "found": "Table III: Agent-Rigor 0.53/0.83, Superpowers 0.41/0.70, Baseline ReAct 0.40/0.64; all on gemini-3.5-flash, 100 tasks"}
+{"n": 9, "verdict": "right", "found": "Claude Opus 5.6 row: $4 input, $20 output, $0.20 hits and refreshes"}
+{"n": 10, "verdict": "right", "found": "5.2: 'voluntary memory writes 0-1 across all five runs'; 'zero memory calls in 114 turns' with four seeded notes"}
+{"n": 11, "verdict": "right", "found": "Table 3 Claude-3-Haiku JSON GSM8K 60.07, XML 1.85; Table 1 +schema constraint 23.44, Table 9 GSM8K JSON 23.4"}
