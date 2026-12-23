@@ -13,7 +13,7 @@
     "tool_calls": 48,
     "usd": 2.5639,
     "model": "opus",
-    "minutes": 17.2
+    "minutes": 17.3
    },
    "helpers": [
     {
@@ -334,7 +334,7 @@
      "tool_calls": 35,
      "usd": 0.0253,
      "model": "haiku",
-     "minutes": 13.5
+     "minutes": 14.5
     },
     {
      "job": "Improving the improver, compounding",
