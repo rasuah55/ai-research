@@ -4,12 +4,12 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Where it stands
 
-0 of 14 topics done, 4 running, 0 paused, 10 waiting. 2287 findings saved, 2241 with the quote found in its source by a script. So far 110 helpers have worked on it; at list price all of it would have cost $43. Times are UTC.
+0 of 14 topics done, 4 running, 0 paused, 10 waiting. 2288 findings saved, 2242 with the quote found in its source by a script. So far 110 helpers have worked on it; at list price all of it would have cost $43. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
 | 01 | [Harnesses people have built](streams/01-harnesses/) | **Running** | skeptic on draft | 751 of 790 | [report](streams/01-harnesses/report.md) | 2026-12-23 22:47 |
-| 02 | [AI that improves itself](streams/02-self-improving-ai/) | **Running** | 5 readers in, 3 readers and 1 digger out | 511 of 511 |  | 2026-12-23 22:46 |
+| 02 | [AI that improves itself](streams/02-self-improving-ai/) | **Running** | 5 readers in, 3 readers and 1 digger out | 512 of 512 |  | 2026-12-23 22:46 |
 | 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | Waiting |  |  |  |  |
 | 04 | [How every other field improves itself](streams/04-other-fields-improve/) | Waiting |  |  |  |  |
 | 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | **Running** | wave 2 running: 1 digger, 5 readers | 452 of 454 |  | 2026-12-23 22:45 |
