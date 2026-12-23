@@ -45,6 +45,8 @@ def put(nn, a):
     if s["status"] == "done":
         s["finished"] = now()
     s["updated"] = now()
+    if os.path.isdir(os.path.join(ROOT, ".git")):
+        open(os.path.join(ROOT, ".git", "stream"), "w").write(s["id"])          # tells cost.py which stream this session works on
     p = os.path.join(d, "state.json")
     json.dump(s, open(p + ".tmp", "w", encoding="utf8"), indent=1, ensure_ascii=False); os.replace(p + ".tmp", p)
     print(f"{s['id']} {s['status']}: {s.get('step', '')} | next: {s.get('next', '')}")
@@ -61,10 +63,12 @@ def build():
         v, t = claims(d); tv += v; tt += t; b = os.path.basename(d)
         rep = f"[report](streams/{b}/report.md)" if os.path.exists(os.path.join(d, "report.md")) else ""
         rows.append(f"| {s['id']} | [{cell(s['title'])}](streams/{b}/) | {WORD[s['status']]} | {cell(s.get('step'))} | {f'{v} of {t}' if t else ''} | {rep} | {s.get('updated', '')} |")
+    cost = [json.load(open(p)) for p in glob.glob(os.path.join(ROOT, "streams", "*", "cost.json"))]
+    spent = f" So far {sum(c['helpers_total'] for c in cost)} helpers have worked on it; at list price all of it would have cost ${sum(c['usd_total'] for c in cost):.0f}." if cost else ""
     out = ["# AI research", "",
            "What the world already knows about getting top-tier judgment from AI at low cost. Research comes first, so that nothing gets built or tested that others have already settled.", "",
            "## Where it stands", "",
-           f"{n['done']} of {len(st)} topics done, {n['running']} running, {n['paused']} paused, {n['waiting']} waiting. {tt} findings saved, {tv} with the quote found in its source by a script. Times are UTC.", "",
+           f"{n['done']} of {len(st)} topics done, {n['running']} running, {n['paused']} paused, {n['waiting']} waiting. {tt} findings saved, {tv} with the quote found in its source by a script.{spent} Times are UTC.", "",
            "| # | Topic | Status | Step | Verified findings | Report | Last change |", "|---|---|---|---|---|---|---|", *rows, ""]
     heads = [f"- **{s['title']}:** {s['headline']}" for _, s in st if s.get("headline")]
     if heads:
