@@ -13,7 +13,7 @@
     "tool_calls": 48,
     "usd": 2.5639,
     "model": "opus",
-    "minutes": 17.1
+    "minutes": 17.3
    },
    "helpers": [
     {
@@ -78,7 +78,7 @@
      "tool_calls": 45,
      "usd": 0.0517,
      "model": "haiku",
-     "minutes": 13.5
+     "minutes": 14.5
     },
     {
      "job": "Memory and playbook loops",
@@ -94,7 +94,7 @@
      "tool_calls": 70,
      "usd": 0.072,
      "model": "haiku",
-     "minutes": 13.8
+     "minutes": 14.3
     },
     {
      "job": "Harness evolution held-out gains B",
@@ -174,7 +174,7 @@
      "tool_calls": 48,
      "usd": 0.048,
      "model": "haiku",
-     "minutes": 13.8
+     "minutes": 14.4
     },
     {
      "job": "Automatic prompt optimisers evidence",
@@ -286,7 +286,7 @@
      "tool_calls": 65,
      "usd": 0.0691,
      "model": "haiku",
-     "minutes": 14.0
+     "minutes": 14.5
     },
     {
      "job": "Reward hacking and grader gaming",
@@ -334,7 +334,7 @@
      "tool_calls": 35,
      "usd": 0.0253,
      "model": "haiku",
-     "minutes": 13.5
+     "minutes": 14.5
     },
     {
      "job": "Improving the improver, compounding",
