@@ -7,8 +7,8 @@ The brief says 2609.35540 shows append-only is cheaper than rewriting each step.
 
 ## What exists
 - Prices (Anthropic docs, fetched): cache write 1.25x base (5-minute) or 2x (1-hour); cache read 0.1x, "0.05x" for Opus 5.6/5.5 and Sonnet 5.6/5.5, "0.025x" for Fable and Mythos 5.2/5.1 (claim 09). The brief's "2-5%" holds only for those newer models; the standard multiplier is 10%.
-- Rules (Anthropic docs): cache matches are exact, from tools to system to messages; "Changes at each level invalidate that level and all subsequent levels" (claims 10, 11). Default lifetime 5 minutes, measured from request start (claim 13). Lookback window of 20 blocks (claim 27).
-- Context editing clears tool results and invalidates the prefix; the docs advise clearing enough to justify the write, via `clear_at_least` (claim 14). The client keeps the full history (claim 16). Keeping thinking blocks preserves the cache (claim 28).
+- Rules (Anthropic docs): cache matches are exact, from tools to system to messages; "Changes at each level invalidate that level and all subsequent levels" (claims 10, 11). Default lifetime 5 minutes, measured from request start (claim 12). Lookback window of 20 blocks (claim 27).
+- Context editing clears tool results and invalidates the prefix; the docs advise clearing enough to justify the write, via `clear_at_least` (claim 13). The client keeps the full history (claim 14). Keeping thinking blocks preserves the cache (claim 28).
 
 ## What works, and when
 - Caching the stable prefix wins by a wide margin. Sonnet 4.5 on a 500-session benchmark: cost down 77.8 to 78.5% (2601.06007, claim 16). System-prompt-only caching did about as well as full-context caching.
@@ -17,7 +17,7 @@ The brief says 2609.35540 shows append-only is cheaper than rewriting each step.
 
 ## What does not
 - Rewriting every turn with caching (2609.35540; claims 01-03).
-- Keep-alive pings: 6.5 times the rewrite cost they prevented; a 1-hour TTL on interactive threads raised write spend 31% (2612.25352, claims 25 and 23-24).
+- Keep-alive pings: 6.5 times the rewrite cost they prevented; a 1-hour TTL on interactive threads raised write spend 31% (2612.25352, claim 25).
 - Pruning old tool calls breaks cached representations (2601.06007, section 5.2, claim 18).
 
 ## Surprises
