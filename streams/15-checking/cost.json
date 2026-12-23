@@ -2,18 +2,18 @@
  "parts": {
   "eb26df": {
    "lead": {
-    "turns": 26,
+    "turns": 31,
     "start_tokens": 84316,
     "largest": 174771,
-    "fresh": 51,
-    "written": 118507,
-    "reread": 3041092,
-    "out": 18135,
+    "fresh": 61,
+    "written": 188866,
+    "reread": 3297653,
+    "out": 23611,
     "searches": 0,
-    "tool_calls": 40,
-    "usd": 0.9596,
+    "tool_calls": 45,
+    "usd": 1.3215,
     "model": "sonnet",
-    "minutes": 3.9
+    "minutes": 5.1
    },
    "helpers": [
     {
@@ -147,10 +147,10 @@
    ]
   }
  },
- "usd_total": 4.78,
+ "usd_total": 5.15,
  "helpers_total": 8,
  "usd_by_model": {
-  "sonnet": 4.8
+  "sonnet": 5.16
  },
- "usd_lead": 0.96
+ "usd_lead": 1.32
 }
