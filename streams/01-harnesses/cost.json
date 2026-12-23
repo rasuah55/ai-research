@@ -2,18 +2,18 @@
  "parts": {
   "6b56c5": {
    "lead": {
-    "turns": 39,
+    "turns": 40,
     "start_tokens": 84206,
     "largest": 210044,
-    "fresh": 82,
-    "written": 371675,
-    "reread": 5512113,
-    "out": 36698,
+    "fresh": 86,
+    "written": 372861,
+    "reread": 5679279,
+    "out": 37094,
     "searches": 0,
-    "tool_calls": 76,
-    "usd": 4.8101,
+    "tool_calls": 78,
+    "usd": 4.861,
     "model": "opus",
-    "minutes": 18.6
+    "minutes": 18.7
    },
    "helpers": [
     {
@@ -131,18 +131,18 @@
     {
      "job": "Small models need what (Haiku)",
      "kind": "scout",
-     "turns": 43,
+     "turns": 45,
      "start_tokens": 7758,
-     "largest": 78535,
-     "fresh": 86,
-     "written": 78533,
-     "reread": 1787696,
-     "out": 26450,
+     "largest": 84561,
+     "fresh": 90,
+     "written": 84559,
+     "reread": 1947801,
+     "out": 27545,
      "searches": 0,
-     "tool_calls": 44,
-     "usd": 0.0409,
+     "tool_calls": 46,
+     "usd": 0.0438,
      "model": "haiku",
-     "minutes": 16.1
+     "minutes": 16.2
     },
     {
      "job": "Ablations: system prompt and tools",
@@ -243,18 +243,18 @@
     {
      "job": "Ablations: subagents and planning",
      "kind": "scout",
-     "turns": 46,
+     "turns": 48,
      "start_tokens": 7767,
-     "largest": 94838,
-     "fresh": 92,
-     "written": 101107,
-     "reread": 2229317,
-     "out": 21377,
+     "largest": 97696,
+     "fresh": 96,
+     "written": 103965,
+     "reread": 2420088,
+     "out": 21838,
      "searches": 2,
-     "tool_calls": 51,
-     "usd": 0.0656,
+     "tool_calls": 53,
+     "usd": 0.0681,
      "model": "haiku",
-     "minutes": 16.1
+     "minutes": 16.2
     },
     {
      "job": "Instruction and memory files evidence",
@@ -323,18 +323,18 @@
     {
      "job": "Read finish checks and missed evidence",
      "kind": "reader",
-     "turns": 5,
+     "turns": 6,
      "start_tokens": 7600,
-     "largest": 74010,
-     "fresh": 10,
-     "written": 68375,
-     "reread": 112000,
-     "out": 2426,
+     "largest": 103846,
+     "fresh": 12,
+     "written": 98211,
+     "reread": 186008,
+     "out": 5903,
      "searches": 0,
-     "tool_calls": 14,
-     "usd": 0.2064,
+     "tool_calls": 15,
+     "usd": 0.3232,
      "model": "sonnet",
-     "minutes": 0.3
+     "minutes": 0.7
     },
     {
      "job": "Map vendor coding harnesses",
@@ -403,18 +403,18 @@
     {
      "job": "Negative results on harnesses",
      "kind": "scout",
-     "turns": 22,
+     "turns": 23,
      "start_tokens": 7795,
-     "largest": 83488,
-     "fresh": 44,
-     "written": 85254,
-     "reread": 1070186,
-     "out": 18598,
+     "largest": 87742,
+     "fresh": 46,
+     "written": 89508,
+     "reread": 1153672,
+     "out": 18995,
      "searches": 4,
-     "tool_calls": 45,
-     "usd": 0.0707,
+     "tool_calls": 47,
+     "usd": 0.0722,
      "model": "haiku",
-     "minutes": 16.1
+     "minutes": 16.2
     },
     {
      "job": "Small models need what (Sonnet)",
@@ -451,18 +451,18 @@
     {
      "job": "Noise and statistics in harness tests",
      "kind": "scout",
-     "turns": 57,
+     "turns": 59,
      "start_tokens": 7756,
-     "largest": 115538,
-     "fresh": 114,
-     "written": 115536,
-     "reread": 3640758,
-     "out": 27620,
+     "largest": 117470,
+     "fresh": 118,
+     "written": 117468,
+     "reread": 3873236,
+     "out": 28445,
      "searches": 3,
-     "tool_calls": 61,
-     "usd": 0.1599,
+     "tool_calls": 63,
+     "usd": 0.1748,
      "model": "haiku",
-     "minutes": 16.1
+     "minutes": 16.2
     },
     {
      "job": "Harness effects outside coding",
@@ -478,7 +478,7 @@
      "tool_calls": 77,
      "usd": 0.2886,
      "model": "haiku",
-     "minutes": 16.0
+     "minutes": 16.2
     },
     {
      "job": "Deep research and science harnesses",
@@ -515,12 +515,12 @@
    ]
   }
  },
- "usd_total": 12.47,
+ "usd_total": 12.66,
  "helpers_total": 31,
  "usd_by_model": {
-  "opus": 4.81,
-  "sonnet": 3.77,
-  "haiku": 3.9
+  "opus": 4.86,
+  "sonnet": 3.88,
+  "haiku": 3.91
  },
- "usd_lead": 4.81
+ "usd_lead": 4.86
 }
