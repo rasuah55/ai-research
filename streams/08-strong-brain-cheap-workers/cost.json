@@ -2,16 +2,16 @@
  "parts": {
   "2284cf": {
    "lead": {
-    "turns": 21,
+    "turns": 22,
     "start_tokens": 84180,
-    "largest": 169251,
-    "fresh": 42,
-    "written": 107083,
-    "reread": 2830789,
-    "out": 19024,
+    "largest": 170025,
+    "fresh": 44,
+    "written": 107857,
+    "reread": 3000038,
+    "out": 19279,
     "searches": 0,
     "tool_calls": 40,
-    "usd": 1.8035,
+    "usd": 1.8486,
     "model": "opus",
     "minutes": 8.6
    },
@@ -51,32 +51,32 @@
     {
      "job": "Prose-first vs strict JSON workers",
      "kind": "scout",
-     "turns": 15,
+     "turns": 17,
      "start_tokens": 7691,
-     "largest": 46951,
-     "fresh": 30,
-     "written": 40924,
-     "reread": 390708,
-     "out": 7879,
+     "largest": 51081,
+     "fresh": 34,
+     "written": 45054,
+     "reread": 487455,
+     "out": 8263,
      "searches": 0,
-     "tool_calls": 17,
-     "usd": 0.013,
+     "tool_calls": 19,
+     "usd": 0.0146,
      "model": "haiku",
      "minutes": 7.0
     },
     {
      "job": "Escalation: checks vs confidence",
      "kind": "scout",
-     "turns": 6,
+     "turns": 7,
      "start_tokens": 7754,
-     "largest": 24121,
-     "fresh": 12,
-     "written": 18094,
-     "reread": 84028,
-     "out": 3661,
+     "largest": 25931,
+     "fresh": 14,
+     "written": 19904,
+     "reread": 108147,
+     "out": 3923,
      "searches": 0,
-     "tool_calls": 9,
-     "usd": 0.0049,
+     "tool_calls": 10,
+     "usd": 0.0055,
      "model": "haiku",
      "minutes": 7.0
     },
@@ -94,7 +94,7 @@
      "tool_calls": 29,
      "usd": 0.0654,
      "model": "haiku",
-     "minutes": 6.1
+     "minutes": 7.0
     },
     {
      "job": "Minions matched comparisons",
@@ -147,16 +147,16 @@
     {
      "job": "Append-only session vs fresh calls",
      "kind": "scout",
-     "turns": 38,
+     "turns": 39,
      "start_tokens": 7725,
-     "largest": 79234,
-     "fresh": 76,
-     "written": 73207,
-     "reread": 1593850,
-     "out": 20109,
+     "largest": 80059,
+     "fresh": 78,
+     "written": 74032,
+     "reread": 1673082,
+     "out": 20463,
      "searches": 3,
-     "tool_calls": 45,
-     "usd": 0.0652,
+     "tool_calls": 46,
+     "usd": 0.0662,
      "model": "haiku",
      "minutes": 7.0
     },
@@ -211,16 +211,16 @@
     {
      "job": "Strong model as offline compiler",
      "kind": "scout",
-     "turns": 9,
+     "turns": 10,
      "start_tokens": 7747,
-     "largest": 29130,
-     "fresh": 18,
-     "written": 23103,
-     "reread": 155310,
-     "out": 5355,
+     "largest": 34391,
+     "fresh": 20,
+     "written": 28364,
+     "reread": 184438,
+     "out": 5817,
      "searches": 0,
-     "tool_calls": 17,
-     "usd": 0.0071,
+     "tool_calls": 19,
+     "usd": 0.0083,
      "model": "haiku",
      "minutes": 7.0
     },
@@ -259,18 +259,18 @@
     {
      "job": "Task briefs and handoff failures",
      "kind": "scout",
-     "turns": 6,
+     "turns": 7,
      "start_tokens": 7739,
-     "largest": 34031,
-     "fresh": 12,
-     "written": 28004,
-     "reread": 98750,
-     "out": 5917,
-     "searches": 3,
-     "tool_calls": 16,
-     "usd": 0.0374,
+     "largest": 42303,
+     "fresh": 14,
+     "written": 36276,
+     "reread": 132779,
+     "out": 8681,
+     "searches": 4,
+     "tool_calls": 19,
+     "usd": 0.0502,
      "model": "haiku",
-     "minutes": 6.8
+     "minutes": 7.0
     },
     {
      "job": "Effort setting vs output caps",
@@ -307,18 +307,18 @@
     {
      "job": "Code checks and missed-evidence rules",
      "kind": "scout",
-     "turns": 10,
+     "turns": 11,
      "start_tokens": 7694,
-     "largest": 34101,
-     "fresh": 20,
-     "written": 28074,
-     "reread": 200914,
-     "out": 5751,
+     "largest": 37585,
+     "fresh": 22,
+     "written": 31558,
+     "reread": 235013,
+     "out": 5950,
      "searches": 1,
-     "tool_calls": 17,
-     "usd": 0.0184,
+     "tool_calls": 18,
+     "usd": 0.0193,
      "model": "haiku",
-     "minutes": 6.8
+     "minutes": 7.0
     },
     {
      "job": "Advisor strategy evidence",
@@ -339,18 +339,18 @@
     {
      "job": "Architect/editor splits in coding",
      "kind": "scout",
-     "turns": 44,
+     "turns": 46,
      "start_tokens": 7746,
-     "largest": 95974,
-     "fresh": 88,
-     "written": 89947,
-     "reread": 1990027,
-     "out": 29276,
+     "largest": 99632,
+     "fresh": 92,
+     "written": 93605,
+     "reread": 2184400,
+     "out": 30360,
      "searches": 4,
-     "tool_calls": 50,
-     "usd": 0.0858,
+     "tool_calls": 52,
+     "usd": 0.0887,
      "model": "haiku",
-     "minutes": 6.9
+     "minutes": 7.0
     },
     {
      "job": "Scaling agent systems and equal-budget tests",
@@ -366,16 +366,16 @@
      "tool_calls": 25,
      "usd": 0.0195,
      "model": "haiku",
-     "minutes": 6.8
+     "minutes": 7.0
     }
    ]
   }
  },
- "usd_total": 3.3,
+ "usd_total": 3.36,
  "helpers_total": 22,
  "usd_by_model": {
-  "opus": 1.8,
-  "haiku": 1.48
+  "opus": 1.85,
+  "haiku": 1.5
  },
- "usd_lead": 1.8
+ "usd_lead": 1.85
 }
