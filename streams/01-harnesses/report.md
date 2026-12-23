@@ -64,7 +64,7 @@ Both sides are mostly right, about different comparisons.
 
 ### What weaker models need
 
-- **Fit, more than "more harness".** Qwen's 39-point spread came from two harnesses whose tools it could not use. Across the other five it was 6.8 ([2605.27922](https://arxiv.org/abs/2605.27922)).
+- **Fit, more than "more harness".** Qwen's 39-point spread came from two harnesses; in one, it called tools that did not exist. Across the other five it was 6.8 ([2605.27922](https://arxiv.org/abs/2605.27922)).
 - **For DeepSeek Flash the evidence conflicts.** On one accounting task, Claude Code and Codex ran two hours and delivered nothing, while OpenCode scored 0.54 for $0.26 ([2610.36405](https://arxiv.org/abs/2610.36405), one run each). On ShellBench, Claude Code scored 43.8 and Pi 41.2, but at $0.15 against $0.019 an attempt ([2611.32946](https://arxiv.org/abs/2611.32946)).
 - **What gets dropped as models improve:** long prompts, forced checklists, context resets, special tools.
 

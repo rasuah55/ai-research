@@ -35,18 +35,18 @@
     {
      "job": "Skeptic on gains, gates, design",
      "kind": "skeptic",
-     "turns": 18,
+     "turns": 19,
      "start_tokens": 9476,
-     "largest": 157717,
-     "fresh": 36,
-     "written": 152271,
-     "reread": 1329212,
-     "out": 12300,
+     "largest": 164410,
+     "fresh": 38,
+     "written": 158964,
+     "reread": 1486927,
+     "out": 17298,
      "searches": 3,
-     "tool_calls": 45,
-     "usd": 0.6667,
+     "tool_calls": 47,
+     "usd": 0.7492,
      "model": "sonnet",
-     "minutes": 2.0
+     "minutes": 2.5
     },
     {
      "job": "Read prompt optimisers with few cases",
@@ -110,7 +110,7 @@
      "tool_calls": 42,
      "usd": 0.7525,
      "model": "sonnet",
-     "minutes": 2.0
+     "minutes": 2.7
     },
     {
      "job": "Skill library evolution methods",
@@ -451,11 +451,11 @@
    ]
   }
  },
- "usd_total": 11.98,
+ "usd_total": 12.06,
  "helpers_total": 27,
  "usd_by_model": {
   "opus": 5.34,
-  "sonnet": 4.88,
+  "sonnet": 4.95,
   "haiku": 1.76
  },
  "usd_lead": 5.34

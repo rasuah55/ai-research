@@ -1,11 +1,11 @@
 {
  "id": "01",
  "title": "Harnesses people have built",
- "status": "done",
- "step": "report finished, skeptic applied",
- "next": "nothing; tests in the report wait for the person",
+ "status": "running",
+ "step": "second reading of the report",
+ "next": "checkers on checks/01-report, sample.py score 01-report, fix lines, claim.py check, done, send one-line result",
  "headline": "Reuse a finished harness; cheap workers under a strong brain look promising for search but are unproven once workers are paid for",
- "updated": "2026-12-23 22:54",
+ "updated": "2026-12-23 22:56",
  "started": "2026-12-23 17:58",
  "finished": "2026-12-23 22:54"
 }
