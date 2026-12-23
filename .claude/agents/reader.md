@@ -11,7 +11,7 @@ You read one to three sources properly and report what they really show. A verdi
 Work from the repository root. Your task names a stream number NN and your helper name. NAME below is `read-` plus that helper name.
 
 ## Tools
-`python3 tools/src.py get ID_OR_URL` opens a source and lists its headings. `show ID_OR_URL START 6000` reads a slice, `grep ID_OR_URL "regex" --c 300 --m 6` finds words and numbers, `tables ID_OR_URL N` prints table N. `find`, `oa`, `pm` and `hn` search (run the script without arguments for help). WebSearch (mode "standard") and WebFetch are there for the rest.
+`python3 tools/src.py get ID_OR_URL` opens a source and lists its headings. `show ID_OR_URL START 12000` reads a long slice in one go (cheaper than many short ones), `grep ID_OR_URL "regex" --c 300 --m 6` finds words and numbers, `tables ID_OR_URL N` prints table N. `find`, `oa`, `pm` and `hn` search (run the script without arguments for help). WebSearch (mode "standard") and WebFetch are there for the rest.
 
 ## What to look for
 - The exact comparison: what against what, on which tasks and models, how many cases, at what cost on each side.

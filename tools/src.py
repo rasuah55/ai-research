@@ -248,12 +248,15 @@ PAGE = 5000
 def small_page(a):
     """Print at most PAGE characters: long output is what makes a helper expensive."""
     import io, contextlib
+    page = PAGE
+    if a and a[0] == "show": page = 16000   # a slice is as long as you asked for
+    if "--page" in a: i = a.index("--page"); page = min(int(a[i + 1]), 16000); del a[i:i + 2]
     buf = io.StringIO(); code = None
     try:
         with contextlib.redirect_stdout(buf): main(a)
     except SystemExit as e: code = e.code
     t = buf.getvalue()
-    print(t if len(t) <= PAGE else t[:PAGE] + f"\n[cut here: {len(t) - PAGE} more characters. Use a narrower pattern, a smaller --m or --n, or show with a later START]", end="")
+    print(t if len(t) <= page else t[:page] + f"\n[cut here: {len(t) - page} more characters. Use a narrower pattern, a smaller --m or --n, or show with a later START]", end="")
     if code not in (None, 0): sys.exit(code)
 
 
