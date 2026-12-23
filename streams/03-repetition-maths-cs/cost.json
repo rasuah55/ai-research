@@ -13,7 +13,7 @@
     "tool_calls": 47,
     "usd": 2.8828,
     "model": "opus",
-    "minutes": 14.8
+    "minutes": 14.9
    },
    "helpers": [
     {
@@ -46,7 +46,7 @@
      "tool_calls": 27,
      "usd": 0.0303,
      "model": "haiku",
-     "minutes": 12.6
+     "minutes": 13.3
     },
     {
      "job": "What feedback makes loops improve",
@@ -350,7 +350,7 @@
      "tool_calls": 28,
      "usd": 0.3628,
      "model": "sonnet",
-     "minutes": 8.9
+     "minutes": 9.6
     },
     {
      "job": "Strong model compiles rules for cheap",
