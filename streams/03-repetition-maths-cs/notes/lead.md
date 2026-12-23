@@ -16,3 +16,11 @@ Section 9: "A's cost plus (1 minus A's pass rate) times B's cost" is misworded. 
 
 ## Housekeeping
 This session's clone came from before the shared history was rewritten, so saves failed until my own commits were replayed on the current branch (nothing of other sessions was touched, old line not pushed).
+
+## Helpers running (wave 1 plus diggers)
+- `logic-limits` is back (19 claims). The other 18 wave 1 scouts are still running.
+- Three diggers launched on the questions that decide verdicts:
+  - `check-error-rates`: real false-accept and false-reject rates of checks; step-up on a failed check against the strong model alone and against confidence (M4, F9).
+  - `compile-evidence`: how much of the strong model's quality survives when it writes rules once for a cheap model (F11, P2).
+  - `revision-rates`: measured fix and break rates per round, to test the f/(f+b) prediction (R1, M4).
+- Next: when most are back, take stock, then 2 to 5 readers on claims that carry verdicts, then draft the report.
