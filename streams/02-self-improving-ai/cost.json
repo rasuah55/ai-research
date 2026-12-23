@@ -318,7 +318,7 @@
      "tool_calls": 40,
      "usd": 0.0681,
      "model": "haiku",
-     "minutes": 13.5
+     "minutes": 14.1
     },
     {
      "job": "Self-correction without outside signal",
