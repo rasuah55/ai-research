@@ -2,35 +2,35 @@
  "parts": {
   "72dfac": {
    "lead": {
-    "turns": 23,
+    "turns": 25,
     "start_tokens": 84086,
     "largest": 174543,
-    "fresh": 47,
-    "written": 186514,
-    "reread": 2540019,
-    "out": 27775,
+    "fresh": 51,
+    "written": 188026,
+    "reread": 2678160,
+    "out": 28153,
     "searches": 0,
-    "tool_calls": 43,
-    "usd": 2.5558,
+    "tool_calls": 44,
+    "usd": 2.6031,
     "model": "opus",
-    "minutes": 9.4
+    "minutes": 9.6
    },
    "helpers": [
     {
      "job": "Holdout reuse and Ladder",
      "kind": "scout",
-     "turns": 26,
+     "turns": 28,
      "start_tokens": 7802,
-     "largest": 51658,
-     "fresh": 52,
-     "written": 45631,
-     "reread": 809918,
-     "out": 11526,
+     "largest": 54212,
+     "fresh": 56,
+     "written": 48185,
+     "reread": 914730,
+     "out": 12766,
      "searches": 1,
-     "tool_calls": 33,
-     "usd": 0.0296,
+     "tool_calls": 35,
+     "usd": 0.0316,
      "model": "haiku",
-     "minutes": 7.9
+     "minutes": 8.0
     },
     {
      "job": "Partial evaluation and F11",
@@ -67,18 +67,18 @@
     {
      "job": "Policy iteration and AlphaZero",
      "kind": "scout",
-     "turns": 19,
+     "turns": 20,
      "start_tokens": 7805,
-     "largest": 61342,
-     "fresh": 38,
-     "written": 55315,
-     "reread": 614525,
-     "out": 13673,
-     "searches": 4,
-     "tool_calls": 36,
-     "usd": 0.0599,
+     "largest": 64064,
+     "fresh": 40,
+     "written": 58037,
+     "reread": 675865,
+     "out": 15698,
+     "searches": 5,
+     "tool_calls": 39,
+     "usd": 0.0719,
      "model": "haiku",
-     "minutes": 7.8
+     "minutes": 7.9
     },
     {
      "job": "Tiered JIT, deoptimisation, PGO",
@@ -211,18 +211,18 @@
     {
      "job": "Stochastic approximation and EM",
      "kind": "scout",
-     "turns": 22,
+     "turns": 24,
      "start_tokens": 7790,
-     "largest": 69715,
-     "fresh": 44,
-     "written": 63688,
-     "reread": 870326,
-     "out": 19871,
+     "largest": 74999,
+     "fresh": 48,
+     "written": 68972,
+     "reread": 1011920,
+     "out": 21755,
      "searches": 6,
-     "tool_calls": 40,
-     "usd": 0.0866,
+     "tool_calls": 42,
+     "usd": 0.0896,
      "model": "haiku",
-     "minutes": 7.9
+     "minutes": 8.0
     },
     {
      "job": "Self-reference limits: L\u00f6b, Rice",
@@ -275,18 +275,18 @@
     {
      "job": "G\u00f6del machine, Levin, no free lunch",
      "kind": "scout",
-     "turns": 15,
+     "turns": 17,
      "start_tokens": 7820,
-     "largest": 38124,
-     "fresh": 30,
-     "written": 32097,
-     "reread": 325667,
-     "out": 8119,
+     "largest": 45301,
+     "fresh": 34,
+     "written": 39274,
+     "reread": 405036,
+     "out": 8881,
      "searches": 0,
-     "tool_calls": 24,
-     "usd": 0.0113,
+     "tool_calls": 27,
+     "usd": 0.0134,
      "model": "haiku",
-     "minutes": 7.9
+     "minutes": 8.0
     },
     {
      "job": "Iterative refinement limits",
@@ -323,18 +323,18 @@
     {
      "job": "Fixed points and convergence",
      "kind": "scout",
-     "turns": 13,
+     "turns": 14,
      "start_tokens": 7821,
-     "largest": 39144,
-     "fresh": 26,
-     "written": 33117,
-     "reread": 299579,
-     "out": 5933,
-     "searches": 0,
-     "tool_calls": 20,
-     "usd": 0.0101,
+     "largest": 40289,
+     "fresh": 28,
+     "written": 34262,
+     "reread": 338721,
+     "out": 6969,
+     "searches": 1,
+     "tool_calls": 22,
+     "usd": 0.0212,
      "model": "haiku",
-     "minutes": 7.9
+     "minutes": 8.0
     },
     {
      "job": "Cascades with real imperfect checks",
@@ -371,12 +371,12 @@
    ]
   }
  },
- "usd_total": 3.74,
+ "usd_total": 3.82,
  "helpers_total": 22,
  "usd_by_model": {
-  "opus": 2.56,
-  "haiku": 0.95,
+  "opus": 2.6,
+  "haiku": 0.97,
   "sonnet": 0.24
  },
- "usd_lead": 2.56
+ "usd_lead": 2.6
 }
