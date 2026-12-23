@@ -13,7 +13,7 @@
     "tool_calls": 82,
     "usd": 5.0191,
     "model": "opus",
-    "minutes": 19.6
+    "minutes": 20.3
    },
    "helpers": [
     {
@@ -131,18 +131,18 @@
     {
      "job": "Small models need what (Haiku)",
      "kind": "scout",
-     "turns": 52,
+     "turns": 56,
      "start_tokens": 7758,
-     "largest": 97179,
-     "fresh": 104,
-     "written": 97177,
-     "reread": 2580504,
-     "out": 32820,
+     "largest": 103813,
+     "fresh": 112,
+     "written": 103811,
+     "reread": 2979974,
+     "out": 34571,
      "searches": 0,
-     "tool_calls": 53,
-     "usd": 0.0544,
+     "tool_calls": 57,
+     "usd": 0.0765,
      "model": "haiku",
-     "minutes": 17.0
+     "minutes": 17.8
     },
     {
      "job": "Ablations: system prompt and tools",
@@ -195,18 +195,18 @@
     {
      "job": "Read non-coding harness gains",
      "kind": "reader",
-     "turns": 7,
+     "turns": 12,
      "start_tokens": 9363,
-     "largest": 51991,
-     "fresh": 14,
-     "written": 46356,
-     "reread": 175123,
-     "out": 2341,
+     "largest": 83187,
+     "fresh": 24,
+     "written": 77552,
+     "reread": 474519,
+     "out": 6903,
      "searches": 1,
-     "tool_calls": 14,
-     "usd": 0.1668,
+     "tool_calls": 21,
+     "usd": 0.3204,
      "model": "sonnet",
-     "minutes": 0.7
+     "minutes": 1.2
     },
     {
      "job": "Parts thrown away as models improve",
@@ -259,18 +259,18 @@
     {
      "job": "Ablations: subagents and planning",
      "kind": "scout",
-     "turns": 53,
+     "turns": 58,
      "start_tokens": 7767,
-     "largest": 104696,
-     "fresh": 106,
-     "written": 110965,
-     "reread": 2919818,
-     "out": 24943,
+     "largest": 112724,
+     "fresh": 116,
+     "written": 118993,
+     "reread": 3460055,
+     "out": 27749,
      "searches": 2,
-     "tool_calls": 58,
-     "usd": 0.0943,
+     "tool_calls": 63,
+     "usd": 0.1334,
      "model": "haiku",
-     "minutes": 16.8
+     "minutes": 17.9
     },
     {
      "job": "Instruction and memory files evidence",
@@ -339,18 +339,18 @@
     {
      "job": "Read finish checks and missed evidence",
      "kind": "reader",
-     "turns": 9,
+     "turns": 13,
      "start_tokens": 7600,
-     "largest": 114303,
-     "fresh": 18,
-     "written": 108668,
-     "reread": 510474,
-     "out": 9448,
+     "largest": 120660,
+     "fresh": 26,
+     "written": 115025,
+     "reread": 982300,
+     "out": 12922,
      "searches": 0,
-     "tool_calls": 19,
-     "usd": 0.4172,
+     "tool_calls": 23,
+     "usd": 0.5151,
      "model": "sonnet",
-     "minutes": 1.1
+     "minutes": 2.2
     },
     {
      "job": "Map vendor coding harnesses",
@@ -419,34 +419,34 @@
     {
      "job": "Negative results on harnesses",
      "kind": "scout",
-     "turns": 27,
+     "turns": 31,
      "start_tokens": 7795,
-     "largest": 97330,
-     "fresh": 54,
-     "written": 99096,
-     "reread": 1521383,
-     "out": 21570,
+     "largest": 102459,
+     "fresh": 62,
+     "written": 104225,
+     "reread": 1917669,
+     "out": 26369,
      "searches": 5,
-     "tool_calls": 55,
-     "usd": 0.0884,
+     "tool_calls": 59,
+     "usd": 0.1122,
      "model": "haiku",
-     "minutes": 17.2
+     "minutes": 17.8
     },
     {
      "job": "Read everyday-task harness spreads",
      "kind": "reader",
-     "turns": 8,
+     "turns": 12,
      "start_tokens": 9435,
-     "largest": 48214,
-     "fresh": 16,
-     "written": 42579,
-     "reread": 184847,
-     "out": 2917,
+     "largest": 75919,
+     "fresh": 24,
+     "written": 70284,
+     "reread": 425529,
+     "out": 6696,
      "searches": 0,
-     "tool_calls": 14,
-     "usd": 0.1541,
+     "tool_calls": 18,
+     "usd": 0.2853,
      "model": "sonnet",
-     "minutes": 0.4
+     "minutes": 1.3
     },
     {
      "job": "Small models need what (Sonnet)",
@@ -547,12 +547,12 @@
    ]
   }
  },
- "usd_total": 13.46,
+ "usd_total": 13.93,
  "helpers_total": 33,
  "usd_by_model": {
   "opus": 5.02,
-  "sonnet": 4.46,
-  "haiku": 3.97
+  "sonnet": 4.85,
+  "haiku": 4.06
  },
  "usd_lead": 5.02
 }
