@@ -2,18 +2,18 @@
  "parts": {
   "610359": {
    "lead": {
-    "turns": 26,
+    "turns": 27,
     "start_tokens": 84094,
     "largest": 172846,
-    "fresh": 56,
-    "written": 157284,
-    "reread": 2889620,
-    "out": 20683,
+    "fresh": 58,
+    "written": 158333,
+    "reread": 2962030,
+    "out": 20702,
     "searches": 0,
     "tool_calls": 47,
-    "usd": 2.2501,
+    "usd": 2.2733,
     "model": "opus",
-    "minutes": 9.9
+    "minutes": 10.0
    },
    "helpers": [
     {
@@ -275,34 +275,34 @@
     {
      "job": "Practice, feedback, expertise reversal",
      "kind": "scout",
-     "turns": 24,
+     "turns": 26,
      "start_tokens": 7787,
-     "largest": 54873,
-     "fresh": 48,
-     "written": 48846,
-     "reread": 864366,
-     "out": 13886,
+     "largest": 56507,
+     "fresh": 52,
+     "written": 50480,
+     "reread": 974824,
+     "out": 15175,
      "searches": 5,
-     "tool_calls": 40,
-     "usd": 0.0717,
+     "tool_calls": 42,
+     "usd": 0.0737,
      "model": "haiku",
-     "minutes": 8.4
+     "minutes": 8.5
     },
     {
      "job": "Medicine: audit, PDSA, I-PASS",
      "kind": "scout",
-     "turns": 43,
+     "turns": 44,
      "start_tokens": 7751,
-     "largest": 76803,
-     "fresh": 86,
-     "written": 70776,
-     "reread": 2003650,
-     "out": 19891,
+     "largest": 77276,
+     "fresh": 88,
+     "written": 71249,
+     "reread": 2080451,
+     "out": 20109,
      "searches": 6,
-     "tool_calls": 54,
-     "usd": 0.0988,
+     "tool_calls": 55,
+     "usd": 0.0998,
      "model": "haiku",
-     "minutes": 8.0
+     "minutes": 8.5
     },
     {
      "job": "Adaptive, N-of-1, few-case testing",
@@ -355,11 +355,11 @@
    ]
   }
  },
- "usd_total": 4.82,
+ "usd_total": 4.85,
  "helpers_total": 21,
  "usd_by_model": {
-  "opus": 2.25,
+  "opus": 2.27,
   "haiku": 2.57
  },
- "usd_lead": 2.25
+ "usd_lead": 2.27
 }
