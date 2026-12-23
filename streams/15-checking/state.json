@@ -2,9 +2,9 @@
  "id": "15",
  "title": "Checking our own findings",
  "status": "running",
- "step": "eight checkers reading",
- "next": "score r1 when all eight are in, then adjudicate wrong/not there + six overstated",
+ "step": "re-checking disputed findings",
+ "next": "open sources for wrong/not there and six overstated; write checks/r1/notes.md",
  "headline": "",
- "updated": "2026-12-23 22:49",
+ "updated": "2026-12-23 22:51",
  "started": "2026-12-23 22:49"
 }

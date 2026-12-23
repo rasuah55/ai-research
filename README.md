@@ -4,13 +4,13 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Where it stands
 
-0 of 15 topics done, 6 running, 0 paused, 9 waiting. 2458 findings saved, 2412 with the quote found in its source by a script. So far 140 helpers have worked on it; at list price all of it would have cost $53. Times are UTC.
+0 of 15 topics done, 6 running, 0 paused, 9 waiting. 2473 findings saved, 2427 with the quote found in its source by a script. So far 140 helpers have worked on it; at list price all of it would have cost $53. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
 | 01 | [Harnesses people have built](streams/01-harnesses/) | **Running** | skeptic on draft | 759 of 798 | [report](streams/01-harnesses/report.md) | 2026-12-23 22:47 |
 | 02 | [AI that improves itself](streams/02-self-improving-ai/) | **Running** | 5 readers in, 3 readers and 1 digger out | 520 of 520 |  | 2026-12-23 22:46 |
-| 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | **Running** | Wave 1 scouts and three diggers running | 95 of 95 |  | 2026-12-23 22:50 |
+| 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | **Running** | Wave 1 scouts and three diggers running | 110 of 110 |  | 2026-12-23 22:50 |
 | 04 | [How every other field improves itself](streams/04-other-fields-improve/) | Waiting |  |  |  |  |
 | 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | **Running** | wave 2 running: 1 digger, 5 readers | 490 of 492 |  | 2026-12-23 22:45 |
 | 06 | [Compression everywhere else](streams/06-compression-elsewhere/) | Waiting |  |  |  |  |
@@ -22,7 +22,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 | 12 | [Finding what normal search misses](streams/12-finding-what-search-misses/) | Waiting |  |  |  |  |
 | 13 | [Knowing whether it works, and when to stop](streams/13-does-it-work-when-to-stop/) | Waiting |  |  |  |  |
 | 14 | [Choosing the proof before the work](streams/14-proof-before-work/) | Waiting |  |  |  |  |
-| 15 | [Checking our own findings](streams/15-checking/) | **Running** | eight checkers reading |  |  | 2026-12-23 22:49 |
+| 15 | [Checking our own findings](streams/15-checking/) | **Running** | re-checking disputed findings |  |  | 2026-12-23 22:51 |
 
 ## Latest finding per topic
 
