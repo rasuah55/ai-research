@@ -2,8 +2,8 @@
  "id": "15",
  "title": "Checking our own findings",
  "status": "running",
- "step": "drawing the sample",
- "next": "draw r1, start 8 checkers",
+ "step": "eight checkers reading",
+ "next": "score r1 when all eight are in, then adjudicate wrong/not there + six overstated",
  "headline": "",
  "updated": "2026-12-23 22:49",
  "started": "2026-12-23 22:49"

@@ -2,18 +2,18 @@
  "parts": {
   "56077e": {
    "lead": {
-    "turns": 37,
+    "turns": 40,
     "start_tokens": 84119,
-    "largest": 170432,
-    "fresh": 75,
-    "written": 266251,
-    "reread": 4588783,
-    "out": 31755,
+    "largest": 171551,
+    "fresh": 81,
+    "written": 279588,
+    "reread": 5075967,
+    "out": 33662,
     "searches": 0,
-    "tool_calls": 65,
-    "usd": 3.6832,
+    "tool_calls": 69,
+    "usd": 3.9255,
     "model": "opus",
-    "minutes": 286.7
+    "minutes": 287.0
    },
    "helpers": [
     {
@@ -435,12 +435,12 @@
    ]
   }
  },
- "usd_total": 9.27,
+ "usd_total": 9.51,
  "helpers_total": 26,
  "usd_by_model": {
-  "opus": 3.68,
+  "opus": 3.93,
   "sonnet": 4.02,
   "haiku": 1.56
  },
- "usd_lead": 3.68
+ "usd_lead": 3.93
 }
