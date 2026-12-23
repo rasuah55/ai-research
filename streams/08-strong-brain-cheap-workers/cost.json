@@ -2,35 +2,35 @@
  "parts": {
   "2284cf": {
    "lead": {
-    "turns": 24,
+    "turns": 25,
     "start_tokens": 84180,
-    "largest": 172219,
-    "fresh": 48,
-    "written": 110051,
-    "reread": 3341421,
-    "out": 19893,
+    "largest": 173496,
+    "fresh": 50,
+    "written": 111038,
+    "reread": 3513928,
+    "out": 20213,
     "searches": 0,
-    "tool_calls": 41,
-    "usd": 1.9467,
+    "tool_calls": 42,
+    "usd": 1.9955,
     "model": "opus",
-    "minutes": 9.3
+    "minutes": 9.4
    },
    "helpers": [
     {
      "job": "Supervision studies in human fields",
      "kind": "scout",
-     "turns": 37,
+     "turns": 39,
      "start_tokens": 7701,
-     "largest": 77777,
-     "fresh": 74,
-     "written": 71750,
-     "reread": 1662197,
-     "out": 21926,
+     "largest": 84002,
+     "fresh": 78,
+     "written": 77975,
+     "reread": 1822104,
+     "out": 23651,
      "searches": 6,
-     "tool_calls": 54,
-     "usd": 0.0966,
+     "tool_calls": 56,
+     "usd": 0.0998,
      "model": "haiku",
-     "minutes": 7.7
+     "minutes": 7.8
     },
     {
      "job": "Orchestrator with cheap workers papers",
@@ -83,34 +83,34 @@
     {
      "job": "Negative results on the split",
      "kind": "scout",
-     "turns": 19,
+     "turns": 20,
      "start_tokens": 7755,
-     "largest": 67963,
-     "fresh": 38,
-     "written": 61936,
-     "reread": 789643,
-     "out": 15126,
+     "largest": 71026,
+     "fresh": 40,
+     "written": 64999,
+     "reread": 857604,
+     "out": 16049,
      "searches": 7,
-     "tool_calls": 40,
-     "usd": 0.0932,
+     "tool_calls": 41,
+     "usd": 0.0947,
      "model": "haiku",
      "minutes": 7.7
     },
     {
      "job": "Minions matched comparisons",
      "kind": "scout",
-     "turns": 30,
+     "turns": 31,
      "start_tokens": 7733,
-     "largest": 91642,
-     "fresh": 60,
-     "written": 85615,
-     "reread": 1470683,
-     "out": 24651,
-     "searches": 3,
-     "tool_calls": 37,
-     "usd": 0.0677,
+     "largest": 92568,
+     "fresh": 62,
+     "written": 86541,
+     "reread": 1562323,
+     "out": 24994,
+     "searches": 4,
+     "tool_calls": 39,
+     "usd": 0.0789,
      "model": "haiku",
-     "minutes": 7.4
+     "minutes": 7.8
     },
     {
      "job": "Cursor planner-worker posts",
@@ -179,16 +179,16 @@
     {
      "job": "Planner vs executor strength ablations",
      "kind": "scout",
-     "turns": 2,
+     "turns": 3,
      "start_tokens": 7722,
-     "largest": 13812,
-     "fresh": 4,
-     "written": 7785,
-     "reread": 13745,
-     "out": 1351,
+     "largest": 18138,
+     "fresh": 6,
+     "written": 12111,
+     "reread": 27555,
+     "out": 1739,
      "searches": 0,
-     "tool_calls": 5,
-     "usd": 0.0018,
+     "tool_calls": 6,
+     "usd": 0.0027,
      "model": "haiku",
      "minutes": 7.7
     },
@@ -238,7 +238,7 @@
      "tool_calls": 42,
      "usd": 0.0496,
      "model": "haiku",
-     "minutes": 6.9
+     "minutes": 7.8
     },
     {
      "job": "Anthropic multi-agent and long-running posts",
@@ -339,18 +339,18 @@
     {
      "job": "Architect/editor splits in coding",
      "kind": "scout",
-     "turns": 51,
+     "turns": 53,
      "start_tokens": 7746,
-     "largest": 106667,
-     "fresh": 102,
-     "written": 100640,
-     "reread": 2697405,
-     "out": 35639,
+     "largest": 110816,
+     "fresh": 106,
+     "written": 104789,
+     "reread": 2914099,
+     "out": 37010,
      "searches": 4,
-     "tool_calls": 57,
-     "usd": 0.132,
+     "tool_calls": 59,
+     "usd": 0.1488,
      "model": "haiku",
-     "minutes": 7.6
+     "minutes": 7.8
     },
     {
      "job": "Scaling agent systems and equal-budget tests",
@@ -371,11 +371,11 @@
    ]
   }
  },
- "usd_total": 3.59,
+ "usd_total": 3.67,
  "helpers_total": 22,
  "usd_by_model": {
-  "opus": 1.95,
-  "haiku": 1.62
+  "opus": 2.0,
+  "haiku": 1.65
  },
- "usd_lead": 1.95
+ "usd_lead": 2.0
 }
