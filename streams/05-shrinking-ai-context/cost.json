@@ -2,18 +2,18 @@
  "parts": {
   "56077e": {
    "lead": {
-    "turns": 49,
+    "turns": 53,
     "start_tokens": 84119,
     "largest": 171551,
-    "fresh": 101,
-    "written": 341800,
-    "reread": 5647034,
-    "out": 45903,
+    "fresh": 109,
+    "written": 355635,
+    "reread": 5985211,
+    "out": 47561,
     "searches": 0,
-    "tool_calls": 79,
-    "usd": 4.7823,
+    "tool_calls": 82,
+    "usd": 4.9938,
     "model": "opus",
-    "minutes": 293.1
+    "minutes": 293.4
    },
    "helpers": [
     {
@@ -195,18 +195,18 @@
     {
      "job": "Attack quality conclusions",
      "kind": "skeptic",
-     "turns": 29,
+     "turns": 31,
      "start_tokens": 9251,
      "largest": 173955,
-     "fresh": 58,
-     "written": 193218,
-     "reread": 2265072,
-     "out": 17496,
+     "fresh": 62,
+     "written": 197757,
+     "reread": 2328609,
+     "out": 19045,
      "searches": 2,
-     "tool_calls": 57,
-     "usd": 0.9046,
+     "tool_calls": 59,
+     "usd": 0.9378,
      "model": "sonnet",
-     "minutes": 3.2
+     "minutes": 3.4
     },
     {
      "job": "Negative results only",
@@ -467,12 +467,12 @@
    ]
   }
  },
- "usd_total": 11.93,
+ "usd_total": 12.18,
  "helpers_total": 28,
  "usd_by_model": {
-  "opus": 4.78,
-  "sonnet": 5.58,
+  "opus": 4.99,
+  "sonnet": 5.62,
   "haiku": 1.56
  },
- "usd_lead": 4.78
+ "usd_lead": 4.99
 }

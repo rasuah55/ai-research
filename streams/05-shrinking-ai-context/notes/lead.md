@@ -69,3 +69,7 @@
 - No direct test found of: quote reports v summaries, long session v fresh plus handoff on the same tasks, effort v accuracy on Claude 5 models.
 - carry_or_fetch.py added: 1 freshly fetched token costs the same as 40 (Fable), 20 (Opus, Sonnet), 10 (Haiku), 50 (DeepSeek) cached ones.
 - Next: report.md, skeptic, fix, claim check, done, closing message.
+
+## After skeptic-cost, 23:00 UTC
+- Fixing: sizes to shorten at now given as whole prompt; growth and flat curve shown; 2612.05657 found 100.8k compaction dearer than 167k in Claude Code (1.70x, small) => keep the default. 10x document cut replaced by 3x ($0.28). 3x is not "safe" (multi-hop -18%). Carry limit 20-35k for ten questions. Codex -12.5% dropped (compressed nothing there).
+- New protocol step 6: second reading with sample.py report 05 and checkers, after both skeptics' fixes.
