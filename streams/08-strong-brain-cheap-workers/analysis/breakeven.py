@@ -87,7 +87,9 @@ if __name__ == "__main__":
         cs = sum(split("Opus 5.6", "Haiku 5.5", j["n"], j["raw"], j["calls"], j["bout"], j["wout"], j["rec"]))
         cr = alone("Sonnet 5.6", j["raw"], j["turns"], j["out"])
         for loss in (1, 5, 20):
-            print(f"  if a wrong result costs ${loss}: Opus+Haiku may be {-(needed_quality(cs, cr, 0, loss)):+.1%} points worse than Sonnet alone before it loses")
+            gap = min(1.0, (cr - cs) / loss)
+            print(f"  if a wrong result costs ${loss}: Opus + Haiku still wins while it is right up to {gap:.1%} of the time less often than Sonnet alone")
+        print("  Opus 5.6 at low effort: same dollars as Sonnet 5.6 at high effort on the Artificial Analysis index ($1.42, $1.40), so use the Sonnet line for it")
 
     print("\n## Published scores turned into dollars per right answer (derived, assumes a wrong answer is noticed and redone)")
     for name, c, q in [
