@@ -2,18 +2,18 @@
  "parts": {
   "6b56c5": {
    "lead": {
-    "turns": 39,
+    "turns": 47,
     "start_tokens": 84206,
     "largest": 210044,
-    "fresh": 82,
-    "written": 371675,
-    "reread": 5512113,
-    "out": 36698,
+    "fresh": 99,
+    "written": 481785,
+    "reread": 6345990,
+    "out": 42246,
     "searches": 0,
-    "tool_calls": 76,
-    "usd": 4.8101,
+    "tool_calls": 94,
+    "usd": 5.9688,
     "model": "opus",
-    "minutes": 18.6
+    "minutes": 21.0
    },
    "helpers": [
     {
@@ -131,18 +131,18 @@
     {
      "job": "Small models need what (Haiku)",
      "kind": "scout",
-     "turns": 43,
+     "turns": 60,
      "start_tokens": 7758,
-     "largest": 78535,
-     "fresh": 86,
-     "written": 78533,
-     "reread": 1787696,
-     "out": 26450,
+     "largest": 111410,
+     "fresh": 120,
+     "written": 111408,
+     "reread": 3407822,
+     "out": 39352,
      "searches": 0,
-     "tool_calls": 44,
-     "usd": 0.0409,
+     "tool_calls": 61,
+     "usd": 0.1146,
      "model": "haiku",
-     "minutes": 16.1
+     "minutes": 18.3
     },
     {
      "job": "Ablations: system prompt and tools",
@@ -191,6 +191,22 @@
      "usd": 0.1478,
      "model": "haiku",
      "minutes": 10.6
+    },
+    {
+     "job": "Read non-coding harness gains",
+     "kind": "reader",
+     "turns": 15,
+     "start_tokens": 9363,
+     "largest": 93084,
+     "fresh": 30,
+     "written": 87449,
+     "reread": 735953,
+     "out": 11795,
+     "searches": 1,
+     "tool_calls": 25,
+     "usd": 0.4202,
+     "model": "sonnet",
+     "minutes": 1.8
     },
     {
      "job": "Parts thrown away as models improve",
@@ -243,34 +259,34 @@
     {
      "job": "Ablations: subagents and planning",
      "kind": "scout",
-     "turns": 46,
+     "turns": 60,
      "start_tokens": 7767,
-     "largest": 94838,
-     "fresh": 92,
-     "written": 101107,
-     "reread": 2229317,
-     "out": 21377,
+     "largest": 115632,
+     "fresh": 120,
+     "written": 121901,
+     "reread": 3686131,
+     "out": 28664,
      "searches": 2,
-     "tool_calls": 51,
-     "usd": 0.0656,
+     "tool_calls": 65,
+     "usd": 0.1488,
      "model": "haiku",
-     "minutes": 16.1
+     "minutes": 18.3
     },
     {
      "job": "Instruction and memory files evidence",
      "kind": "scout",
-     "turns": 60,
+     "turns": 65,
      "start_tokens": 7723,
      "largest": 90129,
-     "fresh": 120,
-     "written": 90127,
-     "reread": 3250090,
-     "out": 26809,
+     "fresh": 130,
+     "written": 120058,
+     "reread": 3369761,
+     "out": 30222,
      "searches": 1,
-     "tool_calls": 63,
-     "usd": 0.0672,
+     "tool_calls": 68,
+     "usd": 0.0738,
      "model": "haiku",
-     "minutes": 16.0
+     "minutes": 16.7
     },
     {
      "job": "What Claude Code gives by configuration",
@@ -323,18 +339,18 @@
     {
      "job": "Read finish checks and missed evidence",
      "kind": "reader",
-     "turns": 5,
+     "turns": 13,
      "start_tokens": 7600,
-     "largest": 74010,
-     "fresh": 10,
-     "written": 68375,
-     "reread": 112000,
-     "out": 2426,
+     "largest": 120660,
+     "fresh": 26,
+     "written": 115025,
+     "reread": 982300,
+     "out": 12922,
      "searches": 0,
-     "tool_calls": 14,
-     "usd": 0.2064,
+     "tool_calls": 23,
+     "usd": 0.5151,
      "model": "sonnet",
-     "minutes": 0.3
+     "minutes": 2.2
     },
     {
      "job": "Map vendor coding harnesses",
@@ -371,18 +387,18 @@
     {
      "job": "Read time budgets, variance split, Malena",
      "kind": "reader",
-     "turns": 9,
+     "turns": 14,
      "start_tokens": 7608,
-     "largest": 75619,
-     "fresh": 18,
-     "written": 69984,
-     "reread": 279367,
-     "out": 4726,
+     "largest": 90900,
+     "fresh": 28,
+     "written": 85265,
+     "reread": 702098,
+     "out": 12194,
      "searches": 0,
-     "tool_calls": 18,
-     "usd": 0.2502,
+     "tool_calls": 23,
+     "usd": 0.4054,
      "model": "sonnet",
-     "minutes": 0.6
+     "minutes": 1.6
     },
     {
      "job": "Process packs and their evidence",
@@ -403,18 +419,34 @@
     {
      "job": "Negative results on harnesses",
      "kind": "scout",
-     "turns": 22,
+     "turns": 31,
      "start_tokens": 7795,
-     "largest": 83488,
-     "fresh": 44,
-     "written": 85254,
-     "reread": 1070186,
-     "out": 18598,
-     "searches": 4,
-     "tool_calls": 45,
-     "usd": 0.0707,
+     "largest": 102459,
+     "fresh": 62,
+     "written": 104225,
+     "reread": 1917669,
+     "out": 26369,
+     "searches": 5,
+     "tool_calls": 59,
+     "usd": 0.1122,
      "model": "haiku",
-     "minutes": 16.1
+     "minutes": 17.8
+    },
+    {
+     "job": "Read everyday-task harness spreads",
+     "kind": "reader",
+     "turns": 16,
+     "start_tokens": 9435,
+     "largest": 100201,
+     "fresh": 32,
+     "written": 94566,
+     "reread": 775983,
+     "out": 9870,
+     "searches": 1,
+     "tool_calls": 26,
+     "usd": 0.4228,
+     "model": "sonnet",
+     "minutes": 2.0
     },
     {
      "job": "Small models need what (Sonnet)",
@@ -451,34 +483,34 @@
     {
      "job": "Noise and statistics in harness tests",
      "kind": "scout",
-     "turns": 57,
+     "turns": 62,
      "start_tokens": 7756,
-     "largest": 115538,
-     "fresh": 114,
-     "written": 115536,
-     "reread": 3640758,
-     "out": 27620,
+     "largest": 117854,
+     "fresh": 124,
+     "written": 132697,
+     "reread": 4015080,
+     "out": 29203,
      "searches": 3,
-     "tool_calls": 61,
-     "usd": 0.1599,
+     "tool_calls": 66,
+     "usd": 0.1838,
      "model": "haiku",
-     "minutes": 16.1
+     "minutes": 18.6
     },
     {
      "job": "Harness effects outside coding",
      "kind": "scout",
-     "turns": 60,
+     "turns": 64,
      "start_tokens": 7767,
      "largest": 132654,
-     "fresh": 120,
-     "written": 132652,
-     "reread": 4276280,
-     "out": 35801,
+     "fresh": 128,
+     "written": 157296,
+     "reread": 4359726,
+     "out": 40029,
      "searches": 9,
-     "tool_calls": 77,
-     "usd": 0.2886,
+     "tool_calls": 81,
+     "usd": 0.2946,
      "model": "haiku",
-     "minutes": 16.0
+     "minutes": 17.0
     },
     {
      "job": "Deep research and science harnesses",
@@ -515,12 +547,12 @@
    ]
   }
  },
- "usd_total": 12.47,
- "helpers_total": 31,
+ "usd_total": 15.17,
+ "helpers_total": 33,
  "usd_by_model": {
-  "opus": 4.81,
-  "sonnet": 3.77,
-  "haiku": 3.9
+  "opus": 5.97,
+  "sonnet": 5.08,
+  "haiku": 4.11
  },
- "usd_lead": 4.81
+ "usd_lead": 5.97
 }

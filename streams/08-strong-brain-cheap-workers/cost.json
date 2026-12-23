@@ -2,18 +2,18 @@
  "parts": {
   "2284cf": {
    "lead": {
-    "turns": 38,
+    "turns": 50,
     "start_tokens": 84180,
-    "largest": 174484,
-    "fresh": 74,
-    "written": 186916,
-    "reread": 5063462,
-    "out": 27218,
+    "largest": 174851,
+    "fresh": 98,
+    "written": 225886,
+    "reread": 6850192,
+    "out": 33450,
     "searches": 0,
-    "tool_calls": 53,
-    "usd": 3.0527,
+    "tool_calls": 64,
+    "usd": 3.8465,
     "model": "opus",
-    "minutes": 13.1
+    "minutes": 16.5
    },
    "helpers": [
     {
@@ -35,50 +35,50 @@
     {
      "job": "Orchestrator with cheap workers papers",
      "kind": "scout",
-     "turns": 26,
+     "turns": 44,
      "start_tokens": 7779,
-     "largest": 85883,
-     "fresh": 52,
-     "written": 79856,
-     "reread": 1258551,
-     "out": 20955,
+     "largest": 121365,
+     "fresh": 88,
+     "written": 115338,
+     "reread": 3140345,
+     "out": 31839,
      "searches": 1,
-     "tool_calls": 38,
-     "usd": 0.0431,
+     "tool_calls": 56,
+     "usd": 0.1572,
      "model": "haiku",
-     "minutes": 11.5
+     "minutes": 14.4
     },
     {
      "job": "Prose-first vs strict JSON workers",
      "kind": "scout",
-     "turns": 38,
+     "turns": 51,
      "start_tokens": 7691,
-     "largest": 95101,
-     "fresh": 76,
-     "written": 89074,
-     "reread": 1999866,
-     "out": 21693,
-     "searches": 2,
-     "tool_calls": 44,
-     "usd": 0.062,
+     "largest": 117021,
+     "fresh": 102,
+     "written": 110994,
+     "reread": 3350205,
+     "out": 29847,
+     "searches": 4,
+     "tool_calls": 61,
+     "usd": 0.1618,
      "model": "haiku",
-     "minutes": 11.6
+     "minutes": 14.2
     },
     {
      "job": "Escalation: checks vs confidence",
      "kind": "scout",
-     "turns": 18,
+     "turns": 31,
      "start_tokens": 7754,
-     "largest": 62957,
-     "fresh": 36,
-     "written": 56930,
-     "reread": 562384,
-     "out": 15789,
-     "searches": 1,
-     "tool_calls": 33,
-     "usd": 0.0306,
+     "largest": 88625,
+     "fresh": 62,
+     "written": 82598,
+     "reread": 1572887,
+     "out": 24930,
+     "searches": 3,
+     "tool_calls": 51,
+     "usd": 0.0685,
      "model": "haiku",
-     "minutes": 11.5
+     "minutes": 13.9
     },
     {
      "job": "Negative results on the split",
@@ -179,18 +179,18 @@
     {
      "job": "Planner vs executor strength ablations",
      "kind": "scout",
-     "turns": 14,
+     "turns": 34,
      "start_tokens": 7722,
-     "largest": 47174,
-     "fresh": 28,
-     "written": 41147,
-     "reread": 384188,
-     "out": 8840,
+     "largest": 78179,
+     "fresh": 68,
+     "written": 72152,
+     "reread": 1613664,
+     "out": 18426,
      "searches": 0,
-     "tool_calls": 18,
-     "usd": 0.0134,
+     "tool_calls": 39,
+     "usd": 0.0344,
      "model": "haiku",
-     "minutes": 11.4
+     "minutes": 14.9
     },
     {
      "job": "Vendor subagent cost tests",
@@ -211,18 +211,18 @@
     {
      "job": "Strong model as offline compiler",
      "kind": "scout",
-     "turns": 29,
+     "turns": 45,
      "start_tokens": 7747,
-     "largest": 84909,
-     "fresh": 58,
-     "written": 78882,
-     "reread": 1300281,
-     "out": 19946,
-     "searches": 4,
-     "tool_calls": 52,
-     "usd": 0.0728,
+     "largest": 116191,
+     "fresh": 90,
+     "written": 110164,
+     "reread": 2905080,
+     "out": 31144,
+     "searches": 5,
+     "tool_calls": 75,
+     "usd": 0.1702,
      "model": "haiku",
-     "minutes": 11.8
+     "minutes": 14.9
     },
     {
      "job": "Management, delegation, span of control",
@@ -259,18 +259,18 @@
     {
      "job": "Task briefs and handoff failures",
      "kind": "scout",
-     "turns": 20,
+     "turns": 24,
      "start_tokens": 7739,
-     "largest": 90896,
-     "fresh": 40,
-     "written": 84869,
-     "reread": 996336,
-     "out": 20246,
+     "largest": 95851,
+     "fresh": 48,
+     "written": 89824,
+     "reread": 1369382,
+     "out": 23100,
      "searches": 6,
-     "tool_calls": 47,
-     "usd": 0.0907,
+     "tool_calls": 51,
+     "usd": 0.0965,
      "model": "haiku",
-     "minutes": 11.5
+     "minutes": 12.5
     },
     {
      "job": "Effort setting vs output caps",
@@ -371,11 +371,11 @@
    ]
   }
  },
- "usd_total": 5.25,
+ "usd_total": 6.42,
  "helpers_total": 22,
  "usd_by_model": {
-  "opus": 3.05,
-  "haiku": 2.18
+  "opus": 3.85,
+  "haiku": 2.57
  },
- "usd_lead": 3.05
+ "usd_lead": 3.85
 }

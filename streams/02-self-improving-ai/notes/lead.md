@@ -11,3 +11,11 @@
 - Accepting everything loses about 10 points. "p<0.05" almost never fires under 30 cases. "No new breaks" (P6 read literally) blocks nearly all good edits at n=30 because noise alone breaks a case.
 - Todo: check it holds with a pessimistic mix of edits (few helpful) and cost in runs. Label it a model, not evidence.
 - Reran with a harsh mix (5% of edits help, 25% hurt). At 7 cases NO rule improves the library over 20 edits (best +0.7 points, 42% end worse); at 30 cases with 3 runs, +4.7. So where edits come from (a real observed failure or not) matters more than the gate, and the best rule depends on how good the edits are. Outputs: analysis/sim_{even,harsh}_{1,2,3}.out. The numbers above came from the first run; re-quote from sim_even_*.out.
+
+## Taking stock, mid wave 1 (scout reports; not yet second-checked unless a reader is named)
+- Readers started: read-gain-sources (2610.22466, 2607.12227), read-accept-rules (2612.35155, 2612.15967, 2609.39304), read-skill-loops (2602.12670, 2612.13341, 2609.33867). Still wanted: improver papers (2612.14010, 2612.33075), once scout improve-improver reports.
+- Emerging picture: most tuned gain is overfitting or extra tries; plain parallel sampling matches or beats evolution at equal budget; unchecked self-written skills hurt, gated ones can help; edits must be tied to a real recorded failure (phantom rules 15/60 to 0/60).
+- Shrinkage cases: DarwinX 50.5 to 100 tuned, 61.0 to 68.3 held-out; HDA 13 of 15 held-out below search; GEPA with 24+24 cases: validation to test gap 3 to 16 points.
+- Calibrate the simulation with the real rate: 42.2% of 1,137 rewrites below their parent.
+- Check wording myself: DGM "faked logs" against "removed logging".
+- Tools: claude plugin eval (paired, 3 runs per arm); skill-creator (2-3 prompts; hold-out only for descriptions). GEPA needs an API key.

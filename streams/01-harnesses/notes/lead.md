@@ -47,3 +47,16 @@ Use these wordings in the report:
 - read-weak-models: DeepSeek Harness vs a shell-only loop on V4.1 Flash (28.9 vs 23.8) is untested for significance and left out of the pooled figure. "Weaker models gain more" is not agreed across papers; fit to the model and task type explain more. small-models-s-23 numbers belong to Qwen3.7-Max first, V4-Pro second.
 - headless-workers: one measured cheap-worker-under-planner test exists (author's own blog, n=3, 10 reading questions): Sonnet 5.5 plus Flash workers $0.017 vs $0.087 alone, both 10/10, but Haiku alone cost $0.0044 and was faster.
 - read-delegation: fleets-20 is wrong on "single run" (ProgramBench ran twice; reruns differ by about 7 points, more than the average gap). fleets-22 overstated (median recovery 1.3 of 4.9). research-harnesses-06 does have an interval (+1.3 to +16.0) and is not equal in raw tokens (about 2.4x more input). **Changes an earlier line of mine:** cheaper helpers under a strong lead HAVE been tested, in coding: Sol with Luna helpers on NL2Repo -2.4 [-5.5, +0.4] at 1.7x cost, because the lead alone still cost 1.6x; Opus 5.5 with Haiku 4.5 worse on NL2Repo, higher on ProgramBench (one run). Untested: a strong planner with cheap workers on research or writing.
+
+## Turn in the story: outside coding
+- The non-coding scout (its claims are filed under `scout01`) found same-model gaps against finished products: legal +7 to +14 (2606.04602), science curation +23.6 (2606.21005), office work 42 vs 25 (2610.14828), and Claude Code and Codex at 0.00 on DeepSeek V4.1 Flash where OpenCode got 0.54 (2610.36405). So "mature swaps move only cost" may hold for coding only. Two readers sent: read-noncoding-gains, read-everyday-spread. Do not write the headline before they report. `analysis/swings.py` needs these rows.
+
+## Second readings in, continued (lead)
+- **Time limits** (read-time-variance): on Terminal-Bench 2.1 the Codex vs Terminus-2 gap goes 20.3 to -0.4 (GPT-5.4) and 29.9 to 5.3 (mini) with up to 32x time. Read off a figure; runs per task not given; OpenAI models only. Explains those gaps, not all big ones: Malena beat four harnesses by 15 to 38 medal points at equal 24 h.
+- **Checks** (read-checks): a check pays when the checker knows something the worker does not (test, script, quote match, clearly stronger model). GPT checker on a weaker agent +3.4 to +6.5; same-model critic +0.7 to +6.2. "84 to 86%" is a share of logged incidents, NOT a rule-break rate. Search-first rule: +5 to +8 on Claude, intervals touch zero; "5 to 47" must not be used for Claude. Nobody tested a check that catches missed evidence.
+- **Do not cite:** verify-retry-02, -04, -05; missed-evidence-02, -05. Reworded only: verify-retry-11, -12, -13; missed-evidence-01, -09, -10; negatives-01, -02; subagents-planning-02.
+- **Memory files:** rule just before the task broken 1.7%, in AGENTS.md 38.1%, about 90% with no rule (memory-files-08). Model-written files: no gain, cost +20 to 23%.
+- **Tuning on the test:** 54% of the gains harness search found on its own tasks were overfitting (negatives-15).
+
+## Tool notes, more
+- Several scouts hit the 60-turn cap before writing notes; "open nothing new, write up" by SendMessage worked. One saved under the name `scout01` instead of its given name. Claims are safe either way because they are saved as found.
