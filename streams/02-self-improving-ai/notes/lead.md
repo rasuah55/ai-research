@@ -34,3 +34,10 @@
 - METR Feb 2026: "-18% speedup" means tasks took less time (faster); METR calls it unreliable. Settled at source.
 - Simulation, third mix "measured" (50% help, 42% hurt, directions from 2611.06444; effect sizes invented and too large): 20 edits, n=7, 3 runs, keep-if-better +23.2; accept all -1.8. Even +13.4, harsh -2.0. So quality of proposals moves the result more than the rule; three repeats beat a stricter rule in the two mixes with good edits.
 - Out now: read-improver, read-small-optimizers, read-human-upkeep, dig-self-correction; scouts negatives, human-curated, few-cases finishing notes.
+
+## Update 4 (23 Dec, 22:55 UTC): all helpers in, draft written
+- read-improver: no reliable evidence that improving the improver raises later gains. "Faked logs" is wrong wording.
+- read-human-upkeep: automatic and engineer upkeep tie within noise; structured failure/outcome record stops bloat, free-text reasons do not. Nobody compares human approval with none.
+- read-small-optimizers: nothing tested at 7 to 30 cases; GEPA needs per-criterion feedback; validation overstates.
+- dig-self-correction: works where checking is easy; one review, no repeats; writing and plans unsettled.
+- Verdicts: R1 change, F10 keep (tightened), P6 change, P8 reuse, E1 change. Next: skeptic, fix, closing message.

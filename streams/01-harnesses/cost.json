@@ -2,18 +2,18 @@
  "parts": {
   "6b56c5": {
    "lead": {
-    "turns": 58,
+    "turns": 60,
     "start_tokens": 84206,
     "largest": 210044,
-    "fresh": 121,
-    "written": 646163,
-    "reread": 7644177,
-    "out": 58675,
+    "fresh": 125,
+    "written": 649823,
+    "reread": 7975398,
+    "out": 59644,
     "searches": 0,
-    "tool_calls": 112,
-    "usd": 7.8721,
+    "tool_calls": 115,
+    "usd": 7.987,
     "model": "opus",
-    "minutes": 289.4
+    "minutes": 294.0
    },
    "helpers": [
     {
@@ -291,18 +291,18 @@
     {
      "job": "Attack the stream 01 report",
      "kind": "skeptic",
-     "turns": 20,
+     "turns": 25,
      "start_tokens": 9573,
      "largest": 172739,
-     "fresh": 40,
-     "written": 168342,
-     "reread": 1606044,
-     "out": 18072,
+     "fresh": 50,
+     "written": 198615,
+     "reread": 1730293,
+     "out": 23893,
      "searches": 8,
-     "tool_calls": 54,
-     "usd": 0.8423,
+     "tool_calls": 59,
+     "usd": 0.9886,
      "model": "sonnet",
-     "minutes": 6.8
+     "minutes": 7.6
     },
     {
      "job": "What Claude Code gives by configuration",
@@ -563,12 +563,12 @@
    ]
   }
  },
- "usd_total": 17.92,
+ "usd_total": 18.18,
  "helpers_total": 34,
  "usd_by_model": {
-  "opus": 7.87,
-  "sonnet": 5.92,
+  "opus": 7.99,
+  "sonnet": 6.07,
   "haiku": 4.12
  },
- "usd_lead": 7.87
+ "usd_lead": 7.99
 }

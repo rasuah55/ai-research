@@ -25,8 +25,9 @@ Each gate catches what the one before it can't. The first two are code and cost 
 2. A script compares the numbers in the finding with the numbers in the quote.
 3. A reader who did not write the finding opens the source again, if a verdict rests on it. This includes findings written by a lead: in the first such check, six of ten needed softer wording.
 4. A skeptic gets the conclusions without the reasons, and tries to break them.
-5. The checkers re-read a random sample blind, so that we know how often each model misreads.
-6. The opponent asks of every idea what is already good enough, and what nobody would notice if it were missing.
+5. Every line of a report that cites a source is read against that source by a checker who did not write it, with one planted mistake per packet.
+6. A blind random sample tells us how often each model misreads. First round, 76 findings whose quotes were all real: Haiku 65% right, 22% overstated, 12% wrong. Sonnet 88%, 8%, 4%. Opus 83% right on only 12. The checkers caught 6 of 8 planted mistakes, so the true rates are probably a little worse.
+7. The opponent asks of every idea what is already good enough, and what nobody would notice if it were missing.
 
 ## What saves usage
 
