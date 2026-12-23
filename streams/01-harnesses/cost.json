@@ -2,18 +2,18 @@
  "parts": {
   "6b56c5": {
    "lead": {
-    "turns": 31,
+    "turns": 32,
     "start_tokens": 84206,
     "largest": 210044,
-    "fresh": 66,
-    "written": 307367,
-    "reread": 4405367,
-    "out": 31893,
+    "fresh": 68,
+    "written": 314761,
+    "reread": 4508225,
+    "out": 32391,
     "searches": 0,
-    "tool_calls": 65,
-    "usd": 3.9781,
+    "tool_calls": 67,
+    "usd": 4.0678,
     "model": "opus",
-    "minutes": 17.1
+    "minutes": 17.3
    },
    "helpers": [
     {
@@ -147,18 +147,18 @@
     {
      "job": "Ablations: system prompt and tools",
      "kind": "scout",
-     "turns": 41,
+     "turns": 44,
      "start_tokens": 7743,
-     "largest": 125436,
-     "fresh": 82,
-     "written": 125434,
-     "reread": 2703102,
-     "out": 29867,
+     "largest": 130284,
+     "fresh": 88,
+     "written": 130282,
+     "reread": 3086740,
+     "out": 31820,
      "searches": 10,
-     "tool_calls": 59,
-     "usd": 0.2246,
+     "tool_calls": 62,
+     "usd": 0.2517,
      "model": "haiku",
-     "minutes": 14.6
+     "minutes": 14.8
     },
     {
      "job": "Finish-too-early and missed evidence",
@@ -259,18 +259,18 @@
     {
      "job": "Instruction and memory files evidence",
      "kind": "scout",
-     "turns": 48,
+     "turns": 51,
      "start_tokens": 7723,
-     "largest": 79420,
-     "fresh": 96,
-     "written": 79418,
-     "reread": 2239580,
-     "out": 23060,
+     "largest": 82127,
+     "fresh": 102,
+     "written": 82125,
+     "reread": 2479617,
+     "out": 24086,
      "searches": 1,
-     "tool_calls": 51,
-     "usd": 0.0539,
+     "tool_calls": 54,
+     "usd": 0.0571,
      "model": "haiku",
-     "minutes": 14.6
+     "minutes": 14.7
     },
     {
      "job": "What Claude Code gives by configuration",
@@ -435,18 +435,18 @@
     {
      "job": "Harness effects outside coding",
      "kind": "scout",
-     "turns": 46,
+     "turns": 48,
      "start_tokens": 7767,
-     "largest": 107377,
-     "fresh": 92,
-     "written": 107375,
-     "reread": 2597056,
-     "out": 27687,
+     "largest": 113734,
+     "fresh": 96,
+     "written": 113732,
+     "reread": 2816304,
+     "out": 28787,
      "searches": 7,
-     "tool_calls": 60,
-     "usd": 0.1485,
+     "tool_calls": 62,
+     "usd": 0.1662,
      "model": "haiku",
-     "minutes": 14.6
+     "minutes": 14.8
     },
     {
      "job": "Deep research and science harnesses",
@@ -483,12 +483,12 @@
    ]
   }
  },
- "usd_total": 10.79,
+ "usd_total": 10.93,
  "helpers_total": 29,
  "usd_by_model": {
-  "opus": 3.98,
+  "opus": 4.07,
   "sonnet": 3.31,
-  "haiku": 3.49
+  "haiku": 3.55
  },
- "usd_lead": 3.98
+ "usd_lead": 4.07
 }
