@@ -4,7 +4,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Where it stands
 
-0 of 15 topics done, 7 running, 0 paused, 8 waiting. 2873 findings saved, 2809 with the quote found in its source by a script. So far 163 helpers have worked on it; at list price all of it would have cost $62. Times are UTC.
+1 of 15 topics done, 6 running, 0 paused, 8 waiting. 2873 findings saved, 2809 with the quote found in its source by a script. So far 163 helpers have worked on it; at list price all of it would have cost $62. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
@@ -22,7 +22,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 | 12 | [Finding what normal search misses](streams/12-finding-what-search-misses/) | Waiting |  |  |  |  |
 | 13 | [Knowing whether it works, and when to stop](streams/13-does-it-work-when-to-stop/) | Waiting |  |  |  |  |
 | 14 | [Choosing the proof before the work](streams/14-proof-before-work/) | Waiting |  |  |  |  |
-| 15 | [Checking our own findings](streams/15-checking/) | **Running** | re-checking disputed findings |  |  | 2026-12-23 22:51 |
+| 15 | [Checking our own findings](streams/15-checking/) | Done | r1 scored and disputed findings re-checked |  |  | 2026-12-23 22:54 |
 
 ## Latest finding per topic
 
@@ -31,6 +31,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 - **Improvement by repetition in maths and computer science:** A cheap-worker chain loses quality only through wrong answers its check lets pass
 - **Shrinking what AI models carry:** Our sums: cut documents before the strong model first reads them (about 9x cheaper on Fable), not after they are cached (almost nothing saved)
 - **A strong brain directing cheap workers:** On one public index, Opus 5.6 at low effort scores 59 for $1.42 a task and Sonnet 5.6 at high effort 54 for $1.40, so the rival to beat is the strong model alone at low effort.
+- **Checking our own findings:** Second reading: Haiku findings right 65% of the time, Sonnet 88%, Opus 83% (small samples); checkers missed 2 of 8 planted mistakes
 
 ## How it works
 
