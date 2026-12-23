@@ -13,7 +13,7 @@
     "tool_calls": 34,
     "usd": 1.4058,
     "model": "opus",
-    "minutes": 7.2
+    "minutes": 7.3
    },
    "helpers": [
     {
@@ -35,16 +35,16 @@
     {
      "job": "Ready optimiser tools: needs and cost",
      "kind": "scout",
-     "turns": 19,
+     "turns": 20,
      "start_tokens": 7809,
-     "largest": 87082,
-     "fresh": 38,
-     "written": 81055,
-     "reread": 935481,
-     "out": 21209,
+     "largest": 88181,
+     "fresh": 40,
+     "written": 82154,
+     "reread": 1022561,
+     "out": 21638,
      "searches": 4,
-     "tool_calls": 39,
-     "usd": 0.0701,
+     "tool_calls": 41,
+     "usd": 0.0713,
      "model": "haiku",
      "minutes": 4.4
     },
@@ -190,7 +190,7 @@
      "tool_calls": 38,
      "usd": 0.0462,
      "model": "haiku",
-     "minutes": 4.3
+     "minutes": 4.5
     },
     {
      "job": "AI speeding up AI research",
