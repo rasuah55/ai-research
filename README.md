@@ -4,12 +4,12 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Where it stands
 
-0 of 14 topics done, 4 running, 0 paused, 10 waiting. 1551 findings saved, 1506 with the quote found in its source by a script. So far 69 helpers have worked on it; at list price all of it would have cost $16. Times are UTC.
+0 of 14 topics done, 4 running, 0 paused, 10 waiting. 1554 findings saved, 1509 with the quote found in its source by a script. So far 69 helpers have worked on it; at list price all of it would have cost $16. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
 | 01 | [Harnesses people have built](streams/01-harnesses/) | **Running** | wave 1 scouts reporting; first readers | 592 of 631 |  | 2026-12-23 18:10 |
-| 02 | [AI that improves itself](streams/02-self-improving-ai/) | **Running** | wave 1: 18 scouts running | 276 of 276 |  | 2026-12-23 18:05 |
+| 02 | [AI that improves itself](streams/02-self-improving-ai/) | **Running** | wave 1: 18 scouts running | 279 of 279 |  | 2026-12-23 18:05 |
 | 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | Waiting |  |  |  |  |
 | 04 | [How every other field improves itself](streams/04-other-fields-improve/) | Waiting |  |  |  |  |
 | 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | **Running** | wave 1 running: 18 scouts, 2 readers | 203 of 204 |  | 2026-12-23 18:07 |
