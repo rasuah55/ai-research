@@ -51,3 +51,13 @@
 - Anthropic: budget is a target, max_tokens is the hard limit; Haiku 5.5 at low effort skips searches and checks (check which of 14/15/22/30 says so). Matters for cheap workers: low effort may cause false "not found".
 - No Claude 5 effort-against-accuracy figures from Anthropic. Test needed.
 - Y2 leaning `drop` confirmed.
+
+## Stock-take, 23 Dec 22:50 UTC (after the usage limit)
+- Dead scouts left ~220 claims; not resumed, coverage is enough except F3. Wave 2: digger worker-reports-2, readers bills, rules-lost, shorthand, fixed-and-code, long-sessions. Then draft, skeptic.
+- CORRECTION from cache-economics: 2609.35540 full history v rewriting with caching: Opus $0.831 v 1.087, Kimi 0.302 v 0.622, Sonnet 0.468 v 0.472 (a tie), GLM-5 uncached 0.515 v 0.124.
+- Cached read 2.5% (Fable) or 5% (Opus/Sonnet 5.6) of fresh is for the newest models only; 10% elsewhere.
+- C1: most evidence says tokens are not money: Claude Code tool-output compression -38.4% tokens, +6.8% bill (masking 25); Mask-5 +608% uncached prefill (20); telegraphic input +12% cost, shorter output 1.7x saving (notation 19). But tool-result clearing 0.71x bill, success near full (13). Only 1% of cache-write spend came from big compactions (cache-econ 25).
+- F4: compaction damages: 5-64% of 22 repairs; 56.7% accuracy after one (repeat 15); but GPT-5.4 flat after 16+ (13), SelfCompact +5 to 18 (18). Depends on model and on what is dropped.
+- F8 rules: 17% of side constraints survive (lost-first 14); 53 -> 10% over 5 rounds (repeat 01); violation 0% if rule survived, 38% if dropped (negatives 06). => rules outside history, word for word.
+- F6: self-managed context works on Opus 5.5 (-34% at equal success), not on Sonnet 5.5/Haiku 5.5 (notes-state 01-03). State kept by code beats state shown as text (0.98 v 0.55, 12). Memory: raw record beats extracted facts (full-record 31, notes-state 10); updated facts are where a structured store wins (notes-state 17).
+- P1: format makes no aggregate accuracy difference (9,649 runs, p=0.48; notation 08); TOON's grep tax (07). Fixed load: 32K first call v 600-token task (fixed-load 01). Soft prompts need open weights: drop.
