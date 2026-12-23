@@ -2,18 +2,18 @@
  "parts": {
   "2284cf": {
    "lead": {
-    "turns": 31,
+    "turns": 32,
     "start_tokens": 84180,
     "largest": 174484,
-    "fresh": 61,
-    "written": 170872,
-    "reread": 4190149,
-    "out": 23793,
+    "fresh": 63,
+    "written": 172336,
+    "reread": 4309984,
+    "out": 24336,
     "searches": 0,
-    "tool_calls": 48,
-    "usd": 2.6811,
+    "tool_calls": 49,
+    "usd": 2.7277,
     "model": "opus",
-    "minutes": 11.9
+    "minutes": 12.0
    },
    "helpers": [
     {
@@ -46,39 +46,39 @@
      "tool_calls": 33,
      "usd": 0.0369,
      "model": "haiku",
-     "minutes": 10.2
+     "minutes": 10.4
     },
     {
      "job": "Prose-first vs strict JSON workers",
      "kind": "scout",
-     "turns": 30,
+     "turns": 31,
      "start_tokens": 7691,
-     "largest": 77666,
-     "fresh": 60,
-     "written": 71639,
-     "reread": 1313593,
-     "out": 16918,
+     "largest": 82467,
+     "fresh": 62,
+     "written": 76440,
+     "reread": 1391257,
+     "out": 17390,
      "searches": 1,
-     "tool_calls": 35,
-     "usd": 0.0406,
+     "tool_calls": 36,
+     "usd": 0.0422,
      "model": "haiku",
      "minutes": 10.3
     },
     {
      "job": "Escalation: checks vs confidence",
      "kind": "scout",
-     "turns": 12,
+     "turns": 13,
      "start_tokens": 7754,
-     "largest": 39646,
-     "fresh": 24,
-     "written": 33619,
-     "reread": 258145,
-     "out": 8348,
+     "largest": 45221,
+     "fresh": 26,
+     "written": 39194,
+     "reread": 297789,
+     "out": 10445,
      "searches": 0,
-     "tool_calls": 21,
-     "usd": 0.011,
+     "tool_calls": 23,
+     "usd": 0.0131,
      "model": "haiku",
-     "minutes": 10.2
+     "minutes": 10.4
     },
     {
      "job": "Negative results on the split",
@@ -307,18 +307,18 @@
     {
      "job": "Code checks and missed-evidence rules",
      "kind": "scout",
-     "turns": 26,
+     "turns": 27,
      "start_tokens": 7694,
-     "largest": 75648,
-     "fresh": 52,
-     "written": 69621,
-     "reread": 1064980,
-     "out": 15896,
+     "largest": 77205,
+     "fresh": 54,
+     "written": 71178,
+     "reread": 1140626,
+     "out": 17400,
      "searches": 5,
-     "tool_calls": 43,
-     "usd": 0.0773,
+     "tool_calls": 45,
+     "usd": 0.079,
      "model": "haiku",
-     "minutes": 10.2
+     "minutes": 10.4
     },
     {
      "job": "Advisor strategy evidence",
@@ -371,11 +371,11 @@
    ]
   }
  },
- "usd_total": 4.77,
+ "usd_total": 4.82,
  "helpers_total": 22,
  "usd_by_model": {
-  "opus": 2.68,
+  "opus": 2.73,
   "haiku": 2.08
  },
- "usd_lead": 2.68
+ "usd_lead": 2.73
 }
