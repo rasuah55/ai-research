@@ -2,6 +2,7 @@
 """A blind second reading: how often does each model misread a source?
 
   python3 tools/sample.py draw ROUND [--streams 01,02] [--packets 8] [--seed 1]   write packets of 10 findings and a hidden key
+  python3 tools/sample.py report NN [--per 10]  packets from every line of a topic's report.md that cites a source; the round is called NN-report
   python3 tools/sample.py add ROUND PACKET      save verdicts, JSON lines on stdin:
         {"n": 3, "verdict": "right", "found": "the exact words in the source", "why": "", "fix": ""}
         verdict is one of: right, overstated, wrong, not there
@@ -71,6 +72,28 @@ def draw(rnd, a):
     print(f"{n} packets in checks/{rnd}/, {len(key)} findings:", dict(collections.Counter(k["by"] for k in key.values())))
 
 
+def report(nn, a):
+    r, per, by = random.Random(int(nn) + 1), int(opt(a, "--per", 10)), pool({nn}); d = f"{ROOT}/checks/{nn}-report"; os.makedirs(d, exist_ok=True)
+    text = open(glob.glob(f"{ROOT}/streams/{nn}-*/report.md")[0]).read().split("\n"); items = []; head = ""
+    for no, l in enumerate(text, 1):
+        if l.startswith("#"): head = l.strip("# ")
+        urls = re.findall(r"\]\((https?://[^)\s]+)\)", l)
+        if urls: items.append((no, head, re.sub(r"\[([^\]]*)\]\((https?://[^)\s]+)\)", r"[\1]", l.strip(" -*|")), list(dict.fromkeys(urls))))
+    for f in glob.glob(d + "/*"): os.remove(f)
+    r.shuffle(items); traps = [c for m in ("haiku", "sonnet") for c in by[m] if swap(c["claim"])]; r.shuffle(traps); key = {}
+    packets = [items[i:i + per] for i in range(0, len(items), per)]
+    if len(packets) > 1 and len(packets[-1]) < per / 2: last = packets.pop(); [packets[i % len(packets)].append(x) for i, x in enumerate(last)]
+    for p, its in enumerate(packets, 1):
+        rows = [(f"{nn} line {no}", "report", t, u, h) for no, h, t, u in its]
+        if traps: c = traps.pop(); rows.append((c["id"], "planted", swap(c["claim"]), [c["url"]], c.get("where", "")))
+        r.shuffle(rows); out = [f"# Packet {p}\n"]
+        for i, (cid, who, t, u, h) in enumerate(rows, 1):
+            key[f"{p}.{i}"] = {"id": cid, "by": who}
+            out.append(f"## {i}\n**Finding:** {t}\n**Sources:** {' '.join(u)}\n**Stands under:** {h}\n")
+        open(f"{d}/packet-{p}.md", "w").write("\n".join(out))
+    json.dump(key, open(d + "/key.json", "w"), indent=0); print(f"{len(items)} lines with sources in {len(packets)} packets: checks/{nn}-report/. Start one checker per packet: \"Round {nn}-report, packet P.\"")
+
+
 def add(rnd, p):
     d = f"{ROOT}/checks/{rnd}"; key = json.load(open(d + "/key.json")); f = f"{d}/verdicts-{p}.jsonl"
     done = {json.loads(l)["n"] for l in open(f)} if os.path.exists(f) else set(); ok = 0
@@ -102,8 +125,9 @@ def score(rnd):
             v = json.loads(l); k = key[f"{p}.{v['n']}"]; t[k["by"]][v["verdict"]] += 1
             if k["by"] != "planted" and v["verdict"] != "right": fixes.append({**v, "id": k["id"], "by": k["by"]})
     out = [f"# Blind second reading, round {rnd}\n", "| Written by | Checked | Right | Overstated | Wrong or not there |", "|---|---|---|---|---|"]
-    for m in ("haiku", "sonnet", "opus"):
-        c = t[m]; n = sum(c.values()); out.append(f"| {m} | {n} | {wilson(c['right'], n)} | {wilson(c['overstated'], n)} | {wilson(c['wrong'] + c['not there'], n)} |")
+    for m in ("haiku", "sonnet", "opus", "report"):
+        c = t[m]; n = sum(c.values())
+        if n: out.append(f"| {m} | {n} | {wilson(c['right'], n)} | {wilson(c['overstated'], n)} | {wilson(c['wrong'] + c['not there'], n)} |")
     c = t["planted"]; n = sum(c.values()); out.append(f"\nPlanted mistakes: {n - c['right']} of {n} caught. In brackets: the range the true rate probably lies in (95%).\n\n## Corrections\n")
     for x in sorted(fixes, key=lambda x: (VERDICTS.index(x["verdict"]) * -1, x["id"])): out.append(f"- `{x['id']}` ({x['by']}, {x['verdict']}): {x.get('why','')} {'Better: ' + x['fix'] if x.get('fix') else ''}")
     open(d + "/result.md", "w").write("\n".join(out) + "\n")
@@ -114,4 +138,4 @@ def score(rnd):
 if __name__ == "__main__":
     a = sys.argv[1:]
     if len(a) < 2: sys.exit(__doc__)
-    {"draw": lambda: draw(a[1], a), "add": lambda: add(a[1], a[2]), "score": lambda: score(a[1])}[a[0]]()
+    {"draw": lambda: draw(a[1], a), "report": lambda: report(a[1], a), "add": lambda: add(a[1], a[2]), "score": lambda: score(a[1])}[a[0]]()
