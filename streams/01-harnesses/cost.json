@@ -2,18 +2,18 @@
  "parts": {
   "6b56c5": {
    "lead": {
-    "turns": 29,
+    "turns": 30,
     "start_tokens": 84206,
     "largest": 210044,
-    "fresh": 62,
-    "written": 255549,
-    "reread": 4181675,
-    "out": 29382,
+    "fresh": 64,
+    "written": 265499,
+    "reread": 4344377,
+    "out": 31148,
     "searches": 0,
-    "tool_calls": 63,
-    "usd": 3.4686,
+    "tool_calls": 64,
+    "usd": 3.6161,
     "model": "opus",
-    "minutes": 15.5
+    "minutes": 15.7
    },
    "helpers": [
     {
@@ -83,18 +83,18 @@
     {
      "job": "Read subagents at equal cost, research harness",
      "kind": "reader",
-     "turns": 2,
+     "turns": 4,
      "start_tokens": 7705,
-     "largest": 17454,
-     "fresh": 4,
-     "written": 11819,
-     "reread": 13336,
-     "out": 1047,
+     "largest": 68486,
+     "fresh": 8,
+     "written": 62851,
+     "reread": 77249,
+     "out": 2016,
      "searches": 0,
-     "tool_calls": 12,
-     "usd": 0.0414,
+     "tool_calls": 16,
+     "usd": 0.185,
      "model": "sonnet",
-     "minutes": 0.1
+     "minutes": 0.3
     },
     {
      "job": "Harness anatomy and vendor engineering posts",
@@ -147,18 +147,18 @@
     {
      "job": "Ablations: system prompt and tools",
      "kind": "scout",
-     "turns": 32,
+     "turns": 35,
      "start_tokens": 7743,
-     "largest": 99404,
-     "fresh": 64,
-     "written": 99402,
-     "reread": 1717900,
-     "out": 22615,
+     "largest": 106526,
+     "fresh": 70,
+     "written": 106524,
+     "reread": 2025465,
+     "out": 25367,
      "searches": 7,
-     "tool_calls": 47,
-     "usd": 0.1109,
+     "tool_calls": 50,
+     "usd": 0.1376,
      "model": "haiku",
-     "minutes": 13.0
+     "minutes": 13.3
     },
     {
      "job": "Finish-too-early and missed evidence",
@@ -174,7 +174,7 @@
      "tool_calls": 35,
      "usd": 0.0635,
      "model": "haiku",
-     "minutes": 12.9
+     "minutes": 13.3
     },
     {
      "job": "Long-running work evidence",
@@ -227,50 +227,50 @@
     {
      "job": "Headless DeepSeek workers under Claude Code",
      "kind": "scout",
-     "turns": 46,
+     "turns": 49,
      "start_tokens": 7873,
-     "largest": 113874,
-     "fresh": 92,
-     "written": 107847,
-     "reread": 3355358,
-     "out": 32902,
+     "largest": 118744,
+     "fresh": 98,
+     "written": 112717,
+     "reread": 3701972,
+     "out": 36778,
      "searches": 7,
-     "tool_calls": 80,
-     "usd": 0.2033,
+     "tool_calls": 83,
+     "usd": 0.2334,
      "model": "haiku",
-     "minutes": 6.6
+     "minutes": 6.9
     },
     {
      "job": "Ablations: subagents and planning",
      "kind": "scout",
-     "turns": 27,
+     "turns": 29,
      "start_tokens": 7767,
-     "largest": 51566,
-     "fresh": 54,
-     "written": 57835,
-     "reread": 786272,
-     "out": 11633,
-     "searches": 0,
-     "tool_calls": 29,
-     "usd": 0.0209,
+     "largest": 53506,
+     "fresh": 58,
+     "written": 59775,
+     "reread": 890725,
+     "out": 12484,
+     "searches": 2,
+     "tool_calls": 32,
+     "usd": 0.0426,
      "model": "haiku",
-     "minutes": 13.0
+     "minutes": 13.2
     },
     {
      "job": "Instruction and memory files evidence",
      "kind": "scout",
-     "turns": 35,
+     "turns": 36,
      "start_tokens": 7723,
-     "largest": 64246,
-     "fresh": 70,
-     "written": 64244,
-     "reread": 1304623,
-     "out": 17860,
+     "largest": 65590,
+     "fresh": 72,
+     "written": 65588,
+     "reread": 1368867,
+     "out": 18275,
      "searches": 1,
-     "tool_calls": 38,
-     "usd": 0.04,
+     "tool_calls": 39,
+     "usd": 0.041,
      "model": "haiku",
-     "minutes": 12.9
+     "minutes": 13.2
     },
     {
      "job": "What Claude Code gives by configuration",
@@ -302,7 +302,7 @@
      "tool_calls": 18,
      "usd": 0.4107,
      "model": "sonnet",
-     "minutes": 1.2
+     "minutes": 1.4
     },
     {
      "job": "SDKs and personal agents",
@@ -355,18 +355,18 @@
     {
      "job": "Process packs and their evidence",
      "kind": "scout",
-     "turns": 32,
+     "turns": 33,
      "start_tokens": 7785,
-     "largest": 100613,
-     "fresh": 64,
-     "written": 100611,
-     "reread": 1889600,
-     "out": 21631,
+     "largest": 102285,
+     "fresh": 66,
+     "written": 102283,
+     "reread": 1990211,
+     "out": 22266,
      "searches": 3,
-     "tool_calls": 54,
-     "usd": 0.0803,
+     "tool_calls": 55,
+     "usd": 0.0879,
      "model": "haiku",
-     "minutes": 12.9
+     "minutes": 13.2
     },
     {
      "job": "Negative results on harnesses",
@@ -382,7 +382,7 @@
      "tool_calls": 29,
      "usd": 0.0386,
      "model": "haiku",
-     "minutes": 12.9
+     "minutes": 13.2
     },
     {
      "job": "Small models need what (Sonnet)",
@@ -419,34 +419,34 @@
     {
      "job": "Noise and statistics in harness tests",
      "kind": "scout",
-     "turns": 35,
+     "turns": 36,
      "start_tokens": 7756,
-     "largest": 73670,
-     "fresh": 70,
-     "written": 73668,
-     "reread": 1555787,
-     "out": 17895,
+     "largest": 75447,
+     "fresh": 72,
+     "written": 75445,
+     "reread": 1629455,
+     "out": 18298,
      "searches": 2,
-     "tool_calls": 38,
-     "usd": 0.0537,
+     "tool_calls": 39,
+     "usd": 0.0549,
      "model": "haiku",
-     "minutes": 12.9
+     "minutes": 13.1
     },
     {
      "job": "Harness effects outside coding",
      "kind": "scout",
-     "turns": 38,
+     "turns": 39,
      "start_tokens": 7767,
-     "largest": 91870,
-     "fresh": 76,
-     "written": 91868,
-     "reread": 1815623,
-     "out": 21746,
+     "largest": 92945,
+     "fresh": 78,
+     "written": 92943,
+     "reread": 1907491,
+     "out": 23084,
      "searches": 5,
-     "tool_calls": 48,
-     "usd": 0.0905,
+     "tool_calls": 49,
+     "usd": 0.0922,
      "model": "haiku",
-     "minutes": 12.9
+     "minutes": 13.2
     },
     {
      "job": "Deep research and science harnesses",
@@ -467,28 +467,28 @@
     {
      "job": "Ablations: verification and retries",
      "kind": "scout",
-     "turns": 53,
+     "turns": 57,
      "start_tokens": 7718,
-     "largest": 102009,
-     "fresh": 106,
-     "written": 102007,
-     "reread": 3051074,
-     "out": 24781,
+     "largest": 106451,
+     "fresh": 114,
+     "written": 106449,
+     "reread": 3465485,
+     "out": 25924,
      "searches": 3,
-     "tool_calls": 56,
-     "usd": 0.0919,
+     "tool_calls": 60,
+     "usd": 0.1183,
      "model": "haiku",
-     "minutes": 13.0
+     "minutes": 13.2
     }
    ]
   }
  },
- "usd_total": 9.24,
+ "usd_total": 9.64,
  "helpers_total": 29,
  "usd_by_model": {
-  "opus": 3.47,
-  "sonnet": 2.74,
-  "haiku": 3.01
+  "opus": 3.62,
+  "sonnet": 2.89,
+  "haiku": 3.13
  },
- "usd_lead": 3.47
+ "usd_lead": 3.62
 }
