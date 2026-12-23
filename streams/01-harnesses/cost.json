@@ -2,16 +2,16 @@
  "parts": {
   "6b56c5": {
    "lead": {
-    "turns": 22,
+    "turns": 23,
     "start_tokens": 84206,
     "largest": 210044,
-    "fresh": 49,
-    "written": 208715,
-    "reread": 3267845,
-    "out": 25258,
+    "fresh": 51,
+    "written": 210358,
+    "reread": 3383683,
+    "out": 25288,
     "searches": 0,
     "tool_calls": 54,
-    "usd": 2.8286,
+    "usd": 2.8656,
     "model": "opus",
     "minutes": 13.3
    },
@@ -382,7 +382,7 @@
      "tool_calls": 58,
      "usd": 0.147,
      "model": "haiku",
-     "minutes": 10.7
+     "minutes": 10.9
     },
     {
      "job": "Noise and statistics in harness tests",
@@ -419,16 +419,16 @@
     {
      "job": "Deep research and science harnesses",
      "kind": "scout",
-     "turns": 43,
+     "turns": 44,
      "start_tokens": 7774,
-     "largest": 98262,
-     "fresh": 86,
-     "written": 98260,
-     "reread": 2094776,
-     "out": 21654,
+     "largest": 99124,
+     "fresh": 88,
+     "written": 99122,
+     "reread": 2193036,
+     "out": 22718,
      "searches": 10,
-     "tool_calls": 55,
-     "usd": 0.1441,
+     "tool_calls": 56,
+     "usd": 0.1457,
      "model": "haiku",
      "minutes": 10.8
     },
@@ -446,17 +446,17 @@
      "tool_calls": 34,
      "usd": 0.031,
      "model": "haiku",
-     "minutes": 10.6
+     "minutes": 10.9
     }
    ]
   }
  },
- "usd_total": 6.93,
+ "usd_total": 6.97,
  "helpers_total": 27,
  "usd_by_model": {
-  "opus": 2.83,
+  "opus": 2.87,
   "sonnet": 1.83,
-  "haiku": 2.26
+  "haiku": 2.27
  },
- "usd_lead": 2.83
+ "usd_lead": 2.87
 }
