@@ -2,9 +2,9 @@
  "id": "02",
  "title": "AI that improves itself",
  "status": "running",
- "step": "after reset: 5 readers, 1 digger, 4 scouts finishing",
+ "step": "5 readers in, 3 readers and 1 digger out",
  "next": "draft report.md, skeptic, fix, closing message",
- "headline": "Most of what self-improving harnesses gain on their tuning tasks does not carry over to new tasks; a real-failure trigger and a test gate matter more than a clever optimiser",
- "updated": "2026-12-23 22:45",
+ "headline": "Roughly half of a tuned gain survives on new tasks, very unevenly; edits tied to real failures and checked on past cases matter more than a clever optimiser",
+ "updated": "2026-12-23 22:46",
  "started": "2026-12-23 18:03"
 }

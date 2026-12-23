@@ -2,7 +2,7 @@
 Invented population, not data: each case has a pass chance (Beta(2.4,1.0), mean about 0.7; many cases near 1).
 Each candidate edit has a true effect on the log-odds of every case, plus case-by-case scatter:
 60% do nearly nothing, 20% help, 20% hurt. Scores come from simulated pass/fail runs.
-Truth is measured on 400 fresh cases. Run: python3 gate_sim.py PART [MIX]  with PART 1, 2 or 3 and MIX even (20% help, 20% hurt) , harsh (5% help, 25% hurt) or measured (50% help, 42% hurt, after arXiv 2609.33867's or the source noted in claim 02-read-skill-loops-11)"""
+Truth is measured on 400 fresh cases. Run: python3 gate_sim.py PART [MIX]  with PART 1, 2 or 3 and MIX even (20% help, 20% hurt) , harsh (5% help, 25% hurt) or measured (50% help, 42% hurt, directions as in arXiv 2611.06444, claim 02-read-skill-loops-11; effect sizes invented and larger than there)"""
 import sys
 import numpy as np
 from math import comb

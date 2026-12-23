@@ -26,3 +26,11 @@
 - Curves: most gain in rounds 1 to 3 (Self-Refine, APE, OPRO). Self-judged training: length-controlled score peaks at round 1 and falls (2502.08922).
 - AI speeding up AI research: METR trial 19% slower (early 2025 tools), later update unreliable by METR's own account; METR review of Anthropic about 2x (1.3 to 3); self-reports 3x. No randomised measure of ML research output found.
 - Sign of METR Feb 2026 figure: being checked by me at the source.
+
+## Third stock-taking (after the usage reset)
+- read-gain-sources: 54% overfitting is a mean over 21 settings, driven by ALFWorld and LiveMath. Median held-out/search gain (derived) 62% overall, 49% without ALFWorld, 22% on SWE-bench; 5 of 21 negative. Say "roughly half survives, very unevenly", NOT "most does not carry over".
+- read-accept-rules: 51 to 67% is champion against hand-written baseline, not against accept-all. At 16 cases the published cross-fitting rules end at or below baseline. One-run comparison accepts 45.8% of identical candidates.
+- read-skill-loops: the 25 of 44 harmful edits are reward-label edits, not the verified gate. SkillsBench self-written = authored without outcomes, not a loop. EvoSkillQA ungated still beat static (88.08 against 82.0), gated 93.08.
+- METR Feb 2026: "-18% speedup" means tasks took less time (faster); METR calls it unreliable. Settled at source.
+- Simulation, third mix "measured" (50% help, 42% hurt, directions from 2611.06444; effect sizes invented and too large): 20 edits, n=7, 3 runs, keep-if-better +23.2; accept all -1.8. Even +13.4, harsh -2.0. So quality of proposals moves the result more than the rule; three repeats beat a stricter rule in the two mixes with good edits.
+- Out now: read-improver, read-small-optimizers, read-human-upkeep, dig-self-correction; scouts negatives, human-curated, few-cases finishing notes.
