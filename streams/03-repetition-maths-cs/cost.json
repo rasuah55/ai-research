@@ -13,7 +13,7 @@
     "tool_calls": 47,
     "usd": 2.8828,
     "model": "opus",
-    "minutes": 14.6
+    "minutes": 14.8
    },
    "helpers": [
     {
@@ -110,7 +110,7 @@
      "tool_calls": 55,
      "usd": 0.0628,
      "model": "haiku",
-     "minutes": 12.6
+     "minutes": 13.3
     },
     {
      "job": "Unreliable LLM verifiers",
@@ -190,7 +190,7 @@
      "tool_calls": 46,
      "usd": 0.0542,
      "model": "haiku",
-     "minutes": 12.6
+     "minutes": 13.3
     },
     {
      "job": "CEGIS and counterexample loops",
