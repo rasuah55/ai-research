@@ -4,11 +4,11 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Where it stands
 
-0 of 15 topics done, 6 running, 0 paused, 9 waiting. 2415 findings saved, 2369 with the quote found in its source by a script. So far 110 helpers have worked on it; at list price all of it would have cost $45. Times are UTC.
+0 of 15 topics done, 6 running, 0 paused, 9 waiting. 2419 findings saved, 2373 with the quote found in its source by a script. So far 110 helpers have worked on it; at list price all of it would have cost $45. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
-| 01 | [Harnesses people have built](streams/01-harnesses/) | **Running** | skeptic on draft | 751 of 790 | [report](streams/01-harnesses/report.md) | 2026-12-23 22:47 |
+| 01 | [Harnesses people have built](streams/01-harnesses/) | **Running** | skeptic on draft | 755 of 794 | [report](streams/01-harnesses/report.md) | 2026-12-23 22:47 |
 | 02 | [AI that improves itself](streams/02-self-improving-ai/) | **Running** | 5 readers in, 3 readers and 1 digger out | 520 of 520 |  | 2026-12-23 22:46 |
 | 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | **Running** | scouting; simulations done | 60 of 60 |  | 2026-12-23 22:47 |
 | 04 | [How every other field improves itself](streams/04-other-fields-improve/) | Waiting |  |  |  |  |
@@ -22,7 +22,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 | 12 | [Finding what normal search misses](streams/12-finding-what-search-misses/) | Waiting |  |  |  |  |
 | 13 | [Knowing whether it works, and when to stop](streams/13-does-it-work-when-to-stop/) | Waiting |  |  |  |  |
 | 14 | [Choosing the proof before the work](streams/14-proof-before-work/) | Waiting |  |  |  |  |
-| 15 | [Checking our own findings](streams/15-checking/) | **Running** | drawing the sample |  |  | 2026-12-23 22:49 |
+| 15 | [Checking our own findings](streams/15-checking/) | **Running** | eight checkers reading |  |  | 2026-12-23 22:49 |
 
 ## Latest finding per topic
 
