@@ -142,7 +142,7 @@
      "tool_calls": 41,
      "usd": 0.1183,
      "model": "haiku",
-     "minutes": 8.7
+     "minutes": 8.8
     },
     {
      "job": "How rulebooks grow and get pruned",
@@ -227,18 +227,18 @@
     {
      "job": "Military lessons learned systems",
      "kind": "scout",
-     "turns": 28,
+     "turns": 29,
      "start_tokens": 7767,
-     "largest": 82871,
-     "fresh": 56,
-     "written": 76844,
-     "reread": 1248968,
-     "out": 19012,
+     "largest": 83730,
+     "fresh": 58,
+     "written": 77703,
+     "reread": 1331837,
+     "out": 20811,
      "searches": 14,
-     "tool_calls": 57,
-     "usd": 0.1716,
+     "tool_calls": 58,
+     "usd": 0.1734,
      "model": "haiku",
-     "minutes": 8.6
+     "minutes": 8.7
     },
     {
      "job": "Expert ideas tested by experiment",
@@ -270,7 +270,7 @@
      "tool_calls": 47,
      "usd": 0.0619,
      "model": "haiku",
-     "minutes": 8.6
+     "minutes": 8.8
     },
     {
      "job": "Practice, feedback, expertise reversal",
@@ -286,7 +286,7 @@
      "tool_calls": 44,
      "usd": 0.0749,
      "model": "haiku",
-     "minutes": 8.6
+     "minutes": 8.8
     },
     {
      "job": "Medicine: audit, PDSA, I-PASS",
@@ -350,7 +350,7 @@
      "tool_calls": 62,
      "usd": 0.1028,
      "model": "haiku",
-     "minutes": 6.7
+     "minutes": 8.7
     }
    ]
   }
