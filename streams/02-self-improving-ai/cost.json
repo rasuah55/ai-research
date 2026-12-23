@@ -13,7 +13,7 @@
     "tool_calls": 34,
     "usd": 1.6333,
     "model": "opus",
-    "minutes": 12.4
+    "minutes": 12.5
    },
    "helpers": [
     {
@@ -30,7 +30,7 @@
      "tool_calls": 51,
      "usd": 0.0511,
      "model": "haiku",
-     "minutes": 9.5
+     "minutes": 9.7
     },
     {
      "job": "Ready optimiser tools: needs and cost",
@@ -83,18 +83,18 @@
     {
      "job": "Memory and playbook loops",
      "kind": "scout",
-     "turns": 24,
+     "turns": 26,
      "start_tokens": 7795,
-     "largest": 56219,
-     "fresh": 48,
-     "written": 50192,
-     "reread": 835138,
-     "out": 12765,
+     "largest": 58719,
+     "fresh": 52,
+     "written": 52692,
+     "reread": 949466,
+     "out": 13221,
      "searches": 0,
-     "tool_calls": 31,
-     "usd": 0.021,
+     "tool_calls": 33,
+     "usd": 0.0227,
      "model": "haiku",
-     "minutes": 9.6
+     "minutes": 9.7
     },
     {
      "job": "Harness evolution held-out gains B",
@@ -110,7 +110,7 @@
      "tool_calls": 47,
      "usd": 0.0481,
      "model": "haiku",
-     "minutes": 9.5
+     "minutes": 9.7
     },
     {
      "job": "Loops that change model weights",
@@ -195,18 +195,18 @@
     {
      "job": "AI speeding up AI research",
      "kind": "scout",
-     "turns": 16,
+     "turns": 17,
      "start_tokens": 7785,
-     "largest": 55040,
-     "fresh": 32,
-     "written": 49013,
-     "reread": 446677,
-     "out": 13215,
+     "largest": 56748,
+     "fresh": 34,
+     "written": 50721,
+     "reread": 501715,
+     "out": 13885,
      "searches": 8,
-     "tool_calls": 33,
-     "usd": 0.0972,
+     "tool_calls": 34,
+     "usd": 0.0983,
      "model": "haiku",
-     "minutes": 9.5
+     "minutes": 9.7
     },
     {
      "job": "Gain per round curves",
@@ -222,7 +222,7 @@
      "tool_calls": 33,
      "usd": 0.0231,
      "model": "haiku",
-     "minutes": 9.4
+     "minutes": 9.7
     },
     {
      "job": "Reward hacking and grader gaming",
@@ -238,7 +238,7 @@
      "tool_calls": 50,
      "usd": 0.092,
      "model": "haiku",
-     "minutes": 9.5
+     "minutes": 9.7
     },
     {
      "job": "Few-case optimisation evidence",
@@ -302,7 +302,7 @@
      "tool_calls": 10,
      "usd": 0.0032,
      "model": "haiku",
-     "minutes": 7.7
+     "minutes": 9.7
     }
    ]
   }
