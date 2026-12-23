@@ -7,15 +7,15 @@ Setup: two system prompts (679 and 390 words), GPT-5.4 agent, GPT-5.5 reflector,
 
 Two places where the text says more than the tables:
 - The "hand-written recipe" is the winning prompt with memorised content deleted (01). It does not test a human who never ran the optimiser. Its own gain over seed has an interval that includes zero.
-- "Memorised content earns no reward" compares best with seed. The direct with/without comparison is +0.036 [-0.021, +0.096] (12), which is inconclusive.
+- "Memorised content earns no reward" compares best with seed. The direct with/without comparison is +0.036 [-0.021, +0.096] (13), which is inconclusive.
 
 One agent, one corpus, same-family judges. No affiliations listed.
 
 ## 2610.26020: GEPA and SkillOpt on two local models
-Not a few-case study: 150 train, 100 validation, one run per cell (06, 11). Start: one-line prompts. MATH-500: exact match 0.852 to 0.908 and 0.828 to 0.904 (08). The DeepSeek audit: 12 of 18 fixes were missing boxed answers and 6 were format mismatches (07). HotpotQA: GEPA gave nothing (seed retained on Qwen) and the manual prompt was worse (09). Cost: 430 to 1220 metric calls, 6 to 13 hours; MATH total tokens +63% (10). The +4.36 quoted by scouts is composite score, not exact match. Its noise formula, sigma/sqrt(n) x sqrt(2 ln k), is the authors' heuristic, not a tested gate.
+Not a few-case study: 150 train, 100 validation, one run per cell (12). Start: one-line prompts. MATH-500: exact match 0.852 to 0.908 and 0.828 to 0.904 (07). The DeepSeek audit: 12 of 18 fixes were missing boxed answers and 6 were format mismatches (06). HotpotQA: GEPA gave nothing (seed retained on Qwen) and the manual prompt was worse (08). Cost: 430 to 1220 metric calls, 6 to 13 hours; MATH total tokens +63% (09). The +4.36 quoted by scouts is composite score, not exact match. Its noise formula, sigma/sqrt(n) x sqrt(2 ln k), is the authors' heuristic, not a tested gate.
 
 ## 2510.04618 (ACE), without labels
-AppWorld: +14.8 with execution success/failure as signal. Finance: from +15.5 to -3.4; Dynamic Cheatsheet -2.4 and -5.0 (13, 14 or as listed). GEPA was not run without labels. Not few-case.
+AppWorld: +14.8 with execution success/failure as signal. Finance: from +15.5 to -3.4; Dynamic Cheatsheet -2.4 and -5.0 (10, 11). GEPA was not run without labels. Not few-case.
 
 ## Under which conditions a gain survived (Our reading)
 A clear fault in the starting prompt that the scorer can name: output format, unverified citations. Feedback saying which criterion failed. Few candidates, or a test large enough to check. Gains did not appear where the short prompt already did the job (HotpotQA), or where feedback was a bare score.
