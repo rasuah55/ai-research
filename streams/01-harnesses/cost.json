@@ -211,18 +211,18 @@
     {
      "job": "Headless DeepSeek workers under Claude Code",
      "kind": "scout",
-     "turns": 45,
+     "turns": 46,
      "start_tokens": 7873,
-     "largest": 113201,
-     "fresh": 90,
-     "written": 107174,
-     "reread": 3242159,
-     "out": 32135,
+     "largest": 113874,
+     "fresh": 92,
+     "written": 107847,
+     "reread": 3355358,
+     "out": 32902,
      "searches": 7,
-     "tool_calls": 79,
-     "usd": 0.1953,
+     "tool_calls": 80,
+     "usd": 0.2033,
      "model": "haiku",
-     "minutes": 5.9
+     "minutes": 6.0
     },
     {
      "job": "Ablations: subagents and planning",
@@ -398,21 +398,21 @@
      "tool_calls": 71,
      "usd": 0.2618,
      "model": "haiku",
-     "minutes": 12.0
+     "minutes": 12.3
     },
     {
      "job": "Noise and statistics in harness tests",
      "kind": "scout",
-     "turns": 29,
+     "turns": 30,
      "start_tokens": 7756,
-     "largest": 64750,
-     "fresh": 58,
-     "written": 64748,
-     "reread": 1137809,
-     "out": 15351,
+     "largest": 67687,
+     "fresh": 60,
+     "written": 67685,
+     "reread": 1202557,
+     "out": 15553,
      "searches": 2,
-     "tool_calls": 32,
-     "usd": 0.0472,
+     "tool_calls": 33,
+     "usd": 0.0483,
      "model": "haiku",
      "minutes": 12.3
     },
@@ -462,12 +462,12 @@
      "tool_calls": 50,
      "usd": 0.0687,
      "model": "haiku",
-     "minutes": 12.2
+     "minutes": 12.3
     }
    ]
   }
  },
- "usd_total": 8.44,
+ "usd_total": 8.45,
  "helpers_total": 28,
  "usd_by_model": {
   "opus": 3.1,
