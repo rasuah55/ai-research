@@ -22,17 +22,19 @@ check
 commit() { if [ -s .git/trailer.txt ]; then git commit -q -m "$1" -m "$(cat .git/trailer.txt)"; else git commit -q -m "$1" -m "Co-Authored-By: Claude <noreply@anthropic.com>"; fi; }
 git diff --cached --quiet || commit "$msg"
 if [ "${AUTOSAVE:-}" = 1 ] && git diff --quiet "origin/$target" HEAD 2>/dev/null; then exit 0; fi
+onto() {   # git can't merge (history cleaned, shallow copy): take GitHub's version of everything, and our own stream folder as it is here
+  local mine; mine=$(ls -d streams/"$(cat .git/stream 2>/dev/null || echo none)"-* 2>/dev/null | head -1)
+  [ -n "$mine" ] || return 1
+  git reset -q --soft "origin/$target" && git checkout -q "origin/$target" -- . ":(exclude)$mine" && git add -A -- "$mine" && check
+  git diff --cached --quiet || commit "$msg"
+}
 for i in 1 2 3 4 5 6; do
   git fetch -q origin "$target" 2>/dev/null
-  if git rev-parse -q --verify "origin/$target" >/dev/null && ! git merge-base "origin/$target" HEAD >/dev/null 2>&1; then
-    # The history on GitHub was cleaned. Move onto it: our own stream folder stays as it is here, all else comes from there.
-    mine=$(ls -d streams/"$(cat .git/stream 2>/dev/null || echo none)"-* 2>/dev/null | head -1)
-    git reset -q --soft "origin/$target"
-    if [ -n "$mine" ]; then git checkout -q "origin/$target" -- . ":(exclude)$mine"; git add -A -- "$mine"; check; else git checkout -q "origin/$target" -- .; fi
-    git diff --cached --quiet || commit "Carry on after the history was cleaned"
-  fi
-  if git rev-parse -q --verify "origin/$target" >/dev/null && ! git merge-base --is-ancestor "origin/$target" HEAD; then
-    git merge -q --no-edit -m "Bring in other sessions' work" "origin/$target" >/dev/null 2>&1 || { git merge --abort 2>/dev/null; echo "Merge failed: two sessions changed the same file. Work is committed here but not pushed."; exit "${SAVE_FAIL_CODE:-1}"; }
+  if git rev-parse -q --verify "origin/$target" >/dev/null && ! git merge-base --is-ancestor "origin/$target" HEAD 2>/dev/null; then
+    if ! why=$(git merge -q --no-edit -m "Bring in other sessions' work" "origin/$target" 2>&1); then
+      git merge --abort 2>/dev/null
+      onto || { echo "Merge failed: $(echo "$why" | tail -1). Work is committed here but not pushed."; exit "${SAVE_FAIL_CODE:-1}"; }
+    fi
   fi
   made=0
   [ "${AUTOSAVE:-}" = 1 ] || python3 tools/track.py build   # small automatic saves leave the tracker page alone
