@@ -1,9 +1,10 @@
 {
  "id": "03",
  "title": "Improvement by repetition in maths and computer science",
- "status": "waiting",
- "step": "",
- "next": "start",
- "headline": "",
- "updated": ""
+ "status": "running",
+ "step": "scouting; simulations done",
+ "next": "take stock of wave 1, then readers",
+ "headline": "A cheap-worker chain loses quality only through wrong answers its check lets pass",
+ "updated": "2026-12-23 22:47",
+ "started": "2026-12-23 22:44"
 }
