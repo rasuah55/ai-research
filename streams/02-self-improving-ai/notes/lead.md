@@ -10,3 +10,4 @@
 - Three runs per case helps more than a stricter rule: 20 edits in a row at n=7 gives +13.7 (10% end worse) against +8.2 (23%) with one run.
 - Accepting everything loses about 10 points. "p<0.05" almost never fires under 30 cases. "No new breaks" (P6 read literally) blocks nearly all good edits at n=30 because noise alone breaks a case.
 - Todo: check it holds with a pessimistic mix of edits (few helpful) and cost in runs. Label it a model, not evidence.
+- Reran with a harsh mix (5% of edits help, 25% hurt). At 7 cases NO rule improves the library over 20 edits (best +0.7 points, 42% end worse); at 30 cases with 3 runs, +4.7. So where edits come from (a real observed failure or not) matters more than the gate, and the best rule depends on how good the edits are. Outputs: analysis/sim_{even,harsh}_{1,2,3}.out. The numbers above came from the first run; re-quote from sim_even_*.out.
