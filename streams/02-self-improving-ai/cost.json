@@ -2,16 +2,16 @@
  "parts": {
   "3c7893": {
    "lead": {
-    "turns": 21,
+    "turns": 22,
     "start_tokens": 84043,
-    "largest": 173142,
-    "fresh": 53,
-    "written": 111799,
-    "reread": 2988512,
-    "out": 18157,
+    "largest": 174211,
+    "fresh": 55,
+    "written": 112870,
+    "reread": 3161650,
+    "out": 18281,
     "searches": 0,
     "tool_calls": 36,
-    "usd": 1.8554,
+    "usd": 1.9011,
     "model": "opus",
     "minutes": 14.3
    },
@@ -99,16 +99,16 @@
     {
      "job": "Harness evolution held-out gains B",
      "kind": "scout",
-     "turns": 37,
+     "turns": 38,
      "start_tokens": 7842,
-     "largest": 91922,
-     "fresh": 74,
-     "written": 85895,
-     "reread": 1807573,
-     "out": 24701,
+     "largest": 92787,
+     "fresh": 76,
+     "written": 86760,
+     "reread": 1899493,
+     "out": 24986,
      "searches": 1,
-     "tool_calls": 49,
-     "usd": 0.0512,
+     "tool_calls": 50,
+     "usd": 0.0523,
      "model": "haiku",
      "minutes": 11.5
     },
@@ -206,7 +206,7 @@
      "tool_calls": 38,
      "usd": 0.1017,
      "model": "haiku",
-     "minutes": 9.9
+     "minutes": 11.5
     },
     {
      "job": "Gain per round curves",
@@ -270,23 +270,23 @@
      "tool_calls": 21,
      "usd": 0.013,
      "model": "haiku",
-     "minutes": 10.9
+     "minutes": 11.5
     },
     {
      "job": "Improving the improver, compounding",
      "kind": "scout",
-     "turns": 41,
+     "turns": 42,
      "start_tokens": 7771,
-     "largest": 101844,
-     "fresh": 82,
-     "written": 95817,
-     "reread": 2469289,
-     "out": 24341,
+     "largest": 102821,
+     "fresh": 84,
+     "written": 96794,
+     "reread": 2571131,
+     "out": 24649,
      "searches": 2,
-     "tool_calls": 56,
-     "usd": 0.0794,
+     "tool_calls": 58,
+     "usd": 0.0859,
      "model": "haiku",
-     "minutes": 11.4
+     "minutes": 11.5
     },
     {
      "job": "Negative results and failed replications",
@@ -307,11 +307,11 @@
    ]
   }
  },
- "usd_total": 3.21,
+ "usd_total": 3.26,
  "helpers_total": 18,
  "usd_by_model": {
-  "opus": 1.86,
-  "haiku": 1.34
+  "opus": 1.9,
+  "haiku": 1.35
  },
- "usd_lead": 1.86
+ "usd_lead": 1.9
 }
