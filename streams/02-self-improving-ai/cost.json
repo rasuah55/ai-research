@@ -2,18 +2,18 @@
  "parts": {
   "3c7893": {
    "lead": {
-    "turns": 26,
+    "turns": 29,
     "start_tokens": 84043,
     "largest": 175943,
-    "fresh": 63,
-    "written": 174862,
-    "reread": 3499325,
-    "out": 23245,
+    "fresh": 69,
+    "written": 251134,
+    "reread": 3697381,
+    "out": 24697,
     "searches": 0,
-    "tool_calls": 48,
-    "usd": 2.5639,
+    "tool_calls": 54,
+    "usd": 3.2428,
     "model": "opus",
-    "minutes": 17.9
+    "minutes": 282.4
    },
    "helpers": [
     {
@@ -371,12 +371,12 @@
    ]
   }
  },
- "usd_total": 5.58,
+ "usd_total": 6.26,
  "helpers_total": 22,
  "usd_by_model": {
-  "opus": 2.56,
+  "opus": 3.24,
   "haiku": 1.74,
   "sonnet": 1.29
  },
- "usd_lead": 2.56
+ "usd_lead": 3.24
 }
