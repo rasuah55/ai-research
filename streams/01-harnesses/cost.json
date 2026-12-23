@@ -195,16 +195,16 @@
     {
      "job": "Read non-coding harness gains",
      "kind": "reader",
-     "turns": 6,
+     "turns": 7,
      "start_tokens": 9363,
-     "largest": 49172,
-     "fresh": 12,
-     "written": 43537,
-     "reread": 125953,
-     "out": 2182,
+     "largest": 51991,
+     "fresh": 14,
+     "written": 46356,
+     "reread": 175123,
+     "out": 2341,
      "searches": 1,
-     "tool_calls": 13,
-     "usd": 0.1533,
+     "tool_calls": 14,
+     "usd": 0.1668,
      "model": "sonnet",
      "minutes": 0.7
     },
@@ -547,11 +547,11 @@
    ]
   }
  },
- "usd_total": 13.45,
+ "usd_total": 13.46,
  "helpers_total": 33,
  "usd_by_model": {
   "opus": 5.02,
-  "sonnet": 4.44,
+  "sonnet": 4.46,
   "haiku": 3.97
  },
  "usd_lead": 5.02
