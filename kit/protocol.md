@@ -15,7 +15,7 @@ Their order of priorities: money first, then their own attention. What they read
 ## Set up (once per session)
 
 1. The private kit has the person's plan (`plan.md`) and a list of words that must not become public. Your start message says how to get it. Keep both outside the repository. The list goes into `.git/private_words.txt`, where `save.sh` looks for it. Write your own commit attribution lines into `.git/trailer.txt`.
-2. Read your brief, the plan sections it names, and `IDEAS.md`.
+2. Read your brief, the plan sections it names, and `IDEAS.md`. You do not need the code in `tools/` or the helper files in `.claude/`: this page covers them.
 3. If `state.json` says work has started, pick it up: see CLAUDE.md.
 4. `python3 tools/track.py set NN --status running --step "scouting" --next "..."`
 
@@ -33,7 +33,9 @@ Haiku costs about a twentieth of Sonnet, so send scouts freely and readers with 
 
 A brief for a helper has five parts, in 80 to 200 words: the question; why it matters, in one sentence; what is already known, so it isn't repeated; sources to start from; stream number and helper name (for example `05 prompt-compression`), which decide where its files go. The helper already knows the tools and the rules. Narrow questions get good answers from scouts: "What do published ablations say about removing subagents from a coding harness?" works, "Research harnesses" does not.
 
-Do not poll helpers. You are told when each one finishes. Do your own analysis meanwhile. If a helper dies on an error, send it "continue" with SendMessage once, then move on.
+**You are the dearest part of the stream.** Every turn you take re-reads everything in your context, and the first three minutes of a lead cost more than twenty scouts. So take few turns, put independent commands into one call, print only the lines you need, and leave the reading of papers to helpers.
+
+Do not poll helpers. You are told when each one finishes; let several finish before you act, and answer single notices with one short line or nothing. Do your own analysis meanwhile. If a helper dies on an error, send it "continue" with SendMessage once, then move on.
 
 ## Steps
 

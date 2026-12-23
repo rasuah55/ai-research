@@ -8,6 +8,7 @@ target=$(cat .git/save_branch 2>/dev/null || echo main)
 exec 9>>.git/save.lock
 flock -w 100 9 || { echo "Another save is running; it will take these changes with it."; exit 0; }
 git checkout -q -- README.md 2>/dev/null
+[ "${AUTOSAVE:-}" = 1 ] || python3 tools/cost.py 2>/dev/null   # costs from the session's own logs
 git add -A -- . ':!README.md'
 if ! found=$(python3 tools/scrub.py --staged); then
   git reset -q

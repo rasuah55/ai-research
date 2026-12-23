@@ -1,9 +1,10 @@
 {
  "id": "01",
  "title": "Harnesses people have built",
- "status": "waiting",
- "step": "",
- "next": "start",
+ "status": "running",
+ "step": "scouting",
+ "next": "start wave 1 scouts, then take stock with claim.py list 01",
  "headline": "",
- "updated": ""
+ "updated": "2026-12-23 17:58",
+ "started": "2026-12-23 17:58"
 }
