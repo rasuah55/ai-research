@@ -13,7 +13,7 @@
     "tool_calls": 94,
     "usd": 5.9688,
     "model": "opus",
-    "minutes": 21.0
+    "minutes": 21.1
    },
    "helpers": [
     {
@@ -446,7 +446,7 @@
      "tool_calls": 26,
      "usd": 0.4228,
      "model": "sonnet",
-     "minutes": 2.0
+     "minutes": 2.1
     },
     {
      "job": "Small models need what (Sonnet)",
