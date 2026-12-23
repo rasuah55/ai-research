@@ -13,7 +13,7 @@
     "tool_calls": 73,
     "usd": 4.2347,
     "model": "opus",
-    "minutes": 284.6
+    "minutes": 284.8
    },
    "helpers": [
     {
@@ -30,7 +30,7 @@
      "tool_calls": 20,
      "usd": 0.2101,
      "model": "sonnet",
-     "minutes": 2.7
+     "minutes": 2.9
     },
     {
      "job": "Read prompt optimisers with few cases",
@@ -46,7 +46,7 @@
      "tool_calls": 28,
      "usd": 0.3852,
      "model": "sonnet",
-     "minutes": 2.6
+     "minutes": 2.9
     },
     {
      "job": "Harness evolution held-out gains A",
