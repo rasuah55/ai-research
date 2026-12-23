@@ -22,7 +22,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 | 12 | [Finding what normal search misses](streams/12-finding-what-search-misses/) | Waiting |  |  |  |  |
 | 13 | [Knowing whether it works, and when to stop](streams/13-does-it-work-when-to-stop/) | Waiting |  |  |  |  |
 | 14 | [Choosing the proof before the work](streams/14-proof-before-work/) | Waiting |  |  |  |  |
-| 15 | [Checking our own findings](streams/15-checking/) | **Running** | eight checkers reading |  |  | 2026-12-23 22:49 |
+| 15 | [Checking our own findings](streams/15-checking/) | **Running** | re-checking disputed findings |  |  | 2026-12-23 22:51 |
 
 ## Latest finding per topic
 
