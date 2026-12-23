@@ -19,16 +19,16 @@
     {
      "job": "Worker reports: quotes versus summaries",
      "kind": "digger",
-     "turns": 1,
+     "turns": 2,
      "start_tokens": 9943,
-     "largest": 9943,
-     "fresh": 2,
-     "written": 3762,
-     "reread": 6179,
-     "out": 498,
+     "largest": 13502,
+     "fresh": 4,
+     "written": 7321,
+     "reread": 16120,
+     "out": 688,
      "searches": 0,
-     "tool_calls": 3,
-     "usd": 0.015,
+     "tool_calls": 4,
+     "usd": 0.0268,
      "model": "sonnet",
      "minutes": 1.4
     },
@@ -67,18 +67,18 @@
     {
      "job": "Shorthand and compact notations",
      "kind": "reader",
-     "turns": 7,
+     "turns": 9,
      "start_tokens": 9334,
-     "largest": 43881,
-     "fresh": 14,
-     "written": 38246,
-     "reread": 123605,
-     "out": 2403,
+     "largest": 57266,
+     "fresh": 18,
+     "written": 51631,
+     "reread": 218522,
+     "out": 2805,
      "searches": 0,
-     "tool_calls": 13,
-     "usd": 0.132,
+     "tool_calls": 16,
+     "usd": 0.179,
      "model": "sonnet",
-     "minutes": 1.4
+     "minutes": 1.5
     },
     {
      "job": "Memory systems versus full text",
@@ -206,7 +206,7 @@
      "tool_calls": 20,
      "usd": 0.1578,
      "model": "sonnet",
-     "minutes": 1.4
+     "minutes": 1.5
     },
     {
      "job": "What compression loses first",
@@ -275,34 +275,34 @@
     {
      "job": "Long sessions and self-managed context",
      "kind": "reader",
-     "turns": 4,
+     "turns": 5,
      "start_tokens": 9360,
-     "largest": 23906,
-     "fresh": 8,
-     "written": 18271,
-     "reread": 49712,
-     "out": 1079,
+     "largest": 49112,
+     "fresh": 10,
+     "written": 43477,
+     "reread": 73616,
+     "out": 3006,
      "searches": 0,
-     "tool_calls": 10,
-     "usd": 0.0615,
+     "tool_calls": 13,
+     "usd": 0.1461,
      "model": "sonnet",
-     "minutes": 1.3
+     "minutes": 1.5
     },
     {
      "job": "Rules lost when context is shortened",
      "kind": "reader",
-     "turns": 6,
+     "turns": 7,
      "start_tokens": 9381,
-     "largest": 44398,
-     "fresh": 12,
-     "written": 38763,
-     "reread": 126183,
-     "out": 1549,
+     "largest": 48700,
+     "fresh": 14,
+     "written": 43065,
+     "reread": 170579,
+     "out": 2744,
      "searches": 0,
-     "tool_calls": 12,
-     "usd": 0.125,
+     "tool_calls": 16,
+     "usd": 0.1522,
      "model": "sonnet",
-     "minutes": 1.3
+     "minutes": 1.5
     },
     {
      "job": "Masking versus summarising in agents",
@@ -435,11 +435,11 @@
    ]
   }
  },
- "usd_total": 6.26,
+ "usd_total": 6.43,
  "helpers_total": 26,
  "usd_by_model": {
   "opus": 3.27,
-  "sonnet": 1.41,
+  "sonnet": 1.6,
   "haiku": 1.56
  },
  "usd_lead": 3.27
