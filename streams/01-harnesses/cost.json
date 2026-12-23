@@ -147,18 +147,18 @@
     {
      "job": "Finish-too-early and missed evidence",
      "kind": "scout",
-     "turns": 18,
+     "turns": 19,
      "start_tokens": 7752,
-     "largest": 60094,
-     "fresh": 36,
-     "written": 61817,
-     "reread": 609380,
-     "out": 12336,
-     "searches": 2,
-     "tool_calls": 30,
-     "usd": 0.04,
+     "largest": 64491,
+     "fresh": 38,
+     "written": 66214,
+     "reread": 669472,
+     "out": 14000,
+     "searches": 4,
+     "tool_calls": 33,
+     "usd": 0.062,
      "model": "haiku",
-     "minutes": 12.4
+     "minutes": 12.5
     },
     {
      "job": "Long-running work evidence",
@@ -243,18 +243,18 @@
     {
      "job": "Instruction and memory files evidence",
      "kind": "scout",
-     "turns": 27,
+     "turns": 30,
      "start_tokens": 7723,
-     "largest": 54926,
-     "fresh": 54,
-     "written": 54924,
-     "reread": 830645,
-     "out": 13588,
+     "largest": 58229,
+     "fresh": 60,
+     "written": 58227,
+     "reread": 999451,
+     "out": 14382,
      "searches": 1,
-     "tool_calls": 30,
-     "usd": 0.032,
+     "tool_calls": 33,
+     "usd": 0.0345,
      "model": "haiku",
-     "minutes": 12.4
+     "minutes": 12.5
     },
     {
      "job": "What Claude Code gives by configuration",
@@ -355,18 +355,18 @@
     {
      "job": "Negative results on harnesses",
      "kind": "scout",
-     "turns": 10,
+     "turns": 11,
      "start_tokens": 7795,
-     "largest": 53422,
-     "fresh": 20,
-     "written": 55188,
-     "reread": 273747,
-     "out": 10796,
-     "searches": 0,
-     "tool_calls": 23,
-     "usd": 0.015,
+     "largest": 54656,
+     "fresh": 22,
+     "written": 56422,
+     "reread": 327167,
+     "out": 11227,
+     "searches": 1,
+     "tool_calls": 25,
+     "usd": 0.0259,
      "model": "haiku",
-     "minutes": 12.2
+     "minutes": 12.5
     },
     {
      "job": "Small models need what (Sonnet)",
@@ -387,32 +387,32 @@
     {
      "job": "Big harness swings (Haiku)",
      "kind": "scout",
-     "turns": 47,
+     "turns": 48,
      "start_tokens": 7808,
-     "largest": 125703,
-     "fresh": 94,
-     "written": 125701,
-     "reread": 3275097,
-     "out": 30998,
+     "largest": 126688,
+     "fresh": 96,
+     "written": 126686,
+     "reread": 3400798,
+     "out": 31874,
      "searches": 11,
-     "tool_calls": 72,
-     "usd": 0.2693,
+     "tool_calls": 73,
+     "usd": 0.2784,
      "model": "haiku",
-     "minutes": 12.4
+     "minutes": 12.5
     },
     {
      "job": "Noise and statistics in harness tests",
      "kind": "scout",
-     "turns": 30,
+     "turns": 31,
      "start_tokens": 7756,
-     "largest": 67687,
-     "fresh": 60,
-     "written": 67685,
-     "reread": 1202557,
-     "out": 15553,
+     "largest": 69401,
+     "fresh": 62,
+     "written": 69399,
+     "reread": 1270242,
+     "out": 16568,
      "searches": 2,
-     "tool_calls": 33,
-     "usd": 0.0483,
+     "tool_calls": 34,
+     "usd": 0.0497,
      "model": "haiku",
      "minutes": 12.4
     },
@@ -446,7 +446,7 @@
      "tool_calls": 67,
      "usd": 0.2315,
      "model": "haiku",
-     "minutes": 12.2
+     "minutes": 12.5
     },
     {
      "job": "Ablations: verification and retries",
@@ -467,12 +467,12 @@
    ]
   }
  },
- "usd_total": 8.58,
+ "usd_total": 8.62,
  "helpers_total": 28,
  "usd_by_model": {
   "opus": 3.22,
   "sonnet": 2.53,
-  "haiku": 2.83
+  "haiku": 2.88
  },
  "usd_lead": 3.22
 }
