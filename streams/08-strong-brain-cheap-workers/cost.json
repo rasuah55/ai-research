@@ -2,18 +2,18 @@
  "parts": {
   "2284cf": {
    "lead": {
-    "turns": 35,
+    "turns": 36,
     "start_tokens": 84180,
     "largest": 174484,
-    "fresh": 68,
-    "written": 178309,
-    "reread": 4679222,
-    "out": 25796,
+    "fresh": 70,
+    "written": 178737,
+    "reread": 4806494,
+    "out": 26295,
     "searches": 0,
     "tool_calls": 51,
-    "usd": 2.8785,
+    "usd": 2.9174,
     "model": "opus",
-    "minutes": 12.4
+    "minutes": 12.5
    },
    "helpers": [
     {
@@ -78,7 +78,7 @@
      "tool_calls": 27,
      "usd": 0.016,
      "model": "haiku",
-     "minutes": 10.6
+     "minutes": 10.9
     },
     {
      "job": "Negative results on the split",
@@ -190,7 +190,7 @@
      "tool_calls": 14,
      "usd": 0.0089,
      "model": "haiku",
-     "minutes": 9.9
+     "minutes": 10.9
     },
     {
      "job": "Vendor subagent cost tests",
@@ -211,16 +211,16 @@
     {
      "job": "Strong model as offline compiler",
      "kind": "scout",
-     "turns": 23,
+     "turns": 24,
      "start_tokens": 7747,
-     "largest": 70855,
-     "fresh": 46,
-     "written": 64828,
-     "reread": 842712,
-     "out": 16051,
+     "largest": 72803,
+     "fresh": 48,
+     "written": 66776,
+     "reread": 913565,
+     "out": 16606,
      "searches": 2,
-     "tool_calls": 41,
-     "usd": 0.0446,
+     "tool_calls": 43,
+     "usd": 0.0458,
      "model": "haiku",
      "minutes": 10.8
     },
@@ -259,18 +259,18 @@
     {
      "job": "Task briefs and handoff failures",
      "kind": "scout",
-     "turns": 17,
+     "turns": 18,
      "start_tokens": 7739,
-     "largest": 83404,
-     "fresh": 34,
-     "written": 77377,
-     "reread": 739743,
-     "out": 16777,
+     "largest": 85132,
+     "fresh": 36,
+     "written": 79105,
+     "reread": 823145,
+     "out": 18373,
      "searches": 6,
-     "tool_calls": 41,
-     "usd": 0.0855,
+     "tool_calls": 43,
+     "usd": 0.0873,
      "model": "haiku",
-     "minutes": 10.8
+     "minutes": 10.9
     },
     {
      "job": "Effort setting vs output caps",
@@ -307,18 +307,18 @@
     {
      "job": "Code checks and missed-evidence rules",
      "kind": "scout",
-     "turns": 28,
+     "turns": 30,
      "start_tokens": 7694,
-     "largest": 80958,
-     "fresh": 56,
-     "written": 74931,
-     "reread": 1217829,
-     "out": 18368,
+     "largest": 84501,
+     "fresh": 60,
+     "written": 78474,
+     "reread": 1382001,
+     "out": 19254,
      "searches": 6,
-     "tool_calls": 47,
-     "usd": 0.0907,
+     "tool_calls": 50,
+     "usd": 0.0933,
      "model": "haiku",
-     "minutes": 10.8
+     "minutes": 10.9
     },
     {
      "job": "Advisor strategy evidence",
@@ -371,11 +371,11 @@
    ]
   }
  },
- "usd_total": 5.01,
+ "usd_total": 5.05,
  "helpers_total": 22,
  "usd_by_model": {
-  "opus": 2.88,
-  "haiku": 2.12
+  "opus": 2.92,
+  "haiku": 2.13
  },
- "usd_lead": 2.88
+ "usd_lead": 2.92
 }
