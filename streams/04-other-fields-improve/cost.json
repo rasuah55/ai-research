@@ -211,16 +211,16 @@
     {
      "job": "Explore/exploit, organisational learning",
      "kind": "scout",
-     "turns": 37,
+     "turns": 38,
      "start_tokens": 7771,
-     "largest": 85107,
-     "fresh": 74,
-     "written": 79080,
-     "reread": 1987816,
-     "out": 23751,
+     "largest": 88126,
+     "fresh": 76,
+     "written": 82099,
+     "reread": 2072921,
+     "out": 24192,
      "searches": 12,
-     "tool_calls": 60,
-     "usd": 0.1616,
+     "tool_calls": 61,
+     "usd": 0.1631,
      "model": "haiku",
      "minutes": 9.4
     },
@@ -286,21 +286,21 @@
      "tool_calls": 49,
      "usd": 0.0898,
      "model": "haiku",
-     "minutes": 9.3
+     "minutes": 9.4
     },
     {
      "job": "Medicine: audit, PDSA, I-PASS",
      "kind": "scout",
-     "turns": 48,
+     "turns": 49,
      "start_tokens": 7751,
-     "largest": 83956,
-     "fresh": 96,
-     "written": 77929,
-     "reread": 2400972,
-     "out": 22112,
+     "largest": 84489,
+     "fresh": 98,
+     "written": 78462,
+     "reread": 2484926,
+     "out": 22319,
      "searches": 7,
-     "tool_calls": 60,
-     "usd": 0.1148,
+     "tool_calls": 61,
+     "usd": 0.1158,
      "model": "haiku",
      "minutes": 9.4
     },
@@ -339,27 +339,27 @@
     {
      "job": "Quality programme failure rates",
      "kind": "scout",
-     "turns": 59,
+     "turns": 60,
      "start_tokens": 7756,
-     "largest": 101341,
-     "fresh": 118,
-     "written": 95314,
-     "reread": 3533994,
-     "out": 30209,
+     "largest": 102599,
+     "fresh": 120,
+     "written": 96572,
+     "reread": 3635333,
+     "out": 30591,
      "searches": 6,
-     "tool_calls": 70,
-     "usd": 0.1332,
+     "tool_calls": 71,
+     "usd": 0.14,
      "model": "haiku",
      "minutes": 9.4
     }
    ]
   }
  },
- "usd_total": 5.16,
+ "usd_total": 5.17,
  "helpers_total": 21,
  "usd_by_model": {
   "opus": 2.46,
-  "haiku": 2.67
+  "haiku": 2.69
  },
  "usd_lead": 2.46
 }
