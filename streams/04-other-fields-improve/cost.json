@@ -2,35 +2,35 @@
  "parts": {
   "610359": {
    "lead": {
-    "turns": 32,
+    "turns": 33,
     "start_tokens": 84094,
     "largest": 172846,
-    "fresh": 71,
-    "written": 166703,
-    "reread": 3346782,
-    "out": 21343,
+    "fresh": 73,
+    "written": 167810,
+    "reread": 3428611,
+    "out": 21377,
     "searches": 0,
     "tool_calls": 51,
-    "usd": 2.4301,
+    "usd": 2.456,
     "model": "opus",
-    "minutes": 10.7
+    "minutes": 10.9
    },
    "helpers": [
     {
      "job": "Learning curves and forgetting",
      "kind": "scout",
-     "turns": 62,
+     "turns": 64,
      "start_tokens": 7739,
      "largest": 97118,
-     "fresh": 124,
-     "written": 104773,
-     "reread": 3243574,
-     "out": 29705,
+     "fresh": 128,
+     "written": 107122,
+     "reread": 3284299,
+     "out": 31873,
      "searches": 7,
-     "tool_calls": 67,
-     "usd": 0.1304,
+     "tool_calls": 69,
+     "usd": 0.1322,
      "model": "haiku",
-     "minutes": 9.2
+     "minutes": 9.4
     },
     {
      "job": "Debriefs, incident reports, HRO",
@@ -51,18 +51,18 @@
     {
      "job": "Control theory and cybernetics",
      "kind": "scout",
-     "turns": 26,
+     "turns": 27,
      "start_tokens": 7737,
-     "largest": 59463,
-     "fresh": 52,
-     "written": 53436,
-     "reread": 933723,
-     "out": 13853,
+     "largest": 60714,
+     "fresh": 54,
+     "written": 54687,
+     "reread": 993184,
+     "out": 15081,
      "searches": 6,
-     "tool_calls": 41,
-     "usd": 0.0829,
+     "tool_calls": 42,
+     "usd": 0.0843,
      "model": "haiku",
-     "minutes": 9.2
+     "minutes": 9.3
     },
     {
      "job": "Biology: error threshold, selection",
@@ -211,18 +211,18 @@
     {
      "job": "Explore/exploit, organisational learning",
      "kind": "scout",
-     "turns": 36,
+     "turns": 37,
      "start_tokens": 7771,
-     "largest": 84450,
-     "fresh": 72,
-     "written": 78423,
-     "reread": 1903368,
-     "out": 23172,
-     "searches": 10,
-     "tool_calls": 58,
-     "usd": 0.1404,
+     "largest": 85107,
+     "fresh": 74,
+     "written": 79080,
+     "reread": 1987816,
+     "out": 23751,
+     "searches": 12,
+     "tool_calls": 60,
+     "usd": 0.1616,
      "model": "haiku",
-     "minutes": 9.2
+     "minutes": 9.4
     },
     {
      "job": "Military lessons learned systems",
@@ -259,34 +259,34 @@
     {
      "job": "Guideline upkeep and de-implementation",
      "kind": "scout",
-     "turns": 42,
+     "turns": 44,
      "start_tokens": 7742,
-     "largest": 72206,
-     "fresh": 84,
-     "written": 66179,
-     "reread": 1886854,
-     "out": 21934,
+     "largest": 76674,
+     "fresh": 88,
+     "written": 70647,
+     "reread": 2033966,
+     "out": 22808,
      "searches": 3,
-     "tool_calls": 53,
-     "usd": 0.0681,
+     "tool_calls": 55,
+     "usd": 0.0706,
      "model": "haiku",
-     "minutes": 9.2
+     "minutes": 9.4
     },
     {
      "job": "Practice, feedback, expertise reversal",
      "kind": "scout",
-     "turns": 30,
+     "turns": 31,
      "start_tokens": 7787,
-     "largest": 63845,
-     "fresh": 60,
-     "written": 57818,
-     "reread": 1211398,
-     "out": 18512,
-     "searches": 5,
-     "tool_calls": 47,
-     "usd": 0.0786,
+     "largest": 65493,
+     "fresh": 62,
+     "written": 59466,
+     "reread": 1275241,
+     "out": 19216,
+     "searches": 6,
+     "tool_calls": 49,
+     "usd": 0.0898,
      "model": "haiku",
-     "minutes": 9.2
+     "minutes": 9.3
     },
     {
      "job": "Medicine: audit, PDSA, I-PASS",
@@ -302,7 +302,7 @@
      "tool_calls": 60,
      "usd": 0.1148,
      "model": "haiku",
-     "minutes": 8.9
+     "minutes": 9.4
     },
     {
      "job": "Adaptive, N-of-1, few-case testing",
@@ -339,27 +339,27 @@
     {
      "job": "Quality programme failure rates",
      "kind": "scout",
-     "turns": 57,
+     "turns": 59,
      "start_tokens": 7756,
-     "largest": 98207,
-     "fresh": 114,
-     "written": 92180,
-     "reread": 3334896,
-     "out": 29570,
+     "largest": 101341,
+     "fresh": 118,
+     "written": 95314,
+     "reread": 3533994,
+     "out": 30209,
      "searches": 6,
-     "tool_calls": 68,
-     "usd": 0.1197,
+     "tool_calls": 70,
+     "usd": 0.1332,
      "model": "haiku",
-     "minutes": 9.2
+     "minutes": 9.4
     }
    ]
   }
  },
- "usd_total": 5.08,
+ "usd_total": 5.16,
  "helpers_total": 21,
  "usd_by_model": {
-  "opus": 2.43,
-  "haiku": 2.63
+  "opus": 2.46,
+  "haiku": 2.67
  },
- "usd_lead": 2.43
+ "usd_lead": 2.46
 }
