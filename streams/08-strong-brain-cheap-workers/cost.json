@@ -2,18 +2,18 @@
  "parts": {
   "2284cf": {
    "lead": {
-    "turns": 25,
+    "turns": 26,
     "start_tokens": 84180,
-    "largest": 173496,
-    "fresh": 50,
-    "written": 111038,
-    "reread": 3513928,
-    "out": 20213,
+    "largest": 174484,
+    "fresh": 51,
+    "written": 112027,
+    "reread": 3687422,
+    "out": 20473,
     "searches": 0,
     "tool_calls": 42,
-    "usd": 1.9955,
+    "usd": 2.0434,
     "model": "opus",
-    "minutes": 9.4
+    "minutes": 9.6
    },
    "helpers": [
     {
@@ -30,7 +30,7 @@
      "tool_calls": 56,
      "usd": 0.0998,
      "model": "haiku",
-     "minutes": 7.8
+     "minutes": 7.9
     },
     {
      "job": "Orchestrator with cheap workers papers",
@@ -83,34 +83,34 @@
     {
      "job": "Negative results on the split",
      "kind": "scout",
-     "turns": 20,
+     "turns": 21,
      "start_tokens": 7755,
-     "largest": 71026,
-     "fresh": 40,
-     "written": 64999,
-     "reread": 857604,
-     "out": 16049,
+     "largest": 73039,
+     "fresh": 42,
+     "written": 67012,
+     "reread": 928628,
+     "out": 16670,
      "searches": 7,
-     "tool_calls": 41,
-     "usd": 0.0947,
+     "tool_calls": 42,
+     "usd": 0.096,
      "model": "haiku",
-     "minutes": 7.7
+     "minutes": 8.0
     },
     {
      "job": "Minions matched comparisons",
      "kind": "scout",
-     "turns": 31,
+     "turns": 32,
      "start_tokens": 7733,
-     "largest": 92568,
-     "fresh": 62,
-     "written": 86541,
-     "reread": 1562323,
-     "out": 24994,
+     "largest": 95257,
+     "fresh": 64,
+     "written": 89230,
+     "reread": 1654889,
+     "out": 25437,
      "searches": 4,
-     "tool_calls": 39,
-     "usd": 0.0789,
+     "tool_calls": 40,
+     "usd": 0.0804,
      "model": "haiku",
-     "minutes": 7.8
+     "minutes": 7.9
     },
     {
      "job": "Cursor planner-worker posts",
@@ -227,18 +227,18 @@
     {
      "job": "Management, delegation, span of control",
      "kind": "scout",
-     "turns": 32,
+     "turns": 33,
      "start_tokens": 7725,
-     "largest": 68503,
-     "fresh": 64,
-     "written": 62476,
-     "reread": 1293477,
-     "out": 17689,
+     "largest": 69069,
+     "fresh": 66,
+     "written": 63042,
+     "reread": 1361978,
+     "out": 17937,
      "searches": 2,
-     "tool_calls": 42,
-     "usd": 0.0496,
+     "tool_calls": 43,
+     "usd": 0.0505,
      "model": "haiku",
-     "minutes": 7.8
+     "minutes": 7.9
     },
     {
      "job": "Anthropic multi-agent and long-running posts",
@@ -307,18 +307,18 @@
     {
      "job": "Code checks and missed-evidence rules",
      "kind": "scout",
-     "turns": 15,
+     "turns": 16,
      "start_tokens": 7694,
-     "largest": 48220,
-     "fresh": 30,
-     "written": 42193,
-     "reread": 399123,
-     "out": 9455,
+     "largest": 51222,
+     "fresh": 32,
+     "written": 45195,
+     "reread": 447341,
+     "out": 9881,
      "searches": 2,
-     "tool_calls": 26,
-     "usd": 0.034,
+     "tool_calls": 27,
+     "usd": 0.0351,
      "model": "haiku",
-     "minutes": 7.5
+     "minutes": 8.0
     },
     {
      "job": "Advisor strategy evidence",
@@ -350,7 +350,7 @@
      "tool_calls": 59,
      "usd": 0.1488,
      "model": "haiku",
-     "minutes": 7.8
+     "minutes": 7.9
     },
     {
      "job": "Scaling agent systems and equal-budget tests",
@@ -371,11 +371,11 @@
    ]
   }
  },
- "usd_total": 3.67,
+ "usd_total": 3.73,
  "helpers_total": 22,
  "usd_by_model": {
-  "opus": 2.0,
-  "haiku": 1.65
+  "opus": 2.04,
+  "haiku": 1.67
  },
- "usd_lead": 2.0
+ "usd_lead": 2.04
 }
