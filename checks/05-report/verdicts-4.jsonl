@@ -1,0 +1,4 @@
+{"n": 1, "verdict": "right", "found": "'Claude Code did not auto-compact at its default window for Opus 5.5: its context reached 277k tokens without a cut'; '34 % below the cheapest tested Claude Code setting and 49 % below the default' (ctxagent vs Claude Code, mixed sessions)"}
+{"n": 2, "verdict": "right", "found": "claude-opus-5: 98.0% verbatim quotes, 37.1% fully substantiated; 'rises from a CCR of 37.1% to an SCR of 85.1%' after quotes found in the read sections and checked verbatim"}
+{"n": 3, "verdict": "right", "found": "'18 of the 230 accepted findings (7.8%) are not supported by the evidence they cite' although every quote is genuine (quote-gated security-testing agent)"}
+{"n": 4, "verdict": "right", "found": "Table 5 Opus 5.5 arm B (no context management): peak 426k, success 0.826 vs 0.869, $12.71 vs $10.72; 4.1: Opus loses only a few percent on mixed sessions with management"}
