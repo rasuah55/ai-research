@@ -446,7 +446,7 @@
      "tool_calls": 25,
      "usd": 0.3945,
      "model": "sonnet",
-     "minutes": 1.6
+     "minutes": 1.9
     },
     {
      "job": "Small models need what (Sonnet)",
@@ -494,7 +494,7 @@
      "tool_calls": 64,
      "usd": 0.1814,
      "model": "haiku",
-     "minutes": 18.1
+     "minutes": 18.5
     },
     {
      "job": "Harness effects outside coding",
