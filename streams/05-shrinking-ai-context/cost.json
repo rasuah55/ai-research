@@ -13,7 +13,7 @@
     "tool_calls": 82,
     "usd": 4.9938,
     "model": "opus",
-    "minutes": 293.4
+    "minutes": 293.6
    },
    "helpers": [
     {
@@ -195,18 +195,18 @@
     {
      "job": "Attack quality conclusions",
      "kind": "skeptic",
-     "turns": 31,
+     "turns": 33,
      "start_tokens": 9251,
      "largest": 173955,
-     "fresh": 62,
-     "written": 197757,
-     "reread": 2328609,
-     "out": 19045,
+     "fresh": 66,
+     "written": 204868,
+     "reread": 2402877,
+     "out": 21951,
      "searches": 2,
-     "tool_calls": 59,
-     "usd": 0.9378,
+     "tool_calls": 61,
+     "usd": 0.9921,
      "model": "sonnet",
-     "minutes": 3.4
+     "minutes": 3.7
     },
     {
      "job": "Negative results only",
@@ -467,11 +467,11 @@
    ]
   }
  },
- "usd_total": 12.18,
+ "usd_total": 12.23,
  "helpers_total": 28,
  "usd_by_model": {
   "opus": 4.99,
-  "sonnet": 5.62,
+  "sonnet": 5.67,
   "haiku": 1.56
  },
  "usd_lead": 4.99
