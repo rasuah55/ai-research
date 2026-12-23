@@ -13,7 +13,7 @@
     "tool_calls": 48,
     "usd": 2.6811,
     "model": "opus",
-    "minutes": 11.8
+    "minutes": 11.9
    },
    "helpers": [
     {
@@ -35,34 +35,34 @@
     {
      "job": "Orchestrator with cheap workers papers",
      "kind": "scout",
-     "turns": 21,
+     "turns": 22,
      "start_tokens": 7779,
-     "largest": 71644,
-     "fresh": 42,
-     "written": 65617,
-     "reread": 870290,
-     "out": 17258,
-     "searches": 0,
-     "tool_calls": 31,
-     "usd": 0.0255,
+     "largest": 74584,
+     "fresh": 44,
+     "written": 68557,
+     "reread": 941932,
+     "out": 17813,
+     "searches": 1,
+     "tool_calls": 33,
+     "usd": 0.0369,
      "model": "haiku",
      "minutes": 10.2
     },
     {
      "job": "Prose-first vs strict JSON workers",
      "kind": "scout",
-     "turns": 29,
+     "turns": 30,
      "start_tokens": 7691,
-     "largest": 75599,
-     "fresh": 58,
-     "written": 69572,
-     "reread": 1237996,
-     "out": 16729,
+     "largest": 77666,
+     "fresh": 60,
+     "written": 71639,
+     "reread": 1313593,
+     "out": 16918,
      "searches": 1,
-     "tool_calls": 34,
-     "usd": 0.0394,
+     "tool_calls": 35,
+     "usd": 0.0406,
      "model": "haiku",
-     "minutes": 9.8
+     "minutes": 10.3
     },
     {
      "job": "Escalation: checks vs confidence",
@@ -275,18 +275,18 @@
     {
      "job": "Effort setting vs output caps",
      "kind": "scout",
-     "turns": 49,
+     "turns": 50,
      "start_tokens": 7720,
-     "largest": 151949,
-     "fresh": 98,
-     "written": 145922,
-     "reread": 4235051,
-     "out": 34771,
+     "largest": 154090,
+     "fresh": 100,
+     "written": 148063,
+     "reread": 4386998,
+     "out": 35521,
      "searches": 8,
-     "tool_calls": 63,
-     "usd": 0.3126,
+     "tool_calls": 64,
+     "usd": 0.3234,
      "model": "haiku",
-     "minutes": 10.1
+     "minutes": 10.2
     },
     {
      "job": "Prices, DeepSeek data handling, model scores",
@@ -307,16 +307,16 @@
     {
      "job": "Code checks and missed-evidence rules",
      "kind": "scout",
-     "turns": 25,
+     "turns": 26,
      "start_tokens": 7694,
-     "largest": 73667,
-     "fresh": 50,
-     "written": 67640,
-     "reread": 991315,
-     "out": 15727,
+     "largest": 75648,
+     "fresh": 52,
+     "written": 69621,
+     "reread": 1064980,
+     "out": 15896,
      "searches": 5,
-     "tool_calls": 42,
-     "usd": 0.0762,
+     "tool_calls": 43,
+     "usd": 0.0773,
      "model": "haiku",
      "minutes": 10.2
     },
@@ -355,27 +355,27 @@
     {
      "job": "Scaling agent systems and equal-budget tests",
      "kind": "scout",
-     "turns": 26,
+     "turns": 27,
      "start_tokens": 7723,
-     "largest": 89952,
-     "fresh": 52,
-     "written": 83925,
-     "reread": 1307548,
-     "out": 25190,
+     "largest": 91184,
+     "fresh": 54,
+     "written": 85157,
+     "reread": 1397498,
+     "out": 25654,
      "searches": 0,
-     "tool_calls": 34,
-     "usd": 0.0362,
+     "tool_calls": 35,
+     "usd": 0.0375,
      "model": "haiku",
-     "minutes": 10.2
+     "minutes": 10.3
     }
    ]
   }
  },
- "usd_total": 4.74,
+ "usd_total": 4.77,
  "helpers_total": 22,
  "usd_by_model": {
   "opus": 2.68,
-  "haiku": 2.06
+  "haiku": 2.08
  },
  "usd_lead": 2.68
 }
