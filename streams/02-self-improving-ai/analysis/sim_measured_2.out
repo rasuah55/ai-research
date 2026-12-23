@@ -1,0 +1,14 @@
+
+PART 2. Pick the best of K rewrites on n cases (one run each): seen gain against true gain, points
+n=7   K=1   seen   -1.4   true   -1.2   true gain is negative in   47%
+n=7   K=5   seen   19.3   true    7.3   true gain is negative in   16%
+n=7   K=10  seen   24.1   true    8.9   true gain is negative in   10%
+n=7   K=20  seen   26.7   true    9.7   true gain is negative in    8%
+n=15  K=1   seen   -1.0   true   -0.9   true gain is negative in   46%
+n=15  K=5   seen   16.7   true    9.3   true gain is negative in    9%
+n=15  K=10  seen   20.6   true   10.7   true gain is negative in    4%
+n=15  K=20  seen   23.4   true   11.4   true gain is negative in    2%
+n=30  K=1   seen   -0.9   true   -1.0   true gain is negative in   46%
+n=30  K=5   seen   14.7   true   10.4   true gain is negative in    5%
+n=30  K=10  seen   18.0   true   11.7   true gain is negative in    1%
+n=30  K=20  seen   20.7   true   12.5   true gain is negative in    0%
