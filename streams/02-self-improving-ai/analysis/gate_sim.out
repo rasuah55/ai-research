@@ -1,0 +1,72 @@
+PART 1. One edit at a time. 'good' = true gain above 2 points, 'bad' = true loss above 2 points
+  n runs rule                         accept%  bad among accepted%  good edits kept%  seen gain  true gain
+  7    1 any better score                36.1                 21.4              53.7       23.0        1.7
+  7    1 2+ net wins                     15.9                 17.3              27.6       34.2        2.8
+  7    1 2+ net wins, 0 new breaks       12.3                 16.3              22.4       35.1        3.2
+  7    1 sign test p<0.05                 0.1                  6.8               0.4       72.2        6.8
+  7    1 keep unless worse               60.7                 24.7              78.8       13.7        0.8
+  7    3 any better score                40.7                 16.7              70.9       13.2        2.9
+  7    3 2+ net wins                     12.3                 13.6              24.8       19.6        3.9
+  7    3 2+ net wins, 0 new breaks       10.9                 13.1              22.8       20.0        4.1
+  7    3 sign test p<0.05                 0.1   (almost never fires)
+  7    3 keep unless worse               53.6                 19.6              82.2       10.0        2.0
+ 15    1 any better score                40.1                 18.1              66.4       15.0        2.5
+ 15    1 2+ net wins                     25.3                 15.2              47.7       20.0        3.4
+ 15    1 2+ net wins, 0 new breaks        7.0                 10.9              17.1       23.8        5.4
+ 15    1 sign test p<0.05                 1.9                  6.0               5.6       37.6        7.3
+ 15    1 keep unless worse               55.8                 21.0              81.4       10.8        1.7
+ 15    3 any better score                43.7                 12.9              81.8        9.6        3.5
+ 15    3 2+ net wins                     22.8                 11.1              49.1       12.3        4.5
+ 15    3 2+ net wins, 0 new breaks       11.1                  7.5              29.2       14.2        6.2
+ 15    3 sign test p<0.05                 1.5                  2.6               5.2       23.5        8.9
+ 15    3 keep unless worse               51.4                 14.8              87.1        8.2        2.9
+ 30    1 any better score                42.1                 14.5              76.0       11.1        3.3
+ 30    1 2+ net wins                     32.6                 12.4              65.7       13.4        4.0
+ 30    1 2+ net wins, 0 new breaks        1.3                  3.5               4.6       22.4        9.5
+ 30    1 sign test p<0.05                 4.9                  4.9              15.9       25.0        8.4
+ 30    1 keep unless worse               52.5                 17.0              84.3        8.9        2.5
+ 30    3 any better score                44.6                 10.4              89.0        7.8        4.1
+ 30    3 2+ net wins                     30.4                  8.9              70.5        9.2        5.1
+ 30    3 2+ net wins, 0 new breaks        4.1                  2.6              15.3       14.5       10.0
+ 30    3 sign test p<0.05                 5.3                  2.9              19.8       16.8        9.9
+ 30    3 keep unless worse               49.3                 11.6              91.7        7.0        3.6
+
+PART 2. Pick the best of K rewrites on n cases (one run each): seen gain against true gain, points
+n=7   K=1   seen   -1.2   true   -1.1   true gain is negative in   52%
+n=7   K=5   seen   17.5   true    2.9   true gain is negative in   35%
+n=7   K=10  seen   22.0   true    3.9   true gain is negative in   30%
+n=7   K=20  seen   25.8   true    4.7   true gain is negative in   27%
+n=15  K=1   seen   -1.6   true   -1.4   true gain is negative in   55%
+n=15  K=5   seen   13.7   true    4.5   true gain is negative in   28%
+n=15  K=10  seen   17.5   true    5.9   true gain is negative in   22%
+n=15  K=20  seen   21.0   true    7.3   true gain is negative in   17%
+n=30  K=1   seen   -1.2   true   -1.3   true gain is negative in   54%
+n=30  K=5   seen   11.3   true    5.3   true gain is negative in   23%
+n=30  K=10  seen   14.7   true    7.8   true gain is negative in   16%
+n=30  K=20  seen   17.8   true    9.5   true gain is negative in    9%
+
+PART 3. Twenty edits in a row, one library. True change in pass rate after 20 tries (points), and share of libraries that end worse
+n=7   runs=1 all     change   -9.6   ends worse   61%   edits kept 20.0 of 20
+n=7   runs=1 better  change    8.2   ends worse   23%   edits kept  6.4 of 20
+n=7   runs=1 2net    change    6.5   ends worse   25%   edits kept  2.6 of 20
+n=7   runs=1 2net0   change    5.9   ends worse   27%   edits kept  2.3 of 20
+n=7   runs=3 all     change   -9.7   ends worse   61%   edits kept 20.0 of 20
+n=7   runs=3 better  change   13.7   ends worse   10%   edits kept  7.6 of 20
+n=7   runs=3 2net    change    6.4   ends worse   21%   edits kept  1.9 of 20
+n=7   runs=3 2net0   change    6.3   ends worse   21%   edits kept  1.7 of 20
+n=15  runs=1 all     change  -10.1   ends worse   62%   edits kept 20.0 of 20
+n=15  runs=1 better  change   12.2   ends worse   13%   edits kept  7.3 of 20
+n=15  runs=1 2net    change   11.5   ends worse   14%   edits kept  4.2 of 20
+n=15  runs=1 2net0   change    6.8   ends worse   15%   edits kept  1.6 of 20
+n=15  runs=3 all     change   -9.4   ends worse   60%   edits kept 20.0 of 20
+n=15  runs=3 better  change   16.7   ends worse    6%   edits kept  8.1 of 20
+n=15  runs=3 2net    change   11.8   ends worse   10%   edits kept  3.3 of 20
+n=15  runs=3 2net0   change   10.0   ends worse   11%   edits kept  2.1 of 20
+n=30  runs=1 all     change   -9.5   ends worse   61%   edits kept 20.0 of 20
+n=30  runs=1 better  change   15.6   ends worse    7%   edits kept  7.8 of 20
+n=30  runs=1 2net    change   15.0   ends worse    6%   edits kept  5.4 of 20
+n=30  runs=1 2net0   change    2.7   ends worse    2%   edits kept  0.3 of 20
+n=30  runs=3 all     change   -9.0   ends worse   60%   edits kept 20.0 of 20
+n=30  runs=3 better  change   19.1   ends worse    3%   edits kept  8.3 of 20
+n=30  runs=3 2net    change   16.0   ends worse    4%   edits kept  4.4 of 20
+n=30  runs=3 2net0   change    7.7   ends worse    4%   edits kept  1.1 of 20
