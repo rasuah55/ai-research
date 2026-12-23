@@ -13,24 +13,24 @@
     "tool_calls": 34,
     "usd": 1.504,
     "model": "opus",
-    "minutes": 10.8
+    "minutes": 11.1
    },
    "helpers": [
     {
      "job": "Harness evolution held-out gains A",
      "kind": "scout",
-     "turns": 30,
+     "turns": 32,
      "start_tokens": 7818,
-     "largest": 59976,
-     "fresh": 60,
-     "written": 53949,
-     "reread": 1047211,
-     "out": 15820,
+     "largest": 63574,
+     "fresh": 64,
+     "written": 57547,
+     "reread": 1169547,
+     "out": 16463,
      "searches": 0,
-     "tool_calls": 31,
-     "usd": 0.0251,
+     "tool_calls": 33,
+     "usd": 0.0271,
      "model": "haiku",
-     "minutes": 8.1
+     "minutes": 8.2
     },
     {
      "job": "Ready optimiser tools: needs and cost",
@@ -238,23 +238,23 @@
      "tool_calls": 36,
      "usd": 0.0556,
      "model": "haiku",
-     "minutes": 6.5
+     "minutes": 8.2
     },
     {
      "job": "Few-case optimisation evidence",
      "kind": "scout",
-     "turns": 2,
+     "turns": 3,
      "start_tokens": 7790,
-     "largest": 14148,
-     "fresh": 4,
-     "written": 9884,
-     "reread": 12050,
-     "out": 1083,
+     "largest": 16856,
+     "fresh": 6,
+     "written": 12592,
+     "reread": 26196,
+     "out": 1467,
      "searches": 0,
-     "tool_calls": 5,
-     "usd": 0.0019,
+     "tool_calls": 7,
+     "usd": 0.0026,
      "model": "haiku",
-     "minutes": 6.2
+     "minutes": 8.2
     },
     {
      "job": "Self-correction without outside signal",
