@@ -13,7 +13,7 @@
     "tool_calls": 134,
     "usd": 9.0117,
     "model": "opus",
-    "minutes": 298.1
+    "minutes": 299.2
    },
    "helpers": [
     {
@@ -35,18 +35,18 @@
     {
      "job": "Check packet 5",
      "kind": "checker",
-     "turns": 3,
+     "turns": 14,
      "start_tokens": 7752,
-     "largest": 13878,
-     "fresh": 6,
-     "written": 13876,
-     "reread": 18863,
-     "out": 618,
+     "largest": 66266,
+     "fresh": 30,
+     "written": 66264,
+     "reread": 427085,
+     "out": 7246,
      "searches": 0,
-     "tool_calls": 4,
-     "usd": 0.0428,
+     "tool_calls": 17,
+     "usd": 0.2809,
      "model": "sonnet",
-     "minutes": 0.5
+     "minutes": 1.4
     },
     {
      "job": "Base for brain plus DeepSeek workers",
@@ -275,18 +275,18 @@
     {
      "job": "Check packet 3",
      "kind": "checker",
-     "turns": 2,
+     "turns": 15,
      "start_tokens": 7748,
-     "largest": 13754,
-     "fresh": 4,
-     "written": 13752,
-     "reread": 7746,
-     "out": 406,
+     "largest": 71960,
+     "fresh": 30,
+     "written": 71958,
+     "reread": 565401,
+     "out": 8908,
      "searches": 0,
-     "tool_calls": 3,
-     "usd": 0.0392,
+     "tool_calls": 21,
+     "usd": 0.3256,
      "model": "sonnet",
-     "minutes": 0.4
+     "minutes": 1.5
     },
     {
      "job": "Ablations: subagents and planning",
@@ -403,18 +403,18 @@
     {
      "job": "Check packet 4",
      "kind": "checker",
-     "turns": 3,
+     "turns": 16,
      "start_tokens": 7746,
-     "largest": 15689,
-     "fresh": 6,
-     "written": 15687,
-     "reread": 19827,
-     "out": 598,
+     "largest": 74174,
+     "fresh": 32,
+     "written": 74172,
+     "reread": 591703,
+     "out": 8797,
      "searches": 0,
-     "tool_calls": 4,
-     "usd": 0.0472,
+     "tool_calls": 18,
+     "usd": 0.3326,
      "model": "sonnet",
-     "minutes": 0.5
+     "minutes": 1.5
     },
     {
      "job": "Map vendor coding harnesses",
@@ -467,18 +467,18 @@
     {
      "job": "Check packet 1",
      "kind": "checker",
-     "turns": 3,
+     "turns": 18,
      "start_tokens": 7750,
-     "largest": 19291,
-     "fresh": 6,
-     "written": 19289,
-     "reread": 19685,
-     "out": 749,
+     "largest": 87639,
+     "fresh": 36,
+     "written": 87637,
+     "reread": 874742,
+     "out": 7953,
      "searches": 0,
-     "tool_calls": 6,
-     "usd": 0.0577,
+     "tool_calls": 24,
+     "usd": 0.3862,
      "model": "sonnet",
-     "minutes": 0.5
+     "minutes": 1.5
     },
     {
      "job": "Process packs and their evidence",
@@ -579,18 +579,18 @@
     {
      "job": "Check packet 2",
      "kind": "checker",
-     "turns": 3,
+     "turns": 14,
      "start_tokens": 7754,
-     "largest": 17045,
-     "fresh": 6,
-     "written": 17043,
-     "reread": 19771,
-     "out": 629,
+     "largest": 84216,
+     "fresh": 28,
+     "written": 84214,
+     "reread": 647803,
+     "out": 9910,
      "searches": 0,
-     "tool_calls": 5,
-     "usd": 0.0509,
+     "tool_calls": 21,
+     "usd": 0.3745,
      "model": "sonnet",
-     "minutes": 0.5
+     "minutes": 1.5
     },
     {
      "job": "Harness effects outside coding",
@@ -643,11 +643,11 @@
    ]
   }
  },
- "usd_total": 19.44,
+ "usd_total": 20.91,
  "helpers_total": 39,
  "usd_by_model": {
   "opus": 9.01,
-  "sonnet": 6.31,
+  "sonnet": 7.77,
   "haiku": 4.12
  },
  "usd_lead": 9.01
