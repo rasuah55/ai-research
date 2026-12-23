@@ -2,18 +2,18 @@
  "parts": {
   "2284cf": {
    "lead": {
-    "turns": 46,
+    "turns": 50,
     "start_tokens": 84180,
-    "largest": 174484,
-    "fresh": 90,
-    "written": 207271,
-    "reread": 6210855,
-    "out": 31237,
+    "largest": 174851,
+    "fresh": 98,
+    "written": 225886,
+    "reread": 6850192,
+    "out": 33450,
     "searches": 0,
-    "tool_calls": 59,
-    "usd": 3.5254,
+    "tool_calls": 64,
+    "usd": 3.8465,
     "model": "opus",
-    "minutes": 16.1
+    "minutes": 16.5
    },
    "helpers": [
     {
@@ -179,18 +179,18 @@
     {
      "job": "Planner vs executor strength ablations",
      "kind": "scout",
-     "turns": 30,
+     "turns": 34,
      "start_tokens": 7722,
-     "largest": 70850,
-     "fresh": 60,
-     "written": 64823,
-     "reread": 1317200,
-     "out": 16912,
+     "largest": 78179,
+     "fresh": 68,
+     "written": 72152,
+     "reread": 1613664,
+     "out": 18426,
      "searches": 0,
-     "tool_calls": 35,
-     "usd": 0.0297,
+     "tool_calls": 39,
+     "usd": 0.0344,
      "model": "haiku",
-     "minutes": 14.5
+     "minutes": 14.9
     },
     {
      "job": "Vendor subagent cost tests",
@@ -211,18 +211,18 @@
     {
      "job": "Strong model as offline compiler",
      "kind": "scout",
-     "turns": 42,
+     "turns": 45,
      "start_tokens": 7747,
-     "largest": 111698,
-     "fresh": 84,
-     "written": 105671,
-     "reread": 2565623,
-     "out": 27857,
+     "largest": 116191,
+     "fresh": 90,
+     "written": 110164,
+     "reread": 2905080,
+     "out": 31144,
      "searches": 5,
-     "tool_calls": 72,
-     "usd": 0.1422,
+     "tool_calls": 75,
+     "usd": 0.1702,
      "model": "haiku",
-     "minutes": 14.3
+     "minutes": 14.9
     },
     {
      "job": "Management, delegation, span of control",
@@ -371,11 +371,11 @@
    ]
   }
  },
- "usd_total": 6.07,
+ "usd_total": 6.42,
  "helpers_total": 22,
  "usd_by_model": {
-  "opus": 3.53,
-  "haiku": 2.54
+  "opus": 3.85,
+  "haiku": 2.57
  },
- "usd_lead": 3.53
+ "usd_lead": 3.85
 }

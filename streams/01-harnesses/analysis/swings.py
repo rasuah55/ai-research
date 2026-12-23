@@ -6,7 +6,9 @@ kind: mature = finished product or tuned general agent against another;
 """
 from statistics import median
 ROWS = [  # gap, kind, what, source
- (6.7, "mature", "largest Opus 4.8 gap counted as detectable, HarnessTax", "2612.05657"),
+ (6.7, "mature", "Opus 4.8, first of two detectable gaps, HarnessTax", "2612.05657"),
+ (17.5, "mature", "Opus 4.8, second detectable gap, HarnessTax (neither survives correction for many tests)", "2612.05657"),
+ (12.9, "mature", "GPT-5.6 Sol, HarnessTax (gone once cheating runs are removed)", "2612.05657"),
  (1.7, "mature", "SWE-bench Pro V2, middle of three models", "2610.24206"),
  (7.5, "mature", "SWE-bench Pro V2, largest of three models", "2610.24206"),
  (0.9, "mature", "SWE-bench Pro V2, smallest of three models", "2610.24206"),
@@ -23,6 +25,8 @@ ROWS = [  # gap, kind, what, source
  (5.1, "weak", "V4.1 Flash, DeepSeek Harness over shell only, no test given", "2612.02442"),
  (13.7, "tuned", "LangChain, Terminal-Bench 2", "langchain.com"),
  (7.3, "tuned", "AHE where tuned", "AHE paper"),
+ (13.8, "tuned", "Parthenon, legal, largest of three; one skill file per scored case", "2606.04602"),
+ (23.6, "tuned", "Beaver, science curation; 8 of 23 scored papers used in tuning", "2606.21005"),
 ]
 for k in ("mature", "weak", "tuned"):
     g = sorted(r[0] for r in ROWS if r[1] == k)
