@@ -2,35 +2,35 @@
  "parts": {
   "56077e": {
    "lead": {
-    "turns": 34,
+    "turns": 37,
     "start_tokens": 84119,
     "largest": 170432,
-    "fresh": 69,
-    "written": 247197,
-    "reread": 4160671,
-    "out": 30662,
+    "fresh": 75,
+    "written": 266251,
+    "reread": 4588783,
+    "out": 31755,
     "searches": 0,
-    "tool_calls": 61,
-    "usd": 3.4232,
+    "tool_calls": 65,
+    "usd": 3.6832,
     "model": "opus",
-    "minutes": 285.9
+    "minutes": 286.0
    },
    "helpers": [
     {
      "job": "Worker reports: quotes versus summaries",
      "kind": "digger",
-     "turns": 11,
+     "turns": 13,
      "start_tokens": 9943,
-     "largest": 72432,
-     "fresh": 22,
-     "written": 66251,
-     "reread": 360860,
-     "out": 8424,
+     "largest": 78758,
+     "fresh": 26,
+     "written": 72577,
+     "reread": 509341,
+     "out": 9507,
      "searches": 6,
-     "tool_calls": 28,
-     "usd": 0.346,
+     "tool_calls": 30,
+     "usd": 0.3875,
      "model": "sonnet",
-     "minutes": 3.9
+     "minutes": 4.2
     },
     {
      "job": "Soft prompts and gist tokens",
@@ -435,12 +435,12 @@
    ]
   }
  },
- "usd_total": 8.78,
+ "usd_total": 9.08,
  "helpers_total": 26,
  "usd_by_model": {
-  "opus": 3.42,
-  "sonnet": 3.79,
+  "opus": 3.68,
+  "sonnet": 3.83,
   "haiku": 1.56
  },
- "usd_lead": 3.42
+ "usd_lead": 3.68
 }
