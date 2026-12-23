@@ -30,3 +30,9 @@
 - Independent: helped 11 of 14 models but some fell 20-27 points from "\n" escaping bugs (09, 10); six-pitfalls paper: +101% cost per SOLVED task on one suite, cheaper on another (12, 14). Code wins on large results, native calls on dependent chains (20, one model).
 - Leaning: use code when results are large and only a part is needed; otherwise native calls. Always count cost per solved task. 12 and 14 need a second opener before they carry a verdict.
 - Size decides code v native calls: 5 items = +21-38% cost, long tasks = -58% cost (Pydantic, vendor, 15, 16); 2-4 small independent results: native (21); results too big for context: code (20, 22). Haiku 4.5: dearer and less reliable with code (12), and Anthropic docs say it lacks programmatic calling (24); Haiku 5.5 unchecked.
+
+## Y2, after whisper scout (claims 05-whisper-*)
+- WHISPER = arXiv 2510.10528, ACL 2026. Real. The "3x" is one easy set (GSM8K, Qwen3-14B 1568 -> 440 tokens, 96.1 v 95.9; 01). Average over four maths sets: 37% cut; only 22% on the R1 distill (07). Plain "Be concise." gives 12% (03).
+- Claude 3.7 -46%, Gemini 2.5 -50% on MATH-500, but no accuracy given in text (08). Maths only, one team, no replication.
+- The best endings cite made-up-looking studies (06, 19): feeding a model false evidence. 
+- Leaning verdict Y2: `drop` for the plan; the effort setting is the supported way to do the same. Correct "2 to 3 times" in the plan. Confirm with short-reasoning scout.
