@@ -61,3 +61,11 @@
 - F8 rules: 17% of side constraints survive (lost-first 14); 53 -> 10% over 5 rounds (repeat 01); violation 0% if rule survived, 38% if dropped (negatives 06). => rules outside history, word for word.
 - F6: self-managed context works on Opus 5.5 (-34% at equal success), not on Sonnet 5.5/Haiku 5.5 (notes-state 01-03). State kept by code beats state shown as text (0.98 v 0.55, 12). Memory: raw record beats extracted facts (full-record 31, notes-state 10); updated facts are where a structured store wins (notes-state 17).
 - P1: format makes no aggregate accuracy difference (9,649 runs, p=0.48; notation 08); TOON's grep tax (07). Fixed load: 32K first call v 600-token task (fixed-load 01). Soft prompts need open weights: drop.
+
+## Wave 2 folded in, 23 Dec 22:55 UTC
+- All five readers and the digger done. Wording softened: C1 "often saves less than the token count suggests, and can cost more"; code-as-action not a general saver; format/notation "don't adopt by default".
+- Verdicts for the draft: C1 change, F3 change, F4 change, F5 keep (level: test), F6 change, F7 change, F8 keep, P1 keep, Y2 drop.
+- DON'T say 17% or 53->10% is what happens to a person's rules: 17% is a mean over 24 setups incl. truncation, 53->10% was config files halved five times. Real Claude Code sessions kept about 81% of user constraints (2610.31778).
+- No direct test found of: quote reports v summaries, long session v fresh plus handoff on the same tasks, effort v accuracy on Claude 5 models.
+- carry_or_fetch.py added: 1 freshly fetched token costs the same as 40 (Fable), 20 (Opus, Sonnet), 10 (Haiku), 50 (DeepSeek) cached ones.
+- Next: report.md, skeptic, fix, claim check, done, closing message.
