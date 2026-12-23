@@ -419,18 +419,18 @@
     {
      "job": "Second reading, packet 3",
      "kind": "checker",
-     "turns": 29,
+     "turns": 30,
      "start_tokens": 7739,
-     "largest": 125560,
-     "fresh": 58,
-     "written": 121133,
-     "reread": 1874113,
-     "out": 11500,
+     "largest": 131103,
+     "fresh": 60,
+     "written": 126676,
+     "reread": 1999671,
+     "out": 12255,
      "searches": 0,
-     "tool_calls": 36,
-     "usd": 0.6054,
+     "tool_calls": 37,
+     "usd": 0.6393,
      "model": "sonnet",
-     "minutes": 4.8
+     "minutes": 4.9
     },
     {
      "job": "WHISPER prompt endings",
@@ -515,27 +515,27 @@
     {
      "job": "Second reading, packet 1",
      "kind": "checker",
-     "turns": 23,
+     "turns": 24,
      "start_tokens": 7733,
-     "largest": 94118,
-     "fresh": 46,
-     "written": 89691,
-     "reread": 1101750,
-     "out": 10727,
+     "largest": 98524,
+     "fresh": 48,
+     "written": 94097,
+     "reread": 1195866,
+     "out": 11241,
      "searches": 0,
-     "tool_calls": 27,
-     "usd": 0.4418,
+     "tool_calls": 28,
+     "usd": 0.4673,
      "model": "sonnet",
      "minutes": 4.9
     }
    ]
   }
  },
- "usd_total": 14.6,
+ "usd_total": 14.66,
  "helpers_total": 32,
  "usd_by_model": {
   "opus": 5.33,
-  "sonnet": 7.7,
+  "sonnet": 7.76,
   "haiku": 1.56
  },
  "usd_lead": 5.33
