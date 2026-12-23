@@ -13,7 +13,7 @@
     "tool_calls": 48,
     "usd": 2.5639,
     "model": "opus",
-    "minutes": 17.1
+    "minutes": 17.2
    },
    "helpers": [
     {
@@ -94,7 +94,7 @@
      "tool_calls": 70,
      "usd": 0.072,
      "model": "haiku",
-     "minutes": 13.8
+     "minutes": 14.3
     },
     {
      "job": "Harness evolution held-out gains B",
@@ -174,7 +174,7 @@
      "tool_calls": 48,
      "usd": 0.048,
      "model": "haiku",
-     "minutes": 13.8
+     "minutes": 14.4
     },
     {
      "job": "Automatic prompt optimisers evidence",
