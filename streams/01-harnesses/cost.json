@@ -13,7 +13,7 @@
     "tool_calls": 82,
     "usd": 5.0191,
     "model": "opus",
-    "minutes": 19.3
+    "minutes": 19.6
    },
    "helpers": [
     {
@@ -131,18 +131,18 @@
     {
      "job": "Small models need what (Haiku)",
      "kind": "scout",
-     "turns": 51,
+     "turns": 52,
      "start_tokens": 7758,
-     "largest": 95284,
-     "fresh": 102,
-     "written": 95282,
-     "reread": 2485222,
-     "out": 31020,
+     "largest": 97179,
+     "fresh": 104,
+     "written": 97177,
+     "reread": 2580504,
+     "out": 32820,
      "searches": 0,
-     "tool_calls": 52,
-     "usd": 0.0523,
+     "tool_calls": 53,
+     "usd": 0.0544,
      "model": "haiku",
-     "minutes": 16.8
+     "minutes": 17.0
     },
     {
      "job": "Ablations: system prompt and tools",
@@ -195,18 +195,18 @@
     {
      "job": "Read non-coding harness gains",
      "kind": "reader",
-     "turns": 4,
+     "turns": 6,
      "start_tokens": 9363,
-     "largest": 32407,
-     "fresh": 8,
-     "written": 26772,
-     "reread": 50767,
-     "out": 1206,
-     "searches": 0,
-     "tool_calls": 9,
-     "usd": 0.0841,
+     "largest": 49172,
+     "fresh": 12,
+     "written": 43537,
+     "reread": 125953,
+     "out": 2182,
+     "searches": 1,
+     "tool_calls": 13,
+     "usd": 0.1533,
      "model": "sonnet",
-     "minutes": 0.2
+     "minutes": 0.7
     },
     {
      "job": "Parts thrown away as models improve",
@@ -387,18 +387,18 @@
     {
      "job": "Read time budgets, variance split, Malena",
      "kind": "reader",
-     "turns": 13,
+     "turns": 14,
      "start_tokens": 7608,
-     "largest": 90597,
-     "fresh": 26,
-     "written": 84962,
-     "reread": 611503,
-     "out": 11455,
+     "largest": 90900,
+     "fresh": 28,
+     "written": 85265,
+     "reread": 702098,
+     "out": 12194,
      "searches": 0,
-     "tool_calls": 22,
-     "usd": 0.3882,
+     "tool_calls": 23,
+     "usd": 0.4054,
      "model": "sonnet",
-     "minutes": 1.4
+     "minutes": 1.6
     },
     {
      "job": "Process packs and their evidence",
@@ -419,34 +419,34 @@
     {
      "job": "Negative results on harnesses",
      "kind": "scout",
-     "turns": 26,
+     "turns": 27,
      "start_tokens": 7795,
-     "largest": 95183,
-     "fresh": 52,
-     "written": 96949,
-     "reread": 1426202,
-     "out": 21074,
+     "largest": 97330,
+     "fresh": 54,
+     "written": 99096,
+     "reread": 1521383,
+     "out": 21570,
      "searches": 5,
-     "tool_calls": 53,
-     "usd": 0.0869,
+     "tool_calls": 55,
+     "usd": 0.0884,
      "model": "haiku",
-     "minutes": 16.6
+     "minutes": 17.2
     },
     {
      "job": "Read everyday-task harness spreads",
      "kind": "reader",
-     "turns": 7,
+     "turns": 8,
      "start_tokens": 9435,
-     "largest": 42046,
-     "fresh": 14,
-     "written": 36411,
-     "reread": 142803,
-     "out": 1411,
+     "largest": 48214,
+     "fresh": 16,
+     "written": 42579,
+     "reread": 184847,
+     "out": 2917,
      "searches": 0,
-     "tool_calls": 12,
-     "usd": 0.1194,
+     "tool_calls": 14,
+     "usd": 0.1541,
      "model": "sonnet",
-     "minutes": 0.3
+     "minutes": 0.4
     },
     {
      "job": "Small models need what (Sonnet)",
@@ -499,18 +499,18 @@
     {
      "job": "Harness effects outside coding",
      "kind": "scout",
-     "turns": 62,
+     "turns": 64,
      "start_tokens": 7767,
      "largest": 132654,
-     "fresh": 124,
-     "written": 153163,
-     "reread": 4304414,
-     "out": 37418,
+     "fresh": 128,
+     "written": 157296,
+     "reread": 4359726,
+     "out": 40029,
      "searches": 9,
-     "tool_calls": 79,
-     "usd": 0.2922,
+     "tool_calls": 81,
+     "usd": 0.2946,
      "model": "haiku",
-     "minutes": 16.8
+     "minutes": 17.0
     },
     {
      "job": "Deep research and science harnesses",
@@ -547,11 +547,11 @@
    ]
   }
  },
- "usd_total": 13.32,
+ "usd_total": 13.45,
  "helpers_total": 33,
  "usd_by_model": {
   "opus": 5.02,
-  "sonnet": 4.32,
+  "sonnet": 4.44,
   "haiku": 3.97
  },
  "usd_lead": 5.02
