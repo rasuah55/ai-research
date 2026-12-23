@@ -19,16 +19,16 @@
     {
      "job": "Check packet 1",
      "kind": "general-purpose",
-     "turns": 31,
+     "turns": 32,
      "start_tokens": 18748,
-     "largest": 117547,
-     "fresh": 62,
-     "written": 117545,
-     "reread": 2132628,
-     "out": 9783,
+     "largest": 118425,
+     "fresh": 64,
+     "written": 118423,
+     "reread": 2250173,
+     "out": 10477,
      "searches": 0,
-     "tool_calls": 34,
-     "usd": 0.6051,
+     "tool_calls": 35,
+     "usd": 0.626,
      "model": "sonnet",
      "minutes": 1.4
     },
@@ -62,7 +62,7 @@
      "tool_calls": 30,
      "usd": 0.5002,
      "model": "sonnet",
-     "minutes": 1.3
+     "minutes": 1.4
     },
     {
      "job": "Check packet 5",
@@ -99,16 +99,16 @@
     {
      "job": "Check packet 8",
      "kind": "general-purpose",
-     "turns": 15,
+     "turns": 16,
      "start_tokens": 18748,
-     "largest": 99212,
-     "fresh": 30,
-     "written": 99210,
-     "reread": 734523,
-     "out": 8788,
+     "largest": 100799,
+     "fresh": 32,
+     "written": 100797,
+     "reread": 833733,
+     "out": 9056,
      "searches": 0,
-     "tool_calls": 26,
-     "usd": 0.4094,
+     "tool_calls": 27,
+     "usd": 0.426,
      "model": "sonnet",
      "minutes": 1.4
     },
@@ -131,26 +131,26 @@
     {
      "job": "Check packet 4",
      "kind": "general-purpose",
-     "turns": 23,
+     "turns": 24,
      "start_tokens": 18748,
-     "largest": 87732,
-     "fresh": 46,
-     "written": 87730,
-     "reread": 1216551,
-     "out": 9421,
+     "largest": 88092,
+     "fresh": 48,
+     "written": 88090,
+     "reread": 1304281,
+     "out": 9660,
      "searches": 0,
-     "tool_calls": 31,
-     "usd": 0.4353,
+     "tool_calls": 32,
+     "usd": 0.4473,
      "model": "sonnet",
      "minutes": 1.4
     }
    ]
   }
  },
- "usd_total": 4.0,
+ "usd_total": 4.05,
  "helpers_total": 8,
  "usd_by_model": {
-  "sonnet": 4.01
+  "sonnet": 4.06
  },
  "usd_lead": 0.45
 }
