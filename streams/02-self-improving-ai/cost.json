@@ -259,18 +259,18 @@
     {
      "job": "Read whether improving the improver compounds",
      "kind": "reader",
-     "turns": 12,
+     "turns": 13,
      "start_tokens": 9233,
-     "largest": 95194,
-     "fresh": 24,
-     "written": 131700,
-     "reread": 565626,
-     "out": 9016,
+     "largest": 98248,
+     "fresh": 26,
+     "written": 134754,
+     "reread": 660818,
+     "out": 9781,
      "searches": 0,
-     "tool_calls": 27,
-     "usd": 0.476,
+     "tool_calls": 28,
+     "usd": 0.5008,
      "model": "sonnet",
-     "minutes": 267.7
+     "minutes": 267.8
     },
     {
      "job": "AI speeding up AI research",
@@ -403,27 +403,27 @@
     {
      "job": "Negative results and failed replications",
      "kind": "scout",
-     "turns": 21,
+     "turns": 22,
      "start_tokens": 7806,
-     "largest": 49231,
-     "fresh": 42,
-     "written": 82442,
-     "reread": 509966,
-     "out": 14672,
+     "largest": 52071,
+     "fresh": 44,
+     "written": 85282,
+     "reread": 559195,
+     "out": 15640,
      "searches": 2,
-     "tool_calls": 33,
-     "usd": 0.0427,
+     "tool_calls": 34,
+     "usd": 0.0441,
      "model": "haiku",
      "minutes": 281.2
     }
    ]
   }
  },
- "usd_total": 8.66,
+ "usd_total": 8.69,
  "helpers_total": 25,
  "usd_by_model": {
   "opus": 3.95,
-  "sonnet": 2.95,
+  "sonnet": 2.97,
   "haiku": 1.76
  },
  "usd_lead": 3.95
