@@ -29,3 +29,11 @@ This session's clone came from before the shared history was rewritten, so saves
 - After the skeptic's changes and before finishing: `python3 tools/sample.py report 03`, one `checker` per packet, `score`, fix the lines (protocol step 6).
 - Treat scout findings as leads until the source has been read again. The commonest fault is a finding broader than its source: name the model, task and arm in the report.
 - Back so far: `logic-limits`, `iterative-refinement`, `tiered-jit`.
+
+## Half-made conclusions as helpers report (leads until re-read)
+- **F11, strong model as compiler: `change`.** Compile, then run on held-out cases with the actual cheap worker, repair, keep only what measures better. A skill handed over unchanged did nothing (26.6 without, 25.7 with; one cheap model, SpreadsheetBench), repaired 44.4, strong alone 59.0 (03-compile-evidence-02, -03). Works for exactly checkable work, recurring plans and surface-pattern labels; fails for judgement written as code (-11) and when cases change (-16). Do not choose rules by reading them (-06). TO RE-READ: 2611.18624, 2605.23899.
+- **R1:** a loop that stops changing has settled, not succeeded (03-fixed-points-01, wording only). Random noise averages out, a biased check leaves a permanent error (03-noisy-steps-19).
+- **M4:** repeated checks multiply only when each round is freshly random (03-program-checking-05, -06). Verbatim quotes prove the quote exists, not that the claim follows.
+- **M4/F11 upkeep:** speed-up with use is not guaranteed, stale guidance decays (03-tiered-jit-01, -09); buy the one-off work once the running cost equals its price (-15, mapping is ours).
+- **P2/P6:** repair cards on the situations the worker really meets (03-expert-iteration-04, -05, mapping is ours).
+- Back: logic-limits, iterative-refinement, tiered-jit, noisy-steps, expert-iteration, program-checking, fixed-points, compile-evidence (digger).
