@@ -2,9 +2,9 @@
  "id": "03",
  "title": "Improvement by repetition in maths and computer science",
  "status": "running",
- "step": "scouting; simulations done",
- "next": "take stock of wave 1, then readers",
+ "step": "Wave 1 scouts and three diggers running",
+ "next": "Take stock with claim.py list 03, then 2 to 5 readers, then draft report.md",
  "headline": "A cheap-worker chain loses quality only through wrong answers its check lets pass",
- "updated": "2026-12-23 22:47",
+ "updated": "2026-12-23 22:50",
  "started": "2026-12-23 22:44"
 }
