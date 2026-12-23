@@ -13,3 +13,6 @@ Wave 1: 19 scouts started 23 Dec, about 22:50 UTC. Names: iterative-refinement, 
 
 ## Correction to the plan
 Section 9: "A's cost plus (1 minus A's pass rate) times B's cost" is misworded. B runs only if A passes, so it is A's cost plus A's PASS rate times B's cost. Its example (5 against 5.5 minutes) uses the right version. Pure reordering changes cost, never which work gets through.
+
+## Housekeeping
+This session's clone came from before the shared history was rewritten, so saves failed until my own commits were replayed on the current branch (nothing of other sessions was touched, old line not pushed).
