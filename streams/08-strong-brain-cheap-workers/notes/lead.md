@@ -37,3 +37,5 @@
   - Loss is worst in the first two or three hops (2612.21020): one layer of workers only. Agrees with the depth-2 harm in rlm.
   - Plan correction: COPE (2506.11578) is a maths test, goal 30.2%, guideline 23.2%, no help 25.2%. It is not a test of goal-only against step-by-step briefs for workers.
   - MAST gives shares per failure type, not where errors start. Nobody has measured brief / worker / report / merge shares.
+  - For F1, from 2612.04274 too: over 8,000 workflows and nine models, one agent reading the whole request was cheapest and never clearly beaten on quality. GIVE TO A READER with 2612.28759 (were any mixes strong lead + cheap workers?).
+  - Fixed limits must not live only in a summary: after compaction agents kept 17% of the user's constraints, and deleted emails without approval in 30 of 100 sessions against 0 before (2608.11242). Copy limits word for word into every brief.
