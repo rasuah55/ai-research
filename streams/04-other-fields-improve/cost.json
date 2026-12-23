@@ -13,22 +13,22 @@
     "tool_calls": 46,
     "usd": 2.1819,
     "model": "opus",
-    "minutes": 8.6
+    "minutes": 8.9
    },
    "helpers": [
     {
      "job": "Learning curves and forgetting",
      "kind": "scout",
-     "turns": 59,
+     "turns": 60,
      "start_tokens": 7739,
-     "largest": 95146,
-     "fresh": 118,
-     "written": 89119,
-     "reread": 3124521,
-     "out": 26551,
+     "largest": 97118,
+     "fresh": 120,
+     "written": 91091,
+     "reread": 3219665,
+     "out": 27173,
      "searches": 7,
-     "tool_calls": 64,
-     "usd": 0.1257,
+     "tool_calls": 65,
+     "usd": 0.1272,
      "model": "haiku",
      "minutes": 7.3
     },
@@ -62,7 +62,7 @@
      "tool_calls": 32,
      "usd": 0.0762,
      "model": "haiku",
-     "minutes": 7.1
+     "minutes": 7.4
     },
     {
      "job": "Biology: error threshold, selection",
@@ -99,18 +99,18 @@
     {
      "job": "Targets, Goodhart, drift in rules",
      "kind": "scout",
-     "turns": 18,
+     "turns": 20,
      "start_tokens": 7754,
-     "largest": 79080,
-     "fresh": 36,
-     "written": 73053,
-     "reread": 788311,
-     "out": 19426,
+     "largest": 81507,
+     "fresh": 40,
+     "written": 75480,
+     "reread": 947099,
+     "out": 21634,
      "searches": 9,
-     "tool_calls": 40,
-     "usd": 0.1167,
+     "tool_calls": 42,
+     "usd": 0.1197,
      "model": "haiku",
-     "minutes": 7.0
+     "minutes": 7.4
     },
     {
      "job": "SPC, tampering, funnel",
@@ -147,18 +147,18 @@
     {
      "job": "How rulebooks grow and get pruned",
      "kind": "scout",
-     "turns": 58,
+     "turns": 60,
      "start_tokens": 7794,
-     "largest": 97229,
-     "fresh": 116,
-     "written": 91202,
-     "reread": 3258264,
-     "out": 26976,
+     "largest": 100355,
+     "fresh": 120,
+     "written": 94328,
+     "reread": 3454621,
+     "out": 28279,
      "searches": 4,
-     "tool_calls": 72,
-     "usd": 0.0975,
+     "tool_calls": 74,
+     "usd": 0.1055,
      "model": "haiku",
-     "minutes": 7.3
+     "minutes": 7.4
     },
     {
      "job": "Biology: proofreading, affinity maturation",
@@ -222,7 +222,7 @@
      "tool_calls": 50,
      "usd": 0.1322,
      "model": "haiku",
-     "minutes": 5.3
+     "minutes": 7.4
     },
     {
      "job": "Military lessons learned systems",
@@ -238,7 +238,7 @@
      "tool_calls": 53,
      "usd": 0.1567,
      "model": "haiku",
-     "minutes": 7.2
+     "minutes": 7.4
     },
     {
      "job": "Expert ideas tested by experiment",
@@ -254,7 +254,7 @@
      "tool_calls": 81,
      "usd": 0.1445,
      "model": "haiku",
-     "minutes": 7.1
+     "minutes": 7.4
     },
     {
      "job": "Guideline upkeep and de-implementation",
@@ -270,7 +270,7 @@
      "tool_calls": 42,
      "usd": 0.0562,
      "model": "haiku",
-     "minutes": 7.2
+     "minutes": 7.4
     },
     {
      "job": "Practice, feedback, expertise reversal",
@@ -291,16 +291,16 @@
     {
      "job": "Medicine: audit, PDSA, I-PASS",
      "kind": "scout",
-     "turns": 35,
+     "turns": 36,
      "start_tokens": 7751,
-     "largest": 66736,
-     "fresh": 70,
-     "written": 60709,
-     "reread": 1428883,
-     "out": 17482,
-     "searches": 3,
-     "tool_calls": 44,
-     "usd": 0.0606,
+     "largest": 67810,
+     "fresh": 72,
+     "written": 61783,
+     "reread": 1495617,
+     "out": 17882,
+     "searches": 5,
+     "tool_calls": 46,
+     "usd": 0.0816,
      "model": "haiku",
      "minutes": 7.3
     },
@@ -355,11 +355,11 @@
    ]
   }
  },
- "usd_total": 4.63,
+ "usd_total": 4.66,
  "helpers_total": 21,
  "usd_by_model": {
   "opus": 2.18,
-  "haiku": 2.45
+  "haiku": 2.48
  },
  "usd_lead": 2.18
 }
