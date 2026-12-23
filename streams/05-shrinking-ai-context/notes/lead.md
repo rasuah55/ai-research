@@ -24,3 +24,9 @@
 - Search the record: 81-94% recall; rule +5 to +47 points, three of six intervals reach zero; "89% skipped" not found in any table (check the text). No task completed in that study.
 - Append-only beats per-step rewriting for 3 of 4 models; cheaper only with caching (uncached GLM-5: rewriting 4x cheaper). Occasional threshold compaction was NOT compared, so CCM doesn't settle F4.
 - RESOLVED by opening 2611.39334: "no search on 48-89% of gist questions" is in the Findings text, about summary-equipped agents on GIST questions only. Section 5.8: "The agent with no summary searched every time". So the summary itself seems to stop the searching. Pointer-only handoff scored at least level with a summary. Important for F8/F4: hand over a pointer, not a summary (vendor author, recall questions only).
+
+## Code as action, after code-action scout (claims 05-code-action-*)
+- Not a general saver. Vendor headlines (98.7% Anthropic, 99.9% Cloudflare) = one workflow / tool definitions only (04, 06).
+- Independent: helped 11 of 14 models but some fell 20-27 points from "\n" escaping bugs (09, 10); six-pitfalls paper: +101% cost per SOLVED task on one suite, cheaper on another (12, 14). Code wins on large results, native calls on dependent chains (20, one model).
+- Leaning: use code when results are large and only a part is needed; otherwise native calls. Always count cost per solved task. 12 and 14 need a second opener before they carry a verdict.
+- Size decides code v native calls: 5 items = +21-38% cost, long tasks = -58% cost (Pydantic, vendor, 15, 16); 2-4 small independent results: native (21); results too big for context: code (20, 22). Haiku 4.5: dearer and less reliable with code (12), and Anthropic docs say it lacks programmatic calling (24); Haiku 5.5 unchecked.
