@@ -13,7 +13,7 @@
     "tool_calls": 47,
     "usd": 2.2501,
     "model": "opus",
-    "minutes": 9.4
+    "minutes": 9.9
    },
    "helpers": [
     {
@@ -147,18 +147,18 @@
     {
      "job": "How rulebooks grow and get pruned",
      "kind": "scout",
-     "turns": 60,
+     "turns": 61,
      "start_tokens": 7794,
      "largest": 100355,
-     "fresh": 120,
-     "written": 94328,
-     "reread": 3454621,
-     "out": 28279,
+     "fresh": 122,
+     "written": 106802,
+     "reread": 3460801,
+     "out": 30756,
      "searches": 4,
-     "tool_calls": 74,
-     "usd": 0.1055,
+     "tool_calls": 76,
+     "usd": 0.1084,
      "model": "haiku",
-     "minutes": 8.0
+     "minutes": 8.2
     },
     {
      "job": "Biology: proofreading, affinity maturation",
@@ -227,18 +227,18 @@
     {
      "job": "Military lessons learned systems",
      "kind": "scout",
-     "turns": 26,
+     "turns": 28,
      "start_tokens": 7767,
-     "largest": 77214,
-     "fresh": 52,
-     "written": 71187,
-     "reread": 1090690,
-     "out": 17804,
+     "largest": 82871,
+     "fresh": 56,
+     "written": 76844,
+     "reread": 1248968,
+     "out": 19012,
      "searches": 14,
-     "tool_calls": 55,
-     "usd": 0.1687,
+     "tool_calls": 57,
+     "usd": 0.1716,
      "model": "haiku",
-     "minutes": 7.6
+     "minutes": 8.3
     },
     {
      "job": "Expert ideas tested by experiment",
@@ -275,18 +275,18 @@
     {
      "job": "Practice, feedback, expertise reversal",
      "kind": "scout",
-     "turns": 21,
+     "turns": 24,
      "start_tokens": 7787,
-     "largest": 52359,
-     "fresh": 42,
-     "written": 46332,
-     "reread": 704906,
-     "out": 13112,
+     "largest": 54873,
+     "fresh": 48,
+     "written": 48846,
+     "reread": 864366,
+     "out": 13886,
      "searches": 5,
-     "tool_calls": 37,
-     "usd": 0.0694,
+     "tool_calls": 40,
+     "usd": 0.0717,
      "model": "haiku",
-     "minutes": 7.8
+     "minutes": 8.4
     },
     {
      "job": "Medicine: audit, PDSA, I-PASS",
@@ -355,7 +355,7 @@
    ]
   }
  },
- "usd_total": 4.81,
+ "usd_total": 4.82,
  "helpers_total": 21,
  "usd_by_model": {
   "opus": 2.25,
