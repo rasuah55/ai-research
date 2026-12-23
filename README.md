@@ -4,15 +4,15 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Where it stands
 
-0 of 15 topics done, 5 running, 0 paused, 10 waiting. 2391 findings saved, 2345 with the quote found in its source by a script. So far 110 helpers have worked on it; at list price all of it would have cost $45. Times are UTC.
+0 of 15 topics done, 7 running, 0 paused, 8 waiting. 2729 findings saved, 2672 with the quote found in its source by a script. So far 161 helpers have worked on it; at list price all of it would have cost $57. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
-| 01 | [Harnesses people have built](streams/01-harnesses/) | **Running** | skeptic on draft | 751 of 790 | [report](streams/01-harnesses/report.md) | 2026-12-23 22:47 |
-| 02 | [AI that improves itself](streams/02-self-improving-ai/) | **Running** | 5 readers in, 3 readers and 1 digger out | 513 of 513 |  | 2026-12-23 22:46 |
-| 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | **Running** | scouting; simulations done | 47 of 47 |  | 2026-12-23 22:47 |
-| 04 | [How every other field improves itself](streams/04-other-fields-improve/) | Waiting |  |  |  |  |
-| 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | **Running** | wave 2 running: 1 digger, 5 readers | 486 of 488 |  | 2026-12-23 22:45 |
+| 01 | [Harnesses people have built](streams/01-harnesses/) | **Running** | skeptic on draft | 759 of 798 | [report](streams/01-harnesses/report.md) | 2026-12-23 22:47 |
+| 02 | [AI that improves itself](streams/02-self-improving-ai/) | **Running** | 5 readers in, 3 readers and 1 digger out | 520 of 520 |  | 2026-12-23 22:46 |
+| 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | **Running** | Wave 1 scouts and three diggers running | 110 of 110 |  | 2026-12-23 22:50 |
+| 04 | [How every other field improves itself](streams/04-other-fields-improve/) | **Running** | scouting | 245 of 256 |  | 2026-12-23 22:51 |
+| 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | **Running** | wave 2 running: 1 digger, 5 readers | 490 of 492 |  | 2026-12-23 22:45 |
 | 06 | [Compression everywhere else](streams/06-compression-elsewhere/) | Waiting |  |  |  |  |
 | 07 | [Several models on one job](streams/07-several-models/) | Waiting |  |  |  |  |
 | 08 | [A strong brain directing cheap workers](streams/08-strong-brain-cheap-workers/) | **Running** | reading | 548 of 553 |  | 2026-12-23 22:46 |
@@ -22,7 +22,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 | 12 | [Finding what normal search misses](streams/12-finding-what-search-misses/) | Waiting |  |  |  |  |
 | 13 | [Knowing whether it works, and when to stop](streams/13-does-it-work-when-to-stop/) | Waiting |  |  |  |  |
 | 14 | [Choosing the proof before the work](streams/14-proof-before-work/) | Waiting |  |  |  |  |
-| 15 | [Checking our own findings](streams/15-checking/) | Waiting |  |  |  |  |
+| 15 | [Checking our own findings](streams/15-checking/) | **Running** | re-checking disputed findings |  |  | 2026-12-23 22:51 |
 
 ## Latest finding per topic
 
