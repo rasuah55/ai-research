@@ -13,7 +13,7 @@
     "tool_calls": 44,
     "usd": 2.668,
     "model": "opus",
-    "minutes": 11.8
+    "minutes": 11.9
    },
    "helpers": [
     {
@@ -30,7 +30,7 @@
      "tool_calls": 47,
      "usd": 0.0531,
      "model": "haiku",
-     "minutes": 9.5
+     "minutes": 10.4
     },
     {
      "job": "Partial evaluation and F11",
@@ -126,7 +126,7 @@
      "tool_calls": 36,
      "usd": 0.0373,
      "model": "haiku",
-     "minutes": 10.2
+     "minutes": 10.4
     },
     {
      "job": "Program checking, self-correction",
@@ -179,18 +179,18 @@
     {
      "job": "Boosting and majority votes",
      "kind": "scout",
-     "turns": 15,
+     "turns": 16,
      "start_tokens": 7772,
-     "largest": 44021,
-     "fresh": 30,
-     "written": 37994,
-     "reread": 418154,
-     "out": 10285,
+     "largest": 46932,
+     "fresh": 32,
+     "written": 40905,
+     "reread": 462173,
+     "out": 10497,
      "searches": 0,
-     "tool_calls": 24,
-     "usd": 0.0141,
+     "tool_calls": 25,
+     "usd": 0.015,
      "model": "haiku",
-     "minutes": 10.3
+     "minutes": 10.4
     },
     {
      "job": "CEGIS and counterexample loops",
@@ -206,7 +206,7 @@
      "tool_calls": 32,
      "usd": 0.0706,
      "model": "haiku",
-     "minutes": 10.2
+     "minutes": 10.3
     },
     {
      "job": "Stochastic approximation and EM",
@@ -259,18 +259,18 @@
     {
      "job": "Negative results on improvement loops",
      "kind": "scout",
-     "turns": 3,
+     "turns": 4,
      "start_tokens": 7800,
-     "largest": 16582,
-     "fresh": 6,
-     "written": 12328,
-     "reread": 25311,
-     "out": 1761,
+     "largest": 21444,
+     "fresh": 8,
+     "written": 17190,
+     "reread": 41891,
+     "out": 3547,
      "searches": 0,
-     "tool_calls": 8,
-     "usd": 0.0027,
+     "tool_calls": 9,
+     "usd": 0.0043,
      "model": "haiku",
-     "minutes": 10.2
+     "minutes": 10.3
     },
     {
      "job": "G\u00f6del machine, Levin, no free lunch",
@@ -323,16 +323,16 @@
     {
      "job": "Fixed points and convergence",
      "kind": "scout",
-     "turns": 27,
+     "turns": 28,
      "start_tokens": 7821,
-     "largest": 76787,
-     "fresh": 54,
-     "written": 70760,
-     "reread": 1093608,
-     "out": 17445,
+     "largest": 78738,
+     "fresh": 56,
+     "written": 72711,
+     "reread": 1170393,
+     "out": 17784,
      "searches": 5,
-     "tool_calls": 41,
-     "usd": 0.0785,
+     "tool_calls": 42,
+     "usd": 0.0797,
      "model": "haiku",
      "minutes": 10.3
     },
@@ -355,28 +355,28 @@
     {
      "job": "Strong model compiles rules for cheap",
      "kind": "digger",
-     "turns": 13,
+     "turns": 14,
      "start_tokens": 9741,
-     "largest": 69692,
-     "fresh": 26,
-     "written": 63511,
-     "reread": 453587,
-     "out": 8739,
+     "largest": 72196,
+     "fresh": 28,
+     "written": 66015,
+     "reread": 523277,
+     "out": 9283,
      "searches": 6,
-     "tool_calls": 25,
-     "usd": 0.3516,
+     "tool_calls": 27,
+     "usd": 0.3703,
      "model": "sonnet",
      "minutes": 6.5
     }
    ]
   }
  },
- "usd_total": 4.54,
+ "usd_total": 4.56,
  "helpers_total": 22,
  "usd_by_model": {
   "opus": 2.67,
   "haiku": 1.29,
-  "sonnet": 0.56
+  "sonnet": 0.58
  },
  "usd_lead": 2.67
 }

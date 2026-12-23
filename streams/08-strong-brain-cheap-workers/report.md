@@ -1,0 +1,150 @@
+# A strong brain directing cheap workers
+
+## In short
+
+- **Don't make the split the default.** Nobody we found has shown it beating one good mid-priced model at the same money. In the closest direct test, Sonnet 5 leading Haiku 4.5 workers got 66.8% for $1.51 a question. Sonnet 5 alone got [79.6% for $1.25](https://arxiv.org/abs/2612.28759).
+- **It does pay when the material is too big for one session.** On 22 million tokens of code with planted faults, Opus 5.5 with Sonnet 5.5 workers matched Opus alone at medium effort (0.831 against 0.827, where 1 is perfect) for [$139 instead of $200](https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence). With Haiku 5.5 workers it fell to 0.677 but cost only $47.
+- **When the job fits in one session, turn effort down first.** On 134 coding tasks, adding Haiku 5.5 workers to Opus 5.5 cut cost 32% and passes by about 4 points. That is [about what a mix of low and medium effort gives](https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence) without workers.
+- **The cheapest good pattern is "try low, redo the failures high".** It solved about 97% of coding tasks for about $0.17 each, against [95.3% for $0.29](https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence) at high effort throughout. It needs a check that really notices failure.
+- **For repeated jobs, let the strong model write the procedure once.** Procedures compiled from past runs cost [98 times less per run](https://arxiv.org/abs/2611.36322) and paid back after 31 to 50 runs. This works for procedures, less well for judging free text.
+- **If you do split, the brain should be Opus and not Fable, and the workers Haiku 5.5 or Sonnet, not DeepSeek.** Opus 5.6 at its second-highest effort is level with Fable 5.2 at full effort on one public index, [$3.35 against $32.63 a task](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6).
+- **A word-for-word quote is not proof.** Opus 5 attached real quotes to 98.0% of its claims, but only [37.1% were fully backed](https://arxiv.org/abs/2609.15964).
+
+## What this means for the plan
+
+| Idea | Already done elsewhere? | Does it hold up? | Verdict | Why |
+|---|---|---|---|---|
+| F1 The split itself | Yes, widely | Only for material too big for one session | `change` | Use it there and nowhere else by default. [Vendor tests](https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence), [direct test](https://arxiv.org/abs/2612.28759). |
+| F2 Where the strong model sits | Partly | Depends on the job | `test` | No study moves one strong model through all the roles at a fixed budget. In [one study](https://arxiv.org/abs/2606.20629) the planner mattered most in medical tasks and the doer in finance. |
+| F3 What comes back | Yes | Yes | `keep` | A separate "where this came from" field cut weak claims passed off as solid from [76 to 3 in 100](https://arxiv.org/abs/2611.38579). |
+| F4 One growing session | Yes | Yes for cost, untested for quality | `keep` | Caching cuts the cost of long sessions by [41 to 80%](https://arxiv.org/abs/2601.06007). Start fresh for each job. |
+| F5 Effort, not caps | Yes | Yes | `keep` | The model [can't see a cap](https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence), so it doesn't economise. Cut-off work is still billed. |
+| F6 Structured notes | Yes | Weakly | `change` | [Over 8,000 runs](https://arxiv.org/abs/2612.04274) found no format effect that held. Use free text plus a few fixed fields. |
+| F7 Think first, format after | Yes | Depends how | `change` | Asking for JSON in the prompt [hurt Haiku 4.5](https://arxiv.org/abs/2606.09410). The vendor's built-in format setting [did not](https://arxiv.org/abs/2604.03616). |
+| F8 Search the full record | Yes | Promising, thin | `keep` | Without the rule, agents skipped the search on [48 to 89% of questions](https://arxiv.org/abs/2611.39334). One author, own product, 50 questions. |
+| F9 Checks in code | Yes | Needed, not enough | `keep` | Rules in code caught [27 of 55 cheats](https://arxiv.org/abs/2611.23335). A model reading the record caught all 55. |
+| F10 Tuning itself | Other streams | Not studied here | none given | See streams 02, 03 and 13. |
+| F11 Strong model as compiler | Yes | Best supported part, for repeated procedures | `reuse` | [98 times cheaper](https://arxiv.org/abs/2611.36322); [93.8 against 96.8% finished at 24% less cost](https://arxiv.org/abs/2611.14492). |
+| M4 Step up on failed checks | Yes | Yes, with a real check | `keep` | [Low first, failures at high](https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence). No test compares it directly with stepping up on confidence. |
+| M5 Spend on the condenser | Yes | Yes for long documents, on older models | `keep` | A larger summariser was [1.6 times as accurate](https://arxiv.org/abs/2512.21720). A much larger answerer added 12% at most. |
+| M7 Fixed or free roles | Yes | Unsettled | `keep` fixed | The evidence is [two models, 8 runs each](https://arxiv.org/abs/2603.28990). Fixed roles helped the weaker one. |
+
+## What works, what doesn't, and when
+
+**Works: very large material that divides cleanly.** Each worker gets one part and none needs another's answer. This is the case Anthropic [measured as a win](https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence). The company sells all the models involved, and it is one test set, run ten times.
+
+**Works sometimes: a strong plan for a cheap doer in code.** GPT-5.4 planning for MiniMax-M2.7 solved 76.2% of tasks, against [68.2% for GPT-5.4 in both roles](https://arxiv.org/abs/2606.20629), for less money. But no plain single model was tested, and this was the best of 64 pairings. Another pairing, Opus 4.6 planning for GLM-5.1, lost 36 points against an equal-cost blend. The match matters, and you can't guess it in advance.
+
+**Works sometimes: easy pieces handed down.** A Waterloo team had GPT-6.1-Sol pass easy steps to a small Qwen model. It solved [the same 29 of 50 hard tasks for $0.81 instead of $2.11](https://arxiv.org/abs/2611.33098). They never tried simply lowering Sol's effort.
+
+**Mixed: asking a stronger adviser.** Sonnet 4.6 with an Opus adviser scored [2.7 points more for 11.9% less](https://claude.com/blog/the-advisor-strategy). In newer tests the adviser was often never asked. It then added [12 to 25% to the cost for nothing](https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence).
+
+**Doesn't work: one chain of dependent steps.** Anthropic found the lead model alone at lower effort ahead in [every such case it measured](https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence), on earlier models.
+
+**Doesn't work: assuming "wide reading" is enough.** On a wide-search test, one agent with a notebook beat a tuned team by [3.3 to 6.9 points](https://arxiv.org/abs/2612.28759) with all four models, though one gap was not clear. The team used one model throughout. So the dividing line is whether the material fits, not whether the job is wide.
+
+**Doesn't work: assuming cheap tokens mean a cheap job.** In a small test, Opus with a free worker cost [more per run than Opus alone on all three tasks](https://zenodo.org/records/20998558/files/01-main.pdf). The brain had to read the workers' reports and repair their work.
+
+**Writing in one voice.** We found no measured test of split writing against one writer.
+
+**Human teams.** Closer supervision by senior doctors [did not clearly reduce errors](https://pmc.ncbi.nlm.nih.gov/articles/PMC6145715/). Treat this as an analogy, not evidence.
+
+## Matched comparisons
+
+"Alone" means one plain agent, unless the row says otherwise.
+
+| Test | Split | Rival | Who wins | Catch |
+|---|---|---|---|---|
+| [Hard web questions, 368](https://arxiv.org/abs/2612.28759) | Sonnet 5 + Haiku 4.5: 66.8%, $1.51 | Sonnet 5 alone: 79.6%, $1.25 | Alone | One pair, not reported as tuned |
+| [Fault search, 22M tokens](https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence) | Opus 5.5 + Sonnet 5.5: 0.831, $139 | Opus 5.5 alone, medium: 0.827, $200 | Split | Vendor, one test set |
+| Same | Opus 5.5 + Haiku 5.5: 0.677, $47 | Sonnet 5.5 alone: 0.760, $103. Haiku alone: 0.577, $25. Opus low: 0.489, $38 | Neither: more money, more score | No rival at $47 |
+| [Coding, 134 tasks](https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence) | Opus 5.5 + Haiku 5.5: 67.9%, $3.27 | Opus alone: 72.1%, $4.78 (medium); 63.0%, $1.84 (low) | Tie with lower effort | Vendor, no Sonnet |
+| [Coding, 50 tasks](https://arxiv.org/abs/2611.33098) | GPT-6.1-Sol + Qwen: 29, $0.81 | Sol alone, high: 29, $2.11 | Split | No low-effort rival |
+| [Code fixes](https://arxiv.org/abs/2606.20629) | GPT-5.4 + MiniMax: 76.2%, $0.021 | GPT-5.4 in both roles: 68.2%, about $0.030 | Split | No plain single agent |
+| [Database rebuild](https://cursor.com/blog/agent-swarm-model-economics) | Opus 4.8 planner + cheap workers: $1,339, about 85% at 4 hours | Grok 4.5 in both roles: $1,928, 80% | Split, narrowly | Vendor, one run, read from charts |
+| [Same, second mix](https://cursor.com/blog/agent-swarm-model-economics) | Fable 5 planner: $2,234, about 73% | Grok 4.5 in both roles | Rival | As above |
+| [1,000 documents, 150 questions](https://arxiv.org/abs/2512.24601) | GPT-5 + GPT-5-mini: 91.3, $0.99 | GPT-5 with the same tools, no helpers: 88.0, $0.44 | More money, slightly more score | Mini alone never run |
+| [Code fixes, 50 tasks](https://arxiv.org/abs/2610.13870) | Cheap Gemini + strong adviser: 41.3%, $21.50 | Adviser model alone: 62.0%, $45.90 | Split beats blending the two | No mid-priced rival |
+| [Long documents](https://arxiv.org/abs/2502.15964) | GPT-4o + small local model: 0.709, $0.042 | GPT-4o alone: 0.724, $0.233 | Split | Worker counted as free |
+
+## Break-even sums
+
+The code is in [`analysis/breakeven.py`](analysis/breakeven.py), with prices from 23 December 2026. The token counts are our assumptions. Each worker starts with 14,000 tokens of instructions, as measured in this project.
+
+| Job | Sonnet 5.6 alone | Opus 5.6 + Haiku 5.5 | Brain's share | Brain can write up to |
+|---|---|---|---|---|
+| 5 pages | $0.22 | $0.15 | 91% | 5,800 tokens |
+| 25 pages | $1.00 | $0.32 | 80% | 32,700 tokens |
+| 100 pages | $5.92, or $3.53 with a fresh session every 100,000 tokens | $0.83 | 71% | 212,000 tokens (against $5.92) |
+
+The last column is where the split stops being cheaper than Sonnet alone. For Opus 5.6 alone at low effort, use the Sonnet column as a rough guide. On one public index it costs [the same as Sonnet at high effort, $1.42 against $1.40, and scores higher, 59 against 54](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6).
+
+**How good must the workers be?** It depends on what a wrong answer costs you. Say a mistake costs $5. On the 5-page job the split may be wrong only 1.4 points more often than Sonnet before the saving is gone. On the 25-page job it is 13.5 points. The direct test above showed a gap of 12.8 points, so small jobs lose and medium ones are a coin toss.
+
+These sums flatter the split. They assume one round of work and no repairs.
+
+## Design sheet, for when you do split
+
+| Choice | Decision | Basis |
+|---|---|---|
+| F2 Role of the strong model | Plans the parts, then makes the final judgment from short reports. No live adviser. | Inference |
+| F3 What comes back | Finding, exact quote, source, and a line saying whether the search worked. That line cut made-up values from [14.10% to 0.87%](https://arxiv.org/abs/2609.14758). | Evidence |
+| F4 Session | One growing session per job, a fresh one for the next. | Cost: evidence. Quality: inference |
+| F5 Limits | Opus 5.6 at low or medium effort. A high cap only as a safety stop. | Evidence |
+| F6 Notes | Free text plus fixed fields for source and status. Copy the person's limits word for word into every brief. | Evidence for the fields and limits, inference for the rest |
+| F7 Output | The vendor's built-in format setting. No second formatting call. | Evidence on Haiku 4.5, not 5.5 |
+| F8 Before finishing | One standing line: search the full record first. | Thin evidence |
+| F9 Checks | Code checks first, then the brain checks the claims that decide the answer against the source. Hide the worker's own "success" message from it. | Evidence |
+
+Three more settings:
+
+- **Workers:** 2 to 4 at first. In one study speed gains were nearly [flat from two to eight](https://arxiv.org/abs/2612.30721). Go higher only when the parts are fully separate.
+- **Depth:** one layer. Most loss happens in the [first two or three hand-offs](https://arxiv.org/abs/2612.21020).
+- **Permissions:** check each action against the person's original request. Strong leads with cheap workers overstepped in [12.5% of tasks, against 0.6%](https://arxiv.org/abs/2608.07556) for all-strong teams.
+
+## Plain verdict on F1
+
+Not proven as a general way to get top judgment cheaply. Start with one good model at low effort, and redo what fails at higher effort. Split when the material won't fit in one session and divides into separate parts. For the hardest of those, use Sonnet workers. Use Haiku workers for a cheap first pass whose gaps you can accept.
+
+## Our analysis
+
+**Our reading: the split competes with the effort dial.** Both trade score for money. A split earns its place only when it beats every effort setting of one model. Anthropic gives [the same rule](https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence). Most published wins compare against one expensive setting. *Wrong if* tests with full effort curves show splits ahead on jobs that fit in one session.
+
+**Our reading: Haiku workers did add something on oversized work.** Draw a straight line between Haiku alone ($25, 0.577) and Sonnet alone ($103, 0.760). At $47 it gives about 0.63. The Opus and Haiku team got 0.677. *Wrong if* Sonnet at low effort, which wasn't run, does as well at that price.
+
+**Our reading: worker quality sets the ceiling on reading jobs.** Under the same Opus lead, swapping Haiku for Sonnet workers added 0.154. Swapping the Opus lead for Fable 5.2 over Haiku workers added [0.039](https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence). A brain can't judge what a worker didn't notice. *Wrong if* a second worker pass closes the gap for less than the price of better workers.
+
+**Our reading: new prices help the split, but by an unknown amount.** Haiku 4.5 cost half as much as Sonnet 5. Haiku 5.5 costs a twentieth of Sonnet 5.6 on prompts up to 100,000 tokens. The old direct test may therefore be too harsh on cost. It says nothing about today's quality gap.
+
+**Our reading: paying the brain less won't save much on small jobs.** The brain is already 71 to 91% of the bill in our sums, so cheaper workers hardly matter. Fewer and shorter brain turns do. In this project, the Opus lead's first three minutes cost about $2. That is one anecdote.
+
+## Tests worth running later
+
+1. **Does the split beat one model today?** Compare Opus 5.6 low, Sonnet 5.6 low and high, Haiku 5.5 alone, and Opus 5.6 with Haiku workers. Use 40 questions with known answers, half fitting in one session and half not. If the split isn't above the single-model curve on the big half, drop it.
+2. **Low first, redo failures.** Use the same 40 questions. Compare redoing on a failed check, on low confidence, and at random, with equal numbers redone. This settles M4.
+3. **Haiku or Sonnet workers?** Take 20 oversized jobs with the same Opus lead. Include two Haiku passes as a third arm. This decides where the money goes.
+4. **Where should the strong model sit?** Take 30 jobs with fixed workers and budget. Compare planner, final checker and rescuer. This settles F2. Run it only if test 1 favours the split.
+5. **Do compiled procedures last?** Have Opus write a procedure for one repeated job, run it with Haiku for 50 cases, and recheck a month later. This shows whether F11 fades.
+
+All five can run inside Claude cloud sessions with Claude models, so no API money is needed.
+
+## Corrections to the plan
+
+- **DeepSeek Flash is no longer the cheap choice by default.** Haiku 5.5 costs [$0.10 in and $0.50 out](https://platform.claude.com/docs/en/about-claude/pricing) per million tokens up to 100,000-token prompts. Flash costs [$0.15 and $0.60](https://api-docs.deepseek.com/quick_start/pricing) off-peak, and is cheaper only on cached input. Its [privacy policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) also stores data in China.
+- **Fable as the brain is hard to justify.** Use Opus 5.6.
+- **The 5.3% figure isn't about confidence.** It is how often the bigger model [turns a right answer wrong](https://arxiv.org/abs/2609.07786) if you always step up. It fixes 12.4%.
+- **The 52% figure isn't about when to step up.** It measures whether a model [knows to call a tool at all](https://arxiv.org/abs/2609.26532).
+- **The 48 to 89% figure** comes from [2611.39334](https://arxiv.org/abs/2611.39334), not Compact-Bench.
+- **The goal-over-guidelines result is a maths test** on a [very small model](https://arxiv.org/abs/2506.11578). It doesn't show how to brief workers.
+- **The 91% catch rate** was on [errors the authors planted themselves](https://arxiv.org/abs/2603.10060). It was 78.4% on made-up sources.
+- **The +80.8% result** compares [teams with single agents](https://arxiv.org/abs/2512.08296), not strong leads with cheap workers.
+
+## Open and unverified
+
+- No test of Opus 5.6, Sonnet 5.6 or Fable 5.2 leading DeepSeek Flash turned up. Our later arXiv searches failed, so recent papers may be missing.
+- No test at exactly equal money against a mid-priced model alone, using today's cheap models.
+- The best evidence for and against comes from Anthropic, which sells every model in those tests.
+- No matched test of one growing session against fresh calls for quality.
+- Nobody has measured how errors divide between brief, work, report and merge.
+- Whether compiled procedures go stale is unknown.
+- Most design-sheet claims were read by one helper with quotes checked by script. The tests behind the F1 verdict were opened twice.
