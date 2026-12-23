@@ -302,7 +302,7 @@
      "tool_calls": 54,
      "usd": 0.8423,
      "model": "sonnet",
-     "minutes": 6.1
+     "minutes": 6.8
     },
     {
      "job": "What Claude Code gives by configuration",
