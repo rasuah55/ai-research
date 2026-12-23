@@ -2,9 +2,9 @@
  "id": "02",
  "title": "AI that improves itself",
  "status": "running",
- "step": "readers on decisive sources; 11 scouts still out",
- "next": "take stock, reader on improver papers, then draft",
+ "step": "4 readers and 8 scouts out",
+ "next": "take in reports, skeptic after draft",
  "headline": "Most of what self-improving harnesses gain on their tuning tasks does not carry over to new tasks; a real-failure trigger and a test gate matter more than a clever optimiser",
- "updated": "2026-12-23 18:17",
+ "updated": "2026-12-23 18:19",
  "started": "2026-12-23 18:03"
 }
