@@ -47,6 +47,7 @@ def put(nn, a):
     s["updated"] = now()
     if os.path.isdir(os.path.join(ROOT, ".git")):
         open(os.path.join(ROOT, ".git", "stream"), "w").write(s["id"])          # tells cost.py which stream this session works on
+        open(os.path.join(ROOT, ".git", "readme_due"), "w").close()                      # tells save.sh to rebuild the tracker page once
     p = os.path.join(d, "state.json")
     json.dump(s, open(p + ".tmp", "w", encoding="utf8"), indent=1, ensure_ascii=False); os.replace(p + ".tmp", p)
     print(f"{s['id']} {s['status']}: {s.get('step', '')} | next: {s.get('next', '')}")
