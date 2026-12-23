@@ -13,38 +13,38 @@
     "tool_calls": 44,
     "usd": 1.7758,
     "model": "opus",
-    "minutes": 8.1
+    "minutes": 8.2
    },
    "helpers": [
     {
      "job": "Learning curves and forgetting",
      "kind": "scout",
-     "turns": 51,
+     "turns": 52,
      "start_tokens": 7739,
-     "largest": 84252,
-     "fresh": 102,
-     "written": 78225,
-     "reread": 2404635,
-     "out": 22391,
+     "largest": 86260,
+     "fresh": 104,
+     "written": 80233,
+     "reread": 2488885,
+     "out": 22663,
      "searches": 7,
-     "tool_calls": 56,
-     "usd": 0.115,
+     "tool_calls": 57,
+     "usd": 0.1163,
      "model": "haiku",
      "minutes": 6.6
     },
     {
      "job": "Debriefs, incident reports, HRO",
      "kind": "scout",
-     "turns": 57,
+     "turns": 58,
      "start_tokens": 7773,
-     "largest": 93929,
-     "fresh": 114,
-     "written": 87902,
-     "reread": 3050278,
-     "out": 26075,
+     "largest": 94421,
+     "fresh": 116,
+     "written": 88394,
+     "reread": 3144205,
+     "out": 26323,
      "searches": 12,
-     "tool_calls": 73,
-     "usd": 0.1745,
+     "tool_calls": 74,
+     "usd": 0.1757,
      "model": "haiku",
      "minutes": 6.6
     },
@@ -62,7 +62,7 @@
      "tool_calls": 26,
      "usd": 0.0618,
      "model": "haiku",
-     "minutes": 6.2
+     "minutes": 6.7
     },
     {
      "job": "Biology: error threshold, selection",
@@ -110,7 +110,7 @@
      "tool_calls": 38,
      "usd": 0.1141,
      "model": "haiku",
-     "minutes": 6.5
+     "minutes": 6.7
     },
     {
      "job": "SPC, tampering, funnel",
@@ -147,18 +147,18 @@
     {
      "job": "How rulebooks grow and get pruned",
      "kind": "scout",
-     "turns": 51,
+     "turns": 52,
      "start_tokens": 7794,
-     "largest": 88236,
-     "fresh": 102,
-     "written": 82209,
-     "reread": 2614018,
-     "out": 24032,
+     "largest": 90191,
+     "fresh": 104,
+     "written": 84164,
+     "reread": 2702252,
+     "out": 24286,
      "searches": 3,
-     "tool_calls": 64,
-     "usd": 0.0784,
+     "tool_calls": 65,
+     "usd": 0.0797,
      "model": "haiku",
-     "minutes": 6.6
+     "minutes": 6.7
     },
     {
      "job": "Biology: proofreading, affinity maturation",
@@ -243,32 +243,32 @@
     {
      "job": "Expert ideas tested by experiment",
      "kind": "scout",
-     "turns": 48,
+     "turns": 49,
      "start_tokens": 7755,
-     "largest": 82555,
-     "fresh": 96,
-     "written": 76528,
-     "reread": 2212045,
-     "out": 23787,
+     "largest": 85591,
+     "fresh": 98,
+     "written": 79564,
+     "reread": 2294598,
+     "out": 24344,
      "searches": 9,
-     "tool_calls": 72,
-     "usd": 0.1336,
+     "tool_calls": 74,
+     "usd": 0.1351,
      "model": "haiku",
      "minutes": 6.6
     },
     {
      "job": "Guideline upkeep and de-implementation",
      "kind": "scout",
-     "turns": 25,
+     "turns": 26,
      "start_tokens": 7742,
-     "largest": 51985,
-     "fresh": 50,
-     "written": 45958,
-     "reread": 831554,
-     "out": 11497,
+     "largest": 53427,
+     "fresh": 52,
+     "written": 47400,
+     "reread": 883537,
+     "out": 12389,
      "searches": 3,
-     "tool_calls": 36,
-     "usd": 0.0498,
+     "tool_calls": 37,
+     "usd": 0.051,
      "model": "haiku",
      "minutes": 6.6
     },
@@ -350,16 +350,16 @@
      "tool_calls": 60,
      "usd": 0.1006,
      "model": "haiku",
-     "minutes": 6.6
+     "minutes": 6.7
     }
    ]
   }
  },
- "usd_total": 4.07,
+ "usd_total": 4.08,
  "helpers_total": 21,
  "usd_by_model": {
   "opus": 1.78,
-  "haiku": 2.28
+  "haiku": 2.3
  },
  "usd_lead": 1.78
 }
