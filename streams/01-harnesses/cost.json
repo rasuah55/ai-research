@@ -142,7 +142,7 @@
      "tool_calls": 41,
      "usd": 0.0762,
      "model": "haiku",
-     "minutes": 11.9
+     "minutes": 12.6
     },
     {
      "job": "Finish-too-early and missed evidence",
@@ -238,7 +238,7 @@
      "tool_calls": 25,
      "usd": 0.0177,
      "model": "haiku",
-     "minutes": 12.0
+     "minutes": 12.6
     },
     {
      "job": "Instruction and memory files evidence",
@@ -339,16 +339,16 @@
     {
      "job": "Process packs and their evidence",
      "kind": "scout",
-     "turns": 27,
+     "turns": 28,
      "start_tokens": 7785,
-     "largest": 89162,
-     "fresh": 54,
-     "written": 89160,
-     "reread": 1419144,
-     "out": 18986,
+     "largest": 91216,
+     "fresh": 56,
+     "written": 91214,
+     "reread": 1508304,
+     "out": 19240,
      "searches": 3,
-     "tool_calls": 49,
-     "usd": 0.0648,
+     "tool_calls": 50,
+     "usd": 0.0661,
      "model": "haiku",
      "minutes": 12.6
     },
@@ -366,7 +366,7 @@
      "tool_calls": 25,
      "usd": 0.0259,
      "model": "haiku",
-     "minutes": 12.5
+     "minutes": 12.6
     },
     {
      "job": "Small models need what (Sonnet)",
@@ -462,7 +462,7 @@
      "tool_calls": 51,
      "usd": 0.0699,
      "model": "haiku",
-     "minutes": 12.4
+     "minutes": 12.6
     }
    ]
   }
@@ -472,7 +472,7 @@
  "usd_by_model": {
   "opus": 3.22,
   "sonnet": 2.53,
-  "haiku": 2.89
+  "haiku": 2.9
  },
  "usd_lead": 3.22
 }
