@@ -4,7 +4,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Where it stands
 
-0 of 15 topics done, 5 running, 0 paused, 10 waiting. 2380 findings saved, 2334 with the quote found in its source by a script. So far 110 helpers have worked on it; at list price all of it would have cost $44. Times are UTC.
+0 of 15 topics done, 5 running, 0 paused, 10 waiting. 2391 findings saved, 2345 with the quote found in its source by a script. So far 110 helpers have worked on it; at list price all of it would have cost $45. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
@@ -15,7 +15,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 | 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | **Running** | wave 2 running: 1 digger, 5 readers | 486 of 488 |  | 2026-12-23 22:45 |
 | 06 | [Compression everywhere else](streams/06-compression-elsewhere/) | Waiting |  |  |  |  |
 | 07 | [Several models on one job](streams/07-several-models/) | Waiting |  |  |  |  |
-| 08 | [A strong brain directing cheap workers](streams/08-strong-brain-cheap-workers/) | **Running** | reading | 537 of 542 |  | 2026-12-23 22:46 |
+| 08 | [A strong brain directing cheap workers](streams/08-strong-brain-cheap-workers/) | **Running** | reading | 548 of 553 |  | 2026-12-23 22:46 |
 | 09 | [Skills: choosing, loading, indexing, ordering](streams/09-skills-choosing-indexing/) | Waiting |  |  |  |  |
 | 10 | [Decision models and cheap scoring](streams/10-decision-models/) | Waiting |  |  |  |  |
 | 11 | [Psychology and sociology](streams/11-psychology-sociology/) | Waiting |  |  |  |  |
