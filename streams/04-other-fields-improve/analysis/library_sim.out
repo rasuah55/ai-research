@@ -1,0 +1,57 @@
+1. The trial: 6 of 7 with the library, 5 of 7 without. One pair disagrees: p = 1
+   Fewest one-sided wins with no losses for p<0.05: 6
+2. Chance that a paired trial notices a real gain (rescues 20% of cases, breaks 5%):
+      7 cases: 0%
+     20 cases: 10%
+     40 cases: 37%
+     60 cases: 58%
+     80 cases: 74%
+    120 cases: 90%
+3. Pass rate after 60 proposed edits (start 70%), mean and worst tenth, and edits kept
+  Edits: a third help, a third flat, a third hurt; each real effect 0.15 log-odds (about +3% at the start)
+     10 cases per edit  keep every edit          mean 68%  worst tenth below 41%  kept 60.0
+     10 cases per edit  keep if not worse        mean 79%  worst tenth below 63%  kept 46.7
+     10 cases per edit  keep if better           mean 80%  worst tenth below 70%  kept 13.6
+     10 cases per edit  keep if 2+ better        mean 74%  worst tenth below 70%  kept  2.7
+     10 cases per edit  2+ better, none broken   mean 74%  worst tenth below 70%  kept  2.5
+     40 cases per edit  keep if not worse        mean 87%  worst tenth below 79%  kept 38.2
+     40 cases per edit  keep if better           mean 88%  worst tenth below 81%  kept 21.5
+     40 cases per edit  keep if 2+ better        mean 84%  worst tenth below 79%  kept 10.7
+     40 cases per edit  2+ better, none broken   mean 80%  worst tenth below 73%  kept  7.2
+  Edits: a third help, a third flat, a third hurt; each real effect 0.5 log-odds (about +9% at the start)
+     10 cases per edit  keep every edit          mean 57%  worst tenth below 3%  kept 60.0
+     10 cases per edit  keep if not worse        mean 95%  worst tenth below 86%  kept 49.7
+     10 cases per edit  keep if better           mean 96%  worst tenth below 95%  kept  9.5
+     10 cases per edit  keep if 2+ better        mean 89%  worst tenth below 86%  kept  3.3
+     10 cases per edit  2+ better, none broken   mean 89%  worst tenth below 86%  kept  3.3
+     40 cases per edit  keep if not worse        mean 99%  worst tenth below 97%  kept 46.3
+     40 cases per edit  keep if better           mean 99%  worst tenth below 98%  kept 12.9
+     40 cases per edit  keep if 2+ better        mean 97%  worst tenth below 97%  kept  6.9
+     40 cases per edit  2+ better, none broken   mean 97%  worst tenth below 95%  kept  6.6
+  Edits: 15% help, 65% flat, 20% hurt; each real effect 0.15 log-odds (about +3% at the start)
+     10 cases per edit  keep every edit          mean 59%  worst tenth below 38%  kept 60.0
+     10 cases per edit  keep if not worse        mean 68%  worst tenth below 52%  kept 46.1
+     10 cases per edit  keep if better           mean 74%  worst tenth below 67%  kept 13.0
+     10 cases per edit  keep if 2+ better        mean 72%  worst tenth below 67%  kept  2.2
+     10 cases per edit  2+ better, none broken   mean 72%  worst tenth below 70%  kept  2.1
+     40 cases per edit  keep if not worse        mean 78%  worst tenth below 67%  kept 36.7
+     40 cases per edit  keep if better           mean 79%  worst tenth below 70%  kept 21.5
+     40 cases per edit  keep if 2+ better        mean 78%  worst tenth below 70%  kept 10.0
+     40 cases per edit  2+ better, none broken   mean 75%  worst tenth below 70%  kept  6.4
+  Edits: 15% help, 65% flat, 20% hurt; each real effect 0.5 log-odds (about +9% at the start)
+     10 cases per edit  keep every edit          mean 41%  worst tenth below 3%  kept 60.0
+     10 cases per edit  keep if not worse        mean 86%  worst tenth below 70%  kept 47.1
+     10 cases per edit  keep if better           mean 91%  worst tenth below 79%  kept 10.5
+     10 cases per edit  keep if 2+ better        mean 83%  worst tenth below 70%  kept  2.7
+     10 cases per edit  2+ better, none broken   mean 83%  worst tenth below 70%  kept  2.6
+     40 cases per edit  keep if not worse        mean 96%  worst tenth below 91%  kept 41.2
+     40 cases per edit  keep if better           mean 96%  worst tenth below 91%  kept 16.1
+     40 cases per edit  keep if 2+ better        mean 94%  worst tenth below 91%  kept  7.5
+     40 cases per edit  2+ better, none broken   mean 91%  worst tenth below 86%  kept  6.5
+4. The funnel: aim corrected after every single result (true aim is right, noise sd 1)
+   leave alone: variance 0.98; full correction: 1.99; correct by a fifth: 1.12 (theory 2/(2-k) = 1.11)
+5. Same card tried on k picks, best one kept: how much the winner's score flatters it (true rate 70% for all, 10 cases)
+   best of  1: looks like 70%
+   best of  3: looks like 82%
+   best of  6: looks like 87%
+   best of 12: looks like 91%
