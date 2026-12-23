@@ -2,18 +2,18 @@
  "parts": {
   "2284cf": {
    "lead": {
-    "turns": 39,
+    "turns": 40,
     "start_tokens": 84180,
     "largest": 174484,
-    "fresh": 76,
-    "written": 187742,
-    "reread": 5199341,
-    "out": 27825,
+    "fresh": 78,
+    "written": 191472,
+    "reread": 5336046,
+    "out": 28603,
     "searches": 0,
-    "tool_calls": 53,
-    "usd": 3.0986,
+    "tool_calls": 54,
+    "usd": 3.1714,
     "model": "opus",
-    "minutes": 14.4
+    "minutes": 14.6
    },
    "helpers": [
     {
@@ -46,39 +46,39 @@
      "tool_calls": 41,
      "usd": 0.0476,
      "model": "haiku",
-     "minutes": 12.7
+     "minutes": 12.9
     },
     {
      "job": "Prose-first vs strict JSON workers",
      "kind": "scout",
-     "turns": 41,
+     "turns": 42,
      "start_tokens": 7691,
-     "largest": 98997,
-     "fresh": 82,
-     "written": 92970,
-     "reread": 2290076,
-     "out": 23269,
+     "largest": 99834,
+     "fresh": 84,
+     "written": 93807,
+     "reread": 2389071,
+     "out": 23608,
      "searches": 2,
-     "tool_calls": 48,
-     "usd": 0.0662,
+     "tool_calls": 49,
+     "usd": 0.0674,
      "model": "haiku",
-     "minutes": 12.5
+     "minutes": 12.9
     },
     {
      "job": "Escalation: checks vs confidence",
      "kind": "scout",
-     "turns": 22,
+     "turns": 23,
      "start_tokens": 7754,
-     "largest": 73573,
-     "fresh": 44,
-     "written": 67546,
-     "reread": 831448,
-     "out": 17836,
-     "searches": 2,
-     "tool_calls": 41,
-     "usd": 0.0457,
+     "largest": 76801,
+     "fresh": 46,
+     "written": 70774,
+     "reread": 905019,
+     "out": 19604,
+     "searches": 3,
+     "tool_calls": 43,
+     "usd": 0.0577,
      "model": "haiku",
-     "minutes": 12.8
+     "minutes": 12.9
     },
     {
      "job": "Negative results on the split",
@@ -179,18 +179,18 @@
     {
      "job": "Planner vs executor strength ablations",
      "kind": "scout",
-     "turns": 17,
+     "turns": 18,
      "start_tokens": 7722,
-     "largest": 52819,
-     "fresh": 34,
-     "written": 46792,
-     "reread": 531348,
-     "out": 10814,
+     "largest": 55340,
+     "fresh": 36,
+     "written": 49313,
+     "reread": 584165,
+     "out": 10923,
      "searches": 0,
-     "tool_calls": 22,
-     "usd": 0.0166,
+     "tool_calls": 23,
+     "usd": 0.0175,
      "model": "haiku",
-     "minutes": 12.8
+     "minutes": 12.9
     },
     {
      "job": "Vendor subagent cost tests",
@@ -211,18 +211,18 @@
     {
      "job": "Strong model as offline compiler",
      "kind": "scout",
-     "turns": 31,
+     "turns": 32,
      "start_tokens": 7747,
-     "largest": 88884,
-     "fresh": 62,
-     "written": 82857,
-     "reread": 1472607,
-     "out": 21279,
+     "largest": 91341,
+     "fresh": 64,
+     "written": 85314,
+     "reread": 1561489,
+     "out": 22099,
      "searches": 4,
-     "tool_calls": 55,
-     "usd": 0.0757,
+     "tool_calls": 56,
+     "usd": 0.0773,
      "model": "haiku",
-     "minutes": 12.8
+     "minutes": 12.9
     },
     {
      "job": "Management, delegation, span of control",
@@ -371,11 +371,11 @@
    ]
   }
  },
- "usd_total": 5.34,
+ "usd_total": 5.42,
  "helpers_total": 22,
  "usd_by_model": {
-  "opus": 3.1,
-  "haiku": 2.25
+  "opus": 3.17,
+  "haiku": 2.26
  },
- "usd_lead": 3.1
+ "usd_lead": 3.17
 }
