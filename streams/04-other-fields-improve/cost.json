@@ -2,18 +2,18 @@
  "parts": {
   "610359": {
    "lead": {
-    "turns": 26,
+    "turns": 27,
     "start_tokens": 84094,
     "largest": 172846,
-    "fresh": 56,
-    "written": 157284,
-    "reread": 2889620,
-    "out": 20683,
+    "fresh": 58,
+    "written": 158333,
+    "reread": 2962030,
+    "out": 20702,
     "searches": 0,
     "tool_calls": 47,
-    "usd": 2.2501,
+    "usd": 2.2733,
     "model": "opus",
-    "minutes": 9.4
+    "minutes": 10.0
    },
    "helpers": [
     {
@@ -147,18 +147,18 @@
     {
      "job": "How rulebooks grow and get pruned",
      "kind": "scout",
-     "turns": 60,
+     "turns": 61,
      "start_tokens": 7794,
      "largest": 100355,
-     "fresh": 120,
-     "written": 94328,
-     "reread": 3454621,
-     "out": 28279,
+     "fresh": 122,
+     "written": 106802,
+     "reread": 3460801,
+     "out": 30756,
      "searches": 4,
-     "tool_calls": 74,
-     "usd": 0.1055,
+     "tool_calls": 76,
+     "usd": 0.1084,
      "model": "haiku",
-     "minutes": 8.0
+     "minutes": 8.2
     },
     {
      "job": "Biology: proofreading, affinity maturation",
@@ -227,18 +227,18 @@
     {
      "job": "Military lessons learned systems",
      "kind": "scout",
-     "turns": 26,
+     "turns": 28,
      "start_tokens": 7767,
-     "largest": 77214,
-     "fresh": 52,
-     "written": 71187,
-     "reread": 1090690,
-     "out": 17804,
+     "largest": 82871,
+     "fresh": 56,
+     "written": 76844,
+     "reread": 1248968,
+     "out": 19012,
      "searches": 14,
-     "tool_calls": 55,
-     "usd": 0.1687,
+     "tool_calls": 57,
+     "usd": 0.1716,
      "model": "haiku",
-     "minutes": 8.0
+     "minutes": 8.3
     },
     {
      "job": "Expert ideas tested by experiment",
@@ -275,18 +275,18 @@
     {
      "job": "Practice, feedback, expertise reversal",
      "kind": "scout",
-     "turns": 21,
+     "turns": 25,
      "start_tokens": 7787,
-     "largest": 52359,
-     "fresh": 42,
-     "written": 46332,
-     "reread": 704906,
-     "out": 13112,
+     "largest": 55589,
+     "fresh": 50,
+     "written": 49562,
+     "reread": 919237,
+     "out": 14179,
      "searches": 5,
-     "tool_calls": 37,
-     "usd": 0.0694,
+     "tool_calls": 41,
+     "usd": 0.0725,
      "model": "haiku",
-     "minutes": 7.8
+     "minutes": 8.5
     },
     {
      "job": "Medicine: audit, PDSA, I-PASS",
@@ -302,7 +302,7 @@
      "tool_calls": 54,
      "usd": 0.0988,
      "model": "haiku",
-     "minutes": 8.0
+     "minutes": 8.5
     },
     {
      "job": "Adaptive, N-of-1, few-case testing",
@@ -355,11 +355,11 @@
    ]
   }
  },
- "usd_total": 4.81,
+ "usd_total": 4.85,
  "helpers_total": 21,
  "usd_by_model": {
-  "opus": 2.25,
+  "opus": 2.27,
   "haiku": 2.57
  },
- "usd_lead": 2.25
+ "usd_lead": 2.27
 }
