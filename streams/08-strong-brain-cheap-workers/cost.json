@@ -2,18 +2,18 @@
  "parts": {
   "2284cf": {
    "lead": {
-    "turns": 55,
+    "turns": 58,
     "start_tokens": 84180,
     "largest": 174851,
-    "fresh": 108,
-    "written": 281979,
-    "reread": 7074532,
-    "out": 39603,
+    "fresh": 114,
+    "written": 294100,
+    "reread": 7300440,
+    "out": 40989,
     "searches": 0,
-    "tool_calls": 76,
-    "usd": 4.4632,
+    "tool_calls": 79,
+    "usd": 4.6331,
     "model": "opus",
-    "minutes": 283.9
+    "minutes": 284.5
    },
    "helpers": [
     {
@@ -35,18 +35,18 @@
     {
      "job": "Read AgentCARD and two team papers",
      "kind": "reader",
-     "turns": 4,
+     "turns": 8,
      "start_tokens": 9438,
-     "largest": 46684,
-     "fresh": 8,
-     "written": 41049,
-     "reread": 54276,
-     "out": 1028,
-     "searches": 0,
-     "tool_calls": 11,
-     "usd": 0.1183,
+     "largest": 99190,
+     "fresh": 16,
+     "written": 93555,
+     "reread": 328440,
+     "out": 6157,
+     "searches": 1,
+     "tool_calls": 24,
+     "usd": 0.3383,
      "model": "sonnet",
-     "minutes": 0.9
+     "minutes": 1.5
     },
     {
      "job": "Orchestrator with cheap workers papers",
@@ -259,18 +259,18 @@
     {
      "job": "Read Cursor, adviser and RLM sources",
      "kind": "reader",
-     "turns": 4,
+     "turns": 11,
      "start_tokens": 9412,
-     "largest": 43683,
-     "fresh": 8,
-     "written": 38048,
-     "reread": 44486,
-     "out": 1517,
+     "largest": 96901,
+     "fresh": 22,
+     "written": 91266,
+     "reread": 589031,
+     "out": 5970,
      "searches": 0,
-     "tool_calls": 13,
-     "usd": 0.1148,
+     "tool_calls": 30,
+     "usd": 0.3468,
      "model": "sonnet",
-     "minutes": 0.9
+     "minutes": 1.5
     },
     {
      "job": "Anthropic multi-agent and long-running posts",
@@ -387,18 +387,18 @@
     {
      "job": "Hunt for matched tests that flip the verdict",
      "kind": "digger",
-     "turns": 2,
+     "turns": 5,
      "start_tokens": 10030,
-     "largest": 14634,
-     "fresh": 4,
-     "written": 8453,
-     "reread": 16207,
-     "out": 693,
-     "searches": 0,
-     "tool_calls": 4,
-     "usd": 0.0297,
+     "largest": 27995,
+     "fresh": 10,
+     "written": 21814,
+     "reread": 71795,
+     "out": 2387,
+     "searches": 3,
+     "tool_calls": 14,
+     "usd": 0.1156,
      "model": "sonnet",
-     "minutes": 0.9
+     "minutes": 1.5
     },
     {
      "job": "Scaling agent systems and equal-budget tests",
@@ -419,12 +419,12 @@
    ]
   }
  },
- "usd_total": 7.3,
+ "usd_total": 8.01,
  "helpers_total": 25,
  "usd_by_model": {
-  "opus": 4.46,
+  "opus": 4.63,
   "haiku": 2.57,
-  "sonnet": 0.26
+  "sonnet": 0.81
  },
- "usd_lead": 4.46
+ "usd_lead": 4.63
 }
