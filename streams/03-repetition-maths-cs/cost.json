@@ -19,18 +19,18 @@
     {
      "job": "Holdout reuse and Ladder",
      "kind": "scout",
-     "turns": 28,
+     "turns": 30,
      "start_tokens": 7802,
-     "largest": 54212,
-     "fresh": 56,
-     "written": 48185,
-     "reread": 914730,
-     "out": 12766,
+     "largest": 56345,
+     "fresh": 60,
+     "written": 50318,
+     "reread": 1024831,
+     "out": 13050,
      "searches": 1,
-     "tool_calls": 35,
-     "usd": 0.0316,
+     "tool_calls": 37,
+     "usd": 0.0331,
      "model": "haiku",
-     "minutes": 8.0
+     "minutes": 8.1
     },
     {
      "job": "Partial evaluation and F11",
@@ -78,7 +78,7 @@
      "tool_calls": 39,
      "usd": 0.0719,
      "model": "haiku",
-     "minutes": 7.9
+     "minutes": 8.1
     },
     {
      "job": "Tiered JIT, deoptimisation, PGO",
@@ -275,18 +275,18 @@
     {
      "job": "G\u00f6del machine, Levin, no free lunch",
      "kind": "scout",
-     "turns": 17,
+     "turns": 18,
      "start_tokens": 7820,
-     "largest": 45301,
-     "fresh": 34,
-     "written": 39274,
-     "reread": 405036,
-     "out": 8881,
+     "largest": 47590,
+     "fresh": 36,
+     "written": 41563,
+     "reread": 450335,
+     "out": 10466,
      "searches": 0,
-     "tool_calls": 27,
-     "usd": 0.0134,
+     "tool_calls": 28,
+     "usd": 0.0149,
      "model": "haiku",
-     "minutes": 8.0
+     "minutes": 8.1
     },
     {
      "job": "Iterative refinement limits",
@@ -334,7 +334,7 @@
      "tool_calls": 22,
      "usd": 0.0212,
      "model": "haiku",
-     "minutes": 8.0
+     "minutes": 8.1
     },
     {
      "job": "Cascades with real imperfect checks",
