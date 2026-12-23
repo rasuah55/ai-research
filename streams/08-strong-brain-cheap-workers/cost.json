@@ -2,18 +2,18 @@
  "parts": {
   "2284cf": {
    "lead": {
-    "turns": 32,
+    "turns": 33,
     "start_tokens": 84180,
     "largest": 174484,
-    "fresh": 63,
-    "written": 172336,
-    "reread": 4309984,
-    "out": 24336,
+    "fresh": 64,
+    "written": 174244,
+    "reread": 4431283,
+    "out": 24744,
     "searches": 0,
     "tool_calls": 49,
-    "usd": 2.7277,
+    "usd": 2.7753,
     "model": "opus",
-    "minutes": 12.0
+    "minutes": 12.2
    },
    "helpers": [
     {
@@ -51,34 +51,34 @@
     {
      "job": "Prose-first vs strict JSON workers",
      "kind": "scout",
-     "turns": 31,
+     "turns": 33,
      "start_tokens": 7691,
-     "largest": 82467,
-     "fresh": 62,
-     "written": 76440,
-     "reread": 1391257,
-     "out": 17390,
-     "searches": 1,
-     "tool_calls": 36,
-     "usd": 0.0422,
+     "largest": 85039,
+     "fresh": 66,
+     "written": 79012,
+     "reread": 1557597,
+     "out": 18888,
+     "searches": 2,
+     "tool_calls": 39,
+     "usd": 0.0549,
      "model": "haiku",
-     "minutes": 10.3
+     "minutes": 10.5
     },
     {
      "job": "Escalation: checks vs confidence",
      "kind": "scout",
-     "turns": 13,
+     "turns": 14,
      "start_tokens": 7754,
-     "largest": 45221,
-     "fresh": 26,
-     "written": 39194,
-     "reread": 297789,
-     "out": 10445,
+     "largest": 49441,
+     "fresh": 28,
+     "written": 43414,
+     "reread": 343008,
+     "out": 10880,
      "searches": 0,
-     "tool_calls": 23,
-     "usd": 0.0131,
+     "tool_calls": 25,
+     "usd": 0.0143,
      "model": "haiku",
-     "minutes": 10.4
+     "minutes": 10.5
     },
     {
      "job": "Negative results on the split",
@@ -222,7 +222,7 @@
      "tool_calls": 38,
      "usd": 0.0419,
      "model": "haiku",
-     "minutes": 10.1
+     "minutes": 10.5
     },
     {
      "job": "Management, delegation, span of control",
@@ -307,18 +307,18 @@
     {
      "job": "Code checks and missed-evidence rules",
      "kind": "scout",
-     "turns": 27,
+     "turns": 28,
      "start_tokens": 7694,
-     "largest": 77205,
-     "fresh": 54,
-     "written": 71178,
-     "reread": 1140626,
-     "out": 17400,
-     "searches": 5,
-     "tool_calls": 45,
-     "usd": 0.079,
+     "largest": 80958,
+     "fresh": 56,
+     "written": 74931,
+     "reread": 1217829,
+     "out": 18368,
+     "searches": 6,
+     "tool_calls": 47,
+     "usd": 0.0907,
      "model": "haiku",
-     "minutes": 10.4
+     "minutes": 10.5
     },
     {
      "job": "Advisor strategy evidence",
@@ -355,27 +355,27 @@
     {
      "job": "Scaling agent systems and equal-budget tests",
      "kind": "scout",
-     "turns": 27,
+     "turns": 29,
      "start_tokens": 7723,
-     "largest": 91184,
-     "fresh": 54,
-     "written": 85157,
-     "reread": 1397498,
-     "out": 25654,
+     "largest": 93410,
+     "fresh": 58,
+     "written": 87383,
+     "reread": 1580377,
+     "out": 28031,
      "searches": 0,
-     "tool_calls": 35,
-     "usd": 0.0375,
+     "tool_calls": 37,
+     "usd": 0.0407,
      "model": "haiku",
-     "minutes": 10.3
+     "minutes": 10.6
     }
    ]
   }
  },
- "usd_total": 4.82,
+ "usd_total": 4.89,
  "helpers_total": 22,
  "usd_by_model": {
-  "opus": 2.73,
-  "haiku": 2.08
+  "opus": 2.78,
+  "haiku": 2.1
  },
- "usd_lead": 2.73
+ "usd_lead": 2.78
 }
