@@ -4,18 +4,18 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Where it stands
 
-0 of 14 topics done, 4 running, 0 paused, 10 waiting. 1847 findings saved, 1802 with the quote found in its source by a script. So far 69 helpers have worked on it; at list price all of it would have cost $20. Times are UTC.
+0 of 14 topics done, 4 running, 0 paused, 10 waiting. 1855 findings saved, 1810 with the quote found in its source by a script. So far 69 helpers have worked on it; at list price all of it would have cost $20. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
 | 01 | [Harnesses people have built](streams/01-harnesses/) | **Running** | wave 1 scouts still reporting; 4 of 5 readers in | 682 of 721 |  | 2026-12-23 18:15 |
-| 02 | [AI that improves itself](streams/02-self-improving-ai/) | **Running** | wave 1: 18 scouts running | 356 of 356 |  | 2026-12-23 18:05 |
+| 02 | [AI that improves itself](streams/02-self-improving-ai/) | **Running** | wave 1: 18 scouts running | 359 of 359 |  | 2026-12-23 18:05 |
 | 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | Waiting |  |  |  |  |
 | 04 | [How every other field improves itself](streams/04-other-fields-improve/) | Waiting |  |  |  |  |
 | 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | **Running** | wave 1 running: 18 scouts, 2 readers | 283 of 284 |  | 2026-12-23 18:07 |
 | 06 | [Compression everywhere else](streams/06-compression-elsewhere/) | Waiting |  |  |  |  |
 | 07 | [Several models on one job](streams/07-several-models/) | Waiting |  |  |  |  |
-| 08 | [A strong brain directing cheap workers](streams/08-strong-brain-cheap-workers/) | **Running** | scouting | 481 of 486 |  | 2026-12-23 18:08 |
+| 08 | [A strong brain directing cheap workers](streams/08-strong-brain-cheap-workers/) | **Running** | scouting | 486 of 491 |  | 2026-12-23 18:08 |
 | 09 | [Skills: choosing, loading, indexing, ordering](streams/09-skills-choosing-indexing/) | Waiting |  |  |  |  |
 | 10 | [Decision models and cheap scoring](streams/10-decision-models/) | Waiting |  |  |  |  |
 | 11 | [Psychology and sociology](streams/11-psychology-sociology/) | Waiting |  |  |  |  |
