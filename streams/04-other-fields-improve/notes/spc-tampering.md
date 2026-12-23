@@ -29,7 +29,7 @@
 ## Sources not opened
 - Woodall 2000 JQT 32(4):341-378 (typeset.io copy exists).
 - Smeds 2021, IJQSS "Deming's tampering revisited" (Emerald, 403): https://doi.org/10.1108/ijqss-03-2021-0041
-- Hooftman/Smeds Linkoping dissertation (open): https://liu.diva-portal.org/smash/get/diva2:1639821/FULLTEXT01
+- Smeds Linkoping dissertation (2022) (open): https://liu.diva-portal.org/smash/get/diva2:1639821/FULLTEXT01
 - Champ and Woodall 1987 Technometrics 29:393-399.
 
 Note: claim 04-spc-tampering-07 duplicates 06 (same Shewhart number); its number was checked against "0. 0027" in the source. Claim 04-spc-tampering-14 has a derived number range from table cells.
