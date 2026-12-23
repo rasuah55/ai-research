@@ -2,16 +2,16 @@
  "parts": {
   "6b56c5": {
    "lead": {
-    "turns": 37,
+    "turns": 38,
     "start_tokens": 84206,
     "largest": 210044,
-    "fresh": 78,
-    "written": 368748,
-    "reread": 5181830,
-    "out": 36646,
+    "fresh": 80,
+    "written": 370553,
+    "reread": 5346069,
+    "out": 36679,
     "searches": 0,
     "tool_calls": 76,
-    "usd": 4.7196,
+    "usd": 4.7675,
     "model": "opus",
     "minutes": 18.5
    },
@@ -142,7 +142,7 @@
      "tool_calls": 42,
      "usd": 0.0386,
      "model": "haiku",
-     "minutes": 14.2
+     "minutes": 16.0
     },
     {
      "job": "Ablations: system prompt and tools",
@@ -243,16 +243,16 @@
     {
      "job": "Ablations: subagents and planning",
      "kind": "scout",
-     "turns": 44,
+     "turns": 45,
      "start_tokens": 7767,
-     "largest": 91832,
-     "fresh": 88,
-     "written": 98101,
-     "reread": 2044030,
-     "out": 20125,
+     "largest": 93459,
+     "fresh": 90,
+     "written": 99728,
+     "reread": 2135860,
+     "out": 20344,
      "searches": 2,
-     "tool_calls": 49,
-     "usd": 0.0628,
+     "tool_calls": 50,
+     "usd": 0.064,
      "model": "haiku",
      "minutes": 16.0
     },
@@ -414,7 +414,7 @@
      "tool_calls": 45,
      "usd": 0.0707,
      "model": "haiku",
-     "minutes": 15.7
+     "minutes": 16.0
     },
     {
      "job": "Small models need what (Sonnet)",
@@ -451,34 +451,34 @@
     {
      "job": "Noise and statistics in harness tests",
      "kind": "scout",
-     "turns": 54,
+     "turns": 55,
      "start_tokens": 7756,
-     "largest": 112149,
-     "fresh": 108,
-     "written": 112147,
-     "reread": 3302343,
-     "out": 26701,
+     "largest": 112871,
+     "fresh": 110,
+     "written": 112869,
+     "reread": 3414490,
+     "out": 27181,
      "searches": 3,
-     "tool_calls": 58,
-     "usd": 0.1385,
+     "tool_calls": 59,
+     "usd": 0.1458,
      "model": "haiku",
-     "minutes": 15.9
+     "minutes": 16.0
     },
     {
      "job": "Harness effects outside coding",
      "kind": "scout",
-     "turns": 59,
+     "turns": 60,
      "start_tokens": 7767,
-     "largest": 131658,
-     "fresh": 118,
-     "written": 131656,
-     "reread": 4144624,
-     "out": 35262,
+     "largest": 132654,
+     "fresh": 120,
+     "written": 132652,
+     "reread": 4276280,
+     "out": 35801,
      "searches": 9,
-     "tool_calls": 76,
-     "usd": 0.28,
+     "tool_calls": 77,
+     "usd": 0.2886,
      "model": "haiku",
-     "minutes": 15.9
+     "minutes": 16.0
     },
     {
      "job": "Deep research and science harnesses",
@@ -515,12 +515,12 @@
    ]
   }
  },
- "usd_total": 12.24,
+ "usd_total": 12.31,
  "helpers_total": 31,
  "usd_by_model": {
-  "opus": 4.72,
+  "opus": 4.77,
   "sonnet": 3.67,
-  "haiku": 3.86
+  "haiku": 3.88
  },
- "usd_lead": 4.72
+ "usd_lead": 4.77
 }
