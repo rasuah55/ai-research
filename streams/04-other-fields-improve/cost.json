@@ -13,22 +13,22 @@
     "tool_calls": 64,
     "usd": 2.9928,
     "model": "opus",
-    "minutes": 12.7
+    "minutes": 13.0
    },
    "helpers": [
     {
      "job": "Dig: how often fixes break other things",
      "kind": "digger",
-     "turns": 4,
+     "turns": 5,
      "start_tokens": 10039,
-     "largest": 24430,
-     "fresh": 8,
-     "written": 20033,
-     "reread": 58163,
-     "out": 1491,
+     "largest": 26737,
+     "fresh": 10,
+     "written": 22340,
+     "reread": 82591,
+     "out": 1701,
      "searches": 1,
-     "tool_calls": 7,
-     "usd": 0.0808,
+     "tool_calls": 8,
+     "usd": 0.0911,
      "model": "sonnet",
      "minutes": 2.6
     },
@@ -67,16 +67,16 @@
     {
      "job": "Control theory and cybernetics",
      "kind": "scout",
-     "turns": 41,
+     "turns": 42,
      "start_tokens": 7737,
-     "largest": 84415,
-     "fresh": 82,
-     "written": 78388,
-     "reread": 1999333,
-     "out": 24688,
+     "largest": 86381,
+     "fresh": 84,
+     "written": 80354,
+     "reread": 2083746,
+     "out": 25028,
      "searches": 8,
-     "tool_calls": 58,
-     "usd": 0.1221,
+     "tool_calls": 59,
+     "usd": 0.1234,
      "model": "haiku",
      "minutes": 11.4
     },
@@ -323,18 +323,18 @@
     {
      "job": "Read: debriefs and root cause analysis",
      "kind": "reader",
-     "turns": 11,
+     "turns": 12,
      "start_tokens": 9606,
-     "largest": 80493,
-     "fresh": 22,
-     "written": 76096,
-     "reread": 453869,
-     "out": 4984,
+     "largest": 83894,
+     "fresh": 24,
+     "written": 79497,
+     "reread": 534360,
+     "out": 7869,
      "searches": 2,
-     "tool_calls": 30,
-     "usd": 0.3055,
+     "tool_calls": 31,
+     "usd": 0.3509,
      "model": "sonnet",
-     "minutes": 2.3
+     "minutes": 2.6
     },
     {
      "job": "Dig: does tracing to the first break work",
@@ -366,7 +366,7 @@
      "tool_calls": 61,
      "usd": 0.0781,
      "model": "haiku",
-     "minutes": 11.4
+     "minutes": 11.5
     },
     {
      "job": "Practice, feedback, expertise reversal",
@@ -398,7 +398,7 @@
      "tool_calls": 73,
      "usd": 0.1626,
      "model": "haiku",
-     "minutes": 11.1
+     "minutes": 11.5
     },
     {
      "job": "Adaptive, N-of-1, few-case testing",
@@ -451,11 +451,11 @@
    ]
   }
  },
- "usd_total": 7.26,
+ "usd_total": 7.31,
  "helpers_total": 27,
  "usd_by_model": {
   "opus": 2.99,
-  "sonnet": 1.39,
+  "sonnet": 1.44,
   "haiku": 2.86
  },
  "usd_lead": 2.99
