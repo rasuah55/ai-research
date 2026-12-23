@@ -242,5 +242,20 @@ def main(a):
         print(__doc__)
 
 
+PAGE = 5000
+
+
+def small_page(a):
+    """Print at most PAGE characters: long output is what makes a helper expensive."""
+    import io, contextlib
+    buf = io.StringIO(); code = None
+    try:
+        with contextlib.redirect_stdout(buf): main(a)
+    except SystemExit as e: code = e.code
+    t = buf.getvalue()
+    print(t if len(t) <= PAGE else t[:PAGE] + f"\n[cut here: {len(t) - PAGE} more characters. Use a narrower pattern, a smaller --m or --n, or show with a later START]", end="")
+    if code not in (None, 0): sys.exit(code)
+
+
 if __name__ == "__main__":
-    main(sys.argv[1:])
+    small_page(sys.argv[1:])
