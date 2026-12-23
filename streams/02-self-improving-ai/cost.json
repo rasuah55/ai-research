@@ -2,18 +2,18 @@
  "parts": {
   "3c7893": {
    "lead": {
-    "turns": 10,
+    "turns": 11,
     "start_tokens": 84043,
-    "largest": 160777,
-    "fresh": 20,
-    "written": 99785,
-    "reread": 1148074,
-    "out": 16645,
+    "largest": 162137,
+    "fresh": 22,
+    "written": 101101,
+    "reread": 1308893,
+    "out": 16754,
     "searches": 0,
     "tool_calls": 34,
-    "usd": 1.3609,
+    "usd": 1.4058,
     "model": "opus",
-    "minutes": 7.1
+    "minutes": 7.2
    },
    "helpers": [
     {
@@ -35,18 +35,18 @@
     {
      "job": "Ready optimiser tools: needs and cost",
      "kind": "scout",
-     "turns": 18,
+     "turns": 19,
      "start_tokens": 7809,
-     "largest": 85134,
-     "fresh": 36,
-     "written": 79107,
-     "reread": 850349,
-     "out": 20744,
+     "largest": 87082,
+     "fresh": 38,
+     "written": 81055,
+     "reread": 935481,
+     "out": 21209,
      "searches": 4,
-     "tool_calls": 38,
-     "usd": 0.0688,
+     "tool_calls": 39,
+     "usd": 0.0701,
      "model": "haiku",
-     "minutes": 4.2
+     "minutes": 4.4
     },
     {
      "job": "Skill library evolution methods",
@@ -179,16 +179,16 @@
     {
      "job": "Automatic prompt optimisers evidence",
      "kind": "scout",
-     "turns": 24,
+     "turns": 25,
      "start_tokens": 7808,
-     "largest": 67988,
-     "fresh": 48,
-     "written": 61961,
-     "reread": 907074,
-     "out": 15675,
-     "searches": 1,
-     "tool_calls": 36,
-     "usd": 0.0347,
+     "largest": 69299,
+     "fresh": 50,
+     "written": 63272,
+     "reread": 975060,
+     "out": 16985,
+     "searches": 2,
+     "tool_calls": 38,
+     "usd": 0.0462,
      "model": "haiku",
      "minutes": 4.3
     },
@@ -307,11 +307,11 @@
    ]
   }
  },
- "usd_total": 1.79,
+ "usd_total": 1.85,
  "helpers_total": 18,
  "usd_by_model": {
-  "opus": 1.36,
-  "haiku": 0.41
+  "opus": 1.41,
+  "haiku": 0.43
  },
- "usd_lead": 1.36
+ "usd_lead": 1.41
 }
