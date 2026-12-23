@@ -1,0 +1,42 @@
+A. Chance that a change is accepted; process now passes 70% of cases; paired comparison; one run each
+change | rule | n=7 n=15 n=30 n=100
+useless (fixes 10%, breaks 4.3%) | better by 1+ | 0.16 0.25 0.34 0.42
+useless (fixes 10%, breaks 4.3%) | a win, no loss | 0.16 0.24 0.24 0.04
+useless (fixes 10%, breaks 4.3%) | 2 wins, no loss | 0.01 0.04 0.09 0.04
+useless (fixes 10%, breaks 4.3%) | sign test 5% | 0.00 0.00 0.00 0.02
+harmful -5 pts | better by 1+ | 0.07 0.09 0.07 0.02
+harmful -5 pts | a win, no loss | 0.07 0.08 0.05 0.00
+harmful -5 pts | 2 wins, no loss | 0.00 0.01 0.01 0.00
+harmful -5 pts | sign test 5% | 0.00 0.00 0.00 0.00
+helps +5 pts | better by 1+ | 0.37 0.55 0.71 0.92
+helps +5 pts | a win, no loss | 0.36 0.48 0.43 0.08
+helps +5 pts | 2 wins, no loss | 0.08 0.23 0.31 0.08
+helps +5 pts | sign test 5% | 0.00 0.00 0.04 0.35
+helps +10 pts | better by 1+ | 0.54 0.77 0.90 1.00
+helps +10 pts | a win, no loss | 0.53 0.65 0.53 0.13
+helps +10 pts | 2 wins, no loss | 0.18 0.42 0.48 0.14
+helps +10 pts | sign test 5% | 0.00 0.02 0.18 0.83
+helps +20 pts | better by 1+ | 0.77 0.95 1.00 1.00
+helps +20 pts | a win, no loss | 0.75 0.83 0.74 0.36
+helps +20 pts | 2 wins, no loss | 0.41 0.73 0.72 0.36
+helps +20 pts | sign test 5% | 0.01 0.18 0.68 1.00
+
+B. Best of K versions that are in truth all equally good (70%): score the winner shows on n cases
+K | n=7 n=15 n=30 n=100
+2 | 0.79 0.77 0.75 0.73
+5 | 0.89 0.83 0.80 0.75
+10 | 0.94 0.87 0.82 0.77
+20 | 0.97 0.90 0.85 0.78
+50 | 1.00 0.94 0.88 0.80
+
+C. Forty rounds of 'patch a failing case, keep the patch if the test improves'. Start: 60% of the real world
+n mode | score on own test, true score, spread of true score
+7 all | 1.00 0.598 0.039
+7 reuse | 1.00 0.605 0.034
+7 hold | 1.00 0.604 0.033
+7 fresh | 0.93 0.627 0.031
+15 all | 1.00 0.594 0.052
+15 reuse | 1.00 0.617 0.042
+15 hold | 1.00 0.630 0.044
+15 fresh | 0.69 0.683 0.042
+30 all | 1.00 0.605 0.063
