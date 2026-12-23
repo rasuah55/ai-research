@@ -13,7 +13,7 @@
     "tool_calls": 38,
     "usd": 1.6648,
     "model": "opus",
-    "minutes": 6.5
+    "minutes": 6.6
    },
    "helpers": [
     {
@@ -35,16 +35,16 @@
     {
      "job": "Orchestrator with cheap workers papers",
      "kind": "scout",
-     "turns": 5,
+     "turns": 6,
      "start_tokens": 7779,
-     "largest": 27650,
-     "fresh": 10,
-     "written": 21623,
-     "reread": 74600,
-     "out": 4000,
+     "largest": 29584,
+     "fresh": 12,
+     "written": 23557,
+     "reread": 102248,
+     "out": 4693,
      "searches": 0,
-     "tool_calls": 10,
-     "usd": 0.0054,
+     "tool_calls": 12,
+     "usd": 0.0063,
      "model": "haiku",
      "minutes": 4.9
     },
@@ -99,16 +99,16 @@
     {
      "job": "Minions matched comparisons",
      "kind": "scout",
-     "turns": 16,
+     "turns": 17,
      "start_tokens": 7733,
-     "largest": 53289,
-     "fresh": 32,
-     "written": 47262,
-     "reread": 457208,
-     "out": 12993,
+     "largest": 56145,
+     "fresh": 34,
+     "written": 50118,
+     "reread": 510495,
+     "out": 14003,
      "searches": 2,
-     "tool_calls": 21,
-     "usd": 0.037,
+     "tool_calls": 22,
+     "usd": 0.0384,
      "model": "haiku",
      "minutes": 4.9
     },
@@ -131,34 +131,34 @@
     {
      "job": "Parallel worker count and job fit",
      "kind": "scout",
-     "turns": 24,
+     "turns": 25,
      "start_tokens": 7728,
-     "largest": 87451,
-     "fresh": 48,
-     "written": 81424,
-     "reread": 1274350,
-     "out": 18880,
+     "largest": 88770,
+     "fresh": 50,
+     "written": 82743,
+     "reread": 1361799,
+     "out": 19929,
      "searches": 6,
-     "tool_calls": 41,
-     "usd": 0.0924,
+     "tool_calls": 42,
+     "usd": 0.0939,
      "model": "haiku",
-     "minutes": 4.9
+     "minutes": 5.0
     },
     {
      "job": "Append-only session vs fresh calls",
      "kind": "scout",
-     "turns": 20,
+     "turns": 21,
      "start_tokens": 7725,
-     "largest": 45188,
-     "fresh": 40,
-     "written": 39161,
-     "reread": 528381,
-     "out": 9201,
+     "largest": 45561,
+     "fresh": 42,
+     "written": 39534,
+     "reread": 573567,
+     "out": 9605,
      "searches": 0,
-     "tool_calls": 22,
-     "usd": 0.0148,
+     "tool_calls": 23,
+     "usd": 0.0155,
      "model": "haiku",
-     "minutes": 4.9
+     "minutes": 5.0
     },
     {
      "job": "Recursive language models evidence",
@@ -190,7 +190,7 @@
      "tool_calls": 3,
      "usd": 0.0006,
      "model": "haiku",
-     "minutes": 3.5
+     "minutes": 5.0
     },
     {
      "job": "Vendor subagent cost tests",
@@ -307,18 +307,18 @@
     {
      "job": "Code checks and missed-evidence rules",
      "kind": "scout",
-     "turns": 2,
+     "turns": 3,
      "start_tokens": 7694,
-     "largest": 13215,
-     "fresh": 4,
-     "written": 7188,
-     "reread": 13717,
-     "out": 784,
+     "largest": 15191,
+     "fresh": 6,
+     "written": 9164,
+     "reread": 26930,
+     "out": 1290,
      "searches": 0,
-     "tool_calls": 4,
-     "usd": 0.0014,
+     "tool_calls": 6,
+     "usd": 0.0021,
      "model": "haiku",
-     "minutes": 4.9
+     "minutes": 5.0
     },
     {
      "job": "Advisor strategy evidence",
@@ -339,18 +339,18 @@
     {
      "job": "Architect/editor splits in coding",
      "kind": "scout",
-     "turns": 25,
+     "turns": 27,
      "start_tokens": 7746,
-     "largest": 48507,
-     "fresh": 50,
-     "written": 42480,
-     "reread": 656508,
-     "out": 18123,
+     "largest": 52218,
+     "fresh": 54,
+     "written": 46191,
+     "reread": 755405,
+     "out": 18762,
      "searches": 1,
-     "tool_calls": 29,
-     "usd": 0.0309,
+     "tool_calls": 31,
+     "usd": 0.0327,
      "model": "haiku",
-     "minutes": 4.9
+     "minutes": 5.0
     },
     {
      "job": "Scaling agent systems and equal-budget tests",
@@ -371,11 +371,11 @@
    ]
   }
  },
- "usd_total": 2.73,
+ "usd_total": 2.74,
  "helpers_total": 22,
  "usd_by_model": {
   "opus": 1.66,
-  "haiku": 1.05
+  "haiku": 1.06
  },
  "usd_lead": 1.66
 }
