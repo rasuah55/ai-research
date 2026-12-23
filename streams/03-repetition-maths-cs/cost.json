@@ -13,7 +13,7 @@
     "tool_calls": 41,
     "usd": 2.4654,
     "model": "opus",
-    "minutes": 6.2
+    "minutes": 6.4
    },
    "helpers": [
     {
@@ -78,7 +78,7 @@
      "tool_calls": 23,
      "usd": 0.0325,
      "model": "haiku",
-     "minutes": 4.7
+     "minutes": 4.9
     },
     {
      "job": "Tiered JIT, deoptimisation, PGO",
@@ -131,18 +131,18 @@
     {
      "job": "Program checking, self-correction",
      "kind": "scout",
-     "turns": 10,
+     "turns": 11,
      "start_tokens": 7805,
-     "largest": 47977,
-     "fresh": 20,
-     "written": 41950,
-     "reread": 276200,
-     "out": 8647,
-     "searches": 7,
-     "tool_calls": 23,
-     "usd": 0.0823,
+     "largest": 51648,
+     "fresh": 22,
+     "written": 45621,
+     "reread": 324175,
+     "out": 11266,
+     "searches": 8,
+     "tool_calls": 25,
+     "usd": 0.0946,
      "model": "haiku",
-     "minutes": 4.7
+     "minutes": 4.8
     },
     {
      "job": "Bandits, racing, best arm",
@@ -174,7 +174,7 @@
      "tool_calls": 14,
      "usd": 0.0071,
      "model": "haiku",
-     "minutes": 4.6
+     "minutes": 4.8
     },
     {
      "job": "Boosting and majority votes",
@@ -222,7 +222,7 @@
      "tool_calls": 23,
      "usd": 0.0423,
      "model": "haiku",
-     "minutes": 4.7
+     "minutes": 4.9
     },
     {
      "job": "Self-reference limits: L\u00f6b, Rice",
@@ -275,16 +275,16 @@
     {
      "job": "G\u00f6del machine, Levin, no free lunch",
      "kind": "scout",
-     "turns": 3,
+     "turns": 4,
      "start_tokens": 7820,
-     "largest": 15003,
-     "fresh": 6,
-     "written": 8976,
-     "reread": 26851,
-     "out": 1168,
+     "largest": 16250,
+     "fresh": 8,
+     "written": 10223,
+     "reread": 41852,
+     "out": 1527,
      "searches": 0,
-     "tool_calls": 6,
-     "usd": 0.002,
+     "tool_calls": 8,
+     "usd": 0.0025,
      "model": "haiku",
      "minutes": 4.8
     },
@@ -371,11 +371,11 @@
    ]
   }
  },
- "usd_total": 3.08,
+ "usd_total": 3.09,
  "helpers_total": 22,
  "usd_by_model": {
   "opus": 2.47,
-  "haiku": 0.54,
+  "haiku": 0.55,
   "sonnet": 0.05
  },
  "usd_lead": 2.47
