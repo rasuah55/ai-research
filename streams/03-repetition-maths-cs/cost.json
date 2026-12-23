@@ -2,18 +2,18 @@
  "parts": {
   "72dfac": {
    "lead": {
-    "turns": 26,
+    "turns": 27,
     "start_tokens": 84086,
     "largest": 174543,
-    "fresh": 53,
-    "written": 189195,
-    "reread": 2748312,
-    "out": 28500,
+    "fresh": 55,
+    "written": 190748,
+    "reread": 2819980,
+    "out": 28889,
     "searches": 0,
     "tool_calls": 44,
-    "usd": 2.6334,
+    "usd": 2.668,
     "model": "opus",
-    "minutes": 11.7
+    "minutes": 11.8
    },
    "helpers": [
     {
@@ -115,34 +115,34 @@
     {
      "job": "Unreliable LLM verifiers",
      "kind": "scout",
-     "turns": 22,
+     "turns": 23,
      "start_tokens": 7812,
-     "largest": 43624,
-     "fresh": 44,
-     "written": 37597,
-     "reread": 559395,
-     "out": 11668,
+     "largest": 45936,
+     "fresh": 46,
+     "written": 39909,
+     "reread": 603017,
+     "out": 12567,
      "searches": 2,
-     "tool_calls": 34,
-     "usd": 0.0361,
+     "tool_calls": 36,
+     "usd": 0.0373,
      "model": "haiku",
      "minutes": 10.2
     },
     {
      "job": "Program checking, self-correction",
      "kind": "scout",
-     "turns": 20,
+     "turns": 21,
      "start_tokens": 7805,
-     "largest": 82577,
-     "fresh": 40,
-     "written": 76550,
-     "reread": 919481,
-     "out": 20388,
+     "largest": 84194,
+     "fresh": 42,
+     "written": 78167,
+     "reread": 1002056,
+     "out": 22497,
      "searches": 13,
-     "tool_calls": 41,
-     "usd": 0.159,
+     "tool_calls": 42,
+     "usd": 0.161,
      "model": "haiku",
-     "minutes": 10.1
+     "minutes": 10.3
     },
     {
      "job": "Bandits, racing, best arm",
@@ -179,34 +179,34 @@
     {
      "job": "Boosting and majority votes",
      "kind": "scout",
-     "turns": 14,
+     "turns": 15,
      "start_tokens": 7772,
-     "largest": 41998,
-     "fresh": 28,
-     "written": 35971,
-     "reread": 376158,
-     "out": 9712,
+     "largest": 44021,
+     "fresh": 30,
+     "written": 37994,
+     "reread": 418154,
+     "out": 10285,
      "searches": 0,
-     "tool_calls": 22,
-     "usd": 0.0131,
+     "tool_calls": 24,
+     "usd": 0.0141,
      "model": "haiku",
-     "minutes": 9.7
+     "minutes": 10.3
     },
     {
      "job": "CEGIS and counterexample loops",
      "kind": "scout",
-     "turns": 15,
+     "turns": 16,
      "start_tokens": 7826,
-     "largest": 58562,
-     "fresh": 30,
-     "written": 52535,
-     "reread": 502915,
-     "out": 13705,
-     "searches": 3,
-     "tool_calls": 29,
-     "usd": 0.0485,
+     "largest": 64062,
+     "fresh": 32,
+     "written": 58035,
+     "reread": 561475,
+     "out": 15486,
+     "searches": 5,
+     "tool_calls": 32,
+     "usd": 0.0706,
      "model": "haiku",
-     "minutes": 10.1
+     "minutes": 10.2
     },
     {
      "job": "Stochastic approximation and EM",
@@ -275,18 +275,18 @@
     {
      "job": "G\u00f6del machine, Levin, no free lunch",
      "kind": "scout",
-     "turns": 27,
+     "turns": 28,
      "start_tokens": 7820,
-     "largest": 78462,
-     "fresh": 54,
-     "written": 72435,
-     "reread": 989915,
-     "out": 18956,
+     "largest": 81504,
+     "fresh": 56,
+     "written": 75477,
+     "reread": 1068375,
+     "out": 19379,
      "searches": 5,
-     "tool_calls": 49,
-     "usd": 0.0784,
+     "tool_calls": 51,
+     "usd": 0.0798,
      "model": "haiku",
-     "minutes": 10.2
+     "minutes": 10.3
     },
     {
      "job": "Iterative refinement limits",
@@ -323,18 +323,18 @@
     {
      "job": "Fixed points and convergence",
      "kind": "scout",
-     "turns": 25,
+     "turns": 27,
      "start_tokens": 7821,
-     "largest": 69047,
-     "fresh": 50,
-     "written": 63020,
-     "reread": 951177,
-     "out": 16803,
+     "largest": 76787,
+     "fresh": 54,
+     "written": 70760,
+     "reread": 1093608,
+     "out": 17445,
      "searches": 5,
-     "tool_calls": 38,
-     "usd": 0.0758,
+     "tool_calls": 41,
+     "usd": 0.0785,
      "model": "haiku",
-     "minutes": 10.2
+     "minutes": 10.3
     },
     {
      "job": "Cascades with real imperfect checks",
@@ -355,28 +355,28 @@
     {
      "job": "Strong model compiles rules for cheap",
      "kind": "digger",
-     "turns": 12,
+     "turns": 13,
      "start_tokens": 9741,
-     "largest": 66056,
-     "fresh": 24,
-     "written": 59875,
-     "reread": 387533,
-     "out": 8597,
+     "largest": 69692,
+     "fresh": 26,
+     "written": 63511,
+     "reread": 453587,
+     "out": 8739,
      "searches": 6,
-     "tool_calls": 24,
-     "usd": 0.3345,
+     "tool_calls": 25,
+     "usd": 0.3516,
      "model": "sonnet",
-     "minutes": 6.3
+     "minutes": 6.5
     }
    ]
   }
  },
- "usd_total": 4.46,
+ "usd_total": 4.54,
  "helpers_total": 22,
  "usd_by_model": {
-  "opus": 2.63,
-  "haiku": 1.27,
-  "sonnet": 0.54
+  "opus": 2.67,
+  "haiku": 1.29,
+  "sonnet": 0.56
  },
- "usd_lead": 2.63
+ "usd_lead": 2.67
 }
