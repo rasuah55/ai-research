@@ -1,0 +1,78 @@
+
+## Small job (5 pages): 40,000 raw tokens; alone = 8 turns, 6,000 output; split = 2 workers, brain 3 calls, 3,000 output
+  alone  Fable 5.2                        $0.846
+  alone  Opus 5.6                         $0.446
+  alone  Sonnet 5.6                       $0.223
+  alone  Haiku 5.5                        $0.012
+  alone  DS Flash off-peak                $0.013
+  alone, fresh session per 100k + notes  Opus 5.6    $0.446
+  alone, fresh session per 100k + notes  Sonnet 5.6  $0.223
+  split  Fable 5.2 + Haiku 5.5            $0.285   brain is 95%
+  split  Fable 5.2 + DS Flash off-peak    $0.286   brain is 95%
+  split  Opus 5.6 + Haiku 5.5             $0.152   brain is 91%
+  split  Opus 5.6 + DS Flash off-peak     $0.153   brain is 90%
+  split  Sonnet 5.6 + Haiku 5.5           $0.083   brain is 83%
+  split  Sonnet 5.6 + DS Flash off-peak   $0.084   brain is 82%
+  Fable 5.2 + Haiku stays under Sonnet 5.6 alone up to 1,762 brain output tokens
+  Fable 5.2 + Haiku stays under Opus 5.6 alone up to 6,206 brain output tokens
+  Opus 5.6 + Haiku stays under Sonnet 5.6 alone up to 5,813 brain output tokens
+  Opus 5.6 + Haiku stays under Opus 5.6 alone up to 14,666 brain output tokens
+  Opus + Haiku with pages read 1x: $0.152
+  Opus + Haiku with pages read 2x: $0.158
+  if a wrong result costs $1: Opus+Haiku may be +7.1% points worse than Sonnet alone before it loses
+  if a wrong result costs $5: Opus+Haiku may be +1.4% points worse than Sonnet alone before it loses
+  if a wrong result costs $20: Opus+Haiku may be +0.4% points worse than Sonnet alone before it loses
+
+## Medium job (25 pages): 200,000 raw tokens; alone = 25 turns, 15,000 output; split = 6 workers, brain 4 calls, 6,000 output
+  alone  Fable 5.2                        $3.414
+  alone  Opus 5.6                         $1.989
+  alone  Sonnet 5.6                       $0.995
+  alone  Haiku 5.5                        $0.319
+  alone  DS Flash off-peak                $0.051
+  alone, fresh session per 100k + notes  Opus 5.6    $1.949
+  alone, fresh session per 100k + notes  Sonnet 5.6  $0.974
+  split  Fable 5.2 + Haiku 5.5            $0.563   brain is 89%
+  split  Fable 5.2 + DS Flash off-peak    $0.568   brain is 88%
+  split  Opus 5.6 + Haiku 5.5             $0.318   brain is 80%
+  split  Opus 5.6 + DS Flash off-peak     $0.323   brain is 79%
+  split  Sonnet 5.6 + Haiku 5.5           $0.190   brain is 67%
+  split  Sonnet 5.6 + DS Flash off-peak   $0.195   brain is 65%
+  Fable 5.2 + Haiku stays under Sonnet 5.6 alone up to 14,584 brain output tokens
+  Fable 5.2 + Haiku stays under Opus 5.6 alone up to 34,355 brain output tokens
+  Opus 5.6 + Haiku stays under Sonnet 5.6 alone up to 32,750 brain output tokens
+  Opus 5.6 + Haiku stays under Opus 5.6 alone up to 72,058 brain output tokens
+  Opus + Haiku with pages read 1x: $0.318
+  Opus + Haiku with pages read 2x: $0.347
+  if a wrong result costs $1: Opus+Haiku may be +67.7% points worse than Sonnet alone before it loses
+  if a wrong result costs $5: Opus+Haiku may be +13.5% points worse than Sonnet alone before it loses
+  if a wrong result costs $20: Opus+Haiku may be +3.4% points worse than Sonnet alone before it loses
+
+## Wide job (100 pages): 800,000 raw tokens; alone = 80 turns, 40,000 output; split = 20 workers, brain 6 calls, 12,000 output
+  alone  Fable 5.2                        $16.894
+  alone  Opus 5.6                         $11.844
+  alone  Sonnet 5.6                       $5.922
+  alone  Haiku 5.5                        $2.330
+  alone  DS Flash off-peak                $0.253
+  alone, fresh session per 100k + notes  Opus 5.6    $7.063
+  alone, fresh session per 100k + notes  Sonnet 5.6  $3.532
+  split  Fable 5.2 + Haiku 5.5            $1.376   brain is 83%
+  split  Fable 5.2 + DS Flash off-peak    $1.397   brain is 81%
+  split  Opus 5.6 + Haiku 5.5             $0.826   brain is 71%
+  split  Opus 5.6 + DS Flash off-peak     $0.847   brain is 69%
+  split  Sonnet 5.6 + Haiku 5.5           $0.533   brain is 55%
+  split  Sonnet 5.6 + DS Flash off-peak   $0.554   brain is 53%
+  Fable 5.2 + Haiku stays under Sonnet 5.6 alone up to 102,027 brain output tokens
+  Fable 5.2 + Haiku stays under Opus 5.6 alone up to 219,295 brain output tokens
+  Opus 5.6 + Haiku stays under Sonnet 5.6 alone up to 211,858 brain output tokens
+  Opus 5.6 + Haiku stays under Opus 5.6 alone up to 444,094 brain output tokens
+  Opus + Haiku with pages read 1x: $0.826
+  Opus + Haiku with pages read 2x: $0.942
+  if a wrong result costs $1: Opus+Haiku may be +509.6% points worse than Sonnet alone before it loses
+  if a wrong result costs $5: Opus+Haiku may be +101.9% points worse than Sonnet alone before it loses
+  if a wrong result costs $20: Opus+Haiku may be +25.5% points worse than Sonnet alone before it loses
+
+## Published scores turned into dollars per right answer (derived, assumes a wrong answer is noticed and redone)
+  Sonnet 5 lead + Haiku 4.5, 1x budget (2612.28759)    $0.98
+  Sonnet 5 lead + Haiku 4.5, 2x budget (2612.28759)    $2.26
+  Sonnet 5 alone (2612.28759)                          $1.57
+  Haiku 4.5 alone, 2x budget (2612.28759)              $2.69
