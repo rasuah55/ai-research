@@ -4,11 +4,11 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Where it stands
 
-0 of 14 topics done, 4 running, 0 paused, 10 waiting. 1743 findings saved, 1698 with the quote found in its source by a script. So far 69 helpers have worked on it; at list price all of it would have cost $18. Times are UTC.
+0 of 14 topics done, 4 running, 0 paused, 10 waiting. 1744 findings saved, 1699 with the quote found in its source by a script. So far 69 helpers have worked on it; at list price all of it would have cost $19. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
-| 01 | [Harnesses people have built](streams/01-harnesses/) | **Running** | wave 1 scouts reporting; first readers | 659 of 698 |  | 2026-12-23 18:10 |
+| 01 | [Harnesses people have built](streams/01-harnesses/) | **Running** | wave 1 scouts still reporting; 4 of 5 readers in | 660 of 699 |  | 2026-12-23 18:15 |
 | 02 | [AI that improves itself](streams/02-self-improving-ai/) | **Running** | wave 1: 18 scouts running | 329 of 329 |  | 2026-12-23 18:05 |
 | 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | Waiting |  |  |  |  |
 | 04 | [How every other field improves itself](streams/04-other-fields-improve/) | Waiting |  |  |  |  |
@@ -25,7 +25,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Latest finding per topic
 
-- **Harnesses people have built:** Swapping one good harness for another moves cost more than success; big swings come from weak baselines, broken parts or tuning on the test
+- **Harnesses people have built:** Swapping one mature harness for another moves cost, rarely success; big swings come from weak baselines, broken parts or tuning on the test
 - **Shrinking what AI models carry:** Our sums: cut documents before the strong model first reads them (about 9x cheaper on Fable), not after they are cached (almost nothing saved)
 - **A strong brain directing cheap workers:** On one public index, Opus 5.6 at low effort scores 59 for $1.42 a task and Sonnet 5.6 at high effort 54 for $1.40, so the rival to beat is the strong model alone at low effort.
 
