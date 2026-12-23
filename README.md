@@ -4,24 +4,29 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Where it stands
 
-0 of 14 topics done, 1 running, 0 paused, 13 waiting. 28 findings saved, 28 with the quote found in its source by a script. Times are UTC.
+0 of 14 topics done, 4 running, 0 paused, 10 waiting. 427 findings saved, 423 with the quote found in its source by a script. So far 40 helpers have worked on it; at list price all of it would have cost $4. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
 | 01 | [Harnesses people have built](streams/01-harnesses/) | **Running** | scouting | 28 of 28 |  | 2026-12-23 17:58 |
-| 02 | [AI that improves itself](streams/02-self-improving-ai/) | Waiting |  |  |  |  |
+| 02 | [AI that improves itself](streams/02-self-improving-ai/) | **Running** | wave 1: 18 scouts running | 51 of 51 |  | 2026-12-23 18:05 |
 | 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | Waiting |  |  |  |  |
 | 04 | [How every other field improves itself](streams/04-other-fields-improve/) | Waiting |  |  |  |  |
-| 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | Waiting |  |  |  |  |
+| 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | **Running** | wave 1 running: 18 scouts, 2 readers | 85 of 86 |  | 2026-12-23 18:07 |
 | 06 | [Compression everywhere else](streams/06-compression-elsewhere/) | Waiting |  |  |  |  |
 | 07 | [Several models on one job](streams/07-several-models/) | Waiting |  |  |  |  |
-| 08 | [A strong brain directing cheap workers](streams/08-strong-brain-cheap-workers/) | Waiting |  |  |  |  |
+| 08 | [A strong brain directing cheap workers](streams/08-strong-brain-cheap-workers/) | **Running** | scouting | 259 of 262 |  | 2026-12-23 18:08 |
 | 09 | [Skills: choosing, loading, indexing, ordering](streams/09-skills-choosing-indexing/) | Waiting |  |  |  |  |
 | 10 | [Decision models and cheap scoring](streams/10-decision-models/) | Waiting |  |  |  |  |
 | 11 | [Psychology and sociology](streams/11-psychology-sociology/) | Waiting |  |  |  |  |
 | 12 | [Finding what normal search misses](streams/12-finding-what-search-misses/) | Waiting |  |  |  |  |
 | 13 | [Knowing whether it works, and when to stop](streams/13-does-it-work-when-to-stop/) | Waiting |  |  |  |  |
 | 14 | [Choosing the proof before the work](streams/14-proof-before-work/) | Waiting |  |  |  |  |
+
+## Latest finding per topic
+
+- **Shrinking what AI models carry:** Our sums: cut documents before the strong model first reads them (about 9x cheaper on Fable), not after they are cached (almost nothing saved)
+- **A strong brain directing cheap workers:** On one public index, Opus 5.6 at low effort scores 59 for $1.42 a task and Sonnet 5.6 at high effort 54 for $1.40, so the rival to beat is the strong model alone at low effort.
 
 ## How it works
 
