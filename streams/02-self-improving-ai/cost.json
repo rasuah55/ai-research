@@ -227,16 +227,16 @@
     {
      "job": "Read whether improving the improver compounds",
      "kind": "reader",
-     "turns": 5,
+     "turns": 6,
      "start_tokens": 9233,
-     "largest": 42143,
-     "fresh": 10,
-     "written": 36508,
+     "largest": 53885,
+     "fresh": 12,
+     "written": 90391,
      "reread": 79516,
-     "out": 1782,
+     "out": 2429,
      "searches": 0,
-     "tool_calls": 14,
-     "usd": 0.1171,
+     "tool_calls": 18,
+     "usd": 0.2582,
      "model": "sonnet",
      "minutes": 266.4
     },
@@ -371,12 +371,12 @@
    ]
   }
  },
- "usd_total": 6.58,
+ "usd_total": 6.72,
  "helpers_total": 22,
  "usd_by_model": {
   "opus": 3.32,
   "haiku": 1.74,
-  "sonnet": 1.53
+  "sonnet": 1.67
  },
  "usd_lead": 3.32
 }
