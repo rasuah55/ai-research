@@ -142,7 +142,7 @@
      "tool_calls": 41,
      "usd": 0.0762,
      "model": "haiku",
-     "minutes": 12.6
+     "minutes": 12.7
     },
     {
      "job": "Finish-too-early and missed evidence",
@@ -238,21 +238,21 @@
      "tool_calls": 25,
      "usd": 0.0177,
      "model": "haiku",
-     "minutes": 12.6
+     "minutes": 12.7
     },
     {
      "job": "Instruction and memory files evidence",
      "kind": "scout",
-     "turns": 31,
+     "turns": 32,
      "start_tokens": 7723,
-     "largest": 60174,
-     "fresh": 62,
-     "written": 60172,
-     "reread": 1057678,
-     "out": 14811,
+     "largest": 61056,
+     "fresh": 64,
+     "written": 61054,
+     "reread": 1117850,
+     "out": 15615,
      "searches": 1,
-     "tool_calls": 34,
-     "usd": 0.0355,
+     "tool_calls": 35,
+     "usd": 0.0366,
      "model": "haiku",
      "minutes": 12.6
     },
@@ -339,18 +339,18 @@
     {
      "job": "Process packs and their evidence",
      "kind": "scout",
-     "turns": 28,
+     "turns": 29,
      "start_tokens": 7785,
-     "largest": 91216,
-     "fresh": 56,
-     "written": 91214,
-     "reread": 1508304,
-     "out": 19240,
+     "largest": 94692,
+     "fresh": 58,
+     "written": 94690,
+     "reread": 1599518,
+     "out": 19558,
      "searches": 3,
-     "tool_calls": 50,
-     "usd": 0.0661,
+     "tool_calls": 51,
+     "usd": 0.0676,
      "model": "haiku",
-     "minutes": 12.6
+     "minutes": 12.7
     },
     {
      "job": "Negative results on harnesses",
