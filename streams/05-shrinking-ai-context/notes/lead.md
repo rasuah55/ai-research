@@ -44,3 +44,10 @@
 - Leaning: do not build a memory layer. Keep the full record, pass it whole if it fits, plain search if not.
 - Open: no full-context baseline on histories too big to fit.
 - Checked: 07 DID price caching, at a 90% discount. At today's 95 to 97.5% discount the break-even of ~10 turns moves later (rerun in our model, don't assert). Counter-evidence: BEAM (17), 100K to 10M tokens, weaker models: a memory framework by its own authors beats full context and RAG, more so with length. So "no memory layer" is limited to records that fit; strong models close the gap (10: Opus 5.5 95 v 95, one conversation only). ZenBrain (16) close to full context at 1/110 of answer tokens, self-test.
+
+## F5, after short-reasoning scout (claims 05-short-reasoning-*)
+- Chain of draft: 91.4% at 40 tokens v 95.8% at 190 WITH examples; without examples 65.5 v 90.4; small models lose 15-20 points (01-03). On software only down to 55% of tokens, not 7.6% (07). So "7.6%" is a best case.
+- Hard caps cut answers off: the loss is from not finishing, not from thinking less (26, 31). Same mechanism as F7 (cap 2,048 -> 49% cut off). Two independent lines agree: effort setting yes, tight max_tokens no.
+- Anthropic: budget is a target, max_tokens is the hard limit; Haiku 5.5 at low effort skips searches and checks (check which of 14/15/22/30 says so). Matters for cheap workers: low effort may cause false "not found".
+- No Claude 5 effort-against-accuracy figures from Anthropic. Test needed.
+- Y2 leaning `drop` confirmed.
