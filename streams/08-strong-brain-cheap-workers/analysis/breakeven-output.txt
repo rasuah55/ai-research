@@ -19,9 +19,10 @@
   Opus 5.6 + Haiku stays under Opus 5.6 alone up to 14,666 brain output tokens
   Opus + Haiku with pages read 1x: $0.152
   Opus + Haiku with pages read 2x: $0.158
-  if a wrong result costs $1: Opus+Haiku may be +7.1% points worse than Sonnet alone before it loses
-  if a wrong result costs $5: Opus+Haiku may be +1.4% points worse than Sonnet alone before it loses
-  if a wrong result costs $20: Opus+Haiku may be +0.4% points worse than Sonnet alone before it loses
+  if a wrong result costs $1: Opus + Haiku still wins while it is right up to 7.1% of the time less often than Sonnet alone
+  if a wrong result costs $5: Opus + Haiku still wins while it is right up to 1.4% of the time less often than Sonnet alone
+  if a wrong result costs $20: Opus + Haiku still wins while it is right up to 0.4% of the time less often than Sonnet alone
+  Opus 5.6 at low effort: same dollars as Sonnet 5.6 at high effort on the Artificial Analysis index ($1.42, $1.40), so use the Sonnet line for it
 
 ## Medium job (25 pages): 200,000 raw tokens; alone = 25 turns, 15,000 output; split = 6 workers, brain 4 calls, 6,000 output
   alone  Fable 5.2                        $3.414
@@ -43,9 +44,10 @@
   Opus 5.6 + Haiku stays under Opus 5.6 alone up to 72,058 brain output tokens
   Opus + Haiku with pages read 1x: $0.318
   Opus + Haiku with pages read 2x: $0.347
-  if a wrong result costs $1: Opus+Haiku may be +67.7% points worse than Sonnet alone before it loses
-  if a wrong result costs $5: Opus+Haiku may be +13.5% points worse than Sonnet alone before it loses
-  if a wrong result costs $20: Opus+Haiku may be +3.4% points worse than Sonnet alone before it loses
+  if a wrong result costs $1: Opus + Haiku still wins while it is right up to 67.7% of the time less often than Sonnet alone
+  if a wrong result costs $5: Opus + Haiku still wins while it is right up to 13.5% of the time less often than Sonnet alone
+  if a wrong result costs $20: Opus + Haiku still wins while it is right up to 3.4% of the time less often than Sonnet alone
+  Opus 5.6 at low effort: same dollars as Sonnet 5.6 at high effort on the Artificial Analysis index ($1.42, $1.40), so use the Sonnet line for it
 
 ## Wide job (100 pages): 800,000 raw tokens; alone = 80 turns, 40,000 output; split = 20 workers, brain 6 calls, 12,000 output
   alone  Fable 5.2                        $16.894
@@ -67,9 +69,10 @@
   Opus 5.6 + Haiku stays under Opus 5.6 alone up to 444,094 brain output tokens
   Opus + Haiku with pages read 1x: $0.826
   Opus + Haiku with pages read 2x: $0.942
-  if a wrong result costs $1: Opus+Haiku may be +509.6% points worse than Sonnet alone before it loses
-  if a wrong result costs $5: Opus+Haiku may be +101.9% points worse than Sonnet alone before it loses
-  if a wrong result costs $20: Opus+Haiku may be +25.5% points worse than Sonnet alone before it loses
+  if a wrong result costs $1: Opus + Haiku still wins while it is right up to 100.0% of the time less often than Sonnet alone
+  if a wrong result costs $5: Opus + Haiku still wins while it is right up to 100.0% of the time less often than Sonnet alone
+  if a wrong result costs $20: Opus + Haiku still wins while it is right up to 25.5% of the time less often than Sonnet alone
+  Opus 5.6 at low effort: same dollars as Sonnet 5.6 at high effort on the Artificial Analysis index ($1.42, $1.40), so use the Sonnet line for it
 
 ## Published scores turned into dollars per right answer (derived, assumes a wrong answer is noticed and redone)
   Sonnet 5 lead + Haiku 4.5, 1x budget (2612.28759)    $0.98

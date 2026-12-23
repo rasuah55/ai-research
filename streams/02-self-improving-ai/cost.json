@@ -2,51 +2,51 @@
  "parts": {
   "3c7893": {
    "lead": {
-    "turns": 39,
+    "turns": 40,
     "start_tokens": 84043,
     "largest": 175943,
-    "fresh": 89,
-    "written": 324949,
-    "reread": 5074082,
-    "out": 30996,
+    "fresh": 91,
+    "written": 326052,
+    "reread": 5242448,
+    "out": 31047,
     "searches": 0,
     "tool_calls": 73,
-    "usd": 4.2347,
+    "usd": 4.2782,
     "model": "opus",
-    "minutes": 284.6
+    "minutes": 284.9
    },
    "helpers": [
     {
      "job": "Settle self-correction without outside signal",
      "kind": "digger",
-     "turns": 7,
+     "turns": 8,
      "start_tokens": 9911,
-     "largest": 48267,
-     "fresh": 14,
-     "written": 43870,
-     "reread": 176485,
-     "out": 4275,
+     "largest": 55840,
+     "fresh": 16,
+     "written": 51443,
+     "reread": 224750,
+     "out": 5471,
      "searches": 4,
-     "tool_calls": 20,
-     "usd": 0.2101,
+     "tool_calls": 22,
+     "usd": 0.2458,
      "model": "sonnet",
-     "minutes": 2.7
+     "minutes": 3.0
     },
     {
      "job": "Read prompt optimisers with few cases",
      "kind": "reader",
-     "turns": 9,
+     "turns": 11,
      "start_tokens": 9408,
-     "largest": 98208,
-     "fresh": 18,
-     "written": 92573,
-     "reread": 462544,
-     "out": 10746,
+     "largest": 101673,
+     "fresh": 22,
+     "written": 96038,
+     "reread": 661863,
+     "out": 11872,
      "searches": 0,
-     "tool_calls": 28,
-     "usd": 0.3852,
+     "tool_calls": 30,
+     "usd": 0.425,
      "model": "sonnet",
-     "minutes": 2.6
+     "minutes": 3.0
     },
     {
      "job": "Harness evolution held-out gains A",
@@ -419,12 +419,12 @@
    ]
   }
  },
- "usd_total": 9.19,
+ "usd_total": 9.31,
  "helpers_total": 25,
  "usd_by_model": {
-  "opus": 4.23,
-  "sonnet": 3.19,
+  "opus": 4.28,
+  "sonnet": 3.27,
   "haiku": 1.76
  },
- "usd_lead": 4.23
+ "usd_lead": 4.28
 }
