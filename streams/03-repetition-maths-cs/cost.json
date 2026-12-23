@@ -13,7 +13,7 @@
     "tool_calls": 44,
     "usd": 2.7057,
     "model": "opus",
-    "minutes": 12.3
+    "minutes": 13.1
    },
    "helpers": [
     {
@@ -51,18 +51,18 @@
     {
      "job": "What feedback makes loops improve",
      "kind": "digger",
-     "turns": 11,
+     "turns": 13,
      "start_tokens": 9768,
-     "largest": 32427,
-     "fresh": 22,
-     "written": 26246,
-     "reread": 225534,
-     "out": 5972,
+     "largest": 41583,
+     "fresh": 26,
+     "written": 35402,
+     "reread": 295261,
+     "out": 6534,
      "searches": 1,
-     "tool_calls": 18,
-     "usd": 0.1579,
+     "tool_calls": 22,
+     "usd": 0.1934,
      "model": "sonnet",
-     "minutes": 5.7
+     "minutes": 7.7
     },
     {
      "job": "Policy iteration and AlphaZero",
@@ -147,18 +147,18 @@
     {
      "job": "Bandits, racing, best arm",
      "kind": "scout",
-     "turns": 32,
+     "turns": 35,
      "start_tokens": 7795,
-     "largest": 71359,
-     "fresh": 64,
-     "written": 65332,
-     "reread": 1352695,
-     "out": 14715,
+     "largest": 77741,
+     "fresh": 70,
+     "written": 71714,
+     "reread": 1573086,
+     "out": 16465,
      "searches": 0,
-     "tool_calls": 35,
-     "usd": 0.0291,
+     "tool_calls": 38,
+     "usd": 0.0329,
      "model": "haiku",
-     "minutes": 10.9
+     "minutes": 11.1
     },
     {
      "job": "Library learning by compression",
@@ -243,50 +243,50 @@
     {
      "job": "Software checks in practice",
      "kind": "scout",
-     "turns": 26,
+     "turns": 31,
      "start_tokens": 7794,
-     "largest": 57769,
-     "fresh": 52,
-     "written": 51742,
-     "reread": 918115,
-     "out": 13617,
+     "largest": 69839,
+     "fresh": 62,
+     "written": 63812,
+     "reread": 1231547,
+     "out": 16415,
      "searches": 4,
-     "tool_calls": 38,
-     "usd": 0.0625,
+     "tool_calls": 44,
+     "usd": 0.0685,
      "model": "haiku",
-     "minutes": 10.9
+     "minutes": 11.6
     },
     {
      "job": "Negative results on improvement loops",
      "kind": "scout",
-     "turns": 5,
+     "turns": 6,
      "start_tokens": 7800,
-     "largest": 23635,
-     "fresh": 10,
-     "written": 19381,
-     "reread": 63333,
-     "out": 5140,
-     "searches": 0,
-     "tool_calls": 12,
-     "usd": 0.0056,
+     "largest": 26054,
+     "fresh": 12,
+     "written": 21800,
+     "reread": 86966,
+     "out": 5615,
+     "searches": 1,
+     "tool_calls": 15,
+     "usd": 0.0164,
      "model": "haiku",
-     "minutes": 10.9
+     "minutes": 11.5
     },
     {
      "job": "G\u00f6del machine, Levin, no free lunch",
      "kind": "scout",
-     "turns": 30,
+     "turns": 31,
      "start_tokens": 7820,
-     "largest": 87601,
-     "fresh": 60,
-     "written": 81574,
-     "reread": 1234256,
-     "out": 22452,
+     "largest": 91415,
+     "fresh": 62,
+     "written": 85388,
+     "reread": 1321855,
+     "out": 22890,
      "searches": 7,
-     "tool_calls": 55,
-     "usd": 0.1038,
+     "tool_calls": 57,
+     "usd": 0.1053,
      "model": "haiku",
-     "minutes": 10.6
+     "minutes": 11.5
     },
     {
      "job": "Iterative refinement limits",
@@ -323,18 +323,18 @@
     {
      "job": "Fixed points and convergence",
      "kind": "scout",
-     "turns": 32,
+     "turns": 37,
      "start_tokens": 7821,
-     "largest": 84145,
-     "fresh": 64,
-     "written": 78118,
-     "reread": 1494709,
-     "out": 20576,
+     "largest": 92537,
+     "fresh": 74,
+     "written": 86510,
+     "reread": 1930294,
+     "out": 26256,
      "searches": 5,
-     "tool_calls": 46,
-     "usd": 0.085,
+     "tool_calls": 51,
+     "usd": 0.0933,
      "model": "haiku",
-     "minutes": 10.9
+     "minutes": 11.4
     },
     {
      "job": "Cascades with real imperfect checks",
@@ -350,7 +350,7 @@
      "tool_calls": 9,
      "usd": 0.0682,
      "model": "sonnet",
-     "minutes": 7.0
+     "minutes": 7.7
     },
     {
      "job": "Strong model compiles rules for cheap",
@@ -371,12 +371,12 @@
    ]
   }
  },
- "usd_total": 4.87,
+ "usd_total": 4.93,
  "helpers_total": 22,
  "usd_by_model": {
   "opus": 2.71,
-  "haiku": 1.41,
-  "sonnet": 0.76
+  "haiku": 1.44,
+  "sonnet": 0.79
  },
  "usd_lead": 2.71
 }
