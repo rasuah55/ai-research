@@ -4,7 +4,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Where it stands
 
-0 of 14 topics done, 5 running, 0 paused, 9 waiting. 2337 findings saved, 2291 with the quote found in its source by a script. So far 110 helpers have worked on it; at list price all of it would have cost $44. Times are UTC.
+0 of 15 topics done, 5 running, 0 paused, 10 waiting. 2341 findings saved, 2295 with the quote found in its source by a script. So far 110 helpers have worked on it; at list price all of it would have cost $44. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
@@ -12,7 +12,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 | 02 | [AI that improves itself](streams/02-self-improving-ai/) | **Running** | 5 readers in, 3 readers and 1 digger out | 513 of 513 |  | 2026-12-23 22:46 |
 | 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | **Running** | scouting; simulations done | 21 of 21 |  | 2026-12-23 22:47 |
 | 04 | [How every other field improves itself](streams/04-other-fields-improve/) | Waiting |  |  |  |  |
-| 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | **Running** | wave 2 running: 1 digger, 5 readers | 479 of 481 |  | 2026-12-23 22:45 |
+| 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | **Running** | wave 2 running: 1 digger, 5 readers | 483 of 485 |  | 2026-12-23 22:45 |
 | 06 | [Compression everywhere else](streams/06-compression-elsewhere/) | Waiting |  |  |  |  |
 | 07 | [Several models on one job](streams/07-several-models/) | Waiting |  |  |  |  |
 | 08 | [A strong brain directing cheap workers](streams/08-strong-brain-cheap-workers/) | **Running** | reading | 527 of 532 |  | 2026-12-23 22:46 |
@@ -22,6 +22,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 | 12 | [Finding what normal search misses](streams/12-finding-what-search-misses/) | Waiting |  |  |  |  |
 | 13 | [Knowing whether it works, and when to stop](streams/13-does-it-work-when-to-stop/) | Waiting |  |  |  |  |
 | 14 | [Choosing the proof before the work](streams/14-proof-before-work/) | Waiting |  |  |  |  |
+| 15 | [Checking our own findings](streams/15-checking/) | Waiting |  |  |  |  |
 
 ## Latest finding per topic
 
