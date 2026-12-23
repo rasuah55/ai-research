@@ -2,18 +2,18 @@
  "parts": {
   "2284cf": {
    "lead": {
-    "turns": 60,
+    "turns": 62,
     "start_tokens": 84180,
     "largest": 174851,
-    "fresh": 118,
-    "written": 296873,
-    "reread": 7464515,
-    "out": 41355,
+    "fresh": 122,
+    "written": 299834,
+    "reread": 7633933,
+    "out": 41563,
     "searches": 0,
     "tool_calls": 80,
-    "usd": 4.6955,
+    "usd": 4.7572,
     "model": "opus",
-    "minutes": 285.0
+    "minutes": 286.5
    },
    "helpers": [
     {
@@ -35,18 +35,18 @@
     {
      "job": "Read AgentCARD and two team papers",
      "kind": "reader",
-     "turns": 13,
+     "turns": 21,
      "start_tokens": 9438,
-     "largest": 107868,
-     "fresh": 26,
-     "written": 102233,
-     "reread": 851535,
-     "out": 8114,
+     "largest": 134917,
+     "fresh": 44,
+     "written": 129282,
+     "reread": 1812814,
+     "out": 21222,
      "searches": 1,
-     "tool_calls": 30,
-     "usd": 0.4319,
+     "tool_calls": 40,
+     "usd": 0.7268,
      "model": "sonnet",
-     "minutes": 2.0
+     "minutes": 3.5
     },
     {
      "job": "Orchestrator with cheap workers papers",
@@ -259,18 +259,18 @@
     {
      "job": "Read Cursor, adviser and RLM sources",
      "kind": "reader",
-     "turns": 15,
+     "turns": 22,
      "start_tokens": 9412,
-     "largest": 144123,
-     "fresh": 34,
-     "written": 138486,
-     "reread": 1076284,
-     "out": 10541,
+     "largest": 158455,
+     "fresh": 48,
+     "written": 152820,
+     "reread": 2121977,
+     "out": 18152,
      "searches": 0,
-     "tool_calls": 38,
-     "usd": 0.5593,
+     "tool_calls": 45,
+     "usd": 0.7759,
      "model": "sonnet",
-     "minutes": 2.0
+     "minutes": 2.9
     },
     {
      "job": "Anthropic multi-agent and long-running posts",
@@ -398,7 +398,7 @@
      "tool_calls": 14,
      "usd": 0.1156,
      "model": "sonnet",
-     "minutes": 1.5
+     "minutes": 3.5
     },
     {
      "job": "Scaling agent systems and equal-budget tests",
@@ -419,12 +419,12 @@
    ]
   }
  },
- "usd_total": 8.38,
+ "usd_total": 8.95,
  "helpers_total": 25,
  "usd_by_model": {
-  "opus": 4.7,
+  "opus": 4.76,
   "haiku": 2.57,
-  "sonnet": 1.11
+  "sonnet": 1.63
  },
- "usd_lead": 4.7
+ "usd_lead": 4.76
 }
