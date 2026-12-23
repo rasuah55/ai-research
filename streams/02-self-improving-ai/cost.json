@@ -2,16 +2,16 @@
  "parts": {
   "3c7893": {
    "lead": {
-    "turns": 19,
+    "turns": 20,
     "start_tokens": 84043,
-    "largest": 170949,
-    "fresh": 47,
-    "written": 109606,
-    "reread": 2645119,
-    "out": 17907,
+    "largest": 172450,
+    "fresh": 49,
+    "written": 111109,
+    "reread": 2816064,
+    "out": 18109,
     "searches": 0,
     "tool_calls": 36,
-    "usd": 1.7642,
+    "usd": 1.8145,
     "model": "opus",
     "minutes": 13.4
    },
@@ -83,18 +83,18 @@
     {
      "job": "Memory and playbook loops",
      "kind": "scout",
-     "turns": 36,
+     "turns": 39,
      "start_tokens": 7795,
-     "largest": 70913,
-     "fresh": 72,
-     "written": 64886,
-     "reread": 1592420,
-     "out": 19167,
+     "largest": 75222,
+     "fresh": 78,
+     "written": 69195,
+     "reread": 1810574,
+     "out": 19864,
      "searches": 0,
-     "tool_calls": 43,
-     "usd": 0.0336,
+     "tool_calls": 46,
+     "usd": 0.0367,
      "model": "haiku",
-     "minutes": 10.5
+     "minutes": 10.6
     },
     {
      "job": "Harness evolution held-out gains B",
@@ -163,18 +163,18 @@
     {
      "job": "Bloat, drift, forgetting in loops",
      "kind": "scout",
-     "turns": 18,
+     "turns": 19,
      "start_tokens": 7801,
-     "largest": 47423,
-     "fresh": 36,
-     "written": 41396,
-     "reread": 477731,
-     "out": 10350,
+     "largest": 48730,
+     "fresh": 38,
+     "written": 42703,
+     "reread": 525152,
+     "out": 10627,
      "searches": 0,
-     "tool_calls": 19,
-     "usd": 0.0151,
+     "tool_calls": 20,
+     "usd": 0.0159,
      "model": "haiku",
-     "minutes": 8.6
+     "minutes": 10.6
     },
     {
      "job": "Automatic prompt optimisers evidence",
@@ -211,18 +211,18 @@
     {
      "job": "Gain per round curves",
      "kind": "scout",
-     "turns": 46,
+     "turns": 48,
      "start_tokens": 7802,
-     "largest": 79097,
-     "fresh": 92,
-     "written": 73070,
-     "reread": 2079303,
-     "out": 17343,
+     "largest": 81180,
+     "fresh": 96,
+     "written": 75153,
+     "reread": 2237821,
+     "out": 17654,
      "searches": 0,
-     "tool_calls": 48,
-     "usd": 0.0386,
+     "tool_calls": 50,
+     "usd": 0.0406,
      "model": "haiku",
-     "minutes": 10.5
+     "minutes": 10.6
     },
     {
      "job": "Reward hacking and grader gaming",
@@ -254,7 +254,7 @@
      "tool_calls": 23,
      "usd": 0.0251,
      "model": "haiku",
-     "minutes": 10.5
+     "minutes": 10.6
     },
     {
      "job": "Self-correction without outside signal",
@@ -286,7 +286,7 @@
      "tool_calls": 50,
      "usd": 0.0646,
      "model": "haiku",
-     "minutes": 10.5
+     "minutes": 10.6
     },
     {
      "job": "Negative results and failed replications",
@@ -307,11 +307,11 @@
    ]
   }
  },
- "usd_total": 3.03,
+ "usd_total": 3.09,
  "helpers_total": 18,
  "usd_by_model": {
-  "opus": 1.76,
-  "haiku": 1.26
+  "opus": 1.81,
+  "haiku": 1.27
  },
- "usd_lead": 1.76
+ "usd_lead": 1.81
 }
