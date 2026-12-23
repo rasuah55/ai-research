@@ -2,35 +2,35 @@
  "parts": {
   "56077e": {
    "lead": {
-    "turns": 31,
+    "turns": 32,
     "start_tokens": 84119,
     "largest": 170432,
-    "fresh": 63,
-    "written": 242338,
-    "reread": 3753011,
-    "out": 30601,
+    "fresh": 65,
+    "written": 243970,
+    "reread": 3887265,
+    "out": 30617,
     "searches": 0,
     "tool_calls": 61,
-    "usd": 3.3016,
+    "usd": 3.3418,
     "model": "opus",
-    "minutes": 284.8
+    "minutes": 285.1
    },
    "helpers": [
     {
      "job": "Worker reports: quotes versus summaries",
      "kind": "digger",
-     "turns": 8,
+     "turns": 9,
      "start_tokens": 9943,
-     "largest": 50601,
-     "fresh": 16,
-     "written": 44420,
-     "reread": 189182,
-     "out": 5813,
-     "searches": 4,
-     "tool_calls": 22,
-     "usd": 0.2281,
+     "largest": 56379,
+     "fresh": 18,
+     "written": 50198,
+     "reread": 239781,
+     "out": 6562,
+     "searches": 6,
+     "tool_calls": 25,
+     "usd": 0.2751,
      "model": "sonnet",
-     "minutes": 2.9
+     "minutes": 3.1
     },
     {
      "job": "Soft prompts and gist tokens",
@@ -67,18 +67,18 @@
     {
      "job": "Shorthand and compact notations",
      "kind": "reader",
-     "turns": 17,
+     "turns": 19,
      "start_tokens": 9334,
-     "largest": 105401,
-     "fresh": 34,
-     "written": 99766,
-     "reread": 863902,
-     "out": 12896,
+     "largest": 112698,
+     "fresh": 38,
+     "written": 107063,
+     "reread": 1079459,
+     "out": 16128,
      "searches": 0,
-     "tool_calls": 32,
-     "usd": 0.4648,
+     "tool_calls": 35,
+     "usd": 0.537,
      "model": "sonnet",
-     "minutes": 2.9
+     "minutes": 3.2
     },
     {
      "job": "Memory systems versus full text",
@@ -99,18 +99,18 @@
     {
      "job": "Fixed load and code as action",
      "kind": "reader",
-     "turns": 15,
+     "turns": 16,
      "start_tokens": 9326,
-     "largest": 109581,
-     "fresh": 30,
-     "written": 103946,
-     "reread": 816875,
-     "out": 11057,
+     "largest": 111958,
+     "fresh": 32,
+     "written": 106323,
+     "reread": 926454,
+     "out": 11646,
      "searches": 0,
-     "tool_calls": 27,
-     "usd": 0.4522,
+     "tool_calls": 28,
+     "usd": 0.475,
      "model": "sonnet",
-     "minutes": 2.8
+     "minutes": 2.9
     },
     {
      "job": "Shorter reasoning: effort and brevity",
@@ -195,18 +195,18 @@
     {
      "job": "Fewer tokens versus real bills",
      "kind": "reader",
-     "turns": 13,
+     "turns": 14,
      "start_tokens": 9326,
-     "largest": 112196,
-     "fresh": 26,
-     "written": 106561,
-     "reread": 732699,
-     "out": 10532,
+     "largest": 117238,
+     "fresh": 28,
+     "written": 111603,
+     "reread": 844893,
+     "out": 14004,
      "searches": 0,
-     "tool_calls": 32,
-     "usd": 0.445,
+     "tool_calls": 34,
+     "usd": 0.5036,
      "model": "sonnet",
-     "minutes": 2.7
+     "minutes": 3.0
     },
     {
      "job": "What compression loses first",
@@ -275,18 +275,18 @@
     {
      "job": "Long sessions and self-managed context",
      "kind": "reader",
-     "turns": 14,
+     "turns": 15,
      "start_tokens": 9360,
-     "largest": 118865,
-     "fresh": 28,
-     "written": 113230,
-     "reread": 790648,
-     "out": 8012,
+     "largest": 122489,
+     "fresh": 30,
+     "written": 116854,
+     "reread": 909511,
+     "out": 12309,
      "searches": 1,
-     "tool_calls": 33,
-     "usd": 0.4523,
+     "tool_calls": 34,
+     "usd": 0.5162,
      "model": "sonnet",
-     "minutes": 2.7
+     "minutes": 3.0
     },
     {
      "job": "Rules lost when context is shortened",
@@ -435,12 +435,12 @@
    ]
   }
  },
- "usd_total": 8.22,
+ "usd_total": 8.53,
  "helpers_total": 26,
  "usd_by_model": {
-  "opus": 3.3,
-  "sonnet": 3.35,
+  "opus": 3.34,
+  "sonnet": 3.62,
   "haiku": 1.56
  },
- "usd_lead": 3.3
+ "usd_lead": 3.34
 }
