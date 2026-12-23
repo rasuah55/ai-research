@@ -2,18 +2,18 @@
  "parts": {
   "610359": {
    "lead": {
-    "turns": 33,
+    "turns": 34,
     "start_tokens": 84094,
     "largest": 172846,
-    "fresh": 73,
-    "written": 167810,
-    "reread": 3428611,
-    "out": 21377,
+    "fresh": 75,
+    "written": 169446,
+    "reread": 3511547,
+    "out": 21522,
     "searches": 0,
     "tool_calls": 51,
-    "usd": 2.456,
+    "usd": 2.4886,
     "model": "opus",
-    "minutes": 10.9
+    "minutes": 11.0
    },
    "helpers": [
     {
@@ -62,7 +62,7 @@
      "tool_calls": 42,
      "usd": 0.0843,
      "model": "haiku",
-     "minutes": 9.3
+     "minutes": 9.5
     },
     {
      "job": "Biology: error threshold, selection",
@@ -211,18 +211,18 @@
     {
      "job": "Explore/exploit, organisational learning",
      "kind": "scout",
-     "turns": 38,
+     "turns": 39,
      "start_tokens": 7771,
-     "largest": 88126,
-     "fresh": 76,
-     "written": 82099,
-     "reread": 2072921,
-     "out": 24192,
+     "largest": 88802,
+     "fresh": 78,
+     "written": 82775,
+     "reread": 2161045,
+     "out": 24392,
      "searches": 12,
-     "tool_calls": 61,
-     "usd": 0.1631,
+     "tool_calls": 62,
+     "usd": 0.1642,
      "model": "haiku",
-     "minutes": 9.4
+     "minutes": 9.5
     },
     {
      "job": "Military lessons learned systems",
@@ -259,50 +259,50 @@
     {
      "job": "Guideline upkeep and de-implementation",
      "kind": "scout",
-     "turns": 44,
+     "turns": 45,
      "start_tokens": 7742,
-     "largest": 76674,
-     "fresh": 88,
-     "written": 70647,
-     "reread": 2033966,
-     "out": 22808,
+     "largest": 78610,
+     "fresh": 90,
+     "written": 72583,
+     "reread": 2110638,
+     "out": 23385,
      "searches": 3,
-     "tool_calls": 55,
-     "usd": 0.0706,
+     "tool_calls": 56,
+     "usd": 0.0719,
      "model": "haiku",
-     "minutes": 9.4
+     "minutes": 9.5
     },
     {
      "job": "Practice, feedback, expertise reversal",
      "kind": "scout",
-     "turns": 31,
+     "turns": 32,
      "start_tokens": 7787,
-     "largest": 65493,
-     "fresh": 62,
-     "written": 59466,
-     "reread": 1275241,
-     "out": 19216,
+     "largest": 68759,
+     "fresh": 64,
+     "written": 62732,
+     "reread": 1340732,
+     "out": 19983,
      "searches": 6,
-     "tool_calls": 49,
-     "usd": 0.0898,
+     "tool_calls": 51,
+     "usd": 0.0912,
      "model": "haiku",
-     "minutes": 9.4
+     "minutes": 9.5
     },
     {
      "job": "Medicine: audit, PDSA, I-PASS",
      "kind": "scout",
-     "turns": 49,
+     "turns": 50,
      "start_tokens": 7751,
-     "largest": 84489,
-     "fresh": 98,
-     "written": 78462,
-     "reread": 2484926,
-     "out": 22319,
+     "largest": 86654,
+     "fresh": 100,
+     "written": 80627,
+     "reread": 2569413,
+     "out": 22921,
      "searches": 7,
-     "tool_calls": 61,
-     "usd": 0.1158,
+     "tool_calls": 62,
+     "usd": 0.1172,
      "model": "haiku",
-     "minutes": 9.4
+     "minutes": 9.5
     },
     {
      "job": "Adaptive, N-of-1, few-case testing",
@@ -355,11 +355,11 @@
    ]
   }
  },
- "usd_total": 5.17,
+ "usd_total": 5.2,
  "helpers_total": 21,
  "usd_by_model": {
-  "opus": 2.46,
+  "opus": 2.49,
   "haiku": 2.69
  },
- "usd_lead": 2.46
+ "usd_lead": 2.49
 }
