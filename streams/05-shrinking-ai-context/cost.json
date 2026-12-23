@@ -13,24 +13,24 @@
     "tool_calls": 61,
     "usd": 3.2654,
     "model": "opus",
-    "minutes": 283.3
+    "minutes": 284.5
    },
    "helpers": [
     {
      "job": "Worker reports: quotes versus summaries",
      "kind": "digger",
-     "turns": 2,
+     "turns": 7,
      "start_tokens": 9943,
-     "largest": 13502,
-     "fresh": 4,
-     "written": 7321,
-     "reread": 16120,
-     "out": 688,
-     "searches": 0,
-     "tool_calls": 4,
-     "usd": 0.0268,
+     "largest": 44494,
+     "fresh": 14,
+     "written": 38313,
+     "reread": 144690,
+     "out": 4561,
+     "searches": 4,
+     "tool_calls": 20,
+     "usd": 0.1959,
      "model": "sonnet",
-     "minutes": 1.4
+     "minutes": 2.7
     },
     {
      "job": "Soft prompts and gist tokens",
@@ -67,18 +67,18 @@
     {
      "job": "Shorthand and compact notations",
      "kind": "reader",
-     "turns": 9,
+     "turns": 16,
      "start_tokens": 9334,
-     "largest": 57266,
-     "fresh": 18,
-     "written": 51631,
-     "reread": 218522,
-     "out": 2805,
+     "largest": 103091,
+     "fresh": 32,
+     "written": 97456,
+     "reread": 760813,
+     "out": 11405,
      "searches": 0,
-     "tool_calls": 16,
-     "usd": 0.179,
+     "tool_calls": 31,
+     "usd": 0.4338,
      "model": "sonnet",
-     "minutes": 1.5
+     "minutes": 2.6
     },
     {
      "job": "Memory systems versus full text",
@@ -99,18 +99,18 @@
     {
      "job": "Fixed load and code as action",
      "kind": "reader",
-     "turns": 6,
+     "turns": 14,
      "start_tokens": 9326,
-     "largest": 56156,
-     "fresh": 12,
-     "written": 50521,
-     "reread": 124403,
-     "out": 1894,
+     "largest": 107176,
+     "fresh": 28,
+     "written": 101541,
+     "reread": 709701,
+     "out": 8756,
      "searches": 0,
-     "tool_calls": 11,
-     "usd": 0.1577,
+     "tool_calls": 26,
+     "usd": 0.4124,
      "model": "sonnet",
-     "minutes": 1.4
+     "minutes": 2.6
     },
     {
      "job": "Shorter reasoning: effort and brevity",
@@ -195,18 +195,18 @@
     {
      "job": "Fewer tokens versus real bills",
      "kind": "reader",
-     "turns": 7,
+     "turns": 13,
      "start_tokens": 9326,
-     "largest": 52854,
-     "fresh": 14,
-     "written": 47219,
-     "reread": 193028,
-     "out": 2046,
+     "largest": 112196,
+     "fresh": 26,
+     "written": 106561,
+     "reread": 732699,
+     "out": 10532,
      "searches": 0,
-     "tool_calls": 20,
-     "usd": 0.1578,
+     "tool_calls": 32,
+     "usd": 0.445,
      "model": "sonnet",
-     "minutes": 1.5
+     "minutes": 2.6
     },
     {
      "job": "What compression loses first",
@@ -275,34 +275,34 @@
     {
      "job": "Long sessions and self-managed context",
      "kind": "reader",
-     "turns": 5,
+     "turns": 14,
      "start_tokens": 9360,
-     "largest": 49112,
-     "fresh": 10,
-     "written": 43477,
-     "reread": 73616,
-     "out": 3006,
-     "searches": 0,
-     "tool_calls": 13,
-     "usd": 0.1461,
+     "largest": 118865,
+     "fresh": 28,
+     "written": 113230,
+     "reread": 790648,
+     "out": 8012,
+     "searches": 1,
+     "tool_calls": 33,
+     "usd": 0.4523,
      "model": "sonnet",
-     "minutes": 1.5
+     "minutes": 2.7
     },
     {
      "job": "Rules lost when context is shortened",
      "kind": "reader",
-     "turns": 7,
+     "turns": 17,
      "start_tokens": 9381,
-     "largest": 48700,
-     "fresh": 14,
-     "written": 43065,
-     "reread": 170579,
-     "out": 2744,
+     "largest": 123621,
+     "fresh": 34,
+     "written": 117986,
+     "reread": 1123013,
+     "out": 13210,
      "searches": 0,
-     "tool_calls": 16,
-     "usd": 0.1522,
+     "tool_calls": 38,
+     "usd": 0.5394,
      "model": "sonnet",
-     "minutes": 1.5
+     "minutes": 2.7
     },
     {
      "job": "Masking versus summarising in agents",
@@ -435,11 +435,11 @@
    ]
   }
  },
- "usd_total": 6.43,
+ "usd_total": 8.09,
  "helpers_total": 26,
  "usd_by_model": {
   "opus": 3.27,
-  "sonnet": 1.6,
+  "sonnet": 3.25,
   "haiku": 1.56
  },
  "usd_lead": 3.27
