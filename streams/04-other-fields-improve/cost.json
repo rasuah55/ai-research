@@ -13,7 +13,7 @@
     "tool_calls": 49,
     "usd": 2.3446,
     "model": "opus",
-    "minutes": 10.2
+    "minutes": 10.3
    },
    "helpers": [
     {
@@ -62,7 +62,7 @@
      "tool_calls": 34,
      "usd": 0.0779,
      "model": "haiku",
-     "minutes": 7.5
+     "minutes": 8.8
     },
     {
      "job": "Biology: error threshold, selection",
@@ -227,18 +227,18 @@
     {
      "job": "Military lessons learned systems",
      "kind": "scout",
-     "turns": 29,
+     "turns": 30,
      "start_tokens": 7767,
-     "largest": 83730,
-     "fresh": 58,
-     "written": 77703,
-     "reread": 1331837,
-     "out": 20811,
+     "largest": 85584,
+     "fresh": 60,
+     "written": 79557,
+     "reread": 1415565,
+     "out": 21421,
      "searches": 14,
-     "tool_calls": 58,
-     "usd": 0.1734,
+     "tool_calls": 59,
+     "usd": 0.1748,
      "model": "haiku",
-     "minutes": 8.7
+     "minutes": 8.8
     },
     {
      "job": "Expert ideas tested by experiment",
@@ -259,16 +259,16 @@
     {
      "job": "Guideline upkeep and de-implementation",
      "kind": "scout",
-     "turns": 36,
+     "turns": 37,
      "start_tokens": 7742,
-     "largest": 66138,
-     "fresh": 72,
-     "written": 60111,
-     "reread": 1474825,
-     "out": 19279,
+     "largest": 66981,
+     "fresh": 74,
+     "written": 60954,
+     "reread": 1540961,
+     "out": 19544,
      "searches": 3,
-     "tool_calls": 47,
-     "usd": 0.0619,
+     "tool_calls": 48,
+     "usd": 0.0628,
      "model": "haiku",
      "minutes": 8.8
     },
@@ -302,7 +302,7 @@
      "tool_calls": 58,
      "usd": 0.1125,
      "model": "haiku",
-     "minutes": 8.7
+     "minutes": 8.8
     },
     {
      "job": "Adaptive, N-of-1, few-case testing",
@@ -339,27 +339,27 @@
     {
      "job": "Quality programme failure rates",
      "kind": "scout",
-     "turns": 52,
+     "turns": 53,
      "start_tokens": 7756,
-     "largest": 90908,
-     "fresh": 104,
-     "written": 84881,
-     "reread": 2864807,
-     "out": 27072,
-     "searches": 5,
-     "tool_calls": 62,
-     "usd": 0.1028,
+     "largest": 91386,
+     "fresh": 106,
+     "written": 85359,
+     "reread": 2955713,
+     "out": 27623,
+     "searches": 6,
+     "tool_calls": 64,
+     "usd": 0.114,
      "model": "haiku",
-     "minutes": 8.7
+     "minutes": 8.8
     }
    ]
   }
  },
- "usd_total": 4.95,
+ "usd_total": 4.96,
  "helpers_total": 21,
  "usd_by_model": {
   "opus": 2.34,
-  "haiku": 2.59
+  "haiku": 2.6
  },
  "usd_lead": 2.34
 }
