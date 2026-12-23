@@ -2,18 +2,18 @@
  "parts": {
   "6b56c5": {
    "lead": {
-    "turns": 36,
+    "turns": 37,
     "start_tokens": 84206,
     "largest": 210044,
-    "fresh": 76,
-    "written": 366521,
-    "reread": 5019818,
-    "out": 36460,
+    "fresh": 78,
+    "written": 368748,
+    "reread": 5181830,
+    "out": 36646,
     "searches": 0,
-    "tool_calls": 75,
-    "usd": 4.6656,
+    "tool_calls": 76,
+    "usd": 4.7196,
     "model": "opus",
-    "minutes": 18.4
+    "minutes": 18.5
    },
    "helpers": [
     {
@@ -254,7 +254,7 @@
      "tool_calls": 49,
      "usd": 0.0628,
      "model": "haiku",
-     "minutes": 15.9
+     "minutes": 16.0
     },
     {
      "job": "Instruction and memory files evidence",
@@ -270,7 +270,7 @@
      "tool_calls": 63,
      "usd": 0.0672,
      "model": "haiku",
-     "minutes": 15.6
+     "minutes": 16.0
     },
     {
      "job": "What Claude Code gives by configuration",
@@ -451,16 +451,16 @@
     {
      "job": "Noise and statistics in harness tests",
      "kind": "scout",
-     "turns": 53,
+     "turns": 54,
      "start_tokens": 7756,
-     "largest": 109916,
-     "fresh": 106,
-     "written": 109914,
-     "reread": 3192429,
-     "out": 26332,
+     "largest": 112149,
+     "fresh": 108,
+     "written": 112147,
+     "reread": 3302343,
+     "out": 26701,
      "searches": 3,
-     "tool_calls": 57,
-     "usd": 0.1307,
+     "tool_calls": 58,
+     "usd": 0.1385,
      "model": "haiku",
      "minutes": 15.9
     },
@@ -499,28 +499,28 @@
     {
      "job": "Ablations: verification and retries",
      "kind": "scout",
-     "turns": 61,
+     "turns": 63,
      "start_tokens": 7718,
      "largest": 111104,
-     "fresh": 122,
-     "written": 121995,
-     "reread": 3793707,
-     "out": 30704,
+     "fresh": 126,
+     "written": 125566,
+     "reread": 3830270,
+     "out": 31566,
      "searches": 3,
-     "tool_calls": 65,
-     "usd": 0.146,
+     "tool_calls": 67,
+     "usd": 0.1472,
      "model": "haiku",
-     "minutes": 15.9
+     "minutes": 16.0
     }
    ]
   }
  },
- "usd_total": 12.18,
+ "usd_total": 12.24,
  "helpers_total": 31,
  "usd_by_model": {
-  "opus": 4.67,
+  "opus": 4.72,
   "sonnet": 3.67,
-  "haiku": 3.85
+  "haiku": 3.86
  },
- "usd_lead": 4.67
+ "usd_lead": 4.72
 }
