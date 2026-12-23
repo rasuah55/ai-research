@@ -2,9 +2,9 @@
  "id": "01",
  "title": "Harnesses people have built",
  "status": "running",
- "step": "second reader wave running (time limits; finish checks)",
- "next": "collect noncoding, memory-files, missed-evidence, negatives, noise-stats, small-models-h, subagents-planning; then draft report.md",
- "headline": "Swapping one mature harness for another moves cost, rarely success; big swings come from weak baselines, broken parts or tuning on the test",
- "updated": "2026-12-23 18:16",
+ "step": "skeptic on draft",
+ "next": "fix report.md from skeptic, claim.py check 01, state done, closing message",
+ "headline": "Swapping one finished harness for another mostly changes cost; big success gains come from fixing a broken or bare setup",
+ "updated": "2026-12-23 22:47",
  "started": "2026-12-23 17:58"
 }
