@@ -2,18 +2,18 @@
  "parts": {
   "72dfac": {
    "lead": {
-    "turns": 28,
+    "turns": 29,
     "start_tokens": 84086,
     "largest": 174543,
-    "fresh": 57,
-    "written": 192532,
-    "reread": 2893590,
-    "out": 29325,
+    "fresh": 59,
+    "written": 194725,
+    "reread": 2968984,
+    "out": 29695,
     "searches": 0,
     "tool_calls": 44,
-    "usd": 2.7057,
+    "usd": 2.7457,
     "model": "opus",
-    "minutes": 13.1
+    "minutes": 13.2
    },
    "helpers": [
     {
@@ -30,7 +30,7 @@
      "tool_calls": 54,
      "usd": 0.0609,
      "model": "haiku",
-     "minutes": 10.7
+     "minutes": 11.6
     },
     {
      "job": "Partial evaluation and F11",
@@ -46,7 +46,7 @@
      "tool_calls": 20,
      "usd": 0.0238,
      "model": "haiku",
-     "minutes": 10.8
+     "minutes": 11.6
     },
     {
      "job": "What feedback makes loops improve",
@@ -110,7 +110,7 @@
      "tool_calls": 43,
      "usd": 0.0467,
      "model": "haiku",
-     "minutes": 10.8
+     "minutes": 11.6
     },
     {
      "job": "Unreliable LLM verifiers",
@@ -126,7 +126,7 @@
      "tool_calls": 42,
      "usd": 0.0507,
      "model": "haiku",
-     "minutes": 10.7
+     "minutes": 11.6
     },
     {
      "job": "Program checking, self-correction",
@@ -147,66 +147,66 @@
     {
      "job": "Bandits, racing, best arm",
      "kind": "scout",
-     "turns": 35,
+     "turns": 36,
      "start_tokens": 7795,
-     "largest": 77741,
-     "fresh": 70,
-     "written": 71714,
-     "reread": 1573086,
-     "out": 16465,
+     "largest": 79014,
+     "fresh": 72,
+     "written": 72987,
+     "reread": 1650825,
+     "out": 16799,
      "searches": 0,
-     "tool_calls": 38,
-     "usd": 0.0329,
+     "tool_calls": 39,
+     "usd": 0.034,
      "model": "haiku",
-     "minutes": 11.1
+     "minutes": 11.6
     },
     {
      "job": "Library learning by compression",
      "kind": "scout",
-     "turns": 27,
+     "turns": 28,
      "start_tokens": 7788,
-     "largest": 78199,
-     "fresh": 54,
-     "written": 72172,
-     "reread": 1201757,
-     "out": 19049,
+     "largest": 82132,
+     "fresh": 56,
+     "written": 76105,
+     "reread": 1279954,
+     "out": 19302,
      "searches": 2,
-     "tool_calls": 42,
-     "usd": 0.0506,
+     "tool_calls": 43,
+     "usd": 0.052,
      "model": "haiku",
-     "minutes": 10.9
+     "minutes": 11.6
     },
     {
      "job": "Boosting and majority votes",
      "kind": "scout",
-     "turns": 20,
+     "turns": 21,
      "start_tokens": 7772,
-     "largest": 55276,
-     "fresh": 40,
-     "written": 49249,
-     "reread": 663116,
-     "out": 13529,
-     "searches": 0,
-     "tool_calls": 30,
-     "usd": 0.0196,
+     "largest": 56493,
+     "fresh": 42,
+     "written": 50466,
+     "reread": 718390,
+     "out": 13881,
+     "searches": 2,
+     "tool_calls": 32,
+     "usd": 0.0404,
      "model": "haiku",
-     "minutes": 10.7
+     "minutes": 11.6
     },
     {
      "job": "CEGIS and counterexample loops",
      "kind": "scout",
-     "turns": 19,
+     "turns": 20,
      "start_tokens": 7826,
-     "largest": 73958,
-     "fresh": 38,
-     "written": 67931,
-     "reread": 765834,
-     "out": 17919,
+     "largest": 75660,
+     "fresh": 40,
+     "written": 69633,
+     "reread": 839790,
+     "out": 18157,
      "searches": 6,
-     "tool_calls": 36,
-     "usd": 0.0851,
+     "tool_calls": 37,
+     "usd": 0.0862,
      "model": "haiku",
-     "minutes": 10.8
+     "minutes": 11.7
     },
     {
      "job": "Stochastic approximation and EM",
@@ -270,7 +270,7 @@
      "tool_calls": 15,
      "usd": 0.0164,
      "model": "haiku",
-     "minutes": 11.5
+     "minutes": 11.6
     },
     {
      "job": "G\u00f6del machine, Levin, no free lunch",
@@ -286,7 +286,7 @@
      "tool_calls": 57,
      "usd": 0.1053,
      "model": "haiku",
-     "minutes": 11.5
+     "minutes": 11.6
     },
     {
      "job": "Iterative refinement limits",
@@ -339,18 +339,18 @@
     {
      "job": "Cascades with real imperfect checks",
      "kind": "digger",
-     "turns": 4,
+     "turns": 5,
      "start_tokens": 9762,
-     "largest": 21463,
-     "fresh": 8,
-     "written": 15282,
-     "reread": 47512,
-     "out": 1520,
-     "searches": 1,
-     "tool_calls": 9,
-     "usd": 0.0682,
+     "largest": 27367,
+     "fresh": 10,
+     "written": 21186,
+     "reread": 68973,
+     "out": 2421,
+     "searches": 3,
+     "tool_calls": 12,
+     "usd": 0.1141,
      "model": "sonnet",
-     "minutes": 7.7
+     "minutes": 7.8
     },
     {
      "job": "Strong model compiles rules for cheap",
@@ -366,17 +366,17 @@
      "tool_calls": 34,
      "usd": 0.5273,
      "model": "sonnet",
-     "minutes": 7.1
+     "minutes": 7.9
     }
    ]
   }
  },
- "usd_total": 4.93,
+ "usd_total": 5.04,
  "helpers_total": 22,
  "usd_by_model": {
-  "opus": 2.71,
-  "haiku": 1.44,
-  "sonnet": 0.79
+  "opus": 2.75,
+  "haiku": 1.46,
+  "sonnet": 0.83
  },
- "usd_lead": 2.71
+ "usd_lead": 2.75
 }
