@@ -1,1 +1,34 @@
-# ai-research
+# AI research
+
+What the world already knows about getting top-tier judgment from AI at low cost. Research comes first, so that nothing gets built or tested that others have already settled.
+
+## Where it stands
+
+0 of 14 topics done, 0 running, 0 paused, 14 waiting. 0 findings saved, 0 with the quote found in its source by a script. Times are UTC.
+
+| # | Topic | Status | Step | Verified findings | Report | Last change |
+|---|---|---|---|---|---|---|
+| 01 | [Harnesses people have built](streams/01-harnesses/) | Waiting |  |  |  |  |
+| 02 | [AI that improves itself](streams/02-self-improving-ai/) | Waiting |  |  |  |  |
+| 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | Waiting |  |  |  |  |
+| 04 | [How every other field improves itself](streams/04-other-fields-improve/) | Waiting |  |  |  |  |
+| 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | Waiting |  |  |  |  |
+| 06 | [Compression everywhere else](streams/06-compression-elsewhere/) | Waiting |  |  |  |  |
+| 07 | [Several models on one job](streams/07-several-models/) | Waiting |  |  |  |  |
+| 08 | [A strong brain directing cheap workers](streams/08-strong-brain-cheap-workers/) | Waiting |  |  |  |  |
+| 09 | [Skills: choosing, loading, indexing, ordering](streams/09-skills-choosing-indexing/) | Waiting |  |  |  |  |
+| 10 | [Decision models and cheap scoring](streams/10-decision-models/) | Waiting |  |  |  |  |
+| 11 | [Psychology and sociology](streams/11-psychology-sociology/) | Waiting |  |  |  |  |
+| 12 | [Finding what normal search misses](streams/12-finding-what-search-misses/) | Waiting |  |  |  |  |
+| 13 | [Knowing whether it works, and when to stop](streams/13-does-it-work-when-to-stop/) | Waiting |  |  |  |  |
+| 14 | [Choosing the proof before the work](streams/14-proof-before-work/) | Waiting |  |  |  |  |
+
+## How it works
+
+- Each topic has a folder in `streams/` with its brief, notes, findings and report.
+- Cheap models search and copy quotes, stronger ones read hard papers and argue against, the strongest judge.
+- `tools/claim.py` saves a finding as verified only if it finds the quoted words in the source.
+- Work is saved here every few minutes, so a stopped session can be picked up where it left off.
+- The idea codes (H1, F3 and so on) are explained in [IDEAS.md](IDEAS.md). The rules are in [kit/protocol.md](kit/protocol.md).
+
+This page is built by `tools/track.py`. Do not edit it by hand.
