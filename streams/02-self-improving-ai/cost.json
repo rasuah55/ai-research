@@ -13,7 +13,7 @@
     "tool_calls": 40,
     "usd": 2.0021,
     "model": "opus",
-    "minutes": 15.1
+    "minutes": 15.2
    },
    "helpers": [
     {
@@ -67,32 +67,32 @@
     {
      "job": "Program evolution search against simple baselines",
      "kind": "scout",
-     "turns": 22,
+     "turns": 23,
      "start_tokens": 7817,
-     "largest": 60256,
-     "fresh": 44,
-     "written": 54229,
-     "reread": 721469,
-     "out": 12810,
+     "largest": 62817,
+     "fresh": 46,
+     "written": 56790,
+     "reread": 781723,
+     "out": 14176,
      "searches": 1,
-     "tool_calls": 32,
-     "usd": 0.0304,
+     "tool_calls": 33,
+     "usd": 0.032,
      "model": "haiku",
      "minutes": 12.3
     },
     {
      "job": "Memory and playbook loops",
      "kind": "scout",
-     "turns": 42,
+     "turns": 43,
      "start_tokens": 7795,
-     "largest": 81315,
-     "fresh": 84,
-     "written": 75288,
-     "reread": 2040291,
-     "out": 21709,
+     "largest": 83059,
+     "fresh": 86,
+     "written": 77032,
+     "reread": 2121604,
+     "out": 21909,
      "searches": 1,
-     "tool_calls": 52,
-     "usd": 0.0507,
+     "tool_calls": 53,
+     "usd": 0.0518,
      "model": "haiku",
      "minutes": 12.3
     },
@@ -193,6 +193,38 @@
      "minutes": 7.8
     },
     {
+     "job": "Read where harness gains come from",
+     "kind": "reader",
+     "turns": 1,
+     "start_tokens": 9202,
+     "largest": 9202,
+     "fresh": 2,
+     "written": 3567,
+     "reread": 5633,
+     "out": 136,
+     "searches": 0,
+     "tool_calls": 1,
+     "usd": 0.0108,
+     "model": "sonnet",
+     "minutes": 0.0
+    },
+    {
+     "job": "Read skill self-improvement evidence",
+     "kind": "reader",
+     "turns": 1,
+     "start_tokens": 9260,
+     "largest": 9260,
+     "fresh": 2,
+     "written": 3625,
+     "reread": 5633,
+     "out": 224,
+     "searches": 0,
+     "tool_calls": 2,
+     "usd": 0.0119,
+     "model": "sonnet",
+     "minutes": 0.0
+    },
+    {
      "job": "AI speeding up AI research",
      "kind": "scout",
      "turns": 23,
@@ -206,7 +238,23 @@
      "tool_calls": 42,
      "usd": 0.1248,
      "model": "haiku",
-     "minutes": 12.2
+     "minutes": 12.3
+    },
+    {
+     "job": "Read accept rules and winner's curse",
+     "kind": "reader",
+     "turns": 1,
+     "start_tokens": 9199,
+     "largest": 9199,
+     "fresh": 2,
+     "written": 3564,
+     "reread": 5633,
+     "out": 136,
+     "searches": 0,
+     "tool_calls": 1,
+     "usd": 0.0108,
+     "model": "sonnet",
+     "minutes": 0.0
     },
     {
      "job": "Gain per round curves",
@@ -254,7 +302,7 @@
      "tool_calls": 27,
      "usd": 0.038,
      "model": "haiku",
-     "minutes": 12.1
+     "minutes": 12.3
     },
     {
      "job": "Self-correction without outside signal",
@@ -275,16 +323,16 @@
     {
      "job": "Improving the improver, compounding",
      "kind": "scout",
-     "turns": 55,
+     "turns": 56,
      "start_tokens": 7771,
-     "largest": 132633,
-     "fresh": 110,
-     "written": 126606,
-     "reread": 4114267,
-     "out": 29298,
+     "largest": 134710,
+     "fresh": 112,
+     "written": 128683,
+     "reread": 4246898,
+     "out": 29471,
      "searches": 2,
-     "tool_calls": 71,
-     "usd": 0.1933,
+     "tool_calls": 72,
+     "usd": 0.2017,
      "model": "haiku",
      "minutes": 12.3
     },
@@ -307,11 +355,12 @@
    ]
   }
  },
- "usd_total": 3.55,
- "helpers_total": 18,
+ "usd_total": 3.59,
+ "helpers_total": 21,
  "usd_by_model": {
   "opus": 2.0,
-  "haiku": 1.52
+  "haiku": 1.53,
+  "sonnet": 0.03
  },
  "usd_lead": 2.0
 }
