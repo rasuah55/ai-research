@@ -2,16 +2,16 @@
  "parts": {
   "56077e": {
    "lead": {
-    "turns": 32,
+    "turns": 33,
     "start_tokens": 84119,
     "largest": 170432,
-    "fresh": 65,
-    "written": 243970,
-    "reread": 3887265,
-    "out": 30617,
+    "fresh": 67,
+    "written": 245582,
+    "reread": 4023151,
+    "out": 30639,
     "searches": 0,
     "tool_calls": 61,
-    "usd": 3.3418,
+    "usd": 3.3823,
     "model": "opus",
     "minutes": 285.4
    },
@@ -30,7 +30,7 @@
      "tool_calls": 25,
      "usd": 0.2751,
      "model": "sonnet",
-     "minutes": 3.1
+     "minutes": 3.6
     },
     {
      "job": "Soft prompts and gist tokens",
@@ -206,7 +206,7 @@
      "tool_calls": 34,
      "usd": 0.5036,
      "model": "sonnet",
-     "minutes": 3.0
+     "minutes": 3.6
     },
     {
      "job": "What compression loses first",
@@ -435,12 +435,12 @@
    ]
   }
  },
- "usd_total": 8.53,
+ "usd_total": 8.57,
  "helpers_total": 26,
  "usd_by_model": {
-  "opus": 3.34,
+  "opus": 3.38,
   "sonnet": 3.62,
   "haiku": 1.56
  },
- "usd_lead": 3.34
+ "usd_lead": 3.38
 }
