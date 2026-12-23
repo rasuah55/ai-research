@@ -131,18 +131,18 @@
     {
      "job": "Small models need what (Haiku)",
      "kind": "scout",
-     "turns": 58,
+     "turns": 60,
      "start_tokens": 7758,
-     "largest": 108460,
-     "fresh": 116,
-     "written": 108458,
-     "reread": 3189195,
-     "out": 38343,
+     "largest": 111410,
+     "fresh": 120,
+     "written": 111408,
+     "reread": 3407822,
+     "out": 39352,
      "searches": 0,
-     "tool_calls": 59,
-     "usd": 0.0993,
+     "tool_calls": 61,
+     "usd": 0.1146,
      "model": "haiku",
-     "minutes": 18.0
+     "minutes": 18.2
     },
     {
      "job": "Ablations: system prompt and tools",
@@ -435,18 +435,18 @@
     {
      "job": "Read everyday-task harness spreads",
      "kind": "reader",
-     "turns": 14,
+     "turns": 15,
      "start_tokens": 9435,
-     "largest": 93986,
-     "fresh": 28,
-     "written": 88351,
-     "reread": 582578,
-     "out": 8026,
+     "largest": 99423,
+     "fresh": 30,
+     "written": 93788,
+     "reread": 676562,
+     "out": 8235,
      "searches": 1,
-     "tool_calls": 23,
-     "usd": 0.3695,
+     "tool_calls": 25,
+     "usd": 0.3945,
      "model": "sonnet",
-     "minutes": 1.5
+     "minutes": 1.6
     },
     {
      "job": "Small models need what (Sonnet)",
@@ -547,12 +547,12 @@
    ]
   }
  },
- "usd_total": 14.78,
+ "usd_total": 14.82,
  "helpers_total": 33,
  "usd_by_model": {
   "opus": 5.71,
-  "sonnet": 4.97,
-  "haiku": 4.1
+  "sonnet": 4.99,
+  "haiku": 4.11
  },
  "usd_lead": 5.71
 }
