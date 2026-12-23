@@ -2,83 +2,83 @@
  "parts": {
   "2284cf": {
    "lead": {
-    "turns": 26,
+    "turns": 28,
     "start_tokens": 84180,
     "largest": 174484,
-    "fresh": 51,
-    "written": 112027,
-    "reread": 3687422,
-    "out": 20473,
+    "fresh": 55,
+    "written": 163517,
+    "reread": 3843275,
+    "out": 22117,
     "searches": 0,
-    "tool_calls": 42,
-    "usd": 2.0434,
+    "tool_calls": 46,
+    "usd": 2.5194,
     "model": "opus",
-    "minutes": 10.9
+    "minutes": 11.1
    },
    "helpers": [
     {
      "job": "Supervision studies in human fields",
      "kind": "scout",
-     "turns": 47,
+     "turns": 49,
      "start_tokens": 7701,
-     "largest": 94457,
-     "fresh": 94,
-     "written": 88430,
-     "reread": 2535072,
-     "out": 27381,
+     "largest": 95771,
+     "fresh": 98,
+     "written": 89744,
+     "reread": 2724611,
+     "out": 30069,
      "searches": 7,
-     "tool_calls": 65,
-     "usd": 0.1201,
+     "tool_calls": 67,
+     "usd": 0.1235,
      "model": "haiku",
-     "minutes": 8.9
+     "minutes": 9.5
     },
     {
      "job": "Orchestrator with cheap workers papers",
      "kind": "scout",
-     "turns": 18,
+     "turns": 20,
      "start_tokens": 7779,
-     "largest": 64467,
-     "fresh": 36,
-     "written": 58440,
-     "reread": 670061,
-     "out": 13628,
+     "largest": 69725,
+     "fresh": 40,
+     "written": 63698,
+     "reread": 800567,
+     "out": 16511,
      "searches": 0,
-     "tool_calls": 27,
-     "usd": 0.0208,
+     "tool_calls": 29,
+     "usd": 0.0242,
      "model": "haiku",
-     "minutes": 9.1
+     "minutes": 9.5
     },
     {
      "job": "Prose-first vs strict JSON workers",
      "kind": "scout",
-     "turns": 27,
+     "turns": 28,
      "start_tokens": 7691,
-     "largest": 72546,
-     "fresh": 54,
-     "written": 66519,
-     "reread": 1091765,
-     "out": 15608,
-     "searches": 0,
-     "tool_calls": 30,
-     "usd": 0.027,
+     "largest": 73689,
+     "fresh": 56,
+     "written": 67662,
+     "reread": 1164309,
+     "out": 16064,
+     "searches": 1,
+     "tool_calls": 32,
+     "usd": 0.0381,
      "model": "haiku",
-     "minutes": 8.6
+     "minutes": 9.3
     },
     {
      "job": "Escalation: checks vs confidence",
      "kind": "scout",
-     "turns": 10,
+     "turns": 11,
      "start_tokens": 7754,
-     "largest": 32426,
-     "fresh": 20,
-     "written": 26399,
-     "reread": 192160,
-     "out": 6854,
+     "largest": 33563,
+     "fresh": 22,
+     "written": 27536,
+     "reread": 224584,
+     "out": 7412,
      "searches": 0,
-     "tool_calls": 16,
-     "usd": 0.0087,
+     "tool_calls": 19,
+     "usd": 0.0094,
      "model": "haiku",
-     "minutes": 9.2
+     "minutes": 9.5
     },
     {
      "job": "Negative results on the split",
@@ -99,18 +99,18 @@
     {
      "job": "Minions matched comparisons",
      "kind": "scout",
-     "turns": 35,
+     "turns": 37,
      "start_tokens": 7733,
-     "largest": 102551,
-     "fresh": 70,
-     "written": 96524,
-     "reread": 1948380,
-     "out": 28663,
+     "largest": 107067,
+     "fresh": 74,
+     "written": 101040,
+     "reread": 2156025,
+     "out": 31440,
      "searches": 4,
-     "tool_calls": 43,
-     "usd": 0.0926,
+     "tool_calls": 45,
+     "usd": 0.1128,
      "model": "haiku",
-     "minutes": 8.6
+     "minutes": 9.5
     },
     {
      "job": "Cursor planner-worker posts",
@@ -179,18 +179,18 @@
     {
      "job": "Planner vs executor strength ablations",
      "kind": "scout",
-     "turns": 4,
+     "turns": 6,
      "start_tokens": 7722,
-     "largest": 22083,
-     "fresh": 8,
-     "written": 16056,
-     "reread": 45691,
-     "out": 2244,
+     "largest": 28486,
+     "fresh": 12,
+     "written": 22459,
+     "reread": 93266,
+     "out": 2989,
      "searches": 0,
-     "tool_calls": 8,
-     "usd": 0.0036,
+     "tool_calls": 10,
+     "usd": 0.0052,
      "model": "haiku",
-     "minutes": 8.9
+     "minutes": 9.5
     },
     {
      "job": "Vendor subagent cost tests",
@@ -211,18 +211,18 @@
     {
      "job": "Strong model as offline compiler",
      "kind": "scout",
-     "turns": 16,
+     "turns": 17,
      "start_tokens": 7747,
-     "largest": 49159,
-     "fresh": 32,
-     "written": 43132,
-     "reread": 425934,
-     "out": 10612,
+     "largest": 53470,
+     "fresh": 34,
+     "written": 47443,
+     "reread": 475091,
+     "out": 11362,
      "searches": 1,
-     "tool_calls": 29,
-     "usd": 0.025,
+     "tool_calls": 31,
+     "usd": 0.0264,
      "model": "haiku",
-     "minutes": 8.4
+     "minutes": 9.4
     },
     {
      "job": "Management, delegation, span of control",
@@ -270,23 +270,23 @@
      "tool_calls": 31,
      "usd": 0.0672,
      "model": "haiku",
-     "minutes": 8.8
+     "minutes": 9.4
     },
     {
      "job": "Effort setting vs output caps",
      "kind": "scout",
-     "turns": 42,
+     "turns": 43,
      "start_tokens": 7720,
-     "largest": 137942,
-     "fresh": 84,
-     "written": 131915,
-     "reread": 3231247,
-     "out": 27958,
+     "largest": 139304,
+     "fresh": 86,
+     "written": 133277,
+     "reread": 3369187,
+     "out": 28304,
      "searches": 8,
-     "tool_calls": 56,
-     "usd": 0.2366,
+     "tool_calls": 57,
+     "usd": 0.2452,
      "model": "haiku",
-     "minutes": 8.6
+     "minutes": 9.5
     },
     {
      "job": "Prices, DeepSeek data handling, model scores",
@@ -318,7 +318,7 @@
      "tool_calls": 35,
      "usd": 0.0608,
      "model": "haiku",
-     "minutes": 8.7
+     "minutes": 9.4
     },
     {
      "job": "Advisor strategy evidence",
@@ -366,16 +366,16 @@
      "tool_calls": 32,
      "usd": 0.0291,
      "model": "haiku",
-     "minutes": 9.3
+     "minutes": 9.4
     }
    ]
   }
  },
- "usd_total": 3.92,
+ "usd_total": 4.45,
  "helpers_total": 22,
  "usd_by_model": {
-  "opus": 2.04,
-  "haiku": 1.88
+  "opus": 2.52,
+  "haiku": 1.93
  },
- "usd_lead": 2.04
+ "usd_lead": 2.52
 }
