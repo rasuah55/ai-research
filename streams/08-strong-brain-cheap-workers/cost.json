@@ -2,18 +2,18 @@
  "parts": {
   "2284cf": {
    "lead": {
-    "turns": 54,
+    "turns": 55,
     "start_tokens": 84180,
     "largest": 174851,
-    "fresh": 106,
-    "written": 276342,
-    "reread": 7011109,
-    "out": 37952,
+    "fresh": 108,
+    "written": 281979,
+    "reread": 7074532,
+    "out": 39603,
     "searches": 0,
-    "tool_calls": 75,
-    "usd": 4.3724,
+    "tool_calls": 76,
+    "usd": 4.4632,
     "model": "opus",
-    "minutes": 283.6
+    "minutes": 283.9
    },
    "helpers": [
     {
@@ -31,6 +31,22 @@
      "usd": 0.1251,
      "model": "haiku",
      "minutes": 9.6
+    },
+    {
+     "job": "Read AgentCARD and two team papers",
+     "kind": "reader",
+     "turns": 4,
+     "start_tokens": 9438,
+     "largest": 46684,
+     "fresh": 8,
+     "written": 41049,
+     "reread": 54276,
+     "out": 1028,
+     "searches": 0,
+     "tool_calls": 11,
+     "usd": 0.1183,
+     "model": "sonnet",
+     "minutes": 0.9
     },
     {
      "job": "Orchestrator with cheap workers papers",
@@ -241,6 +257,22 @@
      "minutes": 8.4
     },
     {
+     "job": "Read Cursor, adviser and RLM sources",
+     "kind": "reader",
+     "turns": 4,
+     "start_tokens": 9412,
+     "largest": 43683,
+     "fresh": 8,
+     "written": 38048,
+     "reread": 44486,
+     "out": 1517,
+     "searches": 0,
+     "tool_calls": 13,
+     "usd": 0.1148,
+     "model": "sonnet",
+     "minutes": 0.9
+    },
+    {
      "job": "Anthropic multi-agent and long-running posts",
      "kind": "scout",
      "turns": 22,
@@ -353,6 +385,22 @@
      "minutes": 8.1
     },
     {
+     "job": "Hunt for matched tests that flip the verdict",
+     "kind": "digger",
+     "turns": 2,
+     "start_tokens": 10030,
+     "largest": 14634,
+     "fresh": 4,
+     "written": 8453,
+     "reread": 16207,
+     "out": 693,
+     "searches": 0,
+     "tool_calls": 4,
+     "usd": 0.0297,
+     "model": "sonnet",
+     "minutes": 0.9
+    },
+    {
      "job": "Scaling agent systems and equal-budget tests",
      "kind": "scout",
      "turns": 29,
@@ -371,11 +419,12 @@
    ]
   }
  },
- "usd_total": 6.95,
- "helpers_total": 22,
+ "usd_total": 7.3,
+ "helpers_total": 25,
  "usd_by_model": {
-  "opus": 4.37,
-  "haiku": 2.57
+  "opus": 4.46,
+  "haiku": 2.57,
+  "sonnet": 0.26
  },
- "usd_lead": 4.37
+ "usd_lead": 4.46
 }
