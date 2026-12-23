@@ -54,11 +54,23 @@ def lock():
         yield
 
 
+def plain(s):
+    return unicodedata.normalize("NFKC", html.unescape(s)).lower().replace("\u00ad", "")
+
+
+def compact_at(t):
+    """Letters, digits, % and decimal points only, with the place of each character in t."""
+    at = list(range(len(t)))
+    for rx in (r"(?<=\d)[,\s](?=\d{3}\b)", r"(?<!\d)\.|\.(?!\d)", r"[^\w.%]+|_"):
+        out, places, last = [], [], 0
+        for m in re.finditer(rx, t):
+            out.append(t[last:m.start()]); places += at[last:m.start()]; last = m.end()
+        out.append(t[last:]); places += at[last:]; t, at = "".join(out), places
+    return t, at
+
+
 def compact(s):
-    s = unicodedata.normalize("NFKC", html.unescape(s)).lower().replace("\u00ad", "")
-    s = re.sub(r"(?<=\d)[,\s](?=\d{3}\b)", "", s)
-    s = re.sub(r"(?<!\d)\.|\.(?!\d)", "", s)
-    return re.sub(r"[^\w.%]|_", "", s)
+    return compact_at(plain(s))[0]
 
 
 def words(s):
@@ -67,6 +79,19 @@ def words(s):
 
 def numbers(s):
     return {n.replace(",", "").rstrip(".") for n in re.findall(r"\d[\d,]*\.?\d*", s or "")}
+
+
+def cut_word(text, part):
+    """A quote that starts or ends inside a word can turn a meaning around ("mpty" for "nonempty"). Return a hint, or None if some place has whole words."""
+    t = plain(text); body, at = compact_at(t); key = compact(part); i, hint = body.find(key), None
+    while i >= 0:
+        a, b = at[i], at[i + len(key) - 1]
+        bad = (a > 0 and t[a - 1].isalpha() and t[a].isalpha()) or (b + 1 < len(t) and t[b + 1].isalpha() and t[b].isalpha())
+        if not bad: return None
+        x, y = max(t.rfind(" ", 0, a), t.rfind("\n", 0, a)) + 1, t.find(" ", b)
+        hint = hint or f"the quote starts or ends inside a word. The source has: \"{' '.join(t[x:y if y > 0 else len(t)].split())[:200]}\""
+        i = body.find(key, i + 1)
+    return hint
 
 
 def find_quote(text, quote):
@@ -78,7 +103,8 @@ def find_quote(text, quote):
     if len(compact(quote)) < 14:
         return False, "quote too short to prove anything: give at least five words"
     if all(compact(p) in body for p in parts):
-        return True, ""
+        cut = next((h for h in (cut_word(text, p) for p in parts) if h), None)
+        return (False, cut) if cut else (True, "")
     ws, tw = words(quote), words(text)
     n = 4 if len(ws) >= 8 else 2
     grams = {tuple(ws[i:i + n]) for i in range(max(1, len(ws) - n + 1))}
@@ -198,8 +224,17 @@ def add(nn, helper):
     sys.exit(1 if bad else 0)
 
 
+def corrections():
+    """What second readers found wrong, by finding: {id: (verdict, better wording)}."""
+    out = {}
+    for p in glob.glob(os.path.join(ROOT, "checks", "*", "corrections.jsonl")):
+        for l in open(p):
+            if l.strip(): x = json.loads(l); out[x["id"]] = (x["verdict"], x.get("fix") or x.get("why", ""))
+    return out
+
+
 def listing(nn, a):
-    f = {}
+    f, fixed = {}, corrections()
     for k in ("--status", "--bears", "--helper"):
         if k in a:
             f[k] = a[a.index(k) + 1]
@@ -211,6 +246,8 @@ def listing(nn, a):
         if f.get("--helper") and f["--helper"] not in c["id"]:
             continue
         print(f"{c['id']} [{c['status']}, {c['effect']}, {'/'.join(c['bears_on'])}] {c['claim']}" + (f" ({c['number']})" if c.get("number") else "") + f" <{c['source']}>")
+        if c["id"] in fixed:
+            print(f"    !! A second reader called this {fixed[c['id']][0]}. Use instead: {fixed[c['id']][1]}")
         if "--long" in a:
             print(f"    quote: {c.get('quote', '')}\n    setting: {c.get('setting', '')}\n    limits: {c.get('limits', '')}" + (f"\n    {c['number_note']}" if c.get("number_note") else ""))
 
