@@ -40,3 +40,10 @@ n mode | score on own test, true score, spread of true score
 15 hold | 1.00 0.630 0.044
 15 fresh | 0.69 0.683 0.042
 30 all | 1.00 0.605 0.063
+30 reuse | 1.00 0.654 0.051
+30 hold | 1.00 0.679 0.041
+30 fresh | 0.72 0.726 0.046
+100 all | 0.76 0.600 0.089
+100 reuse | 0.93 0.779 0.044
+100 hold | 0.93 0.787 0.040
+100 fresh | 0.78 0.783 0.044

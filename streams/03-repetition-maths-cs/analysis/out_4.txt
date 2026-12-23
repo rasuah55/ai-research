@@ -1,0 +1,4 @@
+cost against the best order, mean/worst | ratio rule | ratio rule on survivors | cheapest first | strictest first
+overlap 0 1.001/1.03 1.000/1.00 1.064/1.42 1.329/3.24
+overlap 0.5 1.001/1.02 1.000/1.00 1.058/1.41 1.221/2.22
+overlap 0.9 1.005/1.07 1.000/1.01 1.037/1.33 1.150/2.31
