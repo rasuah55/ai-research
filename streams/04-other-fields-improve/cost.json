@@ -13,7 +13,7 @@
     "tool_calls": 66,
     "usd": 3.1593,
     "model": "opus",
-    "minutes": 14.4
+    "minutes": 14.8
    },
    "helpers": [
     {
@@ -30,7 +30,7 @@
      "tool_calls": 17,
      "usd": 0.1895,
      "model": "sonnet",
-     "minutes": 3.6
+     "minutes": 4.2
     },
     {
      "job": "Learning curves and forgetting",
@@ -174,7 +174,7 @@
      "tool_calls": 53,
      "usd": 0.1489,
      "model": "haiku",
-     "minutes": 12.2
+     "minutes": 13.3
     },
     {
      "job": "Read: checklist trials, controlled against uncontrolled",
