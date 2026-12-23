@@ -158,7 +158,7 @@
      "tool_calls": 37,
      "usd": 0.0451,
      "model": "haiku",
-     "minutes": 13.7
+     "minutes": 279.8
     },
     {
      "job": "Bloat, drift, forgetting in loops",
@@ -195,16 +195,16 @@
     {
      "job": "Read where harness gains come from",
      "kind": "reader",
-     "turns": 14,
+     "turns": 15,
      "start_tokens": 9202,
-     "largest": 91716,
-     "fresh": 28,
-     "written": 86081,
+     "largest": 96319,
+     "fresh": 30,
+     "written": 182398,
      "reread": 630105,
-     "out": 12989,
+     "out": 13226,
      "searches": 0,
-     "tool_calls": 28,
-     "usd": 0.4082,
+     "tool_calls": 29,
+     "usd": 0.6513,
      "model": "sonnet",
      "minutes": 267.5
     },
@@ -318,7 +318,7 @@
      "tool_calls": 40,
      "usd": 0.0681,
      "model": "haiku",
-     "minutes": 14.1
+     "minutes": 279.8
     },
     {
      "job": "Self-correction without outside signal",
@@ -366,17 +366,17 @@
      "tool_calls": 27,
      "usd": 0.023,
      "model": "haiku",
-     "minutes": 14.9
+     "minutes": 279.8
     }
    ]
   }
  },
- "usd_total": 6.33,
+ "usd_total": 6.58,
  "helpers_total": 22,
  "usd_by_model": {
   "opus": 3.32,
   "haiku": 1.74,
-  "sonnet": 1.29
+  "sonnet": 1.53
  },
  "usd_lead": 3.32
 }
