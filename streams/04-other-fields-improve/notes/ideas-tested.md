@@ -12,7 +12,7 @@ Claims are in streams/04-other-fields-improve/claims/ideas-tested.jsonl (IDs 04-
 - **Experts predicting A/B winners.** A 2026 preprint reports 200+ conversion specialists averaging 29% on 8 real tests, at chance, and 15 experts scoring at chance (claim 23). GoodUI reports 59% accuracy on about 70,000 lay guesses (claim 24), an industry blog.
 
 ## What works, what does not
-Across fields, the share of tested ideas with a clear positive effect is roughly 10% to 33% in online tests (10% to 20% in the Google/Bing statements; one-third in Microsoft's thirds split). In social-programme RCTs the 'weak or no positive effect' share is about 75% to 90% (claims 19, 20). Drug programmes reach approval about 14% of the time overall (claim 16), a different unit, so not directly comparable. Our reading: a sensible new rule has roughly a one-in-three to one-in-ten chance of a measurable gain, and expert forecasts add little.
+Across fields, the share of tested ideas with a clear positive effect is roughly 10% to 33% in online tests (10% to 20% per Google/Bing; one-third per Microsoft's split). In social-programme RCTs the 'weak or no positive effect' share is about 75% to 90% (claims 19, 20). Drug programmes reach approval about 14% of the time (claim 16), a different unit. Our reading: a sensible new rule has roughly a one-in-three to one-in-ten chance of a measurable gain; expert forecasts add little.
 
 ## What surprised us
 - Expert forecasts were near chance in both the megastudy and the A/B prediction preprint (claims 15, 23).
