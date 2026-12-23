@@ -16,3 +16,11 @@
 - 86.51 v 23.44 = Claude 3 Haiku in 2408.02442, with 60% parse errors (07, 08). Correction to the plan.
 - Open 3B-32B models do lose; second call recovers it at about 2x tokens (11). GPT-4o-mini lost 28 points without cut-off (04), so the cap is not the whole story.
 - Leaning verdict F7: `change` to small schema, reasoning field first, generous cap; test on Haiku 5.5 / Flash.
+
+## F3, F4, F6, F8, after reader-compaction (claims 05-reader-compaction-01 to 12)
+- 16.0 v 79.1% (Compact-Bench): real, but the code extractor nearly mirrors the grader, summarizers saw cut input, and the extractor was never tested on tasks. Use for recall, not for task results.
+- More strings kept did not mean less task damage (05-lost-first-04). Task damage 1-14 of 22 repairs.
+- "Numbers 4%, commands/errors 0%" is 2611.39334: rare strings, one firm, vendor author. Attribute correctly.
+- Search the record: 81-94% recall; rule +5 to +47 points, three of six intervals reach zero; "89% skipped" not found in any table (check the text). No task completed in that study.
+- Append-only beats per-step rewriting for 3 of 4 models; cheaper only with caching (uncached GLM-5: rewriting 4x cheaper). Occasional threshold compaction was NOT compared, so CCM doesn't settle F4.
+- RESOLVED by opening 2611.39334: "no search on 48-89% of gist questions" is in the Findings text, about summary-equipped agents on GIST questions only. Section 5.8: "The agent with no summary searched every time". So the summary itself seems to stop the searching. Pointer-only handoff scored at least level with a summary. Important for F8/F4: hand over a pointer, not a summary (vendor author, recall questions only).
