@@ -13,7 +13,7 @@
     "tool_calls": 90,
     "usd": 5.8003,
     "model": "opus",
-    "minutes": 20.8
+    "minutes": 20.9
    },
    "helpers": [
     {
@@ -195,18 +195,18 @@
     {
      "job": "Read non-coding harness gains",
      "kind": "reader",
-     "turns": 14,
+     "turns": 15,
      "start_tokens": 9363,
-     "largest": 90708,
-     "fresh": 28,
-     "written": 85073,
-     "reread": 645247,
-     "out": 11010,
+     "largest": 93084,
+     "fresh": 30,
+     "written": 87449,
+     "reread": 735953,
+     "out": 11795,
      "searches": 1,
-     "tool_calls": 24,
-     "usd": 0.3974,
+     "tool_calls": 25,
+     "usd": 0.4202,
      "model": "sonnet",
-     "minutes": 1.7
+     "minutes": 1.8
     },
     {
      "job": "Parts thrown away as models improve",
@@ -547,11 +547,11 @@
    ]
   }
  },
- "usd_total": 14.95,
+ "usd_total": 14.97,
  "helpers_total": 33,
  "usd_by_model": {
   "opus": 5.8,
-  "sonnet": 5.03,
+  "sonnet": 5.05,
   "haiku": 4.11
  },
  "usd_lead": 5.8
