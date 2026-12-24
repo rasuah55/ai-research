@@ -94,6 +94,17 @@
    "model": "opus",
    "gap": null,
    "pass": 1,
+   "is": "in",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S6",
+   "step": "2",
+   "role": "gatekeeper",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
    "is": "running",
    "stops": 0,
    "saved": ""
@@ -182,6 +193,14 @@
   [
    "2026-12-24 19:29",
    "S5 opened: analyst, opus"
+  ],
+  [
+   "2026-12-24 19:32",
+   "S5 handed in"
+  ],
+  [
+   "2026-12-24 19:32",
+   "S6 opened: gatekeeper, opus"
   ]
  ]
 }
