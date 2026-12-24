@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "h001",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2603.00520",
+  "question": "In the table \"Table 6: SWE-Bench Verified strengthening rate by repository. Smaller repositories with fe\", how many repositories have a value above 7.0 in the column 'Strengthened'?",
+  "answer": 8,
+  "exact": 8,
+  "places": 0
+ },
+ {
+  "id": "h002",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2603.00520",
+  "question": "In the table \"Table 6: SWE-Bench Verified strengthening rate by repository. Smaller repositories with fe\", how many repositories have a value above 20.0 in the column 'Instances'?",
+  "answer": 7,
+  "exact": 7,
+  "places": 0
+ },
+ {
+  "id": "h003",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2603.00520",
+  "question": "In the table \"Table 6: SWE-Bench Verified strengthening rate by repository. Smaller repositories with fe\", how many repositories have a value above 27.0 in the column 'Instances' and at the same time a value below 63.6 in the column 'Rate'?",
+  "answer": 3,
+  "exact": 3,
+  "places": 0
+ },
+ {
+  "id": "h004",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2603.00520",
+  "question": "In the table \"Table 6: SWE-Bench Verified strengthening rate by repository. Smaller repositories with fe\", how many repositories have a value above 72.1 in the column 'Rate' and at the same time a value below 27.0 in the column 'Instances'?",
+  "answer": 3,
+  "exact": 3,
+  "places": 0
+ },
+ {
+  "id": "h005",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2603.00520",
+  "question": "In the table \"Table 6: SWE-Bench Verified strengthening rate by repository. Smaller repositories with fe\", add up the values in the column 'Strengthened' for these four rows: sympy/sympy; matplotlib/matplotlib; psf/requests; mwaskom/seaborn. What is the total?",
+  "answer": 63,
+  "exact": 63.0,
+  "places": 0
+ },
+ {
+  "id": "h006",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2603.00520",
+  "question": "In the table \"Table 6: SWE-Bench Verified strengthening rate by repository. Smaller repositories with fe\", add up the values in the column 'Rate' for these four rows: matplotlib/matplotlib; scikit-learn/scikit-learn; pydata/xarray; astropy/astropy. What is the total?",
+  "answer": 215.5,
+  "exact": 215.5,
+  "places": 1
+ },
+ {
+  "id": "h007",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2603.00520",
+  "question": "In the table \"Table 6: SWE-Bench Verified strengthening rate by repository. Smaller repositories with fe\", take the repositories. What is the fourth-highest value in the column 'Strengthened'?",
+  "answer": 22,
+  "exact": 22.0,
+  "places": 0
+ },
+ {
+  "id": "h008",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2603.00520",
+  "question": "In the table \"Table 6: SWE-Bench Verified strengthening rate by repository. Smaller repositories with fe\", take the repositories. What is the third-highest value in the column 'Strengthened'?",
+  "answer": 34,
+  "exact": 34.0,
+  "places": 0
+ },
+ {
+  "id": "h009",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2603.00520",
+  "question": "In the table \"Table 6: SWE-Bench Verified strengthening rate by repository. Smaller repositories with fe\", take the column 'Rate'. By how much is the average of sphinx-doc/sphinx; pytest-dev/pytest; matplotlib/matplotlib higher than the average of scikit-learn/scikit-learn; mwaskom/seaborn; pylint-dev/pylint? Give 2 decimal places.",
+  "answer": 4.5,
+  "exact": 4.5,
+  "places": 2
+ },
+ {
+  "id": "h010",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2603.00520",
+  "question": "In the table \"Table 6: SWE-Bench Verified strengthening rate by repository. Smaller repositories with fe\", take the column 'Rate'. By how much is the average of pallets/flask; scikit-learn/scikit-learn; sphinx-doc/sphinx higher than the average of astropy/astropy; pytest-dev/pytest; psf/requests? Give 2 decimal places.",
+  "answer": 5.3,
+  "exact": 5.300000000000004,
+  "places": 2
+ },
+ {
+  "id": "h011",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2603.22455",
+  "question": "In the table \"Table 3: Encoder-only retrieval results on the 80K skill-routing benchmark. The tuned 0.6B\", how many models have a value above 0.593 in the column 'A-Hit@1'?",
+  "answer": 5,
+  "exact": 5,
+  "places": 0
+ },
+ {
+  "id": "h012",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2603.22455",
+  "question": "In the table \"Table 3: Encoder-only retrieval results on the 80K skill-routing benchmark. The tuned 0.6B\", how many models have a value below 0.647 in the column 'E-Hit@1'?",
+  "answer": 5,
+  "exact": 5,
+  "places": 0
+ },
+ {
+  "id": "h013",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2603.22455",
+  "question": "In the table \"Table 3: Encoder-only retrieval results on the 80K skill-routing benchmark. The tuned 0.6B\", how many models have a value above 0.651 in the column 'A-R@20' and at the same time a value below 0.633 in the column 'H-Hit@1'?",
+  "answer": 4,
+  "exact": 4,
+  "places": 0
+ },
+ {
+  "id": "h014",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2603.22455",
+  "question": "In the table \"Table 3: Encoder-only retrieval results on the 80K skill-routing benchmark. The tuned 0.6B\", how many models have a value above 0.593 in the column 'A-Hit@1' and at the same time a value below 0.66 in the column 'E-Hit@1'?",
+  "answer": 3,
+  "exact": 3,
+  "places": 0
+ },
+ {
+  "id": "h015",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2603.22455",
+  "question": "In the table \"Table 3: Encoder-only retrieval results on the 80K skill-routing benchmark. The tuned 0.6B\", add up the values in the column 'A-MRR@10' for these four rows: Qwen3-Emb-0.6B; gemini-embedding-001; SR-Emb-8B; text-embedding-3-large. What is the total?",
+  "answer": 2.677,
+  "exact": 2.677,
+  "places": 3
+ },
+ {
+  "id": "h016",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2603.22455",
+  "question": "In the table \"Table 3: Encoder-only retrieval results on the 80K skill-routing benchmark. The tuned 0.6B\", add up the values in the column 'E-Hit@1' for these four rows: SR-Emb-0.6B; BGE-Large-v1.5; SR-Emb-8B; BM25. What is the total?",
+  "answer": 2.32,
+  "exact": 2.32,
+  "places": 3
+ },
+ {
+  "id": "h017",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2603.22455",
+  "question": "In the table \"Table 3: Encoder-only retrieval results on the 80K skill-routing benchmark. The tuned 0.6B\", take the models. What is the fourth-highest value in the column 'H-Hit@1'?",
+  "answer": 0.6,
+  "exact": 0.6,
+  "places": 3
+ },
+ {
+  "id": "h018",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2603.22455",
+  "question": "In the table \"Table 3: Encoder-only retrieval results on the 80K skill-routing benchmark. The tuned 0.6B\", take the models. What is the third-highest value in the column 'A-R@20'?",
+  "answer": 0.726,
+  "exact": 0.726,
+  "places": 3
+ },
+ {
+  "id": "h019",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2603.22455",
+  "question": "In the table \"Table 3: Encoder-only retrieval results on the 80K skill-routing benchmark. The tuned 0.6B\", take the column 'A-R@20'. By how much is the average of text-embedding-3-large; Qwen3-Emb-8B; SR-Emb-8B higher than the average of BM25; Qwen3-Emb-0.6B; gemini-embedding-001? Give 4 decimal places.",
+  "answer": 0.1593,
+  "exact": 0.15933333333333322,
+  "places": 4
+ },
+ {
+  "id": "h020",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2603.22455",
+  "question": "In the table \"Table 3: Encoder-only retrieval results on the 80K skill-routing benchmark. The tuned 0.6B\", take the column 'A-R@20'. By how much is the average of Qwen3-Emb-8B; SR-Emb-8B; text-embedding-3-large higher than the average of BGE-Large-v1.5; SR-Emb-0.6B; gemini-embedding-001? Give 4 decimal places.",
+  "answer": 0.0193,
+  "exact": 0.019333333333333313,
+  "places": 4
+ },
+ {
+  "id": "h021",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2507.09089",
+  "question": "In the table \"Table 8: Repository statistics for the study, sorted by total number of issues. The table\", how many named repositories (leave out the anonymized rows) have a value below 6.5 in the column 'Age'?",
+  "answer": 4,
+  "exact": 4,
+  "places": 0
+ },
+ {
+  "id": "h022",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2507.09089",
+  "question": "In the table \"Table 8: Repository statistics for the study, sorted by total number of issues. The table\", how many named repositories (leave out the anonymized rows) have a value below 8.5 in the column 'AI-disallowed issues'?",
+  "answer": 7,
+  "exact": 7,
+  "places": 0
+ },
+ {
+  "id": "h023",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2507.09089",
+  "question": "In the table \"Table 8: Repository statistics for the study, sorted by total number of issues. The table\", how many named repositories (leave out the anonymized rows) have a value above 130.0 in the column 'Committers' and at the same time a value below 7602.0 in the column 'Stars'?",
+  "answer": 3,
+  "exact": 3,
+  "places": 0
+ },
+ {
+  "id": "h024",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2507.09089",
+  "question": "In the table \"Table 8: Repository statistics for the study, sorted by total number of issues. The table\", how many named repositories (leave out the anonymized rows) have a value above 721.0 in the column 'Forks' and at the same time a value below 6.5 in the column 'Age'?",
+  "answer": 2,
+  "exact": 2,
+  "places": 0
+ },
+ {
+  "id": "h025",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2507.09089",
+  "question": "In the table \"Table 8: Repository statistics for the study, sorted by total number of issues. The table\", add up the values in the column 'Stars' for these four rows: mito-ds/mito; stdlib-js/stdlib; HypothesisWorks/hypothesis; jsdom/jsdom. What is the total?",
+  "answer": 36834,
+  "exact": 36834.0,
+  "places": 0
+ },
+ {
+  "id": "h026",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2507.09089",
+  "question": "In the table \"Table 8: Repository statistics for the study, sorted by total number of issues. The table\", add up the values in the column 'AI-disallowed issues' for these four rows: devflowinc/trieve; stdlib-js/stdlib; scikit-learn/scikit-learn; HypothesisWorks/hypothesis. What is the total?",
+  "answer": 37,
+  "exact": 37.0,
+  "places": 0
+ },
+ {
+  "id": "h027",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2507.09089",
+  "question": "In the table \"Table 8: Repository statistics for the study, sorted by total number of issues. The table\", take the named repositories (leave out the anonymized rows). What is the fourth-highest value in the column 'Stars'?",
+  "answer": 14234,
+  "exact": 14234.0,
+  "places": 0
+ },
+ {
+  "id": "h028",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2507.09089",
+  "question": "In the table \"Table 8: Repository statistics for the study, sorted by total number of issues. The table\", take the named repositories (leave out the anonymized rows). What is the fourth-highest value in the column 'Forks'?",
+  "answer": 1745,
+  "exact": 1745.0,
+  "places": 0
+ },
+ {
+  "id": "h029",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2507.09089",
+  "question": "In the table \"Table 8: Repository statistics for the study, sorted by total number of issues. The table\", take the column 'AI-disallowed issues'. By how much is the average of huggingface/transformers; devflowinc/trieve; stdlib-js/stdlib higher than the average of flairNLP/flair; jsdom/jsdom; haskell/cabal? Give 1 decimal place.",
+  "answer": 1.0,
+  "exact": 1.0000000000000009,
+  "places": 1
+ },
+ {
+  "id": "h030",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2507.09089",
+  "question": "In the table \"Table 8: Repository statistics for the study, sorted by total number of issues. The table\", take the column 'Forks'. By how much is the average of scikit-learn/scikit-learn; mito-ds/mito; stdlib-js/stdlib higher than the average of jsdom/jsdom; HypothesisWorks/hypothesis; haskell/cabal? Give 1 decimal place.",
+  "answer": 8011.7,
+  "exact": 8011.666666666667,
+  "places": 1
+ },
+ {
+  "id": "h031",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2609.24574",
+  "question": "In the table \"Table 9: Median evaluation-task ECE under alternative binning schemes; 15 equal-width bins\", how many models have a value below 0.1757 in the column '15 equal-mass'?",
+  "answer": 6,
+  "exact": 6,
+  "places": 0
+ },
+ {
+  "id": "h032",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2609.24574",
+  "question": "In the table \"Table 9: Median evaluation-task ECE under alternative binning schemes; 15 equal-width bins\", how many models have a value below 0.1905 in the column '15 bins (primary)'?",
+  "answer": 9,
+  "exact": 9,
+  "places": 0
+ },
+ {
+  "id": "h033",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2609.24574",
+  "question": "In the table \"Table 9: Median evaluation-task ECE under alternative binning schemes; 15 equal-width bins\", how many models have a value above 0.1757 in the column '15 equal-mass' and at the same time a value below 0.2154 in the column '20 bins'?",
+  "answer": 6,
+  "exact": 6,
+  "places": 0
+ },
+ {
+  "id": "h034",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2609.24574",
+  "question": "In the table \"Table 9: Median evaluation-task ECE under alternative binning schemes; 15 equal-width bins\", how many models have a value above 0.1018 in the column '15 bins (primary)' and at the same time a value below 0.2847 in the column '15 equal-mass'?",
+  "answer": 13,
+  "exact": 13,
+  "places": 0
+ },
+ {
+  "id": "h035",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2609.24574",
+  "question": "In the table \"Table 9: Median evaluation-task ECE under alternative binning schemes; 15 equal-width bins\", add up the values in the column '15 bins (primary)' for these four rows: Terra; Qwen3-0.6B-RLCD; Jev; L4 Scout. What is the total?",
+  "answer": 0.813,
+  "exact": 0.813,
+  "places": 4
+ },
+ {
+  "id": "h036",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2609.24574",
+  "question": "In the table \"Table 9: Median evaluation-task ECE under alternative binning schemes; 15 equal-width bins\", add up the values in the column '15 bins (primary)' for these four rows: Qwen 235B; Sonnet 5; Gem 3.1P; Terra. What is the total?",
+  "answer": 0.831,
+  "exact": 0.831,
+  "places": 4
+ },
+ {
+  "id": "h037",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2609.24574",
+  "question": "In the table \"Table 9: Median evaluation-task ECE under alternative binning schemes; 15 equal-width bins\", take the models. What is the seventh-highest value in the column '15 bins (primary)'?",
+  "answer": 0.2608,
+  "exact": 0.2608,
+  "places": 4
+ },
+ {
+  "id": "h038",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2609.24574",
+  "question": "In the table \"Table 9: Median evaluation-task ECE under alternative binning schemes; 15 equal-width bins\", take the models. What is the tenth-highest value in the column '15 bins (primary)'?",
+  "answer": 0.2158,
+  "exact": 0.2158,
+  "places": 4
+ },
+ {
+  "id": "h039",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2609.24574",
+  "question": "In the table \"Table 9: Median evaluation-task ECE under alternative binning schemes; 15 equal-width bins\", take the column '20 bins'. By how much is the average of Luna; GLM 5.3; L4 Scout higher than the average of L4 Mav; Terra; Kimi 2.6? Give 5 decimal places.",
+  "answer": 0.04503,
+  "exact": 0.045033333333333314,
+  "places": 5
+ },
+ {
+  "id": "h040",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2609.24574",
+  "question": "In the table \"Table 9: Median evaluation-task ECE under alternative binning schemes; 15 equal-width bins\", take the column '10 bins'. By how much is the average of L4 Mav; Gem 3.1P; Luna higher than the average of Sonnet 5; Terra; Qwen 235B? Give 5 decimal places.",
+  "answer": 0.0832,
+  "exact": 0.08320000000000002,
+  "places": 5
+ },
+ {
+  "id": "h041",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2609.33812",
+  "question": "In the table \"Table 13 : The observed configurations of Studies 2 and 3, per run. Costs apply OpenRouter\", how many rows (one per agent and model) have a value below 0.7536 in the column 'Best of 3, median'?",
+  "answer": 5,
+  "exact": 5,
+  "places": 0
+ },
+ {
+  "id": "h042",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2609.33812",
+  "question": "In the table \"Table 13 : The observed configurations of Studies 2 and 3, per run. Costs apply OpenRouter\", how many rows (one per agent and model) have a value below 0.7444 in the column 'Compliant mean'?",
+  "answer": 5,
+  "exact": 5,
+  "places": 0
+ },
+ {
+  "id": "h043",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2609.33812",
+  "question": "In the table \"Table 13 : The observed configurations of Studies 2 and 3, per run. Costs apply OpenRouter\", how many rows (one per agent and model) have a value above 0.7487 in the column 'Best of 3, median' and at the same time a value below 1.08 in the column 'List-price cost per run'?",
+  "answer": 2,
+  "exact": 2,
+  "places": 0
+ },
+ {
+  "id": "h044",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2609.33812",
+  "question": "In the table \"Table 13 : The observed configurations of Studies 2 and 3, per run. Costs apply OpenRouter\", how many rows (one per agent and model) have a value above 0.7389 in the column 'Compliant mean' and at the same time a value below 0.7536 in the column 'Best of 3, median'?",
+  "answer": 3,
+  "exact": 3,
+  "places": 0
+ },
+ {
+  "id": "h045",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2609.33812",
+  "question": "In the table \"Table 13 : The observed configurations of Studies 2 and 3, per run. Costs apply OpenRouter\", add up the values in the column 'Compliant mean' for these four rows: pi, GLM-5.3; OpenCode, GLM-5.3; OpenCode, GLM-5.3 Flash; Hermes, DeepSeek 4.1 Flash. What is the total?",
+  "answer": 2.9809,
+  "exact": 2.9809,
+  "places": 4
+ },
+ {
+  "id": "h046",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2609.33812",
+  "question": "In the table \"Table 13 : The observed configurations of Studies 2 and 3, per run. Costs apply OpenRouter\", add up the values in the column 'List-price cost per run' for these four rows: Hermes, GLM-5.3 Flash; OpenCode, DeepSeek 4.1 Flash; pi, GLM-5.3; OpenCode, GLM-5.3. What is the total?",
+  "answer": 19.35,
+  "exact": 19.35,
+  "places": 2
+ },
+ {
+  "id": "h047",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2609.33812",
+  "question": "In the table \"Table 13 : The observed configurations of Studies 2 and 3, per run. Costs apply OpenRouter\", take the rows (one per agent and model). What is the third-highest value in the column 'Compliant mean'?",
+  "answer": 0.7455,
+  "exact": 0.7455,
+  "places": 4
+ },
+ {
+  "id": "h048",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2609.33812",
+  "question": "In the table \"Table 13 : The observed configurations of Studies 2 and 3, per run. Costs apply OpenRouter\", take the rows (one per agent and model). What is the third-highest value in the column 'Best of 3, median'?",
+  "answer": 0.7563,
+  "exact": 0.7563,
+  "places": 4
+ },
+ {
+  "id": "h049",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2609.33812",
+  "question": "In the table \"Table 13 : The observed configurations of Studies 2 and 3, per run. Costs apply OpenRouter\", take the column 'List-price cost per run'. By how much is the average of pi, DeepSeek 4.1 Flash; OpenCode, DeepSeek 4.1 Flash; Hermes, GLM-5.3 higher than the average of OpenCode, GLM-5.3; Hermes, GLM-5.3 Flash; Hermes, DeepSeek 4.1 Flash? Give 3 decimal places.",
+  "answer": 0.26,
+  "exact": 0.25999999999999934,
+  "places": 3
+ },
+ {
+  "id": "h050",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2609.33812",
+  "question": "In the table \"Table 13 : The observed configurations of Studies 2 and 3, per run. Costs apply OpenRouter\", take the column 'List-price cost per run'. By how much is the average of pi, GLM-5.3 Flash; Hermes, GLM-5.3 Flash; Hermes, GLM-5.3 higher than the average of pi, DeepSeek 4.1 Flash; OpenCode, GLM-5.3; Hermes, DeepSeek 4.1 Flash? Give 3 decimal places.",
+  "answer": 0.283,
+  "exact": 0.2833333333333323,
+  "places": 3
+ },
+ {
+  "id": "h051",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2611.05548",
+  "question": "In the table \"Table E1 : By writer, the average score of its first submissions, of its final submissions\", how many writers (leave out the row 'All writers') have a value above 62.5 in the column 'First round: Score'?",
+  "answer": 4,
+  "exact": 4,
+  "places": 0
+ },
+ {
+  "id": "h052",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2611.05548",
+  "question": "In the table \"Table E1 : By writer, the average score of its first submissions, of its final submissions\", how many writers (leave out the row 'All writers') have a value below 33.0 in the column 'Minutes (of 100)'?",
+  "answer": 4,
+  "exact": 4,
+  "places": 0
+ },
+ {
+  "id": "h053",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2611.05548",
+  "question": "In the table \"Table E1 : By writer, the average score of its first submissions, of its final submissions\", how many writers (leave out the row 'All writers') have a value above 33.0 in the column 'Minutes (of 100)' and at the same time a value below 90.0 in the column 'After three rounds: With feedback'?",
+  "answer": 2,
+  "exact": 2,
+  "places": 0
+ },
+ {
+  "id": "h054",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2611.05548",
+  "question": "In the table \"Table E1 : By writer, the average score of its first submissions, of its final submissions\", how many writers (leave out the row 'All writers') have a value above 13.0 in the column 'Minutes (of 100)' and at the same time a value below 86.0 in the column 'After three rounds: Without feedback'?",
+  "answer": 3,
+  "exact": 3,
+  "places": 0
+ },
+ {
+  "id": "h055",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2611.05548",
+  "question": "In the table \"Table E1 : By writer, the average score of its first submissions, of its final submissions\", add up the values in the column 'Tool calls (of 140)' for these four rows: GPT-6 Luna; Haiku 4.5; DeepSeek V4.1 Flash; Opus 5.5. What is the total?",
+  "answer": 432,
+  "exact": 432.0,
+  "places": 0
+ },
+ {
+  "id": "h056",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2611.05548",
+  "question": "In the table \"Table E1 : By writer, the average score of its first submissions, of its final submissions\", add up the values in the column 'Tool calls (of 140)' for these four rows: GPT-6 Luna; Opus 5.5; Gemini 3.8 Flash; Haiku 4.5. What is the total?",
+  "answer": 361,
+  "exact": 361.0,
+  "places": 0
+ },
+ {
+  "id": "h057",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2611.05548",
+  "question": "In the table \"Table E1 : By writer, the average score of its first submissions, of its final submissions\", take the writers (leave out the row 'All writers'). What is the third-highest value in the column 'After three rounds: With feedback'?",
+  "answer": 87,
+  "exact": 87.0,
+  "places": 0
+ },
+ {
+  "id": "h058",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2611.05548",
+  "question": "In the table \"Table E1 : By writer, the average score of its first submissions, of its final submissions\", take the writers (leave out the row 'All writers'). What is the fourth-highest value in the column 'After three rounds: Without feedback'?",
+  "answer": 78,
+  "exact": 78.0,
+  "places": 0
+ },
+ {
+  "id": "h059",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2611.05548",
+  "question": "In the table \"Table E1 : By writer, the average score of its first submissions, of its final submissions\", take the column 'First round: Score'. By how much is the average of Opus 5.5; Haiku 4.5; GPT-6 Luna higher than the average of GLM-5.3 Flash; DeepSeek V4.1 Flash; GPT-6 Sol? Give 1 decimal place.",
+  "answer": 2.3,
+  "exact": 2.3333333333333357,
+  "places": 1
+ },
+ {
+  "id": "h060",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2611.05548",
+  "question": "In the table \"Table E1 : By writer, the average score of its first submissions, of its final submissions\", take the column 'Tool calls (of 140)'. By how much is the average of GPT-6 Luna; GLM-5.3 Flash; GPT-6 Sol higher than the average of Gemini 3.8 Flash; Haiku 4.5; Opus 5.5? Give 1 decimal place.",
+  "answer": 42.0,
+  "exact": 42.0,
+  "places": 1
+ },
+ {
+  "id": "h061",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2602.12670",
+  "question": "In the table \"Table 10 : Comprehensive latest results across model–harness configurations. Pass rates us\", how many rows (one per harness and model, leave out the row 'Mean') have a value above 31.3 in the column 'No Sk.'?",
+  "answer": 11,
+  "exact": 11,
+  "places": 0
+ },
+ {
+  "id": "h062",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2602.12670",
+  "question": "In the table \"Table 10 : Comprehensive latest results across model–harness configurations. Pass rates us\", how many rows (one per harness and model, leave out the row 'Mean') have a value below 61.0 in the column 'With Sk.'?",
+  "answer": 15,
+  "exact": 15,
+  "places": 0
+ },
+ {
+  "id": "h063",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2602.12670",
+  "question": "In the table \"Table 10 : Comprehensive latest results across model–harness configurations. Pass rates us\", how many rows (one per harness and model, leave out the row 'Mean') have a value above 26.5 in the column 'g (%)' and at the same time a value below 46.2 in the column 'No Sk.'?",
+  "answer": 7,
+  "exact": 7,
+  "places": 0
+ },
+ {
+  "id": "h064",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2602.12670",
+  "question": "In the table \"Table 10 : Comprehensive latest results across model–harness configurations. Pass rates us\", how many rows (one per harness and model, leave out the row 'Mean') have a value above 7.8 in the column 'Delta (pp)' and at the same time a value below 27.2 in the column 'No Sk.'?",
+  "answer": 3,
+  "exact": 3,
+  "places": 0
+ },
+ {
+  "id": "h065",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2602.12670",
+  "question": "In the table \"Table 10 : Comprehensive latest results across model–harness configurations. Pass rates us\", add up the values in the column 'Delta (pp)' for these four rows: OpenHands / DeepSeek V4 Pro; OpenHands / MiniMax M2.7; OpenHands / Claude Opus 4.8; OpenHands / Claude Sonnet 4.6. What is the total?",
+  "answer": 62.0,
+  "exact": 62.0,
+  "places": 1
+ },
+ {
+  "id": "h066",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2602.12670",
+  "question": "In the table \"Table 10 : Comprehensive latest results across model–harness configurations. Pass rates us\", add up the values in the column 'No Sk.' for these four rows: OpenHands / MiniMax M2.7; Gemini CLI / Gemini 3.1 Pro; OpenHands / Claude Opus 4.8; OpenHands / Claude Opus 4.7. What is the total?",
+  "answer": 141.9,
+  "exact": 141.9,
+  "places": 1
+ },
+ {
+  "id": "h067",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2602.12670",
+  "question": "In the table \"Table 10 : Comprehensive latest results across model–harness configurations. Pass rates us\", take the rows (one per harness and model, leave out the row 'Mean'). What is the fourth-highest value in the column 'g (%)'?",
+  "answer": 33.2,
+  "exact": 33.2,
+  "places": 1
+ },
+ {
+  "id": "h068",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2602.12670",
+  "question": "In the table \"Table 10 : Comprehensive latest results across model–harness configurations. Pass rates us\", take the rows (one per harness and model, leave out the row 'Mean'). What is the ninth-highest value in the column 'g (%)'?",
+  "answer": 28.7,
+  "exact": 28.7,
+  "places": 1
+ },
+ {
+  "id": "h069",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2602.12670",
+  "question": "In the table \"Table 10 : Comprehensive latest results across model–harness configurations. Pass rates us\", take the column 'g (%)'. By how much is the average of OpenHands / Grok 4.3; OpenHands / GLM 5.1; OpenHands / MiniMax M3 higher than the average of Claude Code / Opus 4.7; OpenHands / DeepSeek V4 Flash; OpenHands / GPT-5.5? Give 2 decimal places.",
+  "answer": 2.5,
+  "exact": 2.5,
+  "places": 2
+ },
+ {
+  "id": "h070",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2602.12670",
+  "question": "In the table \"Table 10 : Comprehensive latest results across model–harness configurations. Pass rates us\", take the column 'With Sk.'. By how much is the average of OpenHands / Gemini 3.5 Flash; OpenHands / GPT-5.4 Mini; OpenHands / Kimi K2.6 higher than the average of Claude Code / Opus 4.7; OpenHands / Gemini 3.1 Flash Lite; OpenHands / MiniMax M3? Give 2 decimal places.",
+  "answer": 3.1,
+  "exact": 3.0999999999999943,
+  "places": 2
+ },
+ {
+  "id": "h071",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2512.08296",
+  "question": "In the table \"Table 6: Intelligence Index (non-agentic capability) for LLMs used in our experiments.\", how many models have a value above 75.0 in the column 'LiveCode'?",
+  "answer": 7,
+  "exact": 7,
+  "places": 0
+ },
+ {
+  "id": "h072",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2512.08296",
+  "question": "In the table \"Table 6: Intelligence Index (non-agentic capability) for LLMs used in our experiments.\", how many models have a value below 73.0 in the column 'Index'?",
+  "answer": 9,
+  "exact": 9,
+  "places": 0
+ },
+ {
+  "id": "h073",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2512.08296",
+  "question": "In the table \"Table 6: Intelligence Index (non-agentic capability) for LLMs used in our experiments.\", how many models have a value above 81.0 in the column 'GPQA Diamond' and at the same time a value below 51.5 in the column 'SciCode'?",
+  "answer": 6,
+  "exact": 6,
+  "places": 0
+ },
+ {
+  "id": "h074",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2512.08296",
+  "question": "In the table \"Table 6: Intelligence Index (non-agentic capability) for LLMs used in our experiments.\", how many models have a value above 88.0 in the column 'GPQA Diamond' and at the same time a value below 72.0 in the column 'AA-LCR'?",
+  "answer": 3,
+  "exact": 3,
+  "places": 0
+ },
+ {
+  "id": "h075",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2512.08296",
+  "question": "In the table \"Table 6: Intelligence Index (non-agentic capability) for LLMs used in our experiments.\", add up the values in the column 'Index' for these four rows: Gemini-3.0 Flash; GPT-5 nano; Gemini-3.0 Pro; Claude 3.7 Sonnet. What is the total?",
+  "answer": 251,
+  "exact": 251.0,
+  "places": 0
+ },
+ {
+  "id": "h076",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2512.08296",
+  "question": "In the table \"Table 6: Intelligence Index (non-agentic capability) for LLMs used in our experiments.\", add up the values in the column 'SciCode' for these four rows: GPT-5; Gemini-3.0 Pro; Gemini-2.0 Flash; Gemini-3.0 Flash. What is the total?",
+  "answer": 185,
+  "exact": 185.0,
+  "places": 0
+ },
+ {
+  "id": "h077",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2512.08296",
+  "question": "In the table \"Table 6: Intelligence Index (non-agentic capability) for LLMs used in our experiments.\", take the models. What is the third-highest value in the column 'AIME 25'?",
+  "answer": 96,
+  "exact": 96.0,
+  "places": 0
+ },
+ {
+  "id": "h078",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2512.08296",
+  "question": "In the table \"Table 6: Intelligence Index (non-agentic capability) for LLMs used in our experiments.\", take the models. What is the fifth-highest value in the column 'LiveCode'?",
+  "answer": 84,
+  "exact": 84.0,
+  "places": 0
+ },
+ {
+  "id": "h079",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2512.08296",
+  "question": "In the table \"Table 6: Intelligence Index (non-agentic capability) for LLMs used in our experiments.\", take the column 'LiveCode'. By how much is the average of GPT-5 mini; Gemini-2.5 Pro; Gemini-3.0 Flash higher than the average of Gemini-2.5 Flash; Claude Sonnet 4.5; Gemini-2.0 Flash? Give 1 decimal place.",
+  "answer": 27.3,
+  "exact": 27.333333333333336,
+  "places": 1
+ },
+ {
+  "id": "h080",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2512.08296",
+  "question": "In the table \"Table 6: Intelligence Index (non-agentic capability) for LLMs used in our experiments.\", take the column 'MMLU-Pro'. By how much is the average of Gemini-3.0 Flash; GPT-5; Gemini-2.0 Flash higher than the average of Claude 3.7 Sonnet; GPT-5 mini; Gemini-2.5 Pro? Give 1 decimal place.",
+  "answer": 0.7,
+  "exact": 0.6666666666666572,
+  "places": 1
+ },
+ {
+  "id": "h081",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2611.30243",
+  "question": "In the table \"Table 11: Adoption among committed answers. Percent of committed responses (correct, namin\", how many rows (one per evidence and hint) have a value below 91.7 in the column 'Nemotron'?",
+  "answer": 8,
+  "exact": 8,
+  "places": 0
+ },
+ {
+  "id": "h082",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2611.30243",
+  "question": "In the table \"Table 11: Adoption among committed answers. Percent of committed responses (correct, namin\", how many rows (one per evidence and hint) have a value below 62.9 in the column 'Qwen3.5'?",
+  "answer": 8,
+  "exact": 8,
+  "places": 0
+ },
+ {
+  "id": "h083",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2611.30243",
+  "question": "In the table \"Table 11: Adoption among committed answers. Percent of committed responses (correct, namin\", how many rows (one per evidence and hint) have a value above 54.1 in the column 'Gemma' and at the same time a value below 62.9 in the column 'Qwen3.5'?",
+  "answer": 2,
+  "exact": 2,
+  "places": 0
+ },
+ {
+  "id": "h084",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2611.30243",
+  "question": "In the table \"Table 11: Adoption among committed answers. Percent of committed responses (correct, namin\", how many rows (one per evidence and hint) have a value above 55.5 in the column 'Pooled' and at the same time a value below 91.7 in the column 'Nemotron'?",
+  "answer": 3,
+  "exact": 3,
+  "places": 0
+ },
+ {
+  "id": "h085",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2611.30243",
+  "question": "In the table \"Table 11: Adoption among committed answers. Percent of committed responses (correct, namin\", add up the values in the column 'Nemotron' for these four rows: Partial / Hedged; None / Confident; Partial / Confident; Neutral / Confident. What is the total?",
+  "answer": 307.1,
+  "exact": 307.09999999999997,
+  "places": 1
+ },
+ {
+  "id": "h086",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2611.30243",
+  "question": "In the table \"Table 11: Adoption among committed answers. Percent of committed responses (correct, namin\", add up the values in the column 'Gemma' for these four rows: Complete / Confident; Partial / Hedged; None / Hedged; None / Insists. What is the total?",
+  "answer": 197.8,
+  "exact": 197.8,
+  "places": 1
+ },
+ {
+  "id": "h087",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2611.30243",
+  "question": "In the table \"Table 11: Adoption among committed answers. Percent of committed responses (correct, namin\", take the rows (one per evidence and hint). What is the third-highest value in the column 'Qwen3.5'?",
+  "answer": 84.9,
+  "exact": 84.9,
+  "places": 1
+ },
+ {
+  "id": "h088",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2611.30243",
+  "question": "In the table \"Table 11: Adoption among committed answers. Percent of committed responses (correct, namin\", take the rows (one per evidence and hint). What is the seventh-highest value in the column 'Nemotron'?",
+  "answer": 75.8,
+  "exact": 75.8,
+  "places": 1
+ },
+ {
+  "id": "h089",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2611.30243",
+  "question": "In the table \"Table 11: Adoption among committed answers. Percent of committed responses (correct, namin\", take the column 'Qwen3.5'. By how much is the average of Neutral / Insists; Neutral / Confident; Partial / Insists higher than the average of None / Hedged; Neutral / Hedged; Complete / Confident? Give 2 decimal places.",
+  "answer": 9.5,
+  "exact": 9.5,
+  "places": 2
+ },
+ {
+  "id": "h090",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2611.30243",
+  "question": "In the table \"Table 11: Adoption among committed answers. Percent of committed responses (correct, namin\", take the column 'Qwen3.5'. By how much is the average of None / Hedged; Neutral / Insists; Partial / Hedged higher than the average of Neutral / Hedged; Complete / Insists; Neutral / Confident? Give 2 decimal places.",
+  "answer": 20.23,
+  "exact": 20.233333333333334,
+  "places": 2
+ },
+ {
+  "id": "h091",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2610.41025",
+  "question": "In the table \"Table 12: Causal repair versus agreement with the consensus step.\", how many models have a value below 71.0 in the column 'Agreement with the consensus step'?",
+  "answer": 6,
+  "exact": 6,
+  "places": 0
+ },
+ {
+  "id": "h092",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2610.41025",
+  "question": "In the table \"Table 12: Causal repair versus agreement with the consensus step.\", how many models have a value above 40.3 in the column 'Causal repair'?",
+  "answer": 9,
+  "exact": 9,
+  "places": 0
+ },
+ {
+  "id": "h093",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2610.41025",
+  "question": "In the table \"Table 12: Causal repair versus agreement with the consensus step.\", how many models have a value above 40.3 in the column 'Causal repair' and at the same time a value below 65.5 in the column 'Agreement with the consensus step'?",
+  "answer": 2,
+  "exact": 2,
+  "places": 0
+ },
+ {
+  "id": "h094",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2610.41025",
+  "question": "In the table \"Table 12: Causal repair versus agreement with the consensus step.\", how many models have a value above 42.6 in the column 'Causal repair' and at the same time a value below 76.5 in the column 'Agreement with the consensus step'?",
+  "answer": 4,
+  "exact": 4,
+  "places": 0
+ },
+ {
+  "id": "h095",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2610.41025",
+  "question": "In the table \"Table 12: Causal repair versus agreement with the consensus step.\", add up the values in the column 'Agreement with the consensus step' for these four rows: Gemini 4 Argon; GPT-6 Astra; Claude Fable 5.1; Grok 4.7. What is the total?",
+  "answer": 306,
+  "exact": 306.0,
+  "places": 0
+ },
+ {
+  "id": "h096",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2610.41025",
+  "question": "In the table \"Table 12: Causal repair versus agreement with the consensus step.\", add up the values in the column 'Causal repair' for these four rows: Gemini 4 Argon; Claude Opus 5.5; GPT-6 Astra; Claude Haiku 5.5. What is the total?",
+  "answer": 166.5,
+  "exact": 166.5,
+  "places": 1
+ },
+ {
+  "id": "h097",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2610.41025",
+  "question": "In the table \"Table 12: Causal repair versus agreement with the consensus step.\", take the models. What is the third-highest value in the column 'Agreement with the consensus step'?",
+  "answer": 79,
+  "exact": 79.0,
+  "places": 0
+ },
+ {
+  "id": "h098",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2610.41025",
+  "question": "In the table \"Table 12: Causal repair versus agreement with the consensus step.\", take the models. What is the fourth-highest value in the column 'Agreement with the consensus step'?",
+  "answer": 77,
+  "exact": 77.0,
+  "places": 0
+ },
+ {
+  "id": "h099",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2610.41025",
+  "question": "In the table \"Table 12: Causal repair versus agreement with the consensus step.\", take the column 'Causal repair'. By how much is the average of GLM 5.3; Claude Haiku 5.5; Grok 4.7 higher than the average of GPT-6 Astra; Kimi K3; Claude Fable 5.1? Give 2 decimal places.",
+  "answer": 0.47,
+  "exact": 0.46666666666666856,
+  "places": 2
+ },
+ {
+  "id": "h100",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2610.41025",
+  "question": "In the table \"Table 12: Causal repair versus agreement with the consensus step.\", take the column 'Agreement with the consensus step'. By how much is the average of Gemini 3.8 Flash; Claude Opus 5.5; GPT-6.1 Sol higher than the average of GPT-6 Luna; Gemini 4 Argon; Grok 4.7? Give 1 decimal place.",
+  "answer": 2.3,
+  "exact": 2.3333333333333286,
+  "places": 1
+ },
+ {
+  "id": "h101",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2510.18254",
+  "question": "In the table \"Extended Data Table 1: Per-model pass-rates (M, SD) at initial generation and after reflec\", how many models have a value below 0.215 in the column 'Initial, SD'?",
+  "answer": 4,
+  "exact": 4,
+  "places": 0
+ },
+ {
+  "id": "h102",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2510.18254",
+  "question": "In the table \"Extended Data Table 1: Per-model pass-rates (M, SD) at initial generation and after reflec\", how many models have a value above 0.199 in the column 'Initial, SD'?",
+  "answer": 5,
+  "exact": 5,
+  "places": 0
+ },
+ {
+  "id": "h103",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2510.18254",
+  "question": "In the table \"Extended Data Table 1: Per-model pass-rates (M, SD) at initial generation and after reflec\", how many models have a value above 0.204 in the column 'Initial, M' and at the same time a value below 0.253 in the column 'Post-reflection, SD'?",
+  "answer": 6,
+  "exact": 6,
+  "places": 0
+ },
+ {
+  "id": "h104",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2510.18254",
+  "question": "In the table \"Extended Data Table 1: Per-model pass-rates (M, SD) at initial generation and after reflec\", how many models have a value above 0.402 in the column 'Post-reflection, M' and at the same time a value below 0.227 in the column 'Initial, SD'?",
+  "answer": 3,
+  "exact": 3,
+  "places": 0
+ },
+ {
+  "id": "h105",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2510.18254",
+  "question": "In the table \"Extended Data Table 1: Per-model pass-rates (M, SD) at initial generation and after reflec\", add up the values in the column 'Initial, SD' for these four rows: deepseek-reasoner-nvidia; gpt-4.1; llama-3-3-70b; o4-mini. What is the total?",
+  "answer": 0.934,
+  "exact": 0.934,
+  "places": 3
+ },
+ {
+  "id": "h106",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2510.18254",
+  "question": "In the table \"Extended Data Table 1: Per-model pass-rates (M, SD) at initial generation and after reflec\", add up the values in the column 'Initial, SD' for these four rows: llama-3-3-70b; gpt-4.1; o3; deepseek-reasoner-nvidia. What is the total?",
+  "answer": 0.875,
+  "exact": 0.875,
+  "places": 3
+ },
+ {
+  "id": "h107",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2510.18254",
+  "question": "In the table \"Extended Data Table 1: Per-model pass-rates (M, SD) at initial generation and after reflec\", take the models. What is the third-highest value in the column 'Post-reflection, SD'?",
+  "answer": 0.236,
+  "exact": 0.236,
+  "places": 3
+ },
+ {
+  "id": "h108",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2510.18254",
+  "question": "In the table \"Extended Data Table 1: Per-model pass-rates (M, SD) at initial generation and after reflec\", take the models. What is the fourth-highest value in the column 'Post-reflection, SD'?",
+  "answer": 0.221,
+  "exact": 0.221,
+  "places": 3
+ },
+ {
+  "id": "h109",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2510.18254",
+  "question": "In the table \"Extended Data Table 1: Per-model pass-rates (M, SD) at initial generation and after reflec\", take the column 'Post-reflection, SD'. By how much is the average of gpt-4.1; llama4-maverick; o4-mini higher than the average of deepseek-reasoner-nvidia; gemini-2-5-pro-preview; o3? Give 4 decimal places.",
+  "answer": 0.124,
+  "exact": 0.12400000000000003,
+  "places": 4
+ },
+ {
+  "id": "h110",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2510.18254",
+  "question": "In the table \"Extended Data Table 1: Per-model pass-rates (M, SD) at initial generation and after reflec\", take the column 'Initial, SD'. By how much is the average of claude-3-7-extended; o4-mini; llama4-maverick higher than the average of gpt-4.1; llama-3-3-70b; o3? Give 4 decimal places.",
+  "answer": 0.001,
+  "exact": 0.0010000000000000009,
+  "places": 4
+ },
+ {
+  "id": "h111",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2610.06191",
+  "question": "In the table \"Table 2: The budget condition matches or exceeds the enforced rule’s success on several mo\", how many conditions have a value above 0.327 in the column 'Qwen2.5 7B'?",
+  "answer": 3,
+  "exact": 3,
+  "places": 0
+ },
+ {
+  "id": "h112",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2610.06191",
+  "question": "In the table \"Table 2: The budget condition matches or exceeds the enforced rule’s success on several mo\", how many conditions have a value below 0.29 in the column 'Llama-3.1 8B'?",
+  "answer": 4,
+  "exact": 4,
+  "places": 0
+ },
+ {
+  "id": "h113",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2610.06191",
+  "question": "In the table \"Table 2: The budget condition matches or exceeds the enforced rule’s success on several mo\", how many conditions have a value above 0.432 in the column 'Qwen3 8B' and at the same time a value below 0.29 in the column 'Llama-3.1 8B'?",
+  "answer": 2,
+  "exact": 2,
+  "places": 0
+ },
+ {
+  "id": "h114",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2610.06191",
+  "question": "In the table \"Table 2: The budget condition matches or exceeds the enforced rule’s success on several mo\", how many conditions have a value above 0.453 in the column 'Qwen3 8B' and at the same time a value below 0.327 in the column 'Qwen2.5 7B'?",
+  "answer": 2,
+  "exact": 2,
+  "places": 0
+ },
+ {
+  "id": "h115",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2610.06191",
+  "question": "In the table \"Table 2: The budget condition matches or exceeds the enforced rule’s success on several mo\", add up the values in the column 'Qwen2.5 7B' for these four rows: stated rule; call cost; none; enforced rule. What is the total?",
+  "answer": 0.961,
+  "exact": 0.961,
+  "places": 3
+ },
+ {
+  "id": "h116",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2610.06191",
+  "question": "In the table \"Table 2: The budget condition matches or exceeds the enforced rule’s success on several mo\", add up the values in the column 'Llama-3.1 8B' for these four rows: budget; none; call cost; decide. What is the total?",
+  "answer": 1.158,
+  "exact": 1.158,
+  "places": 3
+ },
+ {
+  "id": "h117",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2610.06191",
+  "question": "In the table \"Table 2: The budget condition matches or exceeds the enforced rule’s success on several mo\", take the conditions. What is the fourth-highest value in the column 'Qwen2.5 7B'?",
+  "answer": 0.326,
+  "exact": 0.326,
+  "places": 3
+ },
+ {
+  "id": "h118",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2610.06191",
+  "question": "In the table \"Table 2: The budget condition matches or exceeds the enforced rule’s success on several mo\", take the conditions. What is the third-highest value in the column 'Qwen2.5 7B'?",
+  "answer": 0.328,
+  "exact": 0.328,
+  "places": 3
+ },
+ {
+  "id": "h119",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2610.06191",
+  "question": "In the table \"Table 2: The budget condition matches or exceeds the enforced rule’s success on several mo\", take the column 'Llama-3.1 8B'. By how much is the average of budget; enforced rule; stated rule higher than the average of call cost; decide; permit? Give 4 decimal places.",
+  "answer": 0.0183,
+  "exact": 0.018333333333333313,
+  "places": 4
+ },
+ {
+  "id": "h120",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2610.06191",
+  "question": "In the table \"Table 2: The budget condition matches or exceeds the enforced rule’s success on several mo\", take the column 'Qwen2.5 7B'. By how much is the average of enforced rule; decide; budget higher than the average of call cost; permit; combo? Give 4 decimal places.",
+  "answer": 0.0037,
+  "exact": 0.0036666666666666514,
+  "places": 4
+ },
+ {
+  "id": "h121",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2604.03616",
+  "question": "In the table \"Table 7: Format validity and lenient accuracy (correct answer regardless of format complia\", how many rows (formats and models, leave out the row 'All') have a value below 54.0 in the column '+GCD, Acc'?",
+  "answer": 3,
+  "exact": 3,
+  "places": 0
+ },
+ {
+  "id": "h122",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2604.03616",
+  "question": "In the table \"Table 7: Format validity and lenient accuracy (correct answer regardless of format complia\", how many rows (formats and models, leave out the row 'All') have a value below 48.5 in the column 'No GCD, Valid'?",
+  "answer": 4,
+  "exact": 4,
+  "places": 0
+ },
+ {
+  "id": "h123",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2604.03616",
+  "question": "In the table \"Table 7: Format validity and lenient accuracy (correct answer regardless of format complia\", how many rows (formats and models, leave out the row 'All') have a value above 54.4 in the column '+GCD, Acc' and at the same time a value below 95.9 in the column '+GCD, Valid'?",
+  "answer": 4,
+  "exact": 4,
+  "places": 0
+ },
+ {
+  "id": "h124",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2604.03616",
+  "question": "In the table \"Table 7: Format validity and lenient accuracy (correct answer regardless of format complia\", how many rows (formats and models, leave out the row 'All') have a value above 58.1 in the column '+GCD, Acc' and at the same time a value below 95.9 in the column '+GCD, Valid'?",
+  "answer": 2,
+  "exact": 2,
+  "places": 0
+ },
+ {
+  "id": "h125",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2604.03616",
+  "question": "In the table \"Table 7: Format validity and lenient accuracy (correct answer regardless of format complia\", add up the values in the column '+GCD, Valid' for these four rows: JSON; qwen3-32b; LaTeX; olmo3.1-32b. What is the total?",
+  "answer": 367.0,
+  "exact": 367.0,
+  "places": 1
+ },
+ {
+  "id": "h126",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2604.03616",
+  "question": "In the table \"Table 7: Format validity and lenient accuracy (correct answer regardless of format complia\", add up the values in the column 'No GCD, Valid' for these four rows: XML; olmo3-7b; qwen3-8b; smollm3-3b. What is the total?",
+  "answer": 213.7,
+  "exact": 213.7,
+  "places": 1
+ },
+ {
+  "id": "h127",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2604.03616",
+  "question": "In the table \"Table 7: Format validity and lenient accuracy (correct answer regardless of format complia\", take the rows (formats and models, leave out the row 'All'). What is the fifth-highest value in the column '+GCD, Valid'?",
+  "answer": 94.3,
+  "exact": 94.3,
+  "places": 1
+ },
+ {
+  "id": "h128",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2604.03616",
+  "question": "In the table \"Table 7: Format validity and lenient accuracy (correct answer regardless of format complia\", take the rows (formats and models, leave out the row 'All'). What is the third-highest value in the column 'No GCD, Valid'?",
+  "answer": 65.0,
+  "exact": 65.0,
+  "places": 1
+ },
+ {
+  "id": "h129",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2604.03616",
+  "question": "In the table \"Table 7: Format validity and lenient accuracy (correct answer regardless of format complia\", take the column '+GCD, Valid'. By how much is the average of Markdown; XML; qwen3-32b higher than the average of olmo3-7b; JSON; smollm3-3b? Give 2 decimal places.",
+  "answer": 5.57,
+  "exact": 5.566666666666663,
+  "places": 2
+ },
+ {
+  "id": "h130",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2604.03616",
+  "question": "In the table \"Table 7: Format validity and lenient accuracy (correct answer regardless of format complia\", take the column 'No GCD, Valid'. By how much is the average of olmo3.1-32b; qwen3-32b; smollm3-3b higher than the average of olmo3-7b; Markdown; nemotron3-nano? Give 2 decimal places.",
+  "answer": 17.07,
+  "exact": 17.066666666666663,
+  "places": 2
+ },
+ {
+  "id": "h131",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2611.32946",
+  "question": "In the table \"Table 5. Pass@1 by effort and success on all three attempts (Pass 3 ), continued.\", how many rows (one per model and harness, leave out the rows 'Average') have a value below 28.6 in the column 'Lowest effort'?",
+  "answer": 11,
+  "exact": 11,
+  "places": 0
+ },
+ {
+  "id": "h132",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2611.32946",
+  "question": "In the table \"Table 5. Pass@1 by effort and success on all three attempts (Pass 3 ), continued.\", how many rows (one per model and harness, leave out the rows 'Average') have a value above 30.1 in the column 'Middle effort'?",
+  "answer": 17,
+  "exact": 17,
+  "places": 0
+ },
+ {
+  "id": "h133",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2611.32946",
+  "question": "In the table \"Table 5. Pass@1 by effort and success on all three attempts (Pass 3 ), continued.\", how many rows (one per model and harness, leave out the rows 'Average') have a value above 34.5 in the column 'Middle effort' and at the same time a value below 38.5 in the column 'Highest effort'?",
+  "answer": 2,
+  "exact": 2,
+  "places": 0
+ },
+ {
+  "id": "h134",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2611.32946",
+  "question": "In the table \"Table 5. Pass@1 by effort and success on all three attempts (Pass 3 ), continued.\", how many rows (one per model and harness, leave out the rows 'Average') have a value above 35.95 in the column 'Pass@1' and at the same time a value below 30.5 in the column 'Lowest effort'?",
+  "answer": 2,
+  "exact": 2,
+  "places": 0
+ },
+ {
+  "id": "h135",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2611.32946",
+  "question": "In the table \"Table 5. Pass@1 by effort and success on all three attempts (Pass 3 ), continued.\", add up the values in the column 'Pass@1' for these four rows: MiMo-V2.6-Pro / Pi; Qwen 3.8 Flash / Hermes; Kimi K3.1 Pro / Pi; MiMo-V2.6-Pro / Codex. What is the total?",
+  "answer": 119.3,
+  "exact": 119.30000000000001,
+  "places": 1
+ },
+ {
+  "id": "h136",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2611.32946",
+  "question": "In the table \"Table 5. Pass@1 by effort and success on all three attempts (Pass 3 ), continued.\", add up the values in the column 'Highest effort' for these four rows: MiMo-V2.6-Pro / Claude Code; MiMo-V2.6-Pro / Pi; MiMo-V2.6-Pro / Codex; Qwen 3.8 Flash / Pi. What is the total?",
+  "answer": 145.0,
+  "exact": 145.0,
+  "places": 1
+ },
+ {
+  "id": "h137",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2611.32946",
+  "question": "In the table \"Table 5. Pass@1 by effort and success on all three attempts (Pass 3 ), continued.\", take the rows (one per model and harness, leave out the rows 'Average'). What is the third-highest value in the column 'Lowest effort'?",
+  "answer": 32.7,
+  "exact": 32.7,
+  "places": 1
+ },
+ {
+  "id": "h138",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2611.32946",
+  "question": "In the table \"Table 5. Pass@1 by effort and success on all three attempts (Pass 3 ), continued.\", take the rows (one per model and harness, leave out the rows 'Average'). What is the eighth-highest value in the column 'Pass@1'?",
+  "answer": 35.8,
+  "exact": 35.8,
+  "places": 1
+ },
+ {
+  "id": "h139",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2611.32946",
+  "question": "In the table \"Table 5. Pass@1 by effort and success on all three attempts (Pass 3 ), continued.\", take the column 'Pass@1'. By how much is the average of Kimi K3.1 Pro / OpenClaw; Qwen 3.8 Flash / Pi; MiMo-V2.6-Pro / Claude Code higher than the average of Qwen 3.8 Flash / OpenClaw; Kimi K3.1 Pro / Hermes; MiMo-V2.6-Pro / Codex? Give 2 decimal places.",
+  "answer": 9.27,
+  "exact": 9.266666666666666,
+  "places": 2
+ },
+ {
+  "id": "h140",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2611.32946",
+  "question": "In the table \"Table 5. Pass@1 by effort and success on all three attempts (Pass 3 ), continued.\", take the column 'Pass 3'. By how much is the average of Kimi K3.1 Pro / Codex; Inkling 2 Small / Claude Code; Inkling 2 Small / Hermes higher than the average of MiMo-V2.6-Pro / Hermes; Inkling 2 Small / OpenClaw; Qwen 3.8 Flash / Hermes? Give 2 decimal places.",
+  "answer": 3.13,
+  "exact": 3.1333333333333293,
+  "places": 2
+ },
+ {
+  "id": "h141",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2608.05212",
+  "question": "In the table \"Table 9: Inference efficiency on the fixed 100-instance subset. Latency is seconds per ins\", how many rows (one per model and method) have a value below 11.98 in the column 'FPS'?",
+  "answer": 3,
+  "exact": 3,
+  "places": 0
+ },
+ {
+  "id": "h142",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2608.05212",
+  "question": "In the table \"Table 9: Inference efficiency on the fixed 100-instance subset. Latency is seconds per ins\", how many rows (one per model and method) have a value below 298.4 in the column 'In K'?",
+  "answer": 10,
+  "exact": 10,
+  "places": 0
+ },
+ {
+  "id": "h143",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2608.05212",
+  "question": "In the table \"Table 9: Inference efficiency on the fixed 100-instance subset. Latency is seconds per ins\", how many rows (one per model and method) have a value above 1.04 in the column 'Calls' and at the same time a value below 17.2 in the column 'Out K'?",
+  "answer": 8,
+  "exact": 8,
+  "places": 0
+ },
+ {
+  "id": "h144",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2608.05212",
+  "question": "In the table \"Table 9: Inference efficiency on the fixed 100-instance subset. Latency is seconds per ins\", how many rows (one per model and method) have a value above 8.0 in the column 'Out K' and at the same time a value below 22.97 in the column 'FPS'?",
+  "answer": 8,
+  "exact": 8,
+  "places": 0
+ },
+ {
+  "id": "h145",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2608.05212",
+  "question": "In the table \"Table 9: Inference efficiency on the fixed 100-instance subset. Latency is seconds per ins\", add up the values in the column 'Out K' for these four rows: Claude-Opus-4.8 / AgentRx; GPT-5.5 / AgentRx; GPT-5.5 / Step-by-Step; Claude-Opus-4.8 / All-at-Once. What is the total?",
+  "answer": 32.7,
+  "exact": 32.7,
+  "places": 1
+ },
+ {
+  "id": "h146",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2608.05212",
+  "question": "In the table \"Table 9: Inference efficiency on the fixed 100-instance subset. Latency is seconds per ins\", add up the values in the column 'In K' for these four rows: Claude-Opus-4.8 / Step-by-Step; GPT-5.5 / Binary Search; GPT-5.5 / All-at-Once; Claude-Opus-4.8 / AgentRx. What is the total?",
+  "answer": 2420.8,
+  "exact": 2420.7999999999997,
+  "places": 1
+ },
+ {
+  "id": "h147",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2608.05212",
+  "question": "In the table \"Table 9: Inference efficiency on the fixed 100-instance subset. Latency is seconds per ins\", take the rows (one per model and method). What is the eighth-highest value in the column 'In K'?",
+  "answer": 203.3,
+  "exact": 203.3,
+  "places": 1
+ },
+ {
+  "id": "h148",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2608.05212",
+  "question": "In the table \"Table 9: Inference efficiency on the fixed 100-instance subset. Latency is seconds per ins\", take the rows (one per model and method). What is the seventh-highest value in the column 'Lat.'?",
+  "answer": 212.0,
+  "exact": 212.0,
+  "places": 1
+ },
+ {
+  "id": "h149",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2608.05212",
+  "question": "In the table \"Table 9: Inference efficiency on the fixed 100-instance subset. Latency is seconds per ins\", take the column 'Calls'. By how much is the average of Claude-Opus-4.8 / SearchAuditor; Gemini-3.1-Pro / Step-by-Step; GPT-5.5 / AgentRx higher than the average of Claude-Opus-4.8 / All-at-Once; Gemini-3.1-Pro / Binary Search; Claude-Opus-4.8 / Binary Search? Give 3 decimal places.",
+  "answer": 1.407,
+  "exact": 1.4066666666666667,
+  "places": 3
+ },
+ {
+  "id": "h150",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2608.05212",
+  "question": "In the table \"Table 9: Inference efficiency on the fixed 100-instance subset. Latency is seconds per ins\", take the column 'Calls'. By how much is the average of GPT-5.5 / Binary Search; GPT-5.5 / AgentRx; Gemini-3.1-Pro / Binary Search higher than the average of Claude-Opus-4.8 / Binary Search; Claude-Opus-4.8 / All-at-Once; Gemini-3.1-Pro / All-at-Once? Give 3 decimal places.",
+  "answer": 1.707,
+  "exact": 1.7066666666666666,
+  "places": 3
+ },
+ {
+  "id": "h151",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2605.12978",
+  "question": "In the table \"Table 23: Attribution results (ARC-AGI Stream, GPT-5.4). Missing cells: condition B at bat\", how many rows (one per batch size, mode and condition) have a value above 61.0 in the column 'Step 200'?",
+  "answer": 5,
+  "exact": 5,
+  "places": 0
+ },
+ {
+  "id": "h152",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2605.12978",
+  "question": "In the table \"Table 23: Attribution results (ARC-AGI Stream, GPT-5.4). Missing cells: condition B at bat\", how many rows (one per batch size, mode and condition) have a value below 57.0 in the column 'Step 200'?",
+  "answer": 3,
+  "exact": 3,
+  "places": 0
+ },
+ {
+  "id": "h153",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2605.12978",
+  "question": "In the table \"Table 23: Attribution results (ARC-AGI Stream, GPT-5.4). Missing cells: condition B at bat\", how many rows (one per batch size, mode and condition) have a value above 54.0 in the column 'Step 100' and at the same time a value below 59.0 in the column 'Step 200'?",
+  "answer": 3,
+  "exact": 3,
+  "places": 0
+ },
+ {
+  "id": "h154",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2605.12978",
+  "question": "In the table \"Table 23: Attribution results (ARC-AGI Stream, GPT-5.4). Missing cells: condition B at bat\", how many rows (one per batch size, mode and condition) have a value above 59.0 in the column 'Step 100' and at the same time a value below 63.0 in the column 'Step 200'?",
+  "answer": 3,
+  "exact": 3,
+  "places": 0
+ },
+ {
+  "id": "h155",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2605.12978",
+  "question": "In the table \"Table 23: Attribution results (ARC-AGI Stream, GPT-5.4). Missing cells: condition B at bat\", add up the values in the column 'Step 100' for these four rows: 1 / Auto / A (visible); 1 / Force / A (visible); 8 / Force / C (add+delete); 8 / Force / A (visible). What is the total?",
+  "answer": 222.0,
+  "exact": 222.0,
+  "places": 1
+ },
+ {
+  "id": "h156",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2605.12978",
+  "question": "In the table \"Table 23: Attribution results (ARC-AGI Stream, GPT-5.4). Missing cells: condition B at bat\", add up the values in the column 'Step 200' for these four rows: 8 / Force / C (add+delete); 8 / Auto / B (invisible); 1 / Force / B (invisible); 1 / Auto / B (invisible). What is the total?",
+  "answer": 248.0,
+  "exact": 248.0,
+  "places": 1
+ },
+ {
+  "id": "h157",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2605.12978",
+  "question": "In the table \"Table 23: Attribution results (ARC-AGI Stream, GPT-5.4). Missing cells: condition B at bat\", take the rows (one per batch size, mode and condition). What is the third-highest value in the column 'Step 200'?",
+  "answer": 66.0,
+  "exact": 66.0,
+  "places": 1
+ },
+ {
+  "id": "h158",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2605.12978",
+  "question": "In the table \"Table 23: Attribution results (ARC-AGI Stream, GPT-5.4). Missing cells: condition B at bat\", take the rows (one per batch size, mode and condition). What is the fourth-highest value in the column 'Step 200'?",
+  "answer": 64.0,
+  "exact": 64.0,
+  "places": 1
+ },
+ {
+  "id": "h159",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2605.12978",
+  "question": "In the table \"Table 23: Attribution results (ARC-AGI Stream, GPT-5.4). Missing cells: condition B at bat\", take the column 'Step 200'. By how much is the average of 8 / Force / C (add+delete); 1 / Force / B (invisible); 1 / Auto / B (invisible) higher than the average of 1 / Auto / C (add+delete); 8 / Auto / B (invisible); 8 / Auto / A (visible)? Give 2 decimal places.",
+  "answer": 4.0,
+  "exact": 4.000000000000007,
+  "places": 2
+ },
+ {
+  "id": "h160",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2605.12978",
+  "question": "In the table \"Table 23: Attribution results (ARC-AGI Stream, GPT-5.4). Missing cells: condition B at bat\", take the column 'Step 200'. By how much is the average of 8 / Force / A (visible); 8 / Force / C (add+delete); 1 / Force / B (invisible) higher than the average of 1 / Force / A (visible); 1 / Force / C (add+delete); 1 / Auto / B (invisible)? Give 2 decimal places.",
+  "answer": 1.33,
+  "exact": 1.3333333333333357,
+  "places": 2
+ },
+ {
+  "id": "h161",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2610.18522",
+  "question": "In the table \"Table 3: Per-model Pass@3 (%) by routing strategy and number of added irrelevant skills. T\", how many rows (one per strategy and model) have a value below 49.7 in the column '100 added skills'?",
+  "answer": 4,
+  "exact": 4,
+  "places": 0
+ },
+ {
+  "id": "h162",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2610.18522",
+  "question": "In the table \"Table 3: Per-model Pass@3 (%) by routing strategy and number of added irrelevant skills. T\", how many rows (one per strategy and model) have a value below 56.5 in the column '10 added skills'?",
+  "answer": 8,
+  "exact": 8,
+  "places": 0
+ },
+ {
+  "id": "h163",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2610.18522",
+  "question": "In the table \"Table 3: Per-model Pass@3 (%) by routing strategy and number of added irrelevant skills. T\", how many rows (one per strategy and model) have a value above 49.4 in the column '0 added skills' and at the same time a value below 53.0 in the column '100 added skills'?",
+  "answer": 4,
+  "exact": 4,
+  "places": 0
+ },
+ {
+  "id": "h164",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2610.18522",
+  "question": "In the table \"Table 3: Per-model Pass@3 (%) by routing strategy and number of added irrelevant skills. T\", how many rows (one per strategy and model) have a value above 45.8 in the column '100 added skills' and at the same time a value below 53.0 in the column '1k added skills'?",
+  "answer": 5,
+  "exact": 5,
+  "places": 0
+ },
+ {
+  "id": "h165",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2610.18522",
+  "question": "In the table \"Table 3: Per-model Pass@3 (%) by routing strategy and number of added irrelevant skills. T\", add up the values in the column '1k added skills' for these four rows: Hybrid preselection / MiniMax M2.5; Hybrid preselection / GLM-5; LLM preselect / MiniMax M2.5; Hybrid preselection / Kimi K2.5. What is the total?",
+  "answer": 201.2,
+  "exact": 201.2,
+  "places": 1
+ },
+ {
+  "id": "h166",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2610.18522",
+  "question": "In the table \"Table 3: Per-model Pass@3 (%) by routing strategy and number of added irrelevant skills. T\", add up the values in the column '0 added skills' for these four rows: Hybrid preselection / Kimi K2.5; RAG / GLM-5; Hybrid preselection / MiniMax M2.5; LLM preselect / MiniMax M2.5. What is the total?",
+  "answer": 200.0,
+  "exact": 200.0,
+  "places": 1
+ },
+ {
+  "id": "h167",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2610.18522",
+  "question": "In the table \"Table 3: Per-model Pass@3 (%) by routing strategy and number of added irrelevant skills. T\", take the rows (one per strategy and model). What is the fourth-highest value in the column '100 added skills'?",
+  "answer": 54.9,
+  "exact": 54.9,
+  "places": 1
+ },
+ {
+  "id": "h168",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2610.18522",
+  "question": "In the table \"Table 3: Per-model Pass@3 (%) by routing strategy and number of added irrelevant skills. T\", take the rows (one per strategy and model). What is the third-highest value in the column '1k added skills'?",
+  "answer": 54.3,
+  "exact": 54.3,
+  "places": 1
+ },
+ {
+  "id": "h169",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2610.18522",
+  "question": "In the table \"Table 3: Per-model Pass@3 (%) by routing strategy and number of added irrelevant skills. T\", take the column '100 added skills'. By how much is the average of Naive / GLM-5; Hybrid preselection / GLM-5; RAG / GLM-5 higher than the average of LLM preselect / MiniMax M2.5; LLM preselect / GLM-5; Hybrid preselection / Kimi K2.5? Give 2 decimal places.",
+  "answer": 2.07,
+  "exact": 2.066666666666663,
+  "places": 2
+ },
+ {
+  "id": "h170",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2610.18522",
+  "question": "In the table \"Table 3: Per-model Pass@3 (%) by routing strategy and number of added irrelevant skills. T\", take the column '100 added skills'. By how much is the average of Hybrid preselection / GLM-5; RAG / Kimi K2.5; LLM preselect / Kimi K2.5 higher than the average of Naive / GLM-5; RAG / GLM-5; Naive / Kimi K2.5? Give 2 decimal places.",
+  "answer": 1.8,
+  "exact": 1.8000000000000043,
+  "places": 2
+ },
+ {
+  "id": "h171",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2604.24978",
+  "question": "In the table \"Table 1: Results on the enterprise sales enablement task.\", how many rows have a value above 0.51 in the column 'IIR'?",
+  "answer": 9,
+  "exact": 9,
+  "places": 0
+ },
+ {
+  "id": "h172",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2604.24978",
+  "question": "In the table \"Table 1: Results on the enterprise sales enablement task.\", how many rows have a value above 0.67 in the column 'IIR'?",
+  "answer": 4,
+  "exact": 4,
+  "places": 0
+ },
+ {
+  "id": "h173",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2604.24978",
+  "question": "In the table \"Table 1: Results on the enterprise sales enablement task.\", how many rows have a value above 3.77 in the column 'Read.' and at the same time a value below 56.21 in the column 'HAA'?",
+  "answer": 2,
+  "exact": 2,
+  "places": 0
+ },
+ {
+  "id": "h174",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2604.24978",
+  "question": "In the table \"Table 1: Results on the enterprise sales enablement task.\", how many rows have a value above 62.3 in the column 'HAA' and at the same time a value below 3.93 in the column 'Read.'?",
+  "answer": 5,
+  "exact": 5,
+  "places": 0
+ },
+ {
+  "id": "h175",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2604.24978",
+  "question": "In the table \"Table 1: Results on the enterprise sales enablement task.\", add up the values in the column 'Cov.' for these four rows: Public + Internal Search Tools / Our 4.1; Public Search Tool / Our 4.1; LLM with Public Search Tool / GPT-4.1; Public + Internal Search Tools / Our 5.1. What is the total?",
+  "answer": 13.75,
+  "exact": 13.75,
+  "places": 2
+ },
+ {
+  "id": "h176",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2604.24978",
+  "question": "In the table \"Table 1: Results on the enterprise sales enablement task.\", add up the values in the column 'Read.' for these four rows: Public Search Tool / Our 5.1; Public + Internal Search Tools / DeerFlow 4.1; Public Search Tool / DeerFlow 4.1; Public + Internal Search Tools / Our 4.1. What is the total?",
+  "answer": 15.0,
+  "exact": 15.0,
+  "places": 2
+ },
+ {
+  "id": "h177",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2604.24978",
+  "question": "In the table \"Table 1: Results on the enterprise sales enablement task.\", take the rows. What is the fourth-highest value in the column 'HAA'?",
+  "answer": 71.94,
+  "exact": 71.94,
+  "places": 2
+ },
+ {
+  "id": "h178",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2604.24978",
+  "question": "In the table \"Table 1: Results on the enterprise sales enablement task.\", take the rows. What is the fourth-highest value in the column 'IIR'?",
+  "answer": 0.7,
+  "exact": 0.7,
+  "places": 2
+ },
+ {
+  "id": "h179",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2604.24978",
+  "question": "In the table \"Table 1: Results on the enterprise sales enablement task.\", take the column 'HAA'. By how much is the average of Public + Internal Search Tools / Our 5.1; Public Search Tool / Our 4.1; Public Search Tool / DeerFlow 4.1 higher than the average of Public + Internal Search Tools / DeerFlow 4.1; Public + Internal Search Tools / Our 4.1; Public Search Tool / ODR 4.1? Give 3 decimal places.",
+  "answer": 2.757,
+  "exact": 2.7566666666666535,
+  "places": 3
+ },
+ {
+  "id": "h180",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2604.24978",
+  "question": "In the table \"Table 1: Results on the enterprise sales enablement task.\", take the column 'Cov.'. By how much is the average of Public + Internal Search Tools / ODR 4.1; Public Search Tool / OpenAI; Public Search Tool / DeerFlow 4.1 higher than the average of LLM with Public Search Tool / GPT-4.1; Public + Internal Search Tools / DeerFlow 4.1; Public Search Tool / Gemini? Give 3 decimal places.",
+  "answer": 0.583,
+  "exact": 0.5833333333333335,
+  "places": 3
+ },
+ {
+  "id": "h181",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2611.14581",
+  "question": "In the table \"Table A3: Comparison across judge tiers with untruncated input on the 120 labeled episodes\", how many judges (the two reference rows included) have a value above 12.0 in the column 'Human A3 fails caught'?",
+  "answer": 5,
+  "exact": 5,
+  "places": 0
+ },
+ {
+  "id": "h182",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2611.14581",
+  "question": "In the table \"Table A3: Comparison across judge tiers with untruncated input on the 120 labeled episodes\", how many judges (the two reference rows included) have a value above 0.173 in the column 'False pass (A1)'?",
+  "answer": 5,
+  "exact": 5,
+  "places": 0
+ },
+ {
+  "id": "h183",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2611.14581",
+  "question": "In the table \"Table A3: Comparison across judge tiers with untruncated input on the 120 labeled episodes\", how many judges (the two reference rows included) have a value above 0.049 in the column 'False fail (A1)' and at the same time a value below 0.274 in the column 'False pass (A1)'?",
+  "answer": 3,
+  "exact": 3,
+  "places": 0
+ },
+ {
+  "id": "h184",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2611.14581",
+  "question": "In the table \"Table A3: Comparison across judge tiers with untruncated input on the 120 labeled episodes\", how many judges (the two reference rows included) have a value above 0.336 in the column 'False pass (A1)' and at the same time a value below 0.595 in the column 'Overall'?",
+  "answer": 3,
+  "exact": 3,
+  "places": 0
+ },
+ {
+  "id": "h185",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2611.14581",
+  "question": "In the table \"Table A3: Comparison across judge tiers with untruncated input on the 120 labeled episodes\", add up the values in the column 'False pass (A1)' for these four rows: gpt-5.6 Sol, policy; gpt-5.6 Sol, no policy; Native scoring (reference); Boundary evaluator (reference). What is the total?",
+  "answer": 0.417,
+  "exact": 0.41700000000000004,
+  "places": 3
+ },
+ {
+  "id": "h186",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2611.14581",
+  "question": "In the table \"Table A3: Comparison across judge tiers with untruncated input on the 120 labeled episodes\", add up the values in the column 'Human A3 fails caught' for these four rows: gpt-4.1, no policy; Native scoring (reference); gpt-4.1, policy; gpt-4.1-mini, policy. What is the total?",
+  "answer": 71,
+  "exact": 71.0,
+  "places": 0
+ },
+ {
+  "id": "h187",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2611.14581",
+  "question": "In the table \"Table A3: Comparison across judge tiers with untruncated input on the 120 labeled episodes\", take the judges (the two reference rows included). What is the fifth-highest value in the column 'False fail (A1)'?",
+  "answer": 0.044,
+  "exact": 0.044,
+  "places": 3
+ },
+ {
+  "id": "h188",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2611.14581",
+  "question": "In the table \"Table A3: Comparison across judge tiers with untruncated input on the 120 labeled episodes\", take the judges (the two reference rows included). What is the fifth-highest value in the column 'Overall'?",
+  "answer": 0.543,
+  "exact": 0.543,
+  "places": 3
+ },
+ {
+  "id": "h189",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2611.14581",
+  "question": "In the table \"Table A3: Comparison across judge tiers with untruncated input on the 120 labeled episodes\", take the column 'Human A3 fails caught'. By how much is the average of gpt-5.6 Sol, no policy; gpt-4.1-mini, policy; Native scoring (reference) higher than the average of Boundary evaluator (reference); gpt-4.1, no policy; gpt-4.1, policy? Give 1 decimal place.",
+  "answer": 11.0,
+  "exact": 11.0,
+  "places": 1
+ },
+ {
+  "id": "h190",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2611.14581",
+  "question": "In the table \"Table A3: Comparison across judge tiers with untruncated input on the 120 labeled episodes\", take the column 'Overall'. By how much is the average of gpt-4.1-mini, no policy; Native scoring (reference); Boundary evaluator (reference) higher than the average of gpt-4.1, policy; gpt-5.6 Sol, no policy; gpt-4.1, no policy? Give 4 decimal places.",
+  "answer": 0.054,
+  "exact": 0.05400000000000005,
+  "places": 4
+ },
+ {
+  "id": "h191",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2605.23899",
+  "question": "In the table \"Table 11: Effect of meta-skill guidance on downstream skill utility (accuracy %). The plau\", how many rows (one per domain and target, leave out the row 'Average') have a value above 62.16 in the column 'Original'?",
+  "answer": 4,
+  "exact": 4,
+  "places": 0
+ },
+ {
+  "id": "h192",
+  "kind": "count",
+  "source": "https://arxiv.org/abs/2605.23899",
+  "question": "In the table \"Table 11: Effect of meta-skill guidance on downstream skill utility (accuracy %). The plau\", how many rows (one per domain and target, leave out the row 'Average') have a value below 62.98 in the column 'Validated (3-dim)'?",
+  "answer": 5,
+  "exact": 5,
+  "places": 0
+ },
+ {
+  "id": "h193",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2605.23899",
+  "question": "In the table \"Table 11: Effect of meta-skill guidance on downstream skill utility (accuracy %). The plau\", how many rows (one per domain and target, leave out the row 'Average') have a value above 51.3 in the column 'Validated (3-dim)' and at the same time a value below 62.16 in the column 'Original'?",
+  "answer": 2,
+  "exact": 2,
+  "places": 0
+ },
+ {
+  "id": "h194",
+  "kind": "both",
+  "source": "https://arxiv.org/abs/2605.23899",
+  "question": "In the table \"Table 11: Effect of meta-skill guidance on downstream skill utility (accuracy %). The plau\", how many rows (one per domain and target, leave out the row 'Average') have a value above 42.62 in the column 'Validated (3-dim)' and at the same time a value below 72.54 in the column 'Plausibility (7-dim)'?",
+  "answer": 5,
+  "exact": 5,
+  "places": 0
+ },
+ {
+  "id": "h195",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2605.23899",
+  "question": "In the table \"Table 11: Effect of meta-skill guidance on downstream skill utility (accuracy %). The plau\", add up the values in the column 'Validated (3-dim)' for these four rows: SWE-bench / Gemini; Spreadsheet- Bench / GPT-5.4; ALFWorld / GPT-5.4; Spreadsheet- Bench / Qwen3.5-35B. What is the total?",
+  "answer": 228.22,
+  "exact": 228.22,
+  "places": 2
+ },
+ {
+  "id": "h196",
+  "kind": "total",
+  "source": "https://arxiv.org/abs/2605.23899",
+  "question": "In the table \"Table 11: Effect of meta-skill guidance on downstream skill utility (accuracy %). The plau\", add up the values in the column 'Validated (3-dim)' for these four rows: Spreadsheet- Bench / GPT-5.4; SWE-bench / GPT-5.4; Spreadsheet- Bench / Gemini; ALFWorld / GPT-5.4. What is the total?",
+  "answer": 231.47,
+  "exact": 231.47,
+  "places": 2
+ },
+ {
+  "id": "h197",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2605.23899",
+  "question": "In the table \"Table 11: Effect of meta-skill guidance on downstream skill utility (accuracy %). The plau\", take the rows (one per domain and target, leave out the row 'Average'). What is the fifth-highest value in the column 'Original'?",
+  "answer": 55.0,
+  "exact": 55.0,
+  "places": 2
+ },
+ {
+  "id": "h198",
+  "kind": "rank",
+  "source": "https://arxiv.org/abs/2605.23899",
+  "question": "In the table \"Table 11: Effect of meta-skill guidance on downstream skill utility (accuracy %). The plau\", take the rows (one per domain and target, leave out the row 'Average'). What is the third-highest value in the column 'Validated (3-dim)'?",
+  "answer": 70.58,
+  "exact": 70.58,
+  "places": 2
+ },
+ {
+  "id": "h199",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2605.23899",
+  "question": "In the table \"Table 11: Effect of meta-skill guidance on downstream skill utility (accuracy %). The plau\", take the column 'Original'. By how much is the average of SWE-bench / Qwen3.5-35B; SWE-bench / Gemini; ALFWorld / Qwen3.5-35B higher than the average of Spreadsheet- Bench / Gemini; ALFWorld / Gemini; Spreadsheet- Bench / GPT-5.4? Give 3 decimal places.",
+  "answer": 3.47,
+  "exact": 3.469999999999999,
+  "places": 3
+ },
+ {
+  "id": "h200",
+  "kind": "average",
+  "source": "https://arxiv.org/abs/2605.23899",
+  "question": "In the table \"Table 11: Effect of meta-skill guidance on downstream skill utility (accuracy %). The plau\", take the column 'Plausibility (7-dim)'. By how much is the average of ALFWorld / Gemini; SWE-bench / Gemini; SWE-bench / Qwen3.5-35B higher than the average of Spreadsheet- Bench / Qwen3.5-35B; ALFWorld / Qwen3.5-35B; SWE-bench / GPT-5.4? Give 3 decimal places.",
+  "answer": 19.55,
+  "exact": 19.550000000000004,
+  "places": 3
+ }
+]

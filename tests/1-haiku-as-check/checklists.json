@@ -1,0 +1,32 @@
+{
+ "list1": [
+  "Does every number, date, percentage and amount in the claim have exactly the same value in the passage, or follow from it by exact calculation, with no rounding (the same value written another way, such as \"half\" for \"50%\", counts as the same; answer yes if the claim has no numbers)?",
+  "Is every number in the claim attached to the same thing as in the passage, meaning the same item, group, time period, unit and type of measure, even if the wording differs (answer yes if the claim has no numbers)?",
+  "Does every direction or polarity in the claim, such as increase or decrease, gain or loss, before or after, does or does not, match the passage in meaning (answer yes if the claim states none)?",
+  "For every comparison or ranking in the claim, such as more than, less than, at least, highest or equal, does the passage support the same relation between the same things in the same order (answer yes if the claim compares nothing)?",
+  "Does the claim keep every condition, exception or limit from the passage that is needed for the claim to be true, such as \"only if\", \"except\", \"up to\", or a specific group, place or time (answer yes if only harmless detail is left out or the condition is reworded with the same meaning)?",
+  "Is every condition, exception or limit that the claim states also found in the passage with the same meaning, even if in different words (answer yes if the claim states none)?",
+  "Is the claim no stronger or broader than the passage, so that it does not turn \"may\" into \"does\", \"some\" into \"all\", a link into a cause, or a plan or opinion into a fact (answer yes if the strength and scope are the same or weaker)?",
+  "Is every statement in the claim either said in the passage in any wording or necessarily true given what the passage says, without needing outside knowledge or a guess?"
+ ],
+ "list2": [
+  "Is every number, date, percentage and unit in the claim exactly equal to the one the passage gives, where the same value written differently (such as \"half\" for \"50%\") counts as equal but a rounded value does not? (Answer yes if the claim contains none of these.)",
+  "Does every number in the claim describe the same thing as in the passage (same item, group, time period and type of measure), with limits such as \"about\", \"at least\" or \"up to\" kept in meaning? (Answer yes if the claim contains no numbers.)",
+  "Does every direction in the claim agree with the passage, such as increase or decrease, better or worse, does or does not, and which thing affects which, even if the wording is different? (Answer yes if the claim states no direction.)",
+  "Does every comparison or ranking in the claim have the same things compared, the same baseline and the same result as in the passage, even if the wording is different? (Answer yes if the claim makes no comparison.)",
+  "Does the claim keep every condition, exception or limit (such as who, when, where or \"only if\") that the passage puts on the claim's statement and without which it would be broader or untrue? (Answer yes if the passage sets no such limit, or if the claim only leaves out side details.)",
+  "Does every condition, group, time, place or exception mentioned in the claim have the same meaning as in the passage, with none swapped, altered or invented? (Answer yes if the claim mentions none of these.)",
+  "Is the claim no stronger than the passage, meaning that it does not turn \"may\" into \"does\", \"some\" into \"all\", a link into a cause, or a plan or opinion into a fact? (Answer yes if the claim is equally strong or more cautious.)",
+  "Is every part of the claim either stated in the passage, in any wording, or certain to be true from the passage alone, with no outside knowledge or guessing needed?"
+ ],
+ "list3": [
+  "Is every number, date and unit in the claim equal to a value in the passage or to an exact calculation from its values, where a different way of writing the same value is fine but a rounded or altered value is not (answer yes if the claim has no numbers)?",
+  "Does every number in the claim describe the same thing as in the passage, meaning the same item, group, measure and time period, even if worded differently (answer yes if the claim has no numbers)?",
+  "Does every change, effect or comparison in the claim go the same way as in the passage, for example up versus down, more versus less, or which side is higher, better or earlier (answer yes if the claim has none of these)?",
+  "Does the claim agree with the passage on what is or did happen and what is not or did not happen, with no \"not\", \"no\", \"never\" or \"except\" lost, added or reversed (answer yes if neither text has such a negation or exception)?",
+  "Does the claim keep every condition, exception or limit from the passage that is needed for the claim to be true, such as \"only if\", \"among adults\" or \"at least\" (answer yes if nothing needed is missing; leaving out a detail that does not make the claim broader or false is fine)?",
+  "Does every condition or limit stated in the claim, such as who, when, where, or under what circumstances, mean the same as in the passage or follow from it, even if worded differently (answer yes if the claim states no condition or limit)?",
+  "Is the claim no stronger than the passage, so that it does not turn \"may\" into \"does\", \"some\" into \"all\" or \"most\", a link into a cause, or a plan or opinion into a fact (answer yes if the claim is equally strong or weaker)?",
+  "Is every fact in the claim either stated in the passage in any wording or certain to be true given what the passage says, with nothing that needs outside knowledge or guessing?"
+ ]
+}

@@ -4,7 +4,7 @@ The passages aren't in this public folder, only where they start and end (items.
 """
 import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.dirname(HERE))
-from ask import Log, ask, run
+from ask import Log, ask, run, verdict
 
 CAP = 4.0
 SYSTEM = "You check claims against passages."
@@ -35,7 +35,6 @@ full = {x["id"]: x for x in json.load(open(sys.argv[1]))}; items = json.load(ope
 claims = [(f"{x['id']}-{side}", x["set"], full[x["id"]]["passage"], x[side]) for x in items for side in ("right", "wrong")]
 log = Log(f"{HERE}/answers.jsonl", CAP); path = f"{HERE}/checklists.json"; lists = json.load(open(path)) if os.path.exists(path) else {}
 lines = lambda t: [re.sub(r"^\s*(\d+[.)]|[-*•])\s*", "", l).strip() for l in t.split("\n") if l.strip()]
-yes = lambda a: bool(re.match(r"\W*yes\b", a.strip(), re.I))
 
 
 def plain(arm, model, effort, runs): return [[(arm, i, k, model, effort, SYSTEM, PLAIN.format(p=p, c=c), False)] for k in range(1, runs + 1) for i, _, p, c in claims]
@@ -53,7 +52,7 @@ for step in sys.argv[2:]:
             else:
                 got = {(r["item"], r["run"]): r["answer"] for r in log.rows if r["arm"] == old and "error" not in r}; cases = []
                 for k, (i, s, p, c) in enumerate([x for x in claims if x[1] == "practice"], 1):
-                    a = ["yes" if yes(got[i, j]) else "no" for j in range(1, len(lists[old]) + 1)]
+                    a = ["yes" if verdict(got[i, j]) else "no" for j in range(1, len(lists[old]) + 1)]
                     cases.append(f"<case {k}>\nPassage: {p}\n\nClaim: {c}\n\nRight verdict: {'accept' if i.endswith('right') else 'reject'}\nAnswers to lines 1 to {len(a)}: {', '.join(a)}, so the claim was {'accepted' if 'no' not in a else 'rejected'}\n</case {k}>")
                 prompt = REPAIR.format(lines="\n".join(f"{j}. {l}" for j, l in enumerate(lists[old], 1)), n=len(cases), cases="\n\n".join(cases))
             r = ask("opus", "high", "You write checklists for other models.", prompt, False); log.add(f"opus-{step}", new, 1, r)

@@ -4,7 +4,7 @@ Each call: `claude -p` from an empty folder, no tools, no skills, no connectors,
 Every answer is written to a file the moment it arrives, so a stop loses nothing and a restart skips what is done.
 A cost cap ends the run. Costs are list prices as the program reports them.
 """
-import json, os, subprocess, tempfile, threading, time
+import json, os, re, subprocess, tempfile, threading, time
 from concurrent.futures import ThreadPoolExecutor
 
 MODEL = {"haiku": "claude-haiku-5-5", "sonnet": "claude-sonnet-5-6", "opus": "claude-opus-5-6"}
@@ -30,6 +30,19 @@ def ask(model, effort, system, prompt, cache):
         except Exception as e: err = f"{type(e).__name__}: {str(e)[:200]}"
         time.sleep(3 * (k + 1))
     return dict(error=err)
+
+
+def verdict(answer):
+    """yes -> True, no -> False. Takes the first word if it is yes or no, else the last yes or no in the answer."""
+    m = re.match(r"\W*(yes|no)\b", answer, re.I); w = [m.group(1)] if m else re.findall(r"\b(yes|no)\b", answer, re.I)
+    return w[-1].lower() == "yes" if w else None
+
+
+def number(answer):
+    """The last number in the last line that has one."""
+    for line in reversed(answer.split("\n")):
+        n = re.findall(r"(?<![\w.])-?(?:\d[\d,]*(?:\.\d+)?|\.\d+)", line.replace("−", "-"))
+        if n: return float(n[-1].replace(",", ""))
 
 
 class Log:
