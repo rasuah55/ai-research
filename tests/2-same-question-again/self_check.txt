@@ -1,0 +1,5 @@
+32 real wrong answers, 61 right ones, three runs each
+   check-low: wrong answers caught 92% (weighted by how often the mistake was made 79%; the 12 stubborn ones 83%), right answers rejected 6%
+      wrong answers it let through at least once: h060 (71, 1 of 3), h079 (16, 3 of 3), h131 (26, 3 of 3), h192 (4, 1 of 3)
+   check-high: wrong answers caught 97% (weighted by how often the mistake was made 91%; the 12 stubborn ones 92%), right answers rejected 1%
+      wrong answers it let through at least once: h131 (26, 2 of 3), h180 (2.018, 1 of 3)

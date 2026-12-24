@@ -1,0 +1,11 @@
+40 look-ups, each in about 15,000 tokens. Every step reads the text afresh.
+
+                                                                right   cost each   sent up
+Haiku, low effort                                               88.5%     0.0019$
+Haiku, high effort                                              96.5%     0.0019$
+Sonnet, low effort                                              99.5%     0.0364$
+Opus, low effort                                               100.0%     0.0720$
+Haiku low, checked by Haiku low, rejects to Haiku high          98.1%     0.0040$     13.5%
+Haiku low, checked by Haiku high, rejects to Haiku high         98.1%     0.0041$     11.5%
+Haiku high, checked by Haiku high, rejects to Sonnet low       100.0%     0.0052$      3.5%
+Haiku high, checked by Haiku high, rejects to Opus low         100.0%     0.0064$      3.5%

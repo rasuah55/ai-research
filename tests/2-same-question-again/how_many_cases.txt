@@ -1,0 +1,18 @@
+1. Haiku low against ITSELF: how often the two look at least 10 points apart, although nothing differs
+     8 cases: 1 run  each  48%   3 runs each  10%   5 runs each   7%
+    15 cases: 1 run  each  18%   3 runs each   3%   5 runs each   1%
+    30 cases: 1 run  each  12%   3 runs each   0%   5 runs each   0%
+    40 cases: 1 run  each   7%   3 runs each   0%   5 runs each   0%
+   100 cases: 1 run  each   0%   3 runs each   0%   5 runs each   0%
+
+2. Haiku low against Haiku high (truly 8 points better): the better one comes out ahead / level / behind
+     8 cases: 1 run  each  51 / 43 /  7%    3 runs each  69 / 22 /  9%    5 runs each  74 / 16 / 10%
+    15 cases: 1 run  each  70 / 24 /  6%    3 runs each  84 /  9 /  7%    5 runs each  87 /  6 /  7%
+    30 cases: 1 run  each  86 / 11 /  4%    3 runs each  95 /  2 /  2%    5 runs each  96 /  2 /  2%
+    40 cases: 1 run  each  92 /  6 /  2%    3 runs each  98 /  1 /  1%    5 runs each  98 /  0 /  1%
+   100 cases: 1 run  each  99 /  0 /  0%    3 runs each 100 /  0 /  0%    5 runs each 100 /  0 /  0%
+
+3. Two trials with the same number of answers, 40: which shows the better one more often?
+   40 cases, 1 run each: ahead in 92%
+   13 cases, 3 runs each: ahead in 82%
+   8 cases, 5 runs each: ahead in 76%

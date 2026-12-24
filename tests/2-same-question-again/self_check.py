@@ -8,6 +8,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.dont_write_bytecode = Tru
 from ask import Log, number, run, verdict
 ASK = "<document>\n{d}\n</document>\n\nQuestion: {q}\n\nProposed answer: {a}\n\nIs the proposed answer right, according to the document? Answer with one word: yes or no."
 SETS = [("answers.jsonl", "questions.json"), ("answers-harder.jsonl", "harder.json")]
+SKIP = {"q39", "h017"}   # q39: "15.8" is a fair second reading of the question (relative fall). h017: "600" is only a lost decimal point
 
 
 def cases():
@@ -19,7 +20,7 @@ def cases():
             if r["arm"] != "haiku-low" or "error" in r: continue
             x, n = by[r["item"]], number(r["answer"]); near = .5 * 10 ** -x["places"] + 1e-9
             ok = n is not None and (abs(n - x["exact"]) <= near or (0 < x["exact"] < 1 and x["places"] >= 2 and abs(n - 100 * x["exact"]) <= 100 * near))
-            if not ok and n is not None: wrong[r["item"]][n] += 1
+            if not ok and n is not None and r["item"] not in SKIP: wrong[r["item"]][n] += 1
         for x in Q:
             if x["id"] in wrong: n, times = wrong[x["id"]].most_common(1)[0]; out.append((x["id"] + "-wrong", x, f"{n:.10g}", sum(wrong[x["id"]].values())))
             if x["id"] in wrong or x["id"][0] == "q": out.append((x["id"] + "-right", x, f"{x['answer']:.10g}", 0))

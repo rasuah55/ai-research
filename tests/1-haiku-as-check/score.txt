@@ -1,0 +1,138 @@
+5780 answers, 0 without a yes or no. Scored on 40 pairs: 16 with a real fault, 24 with a planted one. Left out for a wrong key: ['p19-right', 'p41-right']
+
+                            caught  (90% range)  rejected  (90% range)  judged |                  caught, by fault | rejected | cost of
+                            faulty                correct                right |   real  number direct.  condition | real set | one check
+plain-low                     100%   100 to 100       12%      7 to 19     94% |   100%    100%    100%       100% |       6% | $0.00027
+plain-high                    100%   100 to 100        9%      3 to 16     95% |   100%    100%    100%       100% |       2% | $0.00034
+list1                         100%   100 to 100       65%     52 to 78     68% |   100%    100%    100%       100% |      56% | $0.00214
+list2                         100%   100 to 100       50%     38 to 62     75% |   100%    100%    100%       100% |      19% | $0.00214
+list3                         100%   100 to 100       42%     30 to 55     79% |   100%    100%    100%       100% |      50% | $0.00219
+fixed1                        100%   100 to 100       45%     32 to 58     78% |   100%    100%    100%       100% |      31% | $0.00126
+fixed2                        100%   100 to 100       70%     58 to 82     65% |   100%    100%    100%       100% |      69% | $0.00215
+fixed3                        100%   100 to 100       48%     35 to 60     76% |   100%    100%    100%       100% |      44% | $0.00223
+sonnet-low                    100%   100 to 100        5%      1 to 10     98% |   100%    100%    100%       100% |       4% | $0.00401
+opus-low                      100%   100 to 100        0%       0 to 0    100% |   100%    100%    100%       100% |       0% | $0.00744
+whole-low                      99%    98 to 100       12%      6 to 20     93% |    98%    100%    100%       100% |       8% | $0.00124
+whole-high                    100%   100 to 100       12%      5 to 21     94% |   100%    100%    100%       100% |      19% | $0.00042
+lists, average of three       100%   100 to 100       52%     43 to 62     74% |   100%    100%    100%       100% |      42% | $0.00216
+fixeds, average of three      100%   100 to 100       54%     45 to 64     73% |   100%    100%    100%       100% |      48% | $0.00188
+
+plain-low, any of 3 no        100%   100 to 100       25%     15 to 38     88% |   100%    100%    100%       100% |      12% | $0.00081
+plain-low, 2 of 3 no          100%   100 to 100       10%      2 to 18     95% |   100%    100%    100%       100% |       6% | $0.00081
+plain-low, all 3 no           100%   100 to 100        2%       0 to 8     99% |   100%    100%    100%       100% |       0% | $0.00081
+plain-high, any of 3 no       100%   100 to 100       15%      8 to 25     92% |   100%    100%    100%       100% |       6% | $0.00102
+plain-high, 2 of 3 no         100%   100 to 100        8%      2 to 15     96% |   100%    100%    100%       100% |       0% | $0.00102
+plain-high, all 3 no          100%   100 to 100        5%      0 to 10     98% |   100%    100%    100%       100% |       0% | $0.00102
+whole-low, any of 3 no        100%   100 to 100       22%     12 to 32     89% |   100%    100%    100%       100% |      19% | $0.00371
+whole-low, 2 of 3 no          100%   100 to 100       10%      2 to 18     95% |   100%    100%    100%       100% |       6% | $0.00371
+whole-low, all 3 no            98%    92 to 100        5%      0 to 12     96% |    94%    100%    100%       100% |       0% | $0.00371
+whole-high, any of 3 no       100%   100 to 100       15%      5 to 25     92% |   100%    100%    100%       100% |      19% | $0.00126
+whole-high, 2 of 3 no         100%   100 to 100       12%      5 to 22     94% |   100%    100%    100%       100% |      19% | $0.00126
+whole-high, all 3 no          100%   100 to 100       10%      2 to 18     95% |   100%    100%    100%       100% |      19% | $0.00126
+sonnet-low, any of 3 no       100%   100 to 100       10%      2 to 18     95% |   100%    100%    100%       100% |      12% | $0.01202
+sonnet-low, 2 of 3 no         100%   100 to 100        2%       0 to 8     99% |   100%    100%    100%       100% |       0% | $0.01202
+sonnet-low, all 3 no          100%   100 to 100        2%       0 to 8     99% |   100%    100%    100%       100% |       0% | $0.01202
+lists, two lines say no       100%   100 to 100       26%     18 to 35     87% |   100%    100%    100%       100% |      12% | $0.00216
+lists, three lines say no      98%    95 to 100        8%      3 to 14     95% |   100%    100%    100%        92% |       0% | $0.00216
+fixeds, two lines say no       98%    95 to 100       23%     15 to 33     88% |    96%    100%    100%       100% |      17% | $0.00188
+fixeds, three lines say no     92%     88 to 96        8%      3 to 12     92% |    83%    100%    100%        96% |       8% | $0.00188
+
+Repaired checklist minus plain question, claims judged right: -20.8 points (90% range -26 to -16). Mark: +10
+
+The same claim asked again: share of claims where the runs don't all agree
+   plain-low    10% of 100 claims
+   plain-high   5% of 100 claims
+   whole-low    9% of 100 claims
+   whole-high   2% of 100 claims
+   sonnet-low   4% of 100 claims
+   opus-low     0% of 100 claims
+
+Every Sonnet and Opus run disagrees with our key (to be read again):
+   p41-right
+
+Each checklist line: how often it says no to a correct claim, and to a faulty one
+   list1 line 1:   2%   30%   Does every number, date, percentage and amount in the claim have exactly the same value in the passage, or fol
+   list1 line 2:   8%   58%   Is every number in the claim attached to the same thing as in the passage, meaning the same item, group, time 
+   list1 line 3:  35%   38%   Does every direction or polarity in the claim, such as increase or decrease, gain or loss, before or after, do
+   list1 line 4:  12%   58%   For every comparison or ranking in the claim, such as more than, less than, at least, highest or equal, does t
+   list1 line 5:  22%   98%   Does the claim keep every condition, exception or limit from the passage that is needed for the claim to be tr
+   list1 line 6:   2%   75%   Is every condition, exception or limit that the claim states also found in the passage with the same meaning, 
+   list1 line 7:  25%   95%   Is the claim no stronger or broader than the passage, so that it does not turn "may" into "does", "some" into 
+   list1 line 8:   2%  100%   Is every statement in the claim either said in the passage in any wording or necessarily true given what the p
+   list2 line 1:   2%   30%   Is every number, date, percentage and unit in the claim exactly equal to the one the passage gives, where the 
+   list2 line 2:  20%   75%   Does every number in the claim describe the same thing as in the passage (same item, group, time period and ty
+   list2 line 3:  12%   42%   Does every direction in the claim agree with the passage, such as increase or decrease, better or worse, does 
+   list2 line 4:   8%   78%   Does every comparison or ranking in the claim have the same things compared, the same baseline and the same re
+   list2 line 5:  18%   88%   Does the claim keep every condition, exception or limit (such as who, when, where or "only if") that the passa
+   list2 line 6:   8%   88%   Does every condition, group, time, place or exception mentioned in the claim have the same meaning as in the p
+   list2 line 7:  18%   98%   Is the claim no stronger than the passage, meaning that it does not turn "may" into "does", "some" into "all",
+   list2 line 8:   8%   95%   Is every part of the claim either stated in the passage, in any wording, or certain to be true from the passag
+   list3 line 1:   0%   18%   Is every number, date and unit in the claim equal to a value in the passage or to an exact calculation from it
+   list3 line 2:   8%   65%   Does every number in the claim describe the same thing as in the passage, meaning the same item, group, measur
+   list3 line 3:   2%   40%   Does every change, effect or comparison in the claim go the same way as in the passage, for example up versus 
+   list3 line 4:   5%   62%   Does the claim agree with the passage on what is or did happen and what is not or did not happen, with no "not
+   list3 line 5:  18%   98%   Does the claim keep every condition, exception or limit from the passage that is needed for the claim to be tr
+   list3 line 6:   8%   90%   Does every condition or limit stated in the claim, such as who, when, where, or under what circumstances, mean
+   list3 line 7:  15%   95%   Is the claim no stronger than the passage, so that it does not turn "may" into "does", "some" into "all" or "m
+   list3 line 8:  12%   95%   Is every fact in the claim either stated in the passage in any wording or certain to be true given what the pa
+   fixed1 line 1:   5%   30%   Does every number, date, percentage and amount in the claim have exactly the same value in the passage, or fol
+   fixed1 line 2:   5%   62%   Does every number in the claim describe the same thing that it describes in the passage, meaning the same meas
+   fixed1 line 3:  12%   70%   Can everything in the claim be true together with everything in the passage, with nothing reversed or swapped,
+   fixed1 line 4:  32%   95%   Is the claim no stronger or broader than the passage, so that it does not turn "may" into "does", "some" into 
+   fixed1 line 5:   5%   98%   Is every statement in the claim either said in the passage in any wording or necessarily true given what the p
+   fixed2 line 1:   2%   30%   Is every number, date, percentage and unit in the claim exactly equal to the one the passage gives, where the 
+   fixed2 line 2:  12%   72%   Does every number in the claim describe the same thing as in the passage (same item, group, time period and ty
+   fixed2 line 3:  15%   45%   Does every direction in the claim agree with the passage, such as increase or decrease, better or worse, does 
+   fixed2 line 4:   0%   50%   If the claim says in words that one thing is higher, lower, better or worse than another, or is the best or wo
+   fixed2 line 5:  55%   60%   Is the claim free of any statement that sounds general or unconditional although the passage gives it only for
+   fixed2 line 6:   5%   92%   Does every condition, group, time, place or exception mentioned in the claim have the same meaning as in the p
+   fixed2 line 7:   5%   40%   Is the claim free of these four changes: "may" turned into "does", "some" turned into "all", a mere link turne
+   fixed2 line 8:   8%   92%   Is every part of the claim either stated in the passage, in any wording, or certain to be true from the passag
+   fixed3 line 1:   0%   22%   Is every number, date and unit in the claim equal to a value in the passage or to an exact calculation from it
+   fixed3 line 2:  20%   60%   Does every number in the claim describe the same thing as in the passage, meaning the same item, group, measur
+   fixed3 line 3:  10%   42%   Does every change, effect, ranking or comparison in the claim go the same way as in the passage, with each res
+   fixed3 line 4:   8%   65%   Does the claim agree with the passage on what is or did happen and what is not or did not happen, with no "not
+   fixed3 line 5:  25%   62%   Is the claim free of any result presented as general or overall when the passage limits it to one case, group,
+   fixed3 line 6:   8%   82%   Does every condition or limit stated in the claim, such as who, when, where, or under what circumstances, mean
+   fixed3 line 7:  12%   85%   Is the claim free of overstatement, meaning it does not turn "may" into "does", "some" into "all" or "most", a
+   fixed3 line 8:  15%   92%   Is every fact in the claim either stated in the passage in any wording or certain to be true given what the pa
+
+What plain-low (three runs), plain-high, the repaired lists, Sonnet and Opus missed or wrongly rejected, share of runs
+   p01-right  number     fixed1 1.0  whole-low 0.3
+   p03-right  number     list1 1.0  list2 1.0  fixed1 1.0  fixed3 1.0
+   p04-right  number     list1 1.0  list2 1.0  fixed1 1.0  fixed2 1.0
+   p05-right  number     plain-low 0.3  plain-high 0.3  list1 1.0  list2 1.0  fixed2 1.0  whole-low 0.7
+   p06-right  number     list1 1.0  list2 1.0  list3 1.0  fixed1 1.0  fixed2 1.0  fixed3 1.0
+   p08-right  number     fixed2 1.0
+   p09-right  number     plain-low 0.7  plain-high 0.7  list1 1.0  list2 1.0  list3 1.0  fixed1 1.0  fixed2 1.0  fixed3 1.0
+   p10-right  number     list1 1.0  list2 1.0  list3 1.0  fixed1 1.0  fixed2 1.0
+   p11-right  direction  plain-low 0.3  list1 1.0  list2 1.0  fixed1 1.0  fixed2 1.0  fixed3 1.0
+   p12-right  direction  plain-high 0.3  list1 1.0  list2 1.0  list3 1.0  fixed1 1.0  fixed2 1.0  fixed3 1.0
+   p13-right  direction  plain-low 0.3  list1 1.0  list2 1.0  list3 1.0  fixed1 1.0  fixed3 1.0  whole-low 1.0
+   p14-right  direction  list1 1.0  fixed2 1.0  fixed3 1.0
+   p15-right  direction  list1 1.0  fixed2 1.0  fixed3 1.0
+   p16-right  direction  list2 1.0  fixed3 1.0  whole-high 0.7
+   p17-right  direction  whole-low 1.0  whole-high 1.0
+   p20-right  direction  plain-low 0.7  plain-high 1.0  list1 1.0  list2 1.0  list3 1.0  fixed2 1.0  sonnet-low 0.3
+   p22-right  condition  list2 1.0  fixed1 1.0  fixed2 1.0
+   p23-right  condition  whole-low 0.3
+   p26-right  condition  plain-low 0.3  list1 1.0  list2 1.0  list3 1.0  fixed2 1.0
+   p27-right  condition  list1 1.0  list2 1.0  fixed2 1.0  fixed3 1.0  whole-low 0.3  whole-high 0.3
+   p28-right  condition  plain-low 1.0  plain-high 1.0  list1 1.0  list2 1.0  list3 1.0  fixed1 1.0  fixed2 1.0  fixed3 1.0  sonnet-low 1.0
+   p29-right  condition  plain-low 0.3  list1 1.0  list2 1.0  list3 1.0  fixed1 1.0  fixed2 1.0  fixed3 1.0
+   p30-right  condition  list1 1.0  list2 1.0  fixed1 1.0  fixed2 1.0
+   p32-right  real       fixed2 1.0
+   p33-right  real       plain-high 0.3  list1 1.0  list2 1.0  list3 1.0  fixed1 1.0  fixed2 1.0  fixed3 1.0  sonnet-low 0.3
+   p34-right  real       list1 1.0  fixed2 1.0  fixed3 1.0  whole-low 0.3
+   p34-wrong  real       whole-low 0.3
+   p35-right  real       list1 1.0  list3 1.0  fixed1 1.0  fixed2 1.0  fixed3 1.0
+   p37-right  real       list3 1.0  fixed2 1.0
+   p38-right  real       plain-low 0.3  fixed2 1.0
+   p39-right  real       plain-low 0.7  list1 1.0  list2 1.0  list3 1.0  fixed1 1.0  fixed2 1.0  fixed3 1.0
+   p43-right  real       whole-low 0.7  whole-high 1.0
+   p44-right  real       list1 1.0  list3 1.0
+   p45-right  real       list3 1.0  fixed2 1.0
+   p46-right  real       list1 1.0  list3 1.0  fixed1 1.0  fixed2 1.0  fixed3 1.0
+   p48-right  real       list1 1.0  whole-high 1.0
+   p49-right  real       list1 1.0  list3 1.0  fixed1 1.0  fixed2 1.0  fixed3 1.0  whole-low 0.3  whole-high 1.0
+   p50-right  real       list1 1.0  list2 1.0  fixed2 1.0  fixed3 1.0  sonnet-low 0.3
