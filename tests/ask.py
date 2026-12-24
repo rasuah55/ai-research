@@ -59,7 +59,7 @@ class Log:
             if self.spent >= self.cap and not STOP.is_set(): STOP.set(); print(f"STOPPED: the cap of ${self.cap} is reached", flush=True)
 
 
-def run(chains, log, workers=8):
+def run(chains, log, workers=int(os.environ.get("WORKERS", 8))):
     """chains: lists of calls (arm, item, run, model, effort, system, prompt, cache). Calls in one chain go one after the other, chains side by side."""
     n = [0]; todo = sum((c[0], c[1], c[2]) not in log.done for ch in chains for c in ch); t0 = time.time(); print(f"{todo} calls to make, ${log.spent:.2f} spent so far", flush=True)
     def chain(ch):

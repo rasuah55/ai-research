@@ -2,7 +2,10 @@
 
 The 100 claims of test 1 were caught by every model, so they can't show where Haiku stops being good enough. Here nothing was picked by hand:
 all 67 faulty lines whose evidence a script could place inside 15,000 tokens of the source, and 133 lines drawn from those the second reading found right.
-LINES is the private file with the source texts. ARMS: haiku-high (three runs), opus-short, haiku-short.
+LINES is the private file with the source texts. ARMS:
+  haiku-high   three runs, 15,000 tokens of the source
+  haiku-short  one run, only the passages that hold the evidence (about 1,900 characters, cut out by a script)
+  opus-short   one run, the same passages, all 67 faulty lines and the first 63 right ones (the list is in random order)
 """
 import collections, json, os, random, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.dont_write_bytecode = True; sys.path.insert(0, os.path.dirname(HERE))
@@ -22,10 +25,15 @@ SYSTEM = "You check the lines of a report against their sources."
 items = json.load(open(f"{HERE}/our_lines.json"))
 
 
-def score(arm):
+def answers(arm):
     got = collections.defaultdict(list)
     for r in map(json.loads, open(f"{HERE}/answers-our-lines.jsonl")):
         if r["arm"] == arm and "error" not in r: got[r["item"]].append(verdict(r["answer"]) is False)
+    return got
+
+
+def score(arm):
+    got = answers(arm)
     S = [x for x in items if x["id"] in got]; F = [x for x in S if x["verdict"] != "right"]; G = [x for x in S if x["verdict"] == "right"]
     if not F or not G: return
     n = min(map(len, got.values())); mean = lambda v: 100 * sum(v) / len(v); rng = random.Random(2)
@@ -37,8 +45,14 @@ def score(arm):
 
 if __name__ == "__main__":
     if len(sys.argv) > 2:
-        full = {x["id"]: x for x in json.load(open(sys.argv[1]))}; log = Log(f"{HERE}/answers-our-lines.jsonl", 2.2)
+        full = {x["id"]: x for x in json.load(open(sys.argv[1]))}; log = Log(f"{HERE}/answers-our-lines.jsonl", 2.2)  # keeps both tests together under $14
         for arm in sys.argv[2:]:
-            model, runs, cache, text = {"haiku-high": ("haiku", 3, True, "doc"), "opus-short": ("opus", 1, False, "short"), "haiku-short": ("haiku", 3, False, "short")}[arm]
-            run([[(arm, x["id"], k, model, "low" if model == "opus" else "high", SYSTEM, ASK.format(d=full[x["id"]][text], l=x["line"]), cache) for k in range(1, runs + 1)] for x in items if text in full[x["id"]]], log)
+            model, runs, cache, text = {"haiku-high": ("haiku", 3, True, "doc"), "opus-short": ("opus", 1, False, "short"), "haiku-short": ("haiku", 1, False, "short")}[arm]
+            some = [x for x in items if x["verdict"] != "right"] + [x for x in items if x["verdict"] == "right"][:63] if model == "opus" else items
+            run([[(arm, x["id"], k, model, "low" if model == "opus" else "high", SYSTEM, ASK.format(d=full[x["id"]][text], l=x["line"]), cache) for k in range(1, runs + 1)] for x in some], log)
     for arm in ("haiku-high", "haiku-short", "opus-short"): score(arm)
+    H, O = answers("haiku-high"), answers("opus-short")
+    if O:
+        S = [x for x in items if x["id"] in O]; part = lambda faulty: [sum(H[x["id"]]) / len(H[x["id"]]) * O[x["id"]][0] for x in S if (x["verdict"] != "right") == faulty]
+        up = [sum(H[x["id"]]) / len(H[x["id"]]) for x in S if x["verdict"] == "right"]; c, f = part(True), part(False)
+        print(f"\nHaiku first (whole text), Opus decides what it rejects: caught {100 * sum(c) / len(c):.0f}%, right lines rejected {100 * sum(f) / len(f):.0f}% ({len(c)} faulty, {len(f)} right; {100 * sum(up) / len(up):.0f}% of the right ones go up)")
