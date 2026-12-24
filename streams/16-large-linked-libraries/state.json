@@ -1,0 +1,10 @@
+{
+ "id": "16",
+ "title": "Large, linked, indexed libraries",
+ "status": "paused",
+ "step": "first findings saved; paused until the person has confirmed the goals",
+ "next": "wait for the person's yes on the goals",
+ "headline": "Jobs that need several pieces almost always fail if one is missing. So the index must find the whole set, and code should follow the links.",
+ "started": "2026-12-24 12:20",
+ "updated": "2026-12-24 14:38"
+}

@@ -1,0 +1,109 @@
+{
+ "parts": {
+  "333b64": {
+   "lead": {
+    "turns": 524,
+    "start_tokens": 80635,
+    "largest": 367008,
+    "fresh": 1094,
+    "written": 7026208,
+    "reread": 124056302,
+    "out": 1477927,
+    "searches": 17,
+    "tool_calls": 1115,
+    "usd": 110.7538,
+    "model": "opus",
+    "minutes": 1552.2
+   },
+   "helpers": [
+    {
+     "job": "Page back through chat two",
+     "kind": "general-purpose",
+     "turns": 8,
+     "start_tokens": 62856,
+     "largest": 70771,
+     "fresh": 16,
+     "written": 70769,
+     "reread": 475753,
+     "out": 3309,
+     "searches": 0,
+     "tool_calls": 8,
+     "usd": 0.0153,
+     "model": "haiku",
+     "minutes": 4.0
+    },
+    {
+     "job": "Where transcripts are stored",
+     "kind": "general-purpose",
+     "turns": 4,
+     "start_tokens": 67127,
+     "largest": 71423,
+     "fresh": 10,
+     "written": 71419,
+     "reread": 208985,
+     "out": 1011,
+     "searches": 0,
+     "tool_calls": 3,
+     "usd": 0.0115,
+     "model": "haiku",
+     "minutes": 0.2
+    },
+    {
+     "job": "Scan six old sessions for keywords",
+     "kind": "general-purpose",
+     "turns": 14,
+     "start_tokens": 63218,
+     "largest": 117619,
+     "fresh": 28,
+     "written": 70701,
+     "reread": 1241189,
+     "out": 14179,
+     "searches": 0,
+     "tool_calls": 33,
+     "usd": 0.0706,
+     "model": "haiku",
+     "minutes": 6.5
+    },
+    {
+     "job": "Independent second reading of the intent",
+     "kind": "general-purpose",
+     "turns": 17,
+     "start_tokens": 62399,
+     "largest": 346166,
+     "fresh": 34,
+     "written": 751383,
+     "reread": 2920933,
+     "out": 142549,
+     "searches": 0,
+     "tool_calls": 30,
+     "usd": 7.1922,
+     "model": "opus",
+     "minutes": 87.7
+    },
+    {
+     "job": "Page back through chat one",
+     "kind": "general-purpose",
+     "turns": 4,
+     "start_tokens": 62853,
+     "largest": 67404,
+     "fresh": 8,
+     "written": 67402,
+     "reread": 196524,
+     "out": 1717,
+     "searches": 0,
+     "tool_calls": 4,
+     "usd": 0.0112,
+     "model": "haiku",
+     "minutes": 3.7
+    }
+   ]
+  }
+ },
+ "usd_total": 118.05,
+ "helpers_total": 5,
+ "usd_by_model": {
+  "opus": 117.94,
+  "haiku": 0.11
+ },
+ "usd_lead": 110.75
+}

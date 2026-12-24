@@ -1,0 +1,18 @@
+claude-opus-5-6 before 2026-12-24T10:19: 291 turns, 871,570 tokens written
+   thinking                            68%
+   scripts written inside commands     21%
+   files and edits                      4%
+   short commands                       1%
+   other tool calls                     1%
+   orders to helpers                    4%
+   text to the person                   1%
+   = handiwork in all                  27%
+claude-opus-5-6 from 2026-12-24T10:19: 219 turns, 548,760 tokens written
+   thinking                            75%
+   scripts written inside commands     20%
+   files and edits                      0%
+   short commands                       3%
+   other tool calls                     0%
+   orders to helpers                    1%
+   text to the person                   1%
+   = handiwork in all                  24%
