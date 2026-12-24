@@ -54,7 +54,7 @@ Our own sums, from `analysis/few_cases.py`. They assume a starting pass rate of 
 
 **Example.** The new way wins 7 cases, loses 1 and ties 7. That is six net wins, but the strict test gives 7%, so the answer is "can't tell". Keep the simpler way, or add cases. With 8 wins and 1 loss it would pass.
 
-**For a written card (P6):** test a repair on cases of the kind that failed (our own judgment). Retire a card when the model [does well without it](https://arxiv.org/abs/2610.32322). If it fails both with and without, repair the card.
+**For a written procedure:** test a repair on cases of the kind that failed (our own judgment). It may have done its job when the model [does well without it](https://arxiv.org/abs/2610.32322).
 
 ## When an AI judge is good enough
 

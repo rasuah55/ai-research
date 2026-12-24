@@ -78,7 +78,7 @@ With 82 tasks, gaps under about 5 points can be chance (our estimate). So at 10 
 | 40% | 61% | 75% | 70% | 25% | 94% |
 | 80% | 61% | 62% | 59% | 46% | 76% |
 
-**So:** the more alike the choosers, the less a vote adds. The plan's z-rule mostly gives no answer, and with alike choosers it is wrong a quarter of the time when it does. If two lists must be merged, add their scaled scores with a tuned weight. That beat rank fusion in [four skill pools](https://arxiv.org/abs/2610.32336) and [nine search sets](https://arxiv.org/abs/2210.11934), and lost in [one set of filings](https://arxiv.org/abs/2608.00183). *Wrong if* a test shows your scorers' mistakes are mostly unrelated.
+**So:** the more alike the choosers, the less a vote adds. In this simulation, the rule "all z-scores above 1.5" mostly gives no answer, and with alike choosers it is wrong a quarter of the time when it does. If two lists must be merged, add their scaled scores with a tuned weight. That beat rank fusion in [four skill pools](https://arxiv.org/abs/2610.32336) and [nine search sets](https://arxiv.org/abs/2210.11934), and lost in [one set of filings](https://arxiv.org/abs/2608.00183). *Wrong if* a test shows your scorers' mistakes are mostly unrelated.
 
 ## What the index costs
 
@@ -97,7 +97,6 @@ Own sums at list prices ([code](analysis/choose_skills.py)), 100 tokens an entry
 ## Open and unverified
 
 - Whether forcing the choice helps newer Claude models as much as it helped earlier ones.
-- Whether the twelve cards are distinct enough. Report [14](../14-proof-before-work/report.md) finds overlaps.
 - Most large-library tests use thousands of public skills, many of them poor. A small hand-made library should do better.
 - Ten of the 74 findings could not be matched to their source by script, among them the pushy-wording, 20-skill, 26-skill and hook results. They are marked `reported`.
 - The tests on where search should take over used open models, not Claude.

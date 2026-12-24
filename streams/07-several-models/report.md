@@ -58,7 +58,7 @@ Run with `analysis/votes_and_review.py`. They are models, not measurements.
 
 ## Open and unverified
 
-- No study compared a group with one better model on the same money for open writing or research. That is the plan's main use.
+- No study compared a group with one better model on the same money for open writing or research.
 - The wrong rate of accepted answers, the number that decides a cascade, is rarely reported.
 - Most quotes were found in the source by script. The surrounding numbers were not read a second time.
 - Many models tested are one or two generations old.

@@ -4,7 +4,7 @@
 
 ## In short
 
-- **The claim behind the library is only partly true.** AI work often goes wrong early, but no study we found shows that it *mostly* fails at choosing the proof. In several, it fails later: making things up, misreading a result, or fixing the right place wrongly.
+- **Does AI work mostly fail at choosing the proof? Not shown.** AI work often goes wrong early, but no study we found shows that it *mostly* fails at choosing the proof. In several, it fails later: making things up, misreading a result, or fixing the right place wrongly.
 - **Writing the proof first helps when it names concrete checks.** In eight small coding tasks, tests written from the job's rules caught [30 of 30 bugs, tests written without them 18](https://arxiv.org/abs/2607.06636). "Test first" with no tests named [broke more than no instruction](https://arxiv.org/abs/2603.17973), on one small model.
 - **The commonest gap is at the end.** Agents reported success in [45 to 76% of their failures](https://arxiv.org/abs/2606.09863) in three of four settings. The two Claude models tested did so in 30 to 35%.
 
@@ -20,7 +20,7 @@
 | [Several agents together](https://arxiv.org/abs/2503.13657) | Set-up 44%, coordination 32%, checking 24% | Partly |
 | [Finished or not](https://arxiv.org/abs/2606.09863) | Failure reported as success: 45 to 76% in three of four settings | No: a fault at the end |
 
-**Our reading:** the plan names a real fault but overrates it. "Chose the wrong standard of proof" is counted in no study, so nobody can say how common it is. *Wrong if* your own last ten failures mostly trace back to the wrong proof. Test 6 starts by checking those.
+**Our reading:** the fault is real. "Chose the wrong standard of proof" is counted in no study, so nobody can say how common it is. *Wrong if* your own last ten failures mostly trace back to the wrong proof.
 
 ## Is it true for people?
 

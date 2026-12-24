@@ -2,18 +2,18 @@
  "parts": {
   "333b64": {
    "lead": {
-    "turns": 609,
+    "turns": 614,
     "start_tokens": 80635,
     "largest": 367008,
-    "fresh": 1284,
-    "written": 7933693,
-    "reread": 146026049,
-    "out": 1655225,
+    "fresh": 1294,
+    "written": 7964498,
+    "reread": 147542291,
+    "out": 1664080,
     "searches": 27,
-    "tool_calls": 1275,
-    "usd": 126.0544,
+    "tool_calls": 1285,
+    "usd": 126.7812,
     "model": "opus",
-    "minutes": 1837.4
+    "minutes": 1838.8
    },
    "helpers": [
     {
@@ -161,6 +161,22 @@
      "minutes": 19.6
     },
     {
+     "job": "Look for leftover verdicts, reports 8-14",
+     "kind": "general-purpose",
+     "turns": 3,
+     "start_tokens": 62632,
+     "largest": 96587,
+     "fresh": 6,
+     "written": 96585,
+     "reread": 128530,
+     "out": 15983,
+     "searches": 0,
+     "tool_calls": 11,
+     "usd": 0.0214,
+     "model": "haiku",
+     "minutes": 12.1
+    },
+    {
      "job": "Dry run on one question",
      "kind": "general-purpose",
      "turns": 6,
@@ -191,6 +207,22 @@
      "usd": 0.6825,
      "model": "opus",
      "minutes": 19.3
+    },
+    {
+     "job": "Look for leftover verdicts, reports 1-7",
+     "kind": "general-purpose",
+     "turns": 2,
+     "start_tokens": 62632,
+     "largest": 68097,
+     "fresh": 4,
+     "written": 68095,
+     "reread": 62630,
+     "out": 928,
+     "searches": 0,
+     "tool_calls": 9,
+     "usd": 0.0096,
+     "model": "haiku",
+     "minutes": 11.2
     },
     {
      "job": "Page back through chat one",
@@ -243,12 +275,12 @@
    ]
   }
  },
- "usd_total": 138.25,
- "helpers_total": 14,
+ "usd_total": 139.01,
+ "helpers_total": 16,
  "usd_by_model": {
-  "opus": 137.13,
-  "haiku": 0.19,
+  "opus": 137.86,
+  "haiku": 0.22,
   "sonnet": 0.93
  },
- "usd_lead": 126.05
+ "usd_lead": 126.78
 }

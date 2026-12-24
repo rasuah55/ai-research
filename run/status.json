@@ -7,7 +7,8 @@
    "is": "on"
   },
   "A2": {
-   "is": "no"
+   "is": "done",
+   "proof": "A separate session received nothing about this project. It could look things up with its tools, so it is told not to and its log is checked"
   },
   "A3": {
    "is": "no"
@@ -48,6 +49,17 @@
    "is": "running",
    "stops": 0,
    "saved": ""
+  },
+  {
+   "id": "S2",
+   "step": "A2",
+   "role": "blind check",
+   "model": "haiku",
+   "gap": null,
+   "pass": 1,
+   "is": "in",
+   "stops": 0,
+   "saved": ""
   }
  ],
  "gaps": [],
@@ -65,6 +77,22 @@
   [
    "2026-12-24 19:22",
    "Step A1 started: Withdraw the wrong verdicts"
+  ],
+  [
+   "2026-12-24 19:23",
+   "Step A2 started: Check that blind is blind"
+  ],
+  [
+   "2026-12-24 19:23",
+   "S2 opened: blind check, haiku"
+  ],
+  [
+   "2026-12-24 19:24",
+   "S2 handed in"
+  ],
+  [
+   "2026-12-24 19:24",
+   "Step A2 done: A separate session received nothing about this project. It could look things up with its tools, so it is told not to and its log is checked"
   ]
  ]
 }

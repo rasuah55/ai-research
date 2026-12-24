@@ -25,7 +25,7 @@ Prices are per million tokens read. Most charge nothing for the answer.
 | [Microsoft-Decision-1](https://ai.azure.com/catalog/models/Microsoft-Decision-1) and [1.1](https://commandline.microsoft.com/microsoft-decision-model-ga/) | Microsoft | $0.042 | Not checked | 1.1 replaces it |
 | [Lightning 4B](https://h2o.ai/products/lightning) | H2O | Own graphics card | Stays with you | Open |
 
-Nothing on the plan's list is made up. Two are already outdated: Microsoft-Decision-1 and Liquid d1.2. One tracker lists [37 of them](https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index).
+All the models named here exist. Two are already outdated: Microsoft-Decision-1 and Liquid d1.2. One tracker lists [37 of them](https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index).
 
 ## How good are they?
 
