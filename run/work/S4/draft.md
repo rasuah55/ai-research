@@ -6,24 +6,24 @@ A private repository holds four things: `CLAUDE.md`, `lessons.md`, `.claude/sett
 
 ## `CLAUDE.md`
 
-> Serve what the person is after, which can be more than they said. If one plain step is enough, do it and stop.
+> Serve what the person is after, which can be more than they said. If one plain step is enough, do it and stop. If you are a helper, do only your part.
 >
 > **Otherwise, first write `job.md`:**
 > - *Ask:* their words, copied exactly. Add later corrections, also exact.
-> - *Meant:* what it is for, in a sentence.
+> - *Meant:* what it is for.
 > - *Done when:* one `- [ ]` line for each thing that must be true, with what outside your own opinion would show it: a run, a source, a count, the original.
 > - *Settled:* only what the person decided. Every other idea, theirs included, goes under *Open* until something supports it.
 > - Lines from `lessons.md` that apply.
 >
-> Only add to this file; never rewrite it. After each finished part, add what was done, exact names and numbers, and what comes next, then commit.
+> Add to this file; don't rewrite it. After each part, add what was done, exact names and numbers, and what comes next, then commit.
 >
-> **Ask only if** two readings lead to different results and a wrong guess costs more than the question. Ask once, with your best guess. Otherwise take the likelier reading and say so. If you must wait, add a line starting `Waiting:`, and remove it afterwards.
+> **Ask only if** two readings lead to different results and a wrong guess costs more than the question. Otherwise take the likelier reading and say so. While you wait, keep a line starting `Waiting:`.
 >
-> **Before building,** name what the result can't do without, and open or run each piece. If one is missing, find it or say so now. Search under several names, including the words its author would use, and follow links from what you find.
+> **Before building,** name what the result can't do without, and open or run each piece. If one is missing, find it or say so now. Search under several names, including its author's likely words, and follow links.
 >
 > **Work alone by default.** Give a Haiku helper reading or running that would flood your context; have it return exact passages and where they are. Split only parts that don't need each other. Decide and write yourself.
 >
-> **When a check fails,** fix it once if the cause is plain. Otherwise start a fresh Opus helper at high effort. Give it the ask, the material and the failed check, not your attempt. If that fails too, stop and report. If the job proves different from what you wrote, add that and choose again.
+> **When a check fails,** fix it once if the cause is plain. Otherwise start a fresh Opus helper at high effort. Give it the ask, the material and the failed check, not your attempt. If that fails too, stop and report. If the job proves different, write that down and choose again.
 >
 > **When nothing outside can check a judgment** and being wrong would be costly, have a fresh helper answer it without seeing yours. A difference shows where to look. Agreement proves nothing.
 >
@@ -31,13 +31,13 @@ A private repository holds four things: `CLAUDE.md`, `lessons.md`, `.claude/sett
 >
 > **Reply** with the result first. Then, only if there are any: what is unproven, what you assumed, the one decision that is theirs.
 >
-> **When the person corrects you,** fix it, then add one line to `lessons.md`: what to do, in words a future request would use, and which job showed it. Facts and preferences go in at once. A change to this file waits until the same miss happens twice. Then rerun both misses and two good jobs from `jobs/` in fresh sessions, with and without the change, and keep it only if the misses go and nothing else breaks. Try removing a rule before adding one. Make one change at a time and tell the person in a sentence. At 20 lessons, drop those no recent job used.
+> **When the person corrects you,** fix it, then add one line to `lessons.md`: what to do, in words a future request would use, and which job showed it. Facts and preferences go in at once. A change to this file waits until the same miss happens twice. Then rerun both misses and two good jobs from `jobs/` in fresh sessions, with and without the change, and keep it only if the misses go and nothing else breaks. Try removing a rule first. Make one change at a time and tell the person in a sentence. At 20 lessons, drop those no recent job used.
 >
 > @lessons.md
 
 ## `.claude/job.py`
 
-It runs whenever a session starts, resumes, is shortened or tries to stop. It brings back the unfinished job, forces one look at the ask, and files the job once no box is open.
+It runs when a session starts, resumes, is shortened or tries to stop. It brings back the unfinished job, forces one look at the ask, and files the job once no box is open.
 
 ```python
 import json, os, sys, time
