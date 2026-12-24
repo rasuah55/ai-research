@@ -23,7 +23,7 @@
    "is": "no"
   },
   "1": {
-   "is": "no"
+   "is": "on"
   },
   "2": {
    "is": "no"
@@ -61,6 +61,28 @@
    "gap": null,
    "pass": 1,
    "is": "in",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S3",
+   "step": "1",
+   "role": "blind draft",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
+   "is": "running",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S4",
+   "step": "1",
+   "role": "ideas draft",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
+   "is": "running",
    "stops": 0,
    "saved": ""
   }
@@ -116,6 +138,18 @@
   [
    "2026-12-24 19:26",
    "Step A4 done: The coordinator started S2 and read its answer, and a scheduled wake-up reached it on 23 December. Still open: this repo's settings would block a replacement coordinator, so restarts go to the same session"
+  ],
+  [
+   "2026-12-24 19:26",
+   "Step 1 started: Two whole drafts"
+  ],
+  [
+   "2026-12-24 19:26",
+   "S3 opened: blind draft, opus"
+  ],
+  [
+   "2026-12-24 19:26",
+   "S4 opened: ideas draft, opus"
   ]
  ]
 }
