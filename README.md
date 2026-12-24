@@ -7,14 +7,13 @@ Building a way of working with AI that gets the best judgment for the least cost
 **Next**
 
 - Step A1, withdraw the wrong verdicts: finish it. Done when: No page in the repo still judges a narrower version of an idea, and a fresh look-up finds none left. The findings themselves stay.
-- Start A2: check that blind is blind.
 - Start A4: make sure the run can start and restart.
 
 **For the person**
 
 - Think of three real tasks, as different from each other as possible. Don't say what they are; say only when there are three. Needed before step 6.
 
-**Sessions used:** 1 of 20 for building, 0 of 10 for the trial.
+**Sessions used:** 2 of 20 for building, 0 of 10 for the trial.
 
 ## Map
 
@@ -23,7 +22,7 @@ Green is done, orange is being worked on, grey is still to come.
 ```mermaid
 flowchart TD
   sA1["A1. Withdraw the wrong verdicts"]:::now
-  sA2["A2. Check that blind is blind"]:::todo
+  sA2["A2. Check that blind is blind"]:::done
   sA3["A3. Prepare what each session gets"]:::todo
   sA4["A4. Make sure the run can start and restart"]:::todo
   sA5["A5. Pick three real tasks"]:::todo
@@ -54,7 +53,7 @@ flowchart TD
 | Step | Who | Done when | Status |
 |---|---|---|---|
 | A1. Withdraw the wrong verdicts | Coordinator | No page in the repo still judges a narrower version of an idea, and a fresh look-up finds none left. The findings themselves stay | **Working** |
-| A2. Check that blind is blind | One test session | A separate session lists everything it received, and nothing of ours is in it beyond what we sent | Not started |
+| A2. Check that blind is blind | One test session | A separate session lists everything it received, and nothing of ours is in it beyond what we sent | Done: A separate session received nothing about this project. It could look things up with its tools, so it is told not to and its log is checked |
 | A3. Prepare what each session gets | Coordinator | Two sets are saved in run/packets: one with only the intent and the problems, one that adds the findings and the ideas without saying whose they are | Not started |
 | A4. Make sure the run can start and restart | Coordinator | A coordinator working from this repo has started a session and received its answer, and a scheduled check has woken it once. The repo's settings block both today | Not started |
 | A5. Pick three real tasks | The person | The person says they have three. Nobody else learns what they are before step 6 | Waiting for the person |
@@ -70,6 +69,7 @@ flowchart TD
 | Session | Step | Job | Model | Status |
 |---|---|---|---|---|
 | S1 | A1 | coordinator | Opus | Running |
+| S2 | A2 | blind check | Haiku | In |
 
 ## What keeps it on course
 
@@ -82,6 +82,10 @@ flowchart TD
 
 ## Latest changes
 
+- 2026-12-24 19:24 UTC: Step A2 done: A separate session received nothing about this project. It could look things up with its tools, so it is told not to and its log is checked
+- 2026-12-24 19:24 UTC: S2 handed in
+- 2026-12-24 19:23 UTC: S2 opened: blind check, haiku
+- 2026-12-24 19:23 UTC: Step A2 started: Check that blind is blind
 - 2026-12-24 19:22 UTC: Step A1 started: Withdraw the wrong verdicts
 - 2026-12-24 19:22 UTC: S1 opened: coordinator, opus
 - 2026-12-24 19:19 UTC: Tracker set up from the agreed plan
@@ -93,7 +97,7 @@ flowchart TD
 <details>
 <summary>Topics, findings and reports</summary>
 
-15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 197 helpers have worked on it. At list price the cloud work would have cost $218; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
+15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 199 helpers have worked on it. At list price the cloud work would have cost $218; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
