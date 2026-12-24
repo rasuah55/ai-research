@@ -6,14 +6,14 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Where it stands
 
-5 of 15 topics done, 0 running, 3 paused, 7 waiting. 3308 findings saved, 3241 with the quote found in its source by a script. So far 186 helpers have worked on it; at list price all of it would have cost $203. Times are UTC.
+9 of 15 topics done, 0 running, 0 paused, 6 waiting. 3351 findings saved, 3283 with the quote found in its source by a script. So far 187 helpers have worked on it; at list price all of it would have cost $258. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
 | 01 | [Harnesses people have built](streams/01-harnesses/) | Done | report corrected after a second reading | 763 of 802 | [report](streams/01-harnesses/report.md) | 2026-12-24 03:52 |
-| 02 | [AI that improves itself](streams/02-self-improving-ai/) | Paused | Corrected after opening its deciding sources. Second reading next. | 533 of 533 | [report](streams/02-self-improving-ai/report.md) | 2026-12-24 04:42 |
-| 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | Paused | Report written. Second reading by Duet next. | 436 of 439 | [report](streams/03-repetition-maths-cs/report.md) | 2026-12-24 04:42 |
-| 04 | [How every other field improves itself](streams/04-other-fields-improve/) | Paused | Report written. Second reading next. | 388 of 404 | [report](streams/04-other-fields-improve/report.md) | 2026-12-24 04:24 |
+| 02 | [AI that improves itself](streams/02-self-improving-ai/) | Done | second reading done, faulty lines fixed | 533 of 533 | [report](streams/02-self-improving-ai/report.md) | 2026-12-24 05:53 |
+| 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | Done | second reading done, faulty lines fixed | 436 of 439 | [report](streams/03-repetition-maths-cs/report.md) | 2026-12-24 05:53 |
+| 04 | [How every other field improves itself](streams/04-other-fields-improve/) | Done | second reading done, faulty lines fixed | 388 of 404 | [report](streams/04-other-fields-improve/report.md) | 2026-12-24 05:53 |
 | 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | Done | report corrected after a second reading | 503 of 505 | [report](streams/05-shrinking-ai-context/report.md) | 2026-12-24 03:52 |
 | 06 | [Compression everywhere else](streams/06-compression-elsewhere/) | Waiting | look-up job ready, trimmed to the open questions (duet/06.md) | 1 of 1 |  | 2026-12-24 04:42 |
 | 07 | [Several models on one job](streams/07-several-models/) | Done | report written | 50 of 52 | [report](streams/07-several-models/report.md) | 2026-12-24 04:59 |
@@ -22,7 +22,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 | 10 | [Decision models and cheap scoring](streams/10-decision-models/) | Waiting | look-up job ready, trimmed to the open questions (duet/10.md) |  |  | 2026-12-24 04:23 |
 | 11 | [Psychology and sociology](streams/11-psychology-sociology/) | Waiting | look-up job ready, trimmed to the open questions (duet/11.md) |  |  | 2026-12-24 04:23 |
 | 12 | [Finding what normal search misses](streams/12-finding-what-search-misses/) | Waiting | look-up job ready, trimmed to the open questions (duet/12.md) |  |  | 2026-12-24 04:23 |
-| 13 | [Knowing whether it works, and when to stop](streams/13-does-it-work-when-to-stop/) | Waiting | look-up job ready, trimmed to the open questions (duet/13.md) | 2 of 2 |  | 2026-12-24 04:42 |
+| 13 | [Knowing whether it works, and when to stop](streams/13-does-it-work-when-to-stop/) | Done | report written | 44 of 45 | [report](streams/13-does-it-work-when-to-stop/report.md) | 2026-12-24 05:53 |
 | 14 | [Choosing the proof before the work](streams/14-proof-before-work/) | Waiting | look-up job ready, trimmed to the open questions (duet/14.md) |  |  | 2026-12-24 04:23 |
 | 15 | [Checking our own findings](streams/15-checking/) | Done | r1 scored and disputed findings re-checked |  |  | 2026-12-23 22:54 |
 
@@ -35,6 +35,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 - **Shrinking what AI models carry:** Our sums: cut documents before the strong model first reads them (about 9x cheaper on Fable), not after they are cached (almost nothing saved)
 - **Several models on one job:** One better model beats several cheap ones; votes add little because models share mistakes
 - **A strong brain directing cheap workers:** Hand down the legwork, not the job. As many coding tasks got solved for 38 to 57% of the cost; with Claude as the brain, expect about a third off.
+- **Knowing whether it works, and when to stop:** Seven cases can't show which way is better; use 15 to 30, three runs each
 - **Checking our own findings:** Second reading: Haiku findings right 65% of the time, Sonnet 88%, Opus 83% (small samples); checkers missed 2 of 8 planted mistakes
 
 ## Results across topics
