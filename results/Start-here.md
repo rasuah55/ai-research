@@ -11,7 +11,7 @@ None of these needs a test.
 3. **Measure your checks.** Nothing gets better than its check. If 5% of wrong work slips through, retry a cheap model two or three times at most. If 15% does, [try it once](../streams/03-repetition-maths-cs/report.md).
 4. **Don't write a rule after one failure.** Run the task twice more. If it keeps failing, make one small edit and test it on [14 chosen cases](../streams/02-self-improving-ai/report.md).
 5. **Start fewer cloud sessions, and load less in each.** Every topic session here began with about 84,000 tokens, mostly instructions and tool descriptions. On Opus that is [$0.67 before any work](../analysis/Our-own-sums.md). Turn off connectors a scheduled job doesn't use.
-6. **Shorten a long Opus chat between 80,000 and 130,000 tokens.** Start fresh for each new job.
+6. **Leave automatic shortening at its default, and start fresh for each new job.** In [the one direct test](https://arxiv.org/abs/2612.05657), shortening earlier made Claude Code dearer and less successful. On Haiku, keep every prompt under 100,000 tokens, because the price jumps there.
 
 ## One verdict per idea
 
