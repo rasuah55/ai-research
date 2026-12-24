@@ -2,7 +2,7 @@
 
 The first session on this topic (23 December 2026) was cut off after a few minutes. Its helpers had searched, but had not written anything down. These are the sources they found that the project had not used.
 
-**358 sources. Unchecked: only titles, nobody has read them for this project.** `*` means a helper had opened it.
+**357 sources. Unchecked: only titles, nobody has read them for this project.** `*` means a helper had opened it.
 
 ## What they searched for
 
@@ -129,7 +129,7 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - [deepseek harness launches as open source rival to claude code alongside v4 pro on api with higher prices](https://venturebeat.com/orchestration/deepseek-harness-launches-as-open-source-rival-to-claude-code-alongside-v4-pro-on-api-with-higher-prices)
 - [deepseek harness launches as open source rival to claude code alongside v4 pro on api with higher prices](https://venturebeat.com/technology/deepseek-harness-launches-as-open-source-rival-to-claude-code-alongside-v4-pro-on-api-with-higher-prices)
 
-## Other pages (260)
+## Other pages (259)
 
 - *[Models & Subagents](https://ampcode.com/docs/models-and-subagents)
 - *[block.github.io/goose/docs/tutorials/lead-worker](https://block.github.io/goose/docs/tutorials/lead-worker)
@@ -285,7 +285,6 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - [lucumr.pocoo.org/2026/1/31/pi.md](https://lucumr.pocoo.org/2026/1/31/pi.md)
 - [Armin Ronacher's Thoughts and Writings](https://lucumr.pocoo.org/2026/4/8/mario-and-earendil/)
 - [Anthropic says it cut Claude Code’s system prompt by over 80% for newer models](https://magica.com/news/anthropic-claude-code-system-prompt-reduction)
-- [Harness engineering for coding agent users](https://www.martinfowler.com/articles/exploring-gen-ai/harness-engineering.html)
 - [2026 1 29 time horizon 1 1](https://metr.org/blog/2026-1-29-time-horizon-1-1)
 - [february 2026 progress report](https://metr.org/february-2026-progress-report.pdf)
 - [metr.org/notes](https://metr.org/notes/)

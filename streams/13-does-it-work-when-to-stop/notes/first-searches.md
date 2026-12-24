@@ -2,7 +2,7 @@
 
 The first session on this topic (23 December 2026) was cut off after a few minutes. Its helpers had searched, but had not written anything down. These are the sources they found that the project had not used.
 
-**264 sources. Unchecked: only titles, nobody has read them for this project.** `*` means a helper had opened it.
+**251 sources. Unchecked: only titles, nobody has read them for this project.** `*` means a helper had opened it.
 
 ## What they searched for
 
@@ -42,7 +42,7 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - METR reward hacking frontier models measurement percentage of runs
 - 2025 2026 evaluation of stopping criteria ASReview screening recall below 95% many datasets large-scale simulation heuri
 
-## Studies (106)
+## Studies (99)
 
 - *[2106.09871](https://arxiv.org/abs/2106.09871) Heuristic Stopping Rules For Technology-Assisted Review
 - *[2311.08597](https://arxiv.org/abs/2311.08597) Stopping Methods for Technology Assisted Reviews based on Point Processes
@@ -59,21 +59,15 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - *[2604.11753](https://arxiv.org/abs/2604.11753) Agentic Aggregation for Parallel Scaling of Long-Horizon Agentic Tasks
 - *[2605.05701](https://arxiv.org/abs/2605.05701) Inference-Time Budget Control for LLM Search Agents
 - *[2605.16217](https://arxiv.org/abs/2605.16217) Argus: Evidence Assembly for Scalable Deep Research Agents
-- *[2605.29800](https://arxiv.org/abs/2605.29800) Nine Judges, Two Effective Votes: Correlated Errors Undermine LLM Evaluation Panels
 - *[2606.11522](https://arxiv.org/abs/2606.11522) Search Discipline for Long-Horizon Research Agents
 - *[2607.08535](https://arxiv.org/abs/2607.08535) When the Judge Changes, So Does the Measurement: Auditing LLM-as-Judge Reliability
 - *[2608.02009](https://arxiv.org/abs/2608.02009) HALT: Verification-Aware Stopping for Retrieval-Augmented Search Agents
 - *[2608.08621](https://arxiv.org/abs/2608.08621) Business Arena: Benchmarking LLM Agents in a Realistic Marketplace
-- *[2608.15191](https://arxiv.org/abs/2608.15191) When Deep Research Agents Stagnate: Enhancing Reasoning with Retrieval-Aware Agent Control
 - *[2609.13582](https://arxiv.org/abs/2609.13582) Same Patient, Different Order: Action-Level Reliability of Clinical LLM Agents Under Repeated Runs
-- *[2609.22512](https://arxiv.org/abs/2609.22512) Agreement Overstates Evidence: Error Dependence in LLM Judge Consensus
-- *[2609.33812](https://arxiv.org/abs/2609.33812) Identical Runs, Different Results: Benchmarking AI Coding Agents on Open-Weight Models
 - *[2610.01618](https://arxiv.org/abs/2610.01618) Agents Are Systems, Not Models: Rethinking Agentic Evaluation
 - *[2610.06191](https://arxiv.org/abs/2610.06191) Judged Useless, Queried Anyway: Tool-Using Agents Rarely Turn Their Own Evidence Judgments into Stopping Decisions
 - *[2610.07274](https://arxiv.org/abs/2610.07274) A Trust Layer for Agent Evaluation
 - *[2610.29346](https://arxiv.org/abs/2610.29346) Benchmarking and Error Analysis of Deep Search and Deep Research LLM Agents
-- *[2611.09798](https://arxiv.org/abs/2611.09798) Test-Time Compute Scales Better with Parallel Agent Teams
-- *[2612.11523](https://arxiv.org/abs/2612.11523) When Majority Vote Hurts: LLM-Judge Panels Can Trail a Single Judge under Frozen Evaluation Protocols
 - *[s13643 024 02502 7](https://link.springer.com/content/pdf/10.1186/s13643-024-02502-7.pdf)
 - *[pmc.ncbi.nlm.nih.gov/articles/pmc10908130](https://pmc.ncbi.nlm.nih.gov/articles/PMC10908130)
 - [1708.08831](https://arxiv.org/abs/1708.08831) Learning in the Repeated Secretary Problem
@@ -126,7 +120,6 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - [Root Cause? Yes of course … but then what?](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6548071/)
 - [Statistical stopping criteria for automated screening in systematic reviews](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7700715/)
 - [A Meta-Analysis of Overfitting in Machine Learning](https://neurips.cc/virtual/2019/poster/14665)
-- [Nine Judges, Two Effective Votes: Correlated Errors Undermine LLM Evaluation Panels](https://neurips.cc/virtual/2026/161256)
 - [a metaanalysis of overfitting in machine learning 682ee801](https://object.cloud.sdsc.edu/v1/AUTH_da4962d3368042ac8337e2dfdd3e7bf3/ml-papers-txt/NeurIPS/2019/a_metaanalysis_of_overfitting_in_machine_learning__682ee801.txt)
 - [openreview.net/pdf/98fdb4bb89fd868a5dda9f827133eec6e11bb4fa.pdf](https://openreview.net/pdf/98fdb4bb89fd868a5dda9f827133eec6e11bb4fa.pdf)
 - [000 001 002 003 004 005 006 007 008 009 010 011 012 013 014 015 016 017 018 019](https://openreview.net/pdf/fe8053595e9372bee713ea59ac6c77778649a332.pdf)
@@ -178,14 +171,11 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - [Flake Aware Culprit Finding](https://research.google/pubs/flake-aware-culprit-finding/)
 - [Flake Aware Culprit Finding](https://research.google/pubs/pub52048/)
 
-## Other pages (134)
+## Other pages (128)
 
 - *[faisalmustafa.github.io/slr-book/resources/papers/hennink2022.pdf](https://faisalmustafa.github.io/SLR-Book/resources/papers/hennink2022.pdf)
 - *[Promptfoo is joining OpenAI](https://www.promptfoo.dev/blog/promptfoo-joining-openai/)
 - [OpenAI Acquires Promptfoo: QA Impact - AI Testing Guide](https://aitestingguide.com/openai-acquires-promptfoo/)
-- [five basic questions about reward hacking on metr tasks](https://alignmentforum.org/posts/k3eaTE2HJ3akkEq6w/five-basic-questions-about-reward-hacking-on-metr-tasks)
-- [DeepSearchQA: Bridging the Comprehensiveness Gap for Deep Research Agents](https://www.alphaxiv.org/abs/2601.20975)
-- [To Search or Not to Search: Aligning the Decision Boundary of Deep Search Agents via Causal Intervention](https://www.alphaxiv.org/abs/2602.03304)
 - [Are automated debugging techniques actually helping programmers?](https://aminer.org/pub/53e99db1b7602d970266c996/are-automated-debugging-techniques-actually-helping-programmers)
 - [analyticsindiamag.com/ai-news-updates/mira-muratis-thinking-machines-cracks-the-code-on-ll](https://analyticsindiamag.com/ai-news-updates/mira-muratis-thinking-machines-cracks-the-code-on-llm-nondeterminism/)
 - [# How to measure human-LLM judge alignment](https://arize.com/blog/measuring-human-llm-judge-alignment.md)
@@ -226,7 +216,6 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - [escholarship.org/content/qt7dd061ts/qt7dd061ts.pdf](https://escholarship.org/content/qt7dd061ts/qt7dd061ts.pdf?t=rvi98c)
 - [Evaluating the Effectiveness of LLM-Evaluators (aka LLM-as-Judge)](https://eugeneyan.com/writing/llm-evaluators/)
 - [11th September 2025 - Link Blog](https://feeds.simonwillison.net/2025/Sep/11/defeating-nondeterminism/)
-- [How Much of Root Cause Analysis Translates into Improved Patient Safety: A Systematic Review](https://fundanet.fisabio.san.gva.es/publicaciones/ProdCientif/PublicacionFrw.aspx?id=8607)
 - [What is the reason why you shouldn't use the 'five times' method to identify the cause of the problem?](https://gigazine.net/gsc_news/en/20190413-problem-with-5-whys)
 - [20260206 quantifying infrastructure noise agentic coding](https://gigazine.net/gsc_news/en/20260206-quantifying-infrastructure-noise-agentic-coding)
 - [20260429 swe bench verified](https://gigazine.net/gsc_news/en/20260429-swe-bench-verified)
@@ -242,7 +231,6 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - [NewVibe Code any Labeling or Evaluation Interface in Label Studio Enterprise](https://labelstud.io/learningcenter/getting-started-with-llm-evaluation)
 - [OpenAI’s Promptfoo Deal: What It Means for AI Agent Security](https://laptop251.com/openai-to-acquire-promptfoo-to-strengthen-ai-agent-security-testing/)
 - [eval awareness browsecomp](https://learn-anthropic.pages.dev/en/articles/engineering/eval-awareness-browsecomp)
-- [five basic questions about reward hacking on metr tasks](https://lesswrong.com/posts/k3eaTE2HJ3akkEq6w/five-basic-questions-about-reward-hacking-on-metr-tasks)
 - [lesswrong.com/posts/qutggnhgeitcbeax5](https://www.lesswrong.com/posts/quTGGNhGEiTCBEAX5)
 - [metr recent frontier models are reward hacking](https://www.lesswrong.com/posts/Zu4ai9GFpwezyfB2K/metr-recent-frontier-models-are-reward-hacking)
 - [METR Measures Reward Hacking by 14 LLMs on Its Tasks](https://letsdatascience.com/news/metr-measures-reward-hacking-by-14-llms-on-its-tasks-d71081d8)
@@ -272,7 +260,6 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - [pub.towardsai.net/your-llm-judge-agrees-with-you-does-it-agree-with-your-users-3e94ad28f25](https://pub.towardsai.net/your-llm-judge-agrees-with-you-does-it-agree-with-your-users-3e94ad28f259)
 - [publications.pik-potsdam.de/pubman/item/item_25190](https://publications.pik-potsdam.de/pubman/item/item_25190)
 - [publications.pik-potsdam.de/pubman/item/item_25190_1/component/file_25191/25190oa.pdf](https://publications.pik-potsdam.de/pubman/item/item_25190_1/component/file_25191/25190oa.pdf)
-- [How Much of Root Cause Analysis Translates into Improved Patient Safety: A Systematic Review](https://redi.cedia.edu.ec/document/266447)
 - [research-repository.griffith.edu.au/server/api/core/bitstreams/4f8ea954-82c4-45c7-8c98-24b](https://research-repository.griffith.edu.au/server/api/core/bitstreams/4f8ea954-82c4-45c7-8c98-24bbf49788c4/content)
 - [the safe procedure a practical stopping heuristic for active lear](https://research.ou.nl/en/publications/the-safe-procedure-a-practical-stopping-heuristic-for-active-lear/)
 - [the safe procedure a practical stopping heuristic for active lear 2](https://research.ou.nl/en/publications/the-safe-procedure-a-practical-stopping-heuristic-for-active-lear-2/)

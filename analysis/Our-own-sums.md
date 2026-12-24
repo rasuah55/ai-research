@@ -18,7 +18,7 @@ Every topic session began with about 84,000 tokens before doing anything: $0.67 
 
 ## 2. When to shorten a long chat
 
-Shortening costs one full re-read plus a new summary. After that every turn is cheaper. The cheapest point ([code](code/compaction_timing.py)): Opus and Sonnet at 80,000 to 130,000 tokens, Fable at 110,000 to 184,000, Haiku at 60,000 to 97,000. It pays back after about 10 turns on Opus. *Wrong if* the summary drops something that later needs a second reading.
+Shortening costs one full re-read plus a new summary. After that every turn is cheaper. The cheapest point ([code](code/compaction_timing.py)): Opus and Sonnet at 80,000 to 130,000 tokens, Fable at 110,000 to 184,000, Haiku at 60,000 to 97,000. It pays back after about 10 turns on Opus. **This is price alone, and the curve is nearly flat.** The one direct test found that shortening early costs more and lowers success, so the advice is to [keep the default](../streams/05-shrinking-ai-context/report.md). *Wrong if* the summary drops something that later needs a second reading.
 
 ## 3. Do more voters help?
 

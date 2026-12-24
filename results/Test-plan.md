@@ -23,7 +23,7 @@ The reports proposed 27 tests. These six decide the most, cheapest and most usef
 
 ## 2. How often does the same question flip?
 
-40 questions, each on one document of about 15,000 tokens. Haiku answers five times, Sonnet and Opus at low effort twice.
+40 questions, each on one document of about 15,000 tokens. Haiku answers five times, Sonnet and Opus at low effort twice. Expect flips: on one coding task, [identical runs differed more than the agents did](https://arxiv.org/abs/2609.33812).
 
 **Bar:** if more than a fifth of the questions flip, trials with one run per case stop. If the retry formula misses the fourth try by more than 5 points, drop it.
 
@@ -48,6 +48,8 @@ The reports proposed 27 tests. These six decide the most, cheapest and most usef
 ## 6. Does the process library help?
 
 15 of the person's typical tasks, with and without the cards, three runs each. Rerun the last ten failures twice more first, to see which were bad luck. The tasks stay private and never enter this repository.
+
+If the cards make a run dearer, give the plain runs the same budget. In two maths studies, a library's gain vanished [once that was done](https://arxiv.org/abs/2507.22069).
 
 **Bar:** fewer than 2 net wins, and the library gets cut before anyone improves it.
 

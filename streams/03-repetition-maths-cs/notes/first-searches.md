@@ -2,7 +2,7 @@
 
 The first session on this topic (23 December 2026) was cut off after a few minutes. Its helpers had searched, but had not written anything down. These are the sources they found that the project had not used.
 
-**220 sources. Unchecked: only titles, nobody has read them for this project.** `*` means a helper had opened it.
+**209 sources. Unchecked: only titles, nobody has read them for this project.** `*` means a helper had opened it.
 
 ## What they searched for
 
@@ -27,22 +27,17 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - Massalin superoptimizer pdf web.stanford.edu cs343 "probabilistic test" signum
 - 2025 2026 arXiv LLM counterexample feedback vs pass/fail feedback experiment verifier loop synthesis "counterexample" he
 
-## Studies (117)
+## Studies (110)
 
 - *[2402.09723](https://arxiv.org/abs/2402.09723) Efficient Prompt Optimization Through the Lens of Best Arm Identification
-- *[2410.20274](https://arxiv.org/abs/2410.20274) Library Learning Doesn't: The Curious Case of the Single-Use "Library"
 - *[2412.18134](https://arxiv.org/abs/2412.18134) Learning Randomized Reductions
-- *[2504.03048](https://arxiv.org/abs/2504.03048) LLM Library Learning Fails: A LEGO-Prover Case Study
-- *[2507.22069](https://arxiv.org/abs/2507.22069) A Compute-Matched Re-Evaluation of TroVE on MATH
 - *[2508.10030](https://arxiv.org/abs/2508.10030) Inference-Aware Prompt Optimization for Aligning Black-Box Large Language Models
 - *[2601.04748](https://arxiv.org/abs/2601.04748) When Single-Agent with Skills Replace Multi-Agent Systems and When They Fail
 - *[2605.10405](https://arxiv.org/abs/2605.10405) Valid Best-Model Identification for LLM Evaluation via Low-Rank Factorization
 - *[2605.13171](https://arxiv.org/abs/2605.13171) Formal Conjectures: An Open and Evolving Benchmark for Verified Discovery in Mathematics
 - *[2605.14553](https://arxiv.org/abs/2605.14553) Efficient Multi-objective Prompt Optimization via Pure-exploration Bandits
-- *[2605.24050](https://arxiv.org/abs/2605.24050) More Skills, Worse Agents? Skill Shadowing Degrades Performance When Expanding Skill Libraries
 - *[2606.11045](https://arxiv.org/abs/2606.11045) What Fits (Into Few Tokens) Doesn't Overfit: Compression and Generalization in ML Research Agents
 - *[2610.18301](https://arxiv.org/abs/2610.18301) A dataset of formalised theorem statements from the Annals of Mathematics
-- *[2610.32322](https://arxiv.org/abs/2610.32322) Beyond Gain: Measuring Skill Internalization for Agent Skill Retirement
 - *[2612.12743](https://arxiv.org/abs/2612.12743) Succinct Certificates for Boolean Unsatisfiability: Tiny LRAT Proofs using STARKs
 - *[courses.cs.washington.edu/courses/cse501/15sp/papers/massalin.pdf](https://courses.cs.washington.edu/courses/cse501/15sp/papers/massalin.pdf)
 - *[Dempster Laird Rubin 1977](https://cs.brown.edu/courses/csci1820/spring-2022/resources/Dempster_Laird_Rubin_1977.pdf)
@@ -70,7 +65,6 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - [2605.15229](https://arxiv.org/abs/2605.15229) PBT-Bench: Benchmarking AI Agents on Property-Based Testing
 - [2605.21318](https://arxiv.org/abs/2605.21318) TextReg: Mitigating Prompt Distributional Overfitting via Regularized Text-Space Optimization
 - [2606.14000](https://arxiv.org/abs/2606.14000) Formalizing Numerical Analysis: An Agent Pipeline and Quality Audit Beyond Kernel Acceptance
-- [2606.20158](https://arxiv.org/abs/2606.20158) N-Version Programming with Coding Agents
 - [2607.10113](https://arxiv.org/abs/2607.10113) Dynamic Agent Skills: A Lifecycle Survey and Taxonomy of Evolving Skill Libraries
 - [2608.09168](https://arxiv.org/abs/2608.09168) From Relevance to Execution Utility: Reward-Aware Dynamic Execution Gating for Skill-Based LLM Agents
 - [2608.10471](https://arxiv.org/abs/2608.10471) RLMOpt: Adaptive Prompt Optimization via Recursive Language Models
@@ -83,7 +77,6 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - [arxiv.org/abs/quant-ph/0703231](https://www.arxiv.org/abs/quant-ph/0703231)
 - [Missing values: sparse inverse covariance estimation and an extension to sparse regression](https://arxiv.org/pdf/0903.5463)
 - [arxiv.org/pdf/1202.3704](https://www.arxiv.org/pdf/1202.3704)
-- [On Convergence Properties of the Monte Carlo EM Algorithm](https://arxiv.org/pdf/1206.4768)
 - [Imitation Learning with a Value-Based Prior](https://arxiv.org/pdf/1206.5290)
 - [Noise Benefits in Expectation-Maximization Algorithms](https://arxiv.org/pdf/1411.6622)
 - [Probabilistic Constraint Logic Programming. Formal Foundations of Quantitative and Statistical Inference in Constraint-Based Natural Languag](https://arxiv.org/pdf/cs/0008036)
@@ -165,7 +158,7 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - [patents.google.com/patent/us6971091](https://patents.google.com/patent/US6971091)
 - [MIT Technology Review Subscribe](https://www.technologyreview.com/2023/06/07/1074184/google-deepmind-game-ai-alphadev-algorithm-code-faster/amp/)
 
-## Other pages (88)
+## Other pages (84)
 
 - *[computer-go.info/resources/bandit.html](https://computer-go.info/resources/bandit.html)
 - *[dominoweb.draco.res.ibm.com/reports/rc23143.pdf](https://dominoweb.draco.res.ibm.com/reports/rc23143.pdf)
@@ -180,10 +173,8 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - [AI Coding Patches That Pass SWE-bench but Remain Wrong: How to Investigate Test Coverage - AI Tech Model](https://aitechmodel.com/ai-coding-patches-that-pass-swe-bench-but-remain-wrong-how-to-investigate-test-coverage/)
 - [Lean Expert: 38 of OpenAI's ~290 Lean Theorem Files Don't State the Main Theorem](https://aiweekly.co/editors-blog/found-first-lean-expert-38-of-openai-s-290-lean-theorem-files-don-t-state-the)
 - [alignmentforum.org/w/tiling-agents](https://www.alignmentforum.org/w/tiling-agents)
-- [Are \"Solved Issues\" in SWE-bench Really Solved Correctly? An Empirical Study](https://www.alphaxiv.org/abs/2503.15223)
 - [On the Limits of Self-Improving in Large Language Models: The Singularity Is Not Near Without Symbolic Model Synthesis](https://www.alphaxiv.org/abs/2601.05280v2)
 - [What Fits (Into Few Tokens) Doesn't Overfit: Compression and Generalization in ML Research Agents](https://www.alphaxiv.org/abs/2606.11045)
-- [Single-Agent LLMs Outperform Multi-Agent Systems on Multi-Hop Reasoning Under Equal Thinking Token Budgets](https://www.alphaxiv.org/audio/2604.02460v1)
 - [analyticsindiamag.com/alphadev-isnt-as-big-as-it-seems](https://analyticsindiamag.com/alphadev-isnt-as-big-as-it-seems/)
 - [Jeffrey O. Kephart, David M. Chess](https://apice.unibo.it/xwiki/bin/view/Publication/AutonomiccomputingComputer36)
 - [apps.dtic.mil/sti/pdfs/ada295618.pdf](https://apps.dtic.mil/sti/pdfs/ADA295618.pdf)
@@ -230,7 +221,6 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - [Faults in our Formal Benchmarks](https://nips.cc/virtual/2025/131088)
 - [🥇Top AI Papers of the Week - AI Newsletter](https://nlp.elvissaravia.com/p/top-ai-papers-of-the-week-831)
 - [Bandit Based Monte-Carlo Planning](https://papersdb.cs.ualberta.ca/~papersdb/view_publication.php?pub_id=633)
-- [Single-Agent LLMs Outperform Multi-Agent Systems on Multi-Hop Reasoning Under Equal Thinking Token Budgets · Pith](https://pith.science/paper/2604.02460)
 - [preprints.org/frontend/manuscript/ccd36f0838ac6915231258a96005f2cf/download_pub](https://www.preprints.org/frontend/manuscript/ccd36f0838ac6915231258a96005f2cf/download_pub)
 - [Limits of Self-Correction in LLMs: Prompting Moves the Threshold, Information Moves Discrimination v6](https://www.preprints.org/manuscript/202601.0892)
 - [Property-Based Testing in Practice using Hypothesis](https://repository.tudelft.nl/file/File_84416076-5f45-4d7d-bbb3-8a216cc878c7?preview=1)
@@ -245,7 +235,6 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - [satcompetition.github.io/2024/downloads/checkers/grat.pdf](https://satcompetition.github.io/2024/downloads/checkers/grat.pdf)
 - [Formal Conjectures: An Open and Evolving Benchmark For Verified Discovery in Mathematics](https://www.scribd.com/document/1039327938/2605-13171v1)
 - [search.isc.ac/inventory/49/1298039.htm](https://search.isc.ac/inventory/49/1298039.htm)
-- [Are “Solved Issues” in SWE-bench Really Solved Correctly? An Empirical Study](https://software-lab.org/publications/icse2026_SWE-bench-correctness.pdf)
 - [stats.birs.ca/workshops/2024/24w5280/files/nadim%20ghaddar/ghaddar_noisycomputing.pdf](https://stats.birs.ca/workshops/2024/24w5280/files/Nadim%20Ghaddar/Ghaddar_NoisyComputing.pdf)
 - [The Sequence Radar #559 : Two Remarkable Papers This Week: Self-Improving Agents and the Limits of LLM Memorization](https://thesequence.substack.com/p/the-sequence-radar-559-two-remarkable)
 - [scispace - formally typeset](https://typeset.io/papers/superoptimizer-a-look-at-the-smallest-program-zctqmggrd3)

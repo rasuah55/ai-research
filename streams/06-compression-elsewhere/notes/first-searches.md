@@ -2,7 +2,7 @@
 
 The first session on this topic (23 December 2026) was cut off after a few minutes. Its helpers had searched, but had not written anything down. These are the sources they found that the project had not used.
 
-**126 sources. Unchecked: only titles, nobody has read them for this project.** `*` means a helper had opened it.
+**125 sources. Unchecked: only titles, nobody has read them for this project.** `*` means a helper had opened it.
 
 ## What they searched for
 
@@ -27,14 +27,13 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - Hellyer 2018 "Evaluating Shepard's, KeyCite, and BCite for Case Validation Accuracy" Law Library Journal percent
 - ICD 203 Analytic Standards pdf "distinguishes between underlying intelligence information and analysts' assumptions and
 
-## Studies (35)
+## Studies (34)
 
 - *[Your new experience awaits. Try the new design now and help us make it even better](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.02210/full)
 - *[pmc.ncbi.nlm.nih.gov/articles/pmc4426405](https://pmc.ncbi.nlm.nih.gov/articles/PMC4426405)
 - [1504.05331](https://arxiv.org/abs/1504.05331) The amplification of risk in experimental diffusion chains
 - [2507.03194](https://arxiv.org/abs/2507.03194) Quantifying Cognitive Bias Induction in LLM-Generated Content
 - [2605.27392](https://arxiv.org/abs/2605.27392) Will AI be overconfident about academic research findings when reliant on abstracts? (v1)
-- [2606.07951](https://arxiv.org/abs/2606.07951) From 'May' to 'Is': Certainty Distortion in Language Model Rewriting
 - [2609.30882](https://arxiv.org/abs/2609.30882) Effects of Transcript Compression on LLM-based Medical Misinformation Detection in Japanese YouTube Videos
 - [aclanthology.org/2026.acl-long.746.pdf](https://aclanthology.org/2026.acl-long.746.pdf)
 - [Is 97 15](https://archive.nyu.edu/bitstream/2451/14164/1/Is-97-15.pdf)

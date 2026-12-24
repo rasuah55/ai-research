@@ -2,7 +2,7 @@
 
 The first session on this topic (23 December 2026) was cut off after a few minutes. Its helpers had searched, but had not written anything down. These are the sources they found that the project had not used.
 
-**159 sources. Unchecked: only titles, nobody has read them for this project.** `*` means a helper had opened it.
+**158 sources. Unchecked: only titles, nobody has read them for this project.** `*` means a helper had opened it.
 
 ## What they searched for
 
@@ -29,7 +29,7 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - GAO Center for Army Lessons Learned report 1995 lessons not applied repeated mistakes National Training Center NSIAD-95-
 - percentage of public inquiry recommendations implemented study Grenfell "recommendations" not implemented share audit in
 
-## Studies (54)
+## Studies (53)
 
 - *[brookings.edu/wp-content/uploads/1995/01/1995_bpeamicro_jovanovic.pdf](https://www.brookings.edu/wp-content/uploads/1995/01/1995_bpeamicro_jovanovic.pdf)
 - *[SWP 1933 18213539](https://dspace.mit.edu/bitstream/handle/1721.1/2184/SWP-1933-18213539.pdf?sequence=1)
@@ -51,7 +51,6 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - [cambridge.org/core/journals/business-history-review/article/history-of-progress-functions-](https://www.cambridge.org/core/journals/business-history-review/article/history-of-progress-functions-as-a-managerial-technology/9EA70F0D79F564CA459E8A0605BB76D8)
 - [cmu.edu/dietrich/sds/ddmlab/papers/fuandgonzalezcogsci2006.pdf](https://www.cmu.edu/dietrich/sds/ddmlab/papers/FuandGonzalezCogSci2006.pdf)
 - [cmu.edu/dietrich/sds/ddmlab/papers/martingonzalezlebiere2004.pdf](https://www.cmu.edu/dietrich/sds/ddmlab/papers/MartinGonzalezLebiere2004.pdf)
-- [NASA: Better Mechanisms Needed for Sharing Lessons Learned](https://digital.library.unt.edu/ark:/67531/metadc292876/)
 - [survey of iterative learning control a learning based method for](https://experts.illinois.edu/en/publications/survey-of-iterative-learning-control-a-learning-based-method-for-/)
 - [Economics Faculty Database](https://fds.duke.edu/db/aas/Economics/faculty/wesley.cohen/publications/266228)
 - [folk.ntnu.no/skoge/prost/proceedings/ifac2002/data/content/02346/2346.pdf](https://folk.ntnu.no/skoge/prost/proceedings/ifac2002/data/content/02346/2346.pdf)

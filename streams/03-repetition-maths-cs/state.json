@@ -3,8 +3,8 @@
  "title": "Improvement by repetition in maths and computer science",
  "status": "paused",
  "step": "Report written. Second reading by Duet next.",
- "next": "fix the lines the second reading finds",
+ "next": "fix the lines the second reading finds, then add notes/to-add.md",
  "headline": "A loop gets as good as its outside check. If the check lets through 5% of wrong answers, try a cheap model two or three times at most; at 15%, once.",
- "updated": "2026-12-24 04:24",
+ "updated": "2026-12-24 04:42",
  "started": "2026-12-23 22:44"
 }

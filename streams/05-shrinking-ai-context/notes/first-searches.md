@@ -2,7 +2,7 @@
 
 The first session on this topic (23 December 2026) was cut off after a few minutes. Its helpers had searched, but had not written anything down. These are the sources they found that the project had not used.
 
-**88 sources. Unchecked: only titles, nobody has read them for this project.** `*` means a helper had opened it.
+**86 sources. Unchecked: only titles, nobody has read them for this project.** `*` means a helper had opened it.
 
 ## What they searched for
 
@@ -16,13 +16,11 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - Anthropic advanced tool use tool search tool tokens 77K to 8.7K accuracy Opus improvement MCP tool definitions; code exe
 - CompactionBench context compaction benchmark coding agent sessions trigger compaction 44.2% of tokens
 
-## Studies (20)
+## Studies (18)
 
 - *[2512.17920](https://arxiv.org/abs/2512.17920) Decomposing and Quantifying Asymmetric Coupling Between Constraint Compliance and Semantic Accuracy Under Prompt Compression
 - *[2605.17932](https://arxiv.org/abs/2605.17932) Prompt Compression in Diffusion Large Language Models: Evaluating LLMLingua-2 on LLaDA
-- *[2606.24083](https://arxiv.org/abs/2606.24083) CAVEWOMAN: How Large Language Models Behave Under Linguistic Input and Output Compression
 - *[2607.08399](https://arxiv.org/abs/2607.08399) Prompt Compression via Activation Aggregation
-- *[2608.04569](https://arxiv.org/abs/2608.04569) Relevant but Incomplete: Referential Dangling as a Paradigm-Level Failure Mode in Hard Prompt Compression
 - *[2609.13154](https://arxiv.org/abs/2609.13154) Lexical Prompt Compression for Large Language Models: A Training-Free, Deterministic Pipeline with Empirical Pareto Analysis Across Eleven T
 - [2410.11786](https://arxiv.org/abs/2410.11786) Selection-p: Self-Supervised Task-Agnostic Prompt Compression for Faithfulness and Transferability
 - [2501.12959](https://arxiv.org/abs/2501.12959) Efficient Prompt Compression with Evaluator Heads for Long-Context Transformer Inference

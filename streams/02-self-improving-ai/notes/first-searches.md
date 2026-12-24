@@ -2,7 +2,7 @@
 
 The first session on this topic (23 December 2026) was cut off after a few minutes. Its helpers had searched, but had not written anything down. These are the sources they found that the project had not used.
 
-**49 sources. Unchecked: only titles, nobody has read them for this project.** `*` means a helper had opened it.
+**47 sources. Unchecked: only titles, nobody has read them for this project.** `*` means a helper had opened it.
 
 ## What they searched for
 
@@ -12,7 +12,7 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - "reasoning models" self-verification in thinking ineffective rechecks rarely change answer 2025 2026 arXiv overthinking
 - self-repair vs best-of-n same compute budget code generation verify with tests 2025 2026 "independent sampling" beats it
 
-## Studies (12)
+## Studies (11)
 
 - *[2412.14959](https://arxiv.org/abs/2412.14959) Understanding the Dark Side of LLMs' Intrinsic Self-Correction
 - *[2510.14150](https://arxiv.org/abs/2510.14150) CodeEvolve: an open source evolutionary coding agent for algorithmic discovery and optimization
@@ -25,7 +25,6 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - [aclanthology.org/2026.findings-emnlp.1345.pdf](https://aclanthology.org/2026.findings-emnlp.1345.pdf)
 - [Random Baselines for Simple Code Problems are Competitive with Code Evolution](https://neurips.cc/virtual/2025/131657)
 - [Random Baselines for Simple Code Problems are Competitive with Code Evolution](https://neurips.cc/virtual/2025/loc/san-diego/131657)
-- [Simple Baselines are Competitive with Code Evolution](https://neurips.cc/virtual/2026/poster/149355)
 
 ## Pages by makers and official bodies (15)
 
@@ -45,7 +44,7 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - [Passer au contenu principal](https://support.claude.com/fr/articles/15036540-utilisez-le-claude-agent-sdk-avec-votre-plan-claude)
 - [Ir para conteúdo principal](https://support.claude.com/pt/articles/15036540-use-o-claude-agent-sdk-com-seu-plano-claude)
 
-## Other pages (22)
+## Other pages (21)
 
 - [AI Tools Review](https://aitoolsreview.co.uk/insights/metr-anthropic-ai-rd-acceleration)
 - [METR Finds Anthropic's AI-Assisted R&D Moving Twice as Fast](https://alphasignal.ai/news/metr-finds-anthropic-s-ai-assisted-r-d-moving-twice-as-fast)
@@ -57,7 +56,6 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - [dev.to/jovan_chan_9500711396d4e6/claude-code-agentic-api-rate-limits-in-june-2026-what-the](https://dev.to/jovan_chan_9500711396d4e6/claude-code-agentic-api-rate-limits-in-june-2026-what-the-new-credit-separation-means-for-solo-1kal)
 - [Model Evaluation & Threat Research](https://evals.alignment.org/)
 - [evals.alignment.org/blog](https://evals.alignment.org/blog)
-- [Simple Baselines are Competitive with Code Evolution](https://www.iclr.cc/virtual/2026/10018694)
 - [metr independent assessment of ai r and d acceleration at](https://lesswrong.com/posts/N5AmYkRks5CqAxvBg/metr-independent-assessment-of-ai-r-and-d-acceleration-at)
 - [METR Estimates Anthropic's AI Capability Progress Has Roughly Doubled in Pace](https://letsdatascience.com/news/metr-estimates-anthropics-ai-capability-progress-has-roughly-e64b77bb)
 - [2026 05 08 rd section anthropic risk report feb 2026 review](https://metr.org/blog/2026-05-08-rd-section-anthropic-risk-report-feb-2026-review/)

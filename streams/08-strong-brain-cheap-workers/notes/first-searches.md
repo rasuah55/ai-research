@@ -2,7 +2,7 @@
 
 The first session on this topic (23 December 2026) was cut off after a few minutes. Its helpers had searched, but had not written anything down. These are the sources they found that the project had not used.
 
-**268 sources. Unchecked: only titles, nobody has read them for this project.** `*` means a helper had opened it.
+**260 sources. Unchecked: only titles, nobody has read them for this project.** `*` means a helper had opened it.
 
 ## What they searched for
 
@@ -38,10 +38,9 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - LLM generate yes/no questions features logistic regression interpretable classifier 2025 2026 distribution shift tempora
 - LLM-written heuristic rules text classification degrade over time concept drift vs calling LLM, 2025 2026 rules distille
 
-## Studies (83)
+## Studies (76)
 
 - *[2604.17159](https://arxiv.org/abs/2604.17159) Systematic Capability Benchmarking of Frontier Large Language Models for Offensive Cyber Tasks
-- *[2610.24234](https://arxiv.org/abs/2610.24234) Who Plans, Who Edits? Verified, Cost-Aware Division of Labor for LLM-Driven Analog Layout Repair
 - *[2611.10022](https://arxiv.org/abs/2611.10022) How Much Skill Orchestration Can LLM Agents Compile Away? Execution-Grounded Specialization for Token-Efficient Skill Use
 - *[nber.org/papers/w5672.pdf](https://www.nber.org/papers/w5672.pdf)
 - *[nber.org/papers/w8811.pdf](https://www.nber.org/papers/w8811.pdf)
@@ -81,7 +80,6 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - [2605.19099](https://arxiv.org/abs/2605.19099) DecisionBench: A Benchmark for Emergent Delegation in Long-Horizon Agentic Workflows
 - [2605.23657](https://arxiv.org/abs/2605.23657) OpenSkillEval: Automatically Auditing the Open Skill Ecosystem for LLM Agents
 - [2606.04460](https://arxiv.org/abs/2606.04460) CyberGym-E2E: Scalable Real-World Benchmark for AI Agents' End-to-End Cybersecurity Capabilities
-- [2606.13174](https://arxiv.org/abs/2606.13174) TellOnce: Correcting Coding Agents Once, Improving Their Future Actions
 - [2606.23989](https://arxiv.org/abs/2606.23989) Attributable by Construction: Claim-Anchored Provenance for Multi-Document Summarization
 - [2606.26924](https://arxiv.org/abs/2606.26924) A Deterministic Control Plane for LLM Coding Agents
 - [2606.26978](https://arxiv.org/abs/2606.26978) To Run or Not to Run: Analyzing the Cost-Effectiveness of Code Execution in LLM-Based Program Repair
@@ -92,15 +90,12 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - [2610.03951](https://arxiv.org/abs/2610.03951) Evolving LLM-Generated Features for Interpretable Classification
 - [2610.17471](https://arxiv.org/abs/2610.17471) Scaling Inference-Time Compute with Teams of Coding Agents
 - [2610.23946](https://arxiv.org/abs/2610.23946) How Data Scales in Agentic Reinforcement Learning: Laws and Synthesis Strategies
-- [2610.34241](https://arxiv.org/abs/2610.34241) Beyond Benchmarks: Can Small Open-Weight Models Get Real Coding Work Done?
 - [2610.34748](https://arxiv.org/abs/2610.34748) Babysitting AI Agents: A User-Centered Taxonomy and Study of Agentic Delegation Failures
 - [2610.38220](https://arxiv.org/abs/2610.38220) Rubricon: Automated Rubric Generation and Refinement for LLM Evaluation and Training
 - [2611.06254](https://arxiv.org/abs/2611.06254) HarnessFlow: MCTS-Guided Harness Optimization for LLM Agents
 - [2611.14019](https://arxiv.org/abs/2611.14019) Program-Aided Patchable Skill Evolution
-- [2611.16526](https://arxiv.org/abs/2611.16526) Lost in Delegation: Studying the Effectiveness of Task Orchestration in Generative Search
 - [2611.17520](https://arxiv.org/abs/2611.17520) Only as Safe as the Weakest Agent: A Break That Appears Only When the System Is Multi-Agent
 - [2612.08227](https://arxiv.org/abs/2612.08227) Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale
-- [2612.08353](https://arxiv.org/abs/2612.08353) SLM Reasons, LLM Advises: A Cost-Efficient Collaborative Reasoning Framework
 - [aclanthology.org/2026.acl-short.49.pdf](https://aclanthology.org/2026.acl-short.49.pdf)
 - [aclanthology.org/2026.eamt-1.8.pdf](https://aclanthology.org/2026.eamt-1.8.pdf)
 - [d.lib.msu.edu/etd/26315/obj/download](https://d.lib.msu.edu/etd/26315/OBJ/download)
@@ -115,9 +110,7 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - [nber.org/papers/w13652.pdf](https://www.nber.org/papers/w13652.pdf)
 - [Performance Pay and Productivity](https://www.nber.org/papers/w5672.bib)
 - [Monitoring, Motivation and Management: The Determinants of Opportunistic Behavior in a Field Experiment](https://nber.org/papers/w8811)
-- [Skill Transfer: Adapting Agent Skills from Strong to Weak Agents](https://neurips.cc/virtual/2026/165609)
 - [Evolving LLM-Generated Features for Interpretable Classification](https://neurips.cc/virtual/2026/178259)
-- [Skill Transfer: Adapting Agent Skills from Strong to Weak Agents](https://neurips.cc/virtual/2026/loc/atlanta/165609)
 - [pmc.ncbi.nlm.nih.gov/articles/pmc11501083](https://pmc.ncbi.nlm.nih.gov/articles/PMC11501083)
 - [pmc.ncbi.nlm.nih.gov/articles/pmc12900344](https://pmc.ncbi.nlm.nih.gov/articles/PMC12900344/)
 - [D Nagin, J Rebitzer, and S Sanders (2002)](https://www.popcenter.umd.edu/mprc-associates/ssander1/seth-sanders-publications/ssander1-16)
@@ -169,7 +162,7 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - [Astra Flash Orchestrator cuts GPT-6 Astra input 98.9%, its maker says](https://runtimewire.com/article/astra-flash-orchestrator-deepseek-gpt-6-astra-usage)
 - [deepseek api privacy settings retention logging training and sensitive prompts](https://www.techbloat.com/deepseek-api-privacy-settings-retention-logging-training-and-sensitive-prompts.html)
 
-## Other pages (143)
+## Other pages (142)
 
 - *[apps.dtic.mil/sti/tr/pdf/ada545362.pdf](https://apps.dtic.mil/sti/tr/pdf/ADA545362.pdf)
 - *[auggie cli harness rebuild 53 percent cheaper](https://augmentcode.com/blog/auggie-cli-harness-rebuild-53-percent-cheaper)
@@ -177,7 +170,6 @@ The first session on this topic (23 December 2026) was cut off after a few minut
 - *[docs.iza.org/dp7660.pdf](https://docs.iza.org/dp7660.pdf)
 - *[econpapers.repec.org/repec:aea:aecrev:v:92:y:2002:i:4:p:850-873](https://econpapers.repec.org/RePEc:aea:aecrev:v:92:y:2002:i:4:p:850-873)
 - *[# Frontier AI at a fraction of the cost: open-source workers with a closed-source advisor](https://fireworks.ai/research/open-source-worker-closed-source-advisor.md)
-- *[# Splitting a coding task across models cost me more than using one](https://flaviocopes.com/one-model-for-everything.md)
 - *[ERS 2010 035 FA](https://repub.eur.nl/pub/20551/ERS-2010-035-FA.pdf)
 - [Error detection by industry-specialized teams during sequential audit review](https://academicnewsletter.sufe.edu.cn/info/413531)
 - [Opus Plans, Haiku Executes: The Agent Cost Stack - AgentConn Blog](https://agentconn.com/blog/opus-plans-haiku-executes-agent-cost-stack-2026/)
