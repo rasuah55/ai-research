@@ -1,0 +1,34 @@
+# Tests 1 and 2: design
+
+Written and saved before the first real run. The pass marks don't move afterwards.
+
+**Shared set-up.** Claude models only, in the cloud. Every question is a separate short call with no tools and no memory ([ask.py](ask.py)). Claude Code 2.1.358, list prices. Together the runs stop at $14.
+
+## Test 1: can Haiku be a good enough check?
+
+- **Material:** 50 passages from 50 sources. Each comes with a correct claim and the same claim with one fault, so 100 claims. 30 faults are planted, in papers drawn at random: 10 changed numbers, 10 flipped directions, 10 dropped or changed conditions. **20 are real:** mistakes our own reports made, found by the second reading.
+- **Practice and scoring:** 10 pairs, drawn by script, are for repairing the checklist. The other 40 pairs (80 claims) give the score.
+- **Haiku 5.5, three ways:** a plain question; a checklist written by Opus 5.6, one line per call, where one "no" rejects the claim; the same checklist after Opus has repaired it once on the 20 practice claims. Opus writes three checklists, each without seeing the others, because one could be lucky. Their average counts.
+- **Effort:** Haiku at low. The plain question is also asked at high effort, as a fourth way.
+- **Yardsticks:** Sonnet 5.6 and Opus 5.6 at low effort, plain question.
+- **Runs:** plain questions three times (Opus twice), each checklist once.
+
+**Pass marks**
+
+1. A Haiku check becomes the standard gate if it catches at least 82% of the faulty claims and rejects at most 30% of the correct ones. Both numbers come from [report 08's sum](../streams/08-strong-brain-cheap-workers/analysis/redo_check.txt).
+2. Checklists are dropped unless the repaired one judges at least 10 points more claims correctly than the plain question at the same effort, on average over the three.
+3. Real and planted faults are reported apart. If the check passes only on planted ones, it has not passed.
+
+If every Sonnet and Opus run disagrees with our answer key on a claim, the passage is read again. A claim with a wrong key is left out, and the result is given both ways.
+
+## Test 2: how often does the same question flip, and does a retry help?
+
+- **Material:** 40 papers cut to about 15,000 tokens, one question each with one exact number as the answer: 10 facts in the text, 10 table cells, 10 two-step sums, 10 counts in a table. For tables, code worked out the answer.
+- **Runs:** Haiku 5.5 at low effort ten times; Haiku at high effort, Sonnet 5.6 low and Opus 5.6 low five times each. The plan said two for the last two. Repeats turned out to cost almost nothing, and equal numbers make the comparison fair.
+- **Checking:** by code. Right means the number matches the exact answer to its last digit. A share may also be given in percentage points.
+
+**Pass marks**
+
+1. A question flips if five runs of the same model are not all right or all wrong. If more than a fifth of the questions flip, comparisons with one run per case stop.
+2. The retry formula from [report 03](../streams/03-repetition-maths-cs/report.md) gets only the share right and how strongly two tries go together. It predicts how often a fourth try is right after three wrong ones. If it misses by more than 5 points, it is dropped.
+3. If fewer than ten questions have three or more wrong answers, the set is too small to judge the formula. Then Haiku alone gets a second set of harder questions, made by script.
