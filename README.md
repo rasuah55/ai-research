@@ -6,13 +6,15 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Next**
 
-- Step 5, check the whole: S15 still working.
+- Nothing. It waits for the person.
 
 **For the person**
 
 - Think of three real tasks, as different from each other as possible. Don't say what they are; say only when there are three. Needed before step 6.
 
 **Sessions used:** 15 of 20 for building, 0 of 10 for the trial.
+
+**The result so far:** [the way of working](run/board/whole.md). Checked, but not yet tried on real tasks.
 
 ## Map
 
@@ -29,7 +31,7 @@ flowchart TD
   s2["2. Compare"]:::done
   s3["3. Teams work on the gaps"]:::done
   s4["4. Put it together"]:::done
-  s5["5. Check the whole"]:::now
+  s5["5. Check the whole"]:::done
   s6["6. Try it"]:::todo
   sA1 --> sA3
   sA2 --> s1
@@ -60,16 +62,16 @@ flowchart TD
 | 2. Compare | Analyst, then gatekeeper | The better draft is picked, up to three gaps are named, and the gatekeeper has checked both | Done: Draft picked, best parts of the other taken over. The gatekeeper opened the sources, ran the script and sent it back once; the three faults are fixed and tested. Three gaps named |
 | 3. Teams work on the gaps | Up to three teams | Every gap has its answers on the board | Done: Three questions, two answers each, made apart. All six are filed word for word |
 | 4. Put it together | Analyst | The answers are compared and attacked, conflicts are marked, and the whole is updated | Done: Each pair compared and attacked, three cards written, conflicts named, the whole updated and its script run in Claude Code |
-| 5. Check the whole | Gatekeeper | The whole is checked against the intent, the key sources are opened, and every gap is settled or parked | **Working** |
+| 5. Check the whole | Gatekeeper | The whole is checked against the intent, the key sources are opened, and every gap is settled or parked | Done: PASS. The gatekeeper read the whole against the intent, opened the sources, ran the script and small tasks with Opus, and settled all three gaps in the first pass |
 | 6. Try it | Nine trial sessions, the gatekeeper, the person | The person has said which results are what they meant, and has seen what each cost | Not started |
 
 ## Gaps
 
 | Gap | Question | Status | Answer |
 |---|---|---|---|
-| G1 | When a request concerns files in another repository or folder, which setups make the instructions, lessons, helper and script available, on a computer and in the cloud, and what does each cost to set up and keep? | Open |  |
-| G2 | For a judgment that nothing outside can test, how do one pass, more effort, a second look in the same session, a review by a fresh reader and a separate second answer compare, in the quality of the final answer and in cost? | Open |  |
-| G3 | How accurately do current models judge, before or during work, how much a request needs, and what changes that accuracy? | Open |  |
+| G1 | When a request concerns files in another repository or folder, which setups make the instructions, lessons, helper and script available, on a computer and in the cloud, and what does each cost to set up and keep? | Settled | Start in the private repository and add the other folder; in the cloud select both, where no script runs and CLAUDE.md does its jobs. Unproven until first real use: that a real two-repository cloud session loads it |
+| G2 | For a judgment that nothing outside can test, how do one pass, more effort, a second look in the same session, a review by a fresh reader and a separate second answer compare, in the quality of the final answer and in cost? | Settled | One pass at default effort. If a mistake would be costly, one separate answer without showing the first, then look up what decides the difference |
+| G3 | How accurately do current models judge, before or during work, how much a request needs, and what changes that accuracy? | Settled | It can be judged only roughly, so no rating step: start at the default and let failures and surprises raise the effort |
 
 ## Sessions
 
@@ -89,7 +91,7 @@ flowchart TD
 | S12 | 3 | blind team G3 | Sonnet | In |
 | S13 | 3 | ideas team G3 | Sonnet | In |
 | S14 | 4 | analyst | Opus | In |
-| S15 | 5 | gatekeeper | Opus | Running |
+| S15 | 5 | gatekeeper | Opus | In |
 
 ## What keeps it on course
 
@@ -102,21 +104,21 @@ flowchart TD
 
 ## Latest changes
 
+- 2026-12-24 19:50 UTC: Step 5 done: PASS. The gatekeeper read the whole against the intent, opened the sources, ran the script and small tasks with Opus, and settled all three gaps in the first pass
+- 2026-12-24 19:50 UTC: G3 settled
+- 2026-12-24 19:50 UTC: G2 settled
+- 2026-12-24 19:50 UTC: G1 settled
+- 2026-12-24 19:50 UTC: S15 handed in
 - 2026-12-24 19:46 UTC: S15 opened: gatekeeper, opus
 - 2026-12-24 19:46 UTC: Step 5 started: Check the whole
 - 2026-12-24 19:46 UTC: Step 4 done: Each pair compared and attacked, three cards written, conflicts named, the whole updated and its script run in Claude Code
-- 2026-12-24 19:46 UTC: S14 handed in
-- 2026-12-24 19:42 UTC: S14 opened: analyst, opus
-- 2026-12-24 19:42 UTC: Step 4 started: Put it together
-- 2026-12-24 19:42 UTC: Step 3 done: Three questions, two answers each, made apart. All six are filed word for word
-- 2026-12-24 19:41 UTC: S13 handed in
 
 ## The research so far
 
 <details>
 <summary>Topics, findings and reports</summary>
 
-15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 201 helpers have worked on it. At list price the cloud work would have cost $222; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
+15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 201 helpers have worked on it. At list price the cloud work would have cost $223; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
