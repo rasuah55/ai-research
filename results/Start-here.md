@@ -99,7 +99,7 @@ Common tips from outside, held against all this: [Common advice, checked](../ana
 - DeepSeek Flash is no longer the cheapest worker. Haiku 5.5 costs less for fresh reading and for writing.
 - Fable is hard to justify as the brain. Opus 5.6 is level with it on that index, for about a tenth of the money.
 - 6 of 7 against 5 of 7 doesn't show that the process library helps. It is one case.
-- One contrasting case is too few to promote a card. Use ten.
+- One contrasting case is too few to promote a card. Use ten, plus four that show the fault. Those are the 14 cases above.
 - The formula for ordering checks used the wrong rate. B runs only if A passes.
 - "Late fixes cost far more" has no solid data behind it.
 

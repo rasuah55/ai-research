@@ -16,7 +16,7 @@ Each gate catches what the one before it can't.
 
 1. A script looks for the quote in the source. No match, not counted as checked.
 2. A script compares the numbers in the finding with the numbers in the source.
-3. Every report line that cites a source is read against it by someone who did not write it, with one planted mistake per packet of ten. Reports 1 and 5: 73% and 66% of lines were right as written, about 20% said too much, 7% and 13% were wrong. All were fixed. 8 of 9 planted mistakes were caught.
+3. Every report line that cites a source is read against it by someone who did not write it, with one planted mistake in most packets. Over all 14 reports, 542 lines: 80% were right as written, 16% said too much, 4% were wrong. All were fixed. 43 of 44 planted mistakes were caught.
 4. The opposite case is argued before a verdict stands: what is already good enough, and what nobody would notice if it were missing.
 
 A quote that exists is not enough. In a blind sample of 76 findings whose quotes were all real, about 1 in 4 still said something other than the source.
