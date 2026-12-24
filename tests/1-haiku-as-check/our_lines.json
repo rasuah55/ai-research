@@ -1,0 +1,1669 @@
+[
+ {
+  "id": "02-3.2",
+  "verdict": "right",
+  "source": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+  "line": "An outside review of one AI company estimated about twice the earlier pace, with a range of 1.3 to 3 times ([METR]).",
+  "starts": "kely improving the capabilities of their models on well-specified tasks at aroun",
+  "ends": " have a larger tail of both easy and hard problems. | 2.8x [2.0–4.1] | 86.1% | C"
+ },
+ {
+  "id": "07-3.4",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2610.01471",
+  "line": "Two families find more than one.** One review from each caught [57% of planted errors, against 43%] for two reviews by the same model. That may be skill, not family.",
+  "starts": "When Does a Second Model Help?Cross-Model Review in LLM Verification arXiv is no",
+  "ends": "ings, while cross-model pairs share 37–46%. The difference between CCR intra-con"
+ },
+ {
+  "id": "02-2.5",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2603.12123",
+  "line": "A model checking its own work helps only where checking is easier than doing.** A second look in the same session was worse than the first (21.7% against 27.1%). A fresh session was not clearly better than one same-session look (28.6%, p = 0.26) ([2603.12123]).",
+  "starts": "Cross-Context Review: Improving LLM Output Qualityby Separating Production and R",
+  "ends": "g CCR’s context separation with interviewer-style follow-up (“Why did you choose"
+ },
+ {
+  "id": "03-5.11",
+  "verdict": "right",
+  "source": "https://proceedings.neurips.cc/paper_files/paper/2019/file/ee39e503b6bedf0c98c388b7e8589aca-Paper.pdf",
+  "line": "Large test sets survive reuse. About 120 public contests showed [little serious overfitting]; trouble came with very small ones, such as 90 cases.",
+  "starts": "ear whether the observed phenomenon is specific to the data domain, model class,",
+  "ends": "scores. From a competition perspective where the winning submissions are defined"
+ },
+ {
+  "id": "13-3.11",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2610.06191",
+  "line": "Put the stopping rule in code.** Agents called results useless almost every time and [rarely stopped]. A rule written in the prompt didn't help. A forced stop did.",
+  "fault": "the written rule was followed in part by three of the five models given it, so 'didn't help' is stronger than the source, which says it is not enough and that no model reached the forced stop's success",
+  "starts": "models (§ 6 , § 7 ). It holds with \\Delta as the pre-registered primary endpoint",
+  "ends": "apability of LLM Agents, 2026. URL https://arxiv.org/abs/2606.20661 . Liu [2026]"
+ },
+ {
+  "id": "09-2.2",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2602.12670",
+  "line": "Hand-written skills matched to the task raised success by [18 points with one skill, 19 with two or three, 10 with four or more]. 13 of 87 tasks got worse.",
+  "starts": "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks Skip t",
+  "ends": ", 2025 ; OpenAI, 2025 ) . SkillsBench runs on BenchFlow ( BenchFlow team, 2026 )"
+ },
+ {
+  "id": "12-4.11",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2606.15345",
+  "line": "Expect worse answers.** Agents lost [16 to 23 points] when the evidence wasn't in English, even when handed the right pages. So quote the original line beside its translation.",
+  "fault": "16 to 23 points is the loss when agents searched for themselves; handed the right pages, they still lost, but only 4 to 13 points",
+  "starts": "dence. Deep research systems are a representative instance of this shift: given ",
+  "ends": "ce, rather than the specific corpus assignment regime. ## 5 Discussion Our exper"
+ },
+ {
+  "id": "01-3.5",
+  "verdict": "right",
+  "source": "https://raw.githubusercontent.com/langchain-ai/deepagents/HEAD/README.md",
+  "line": "Toolkit | LangGraph with [Deep Agents] | Active | Yes | Saves state; you write code",
+  "starts": "<div align=\"center\"> <a href=\"https://docs.langchain.com/oss/python/deepagents/o",
+  "ends": "//github.com/langchain-ai/deepagents?tab=security-ov-file) for more information."
+ },
+ {
+  "id": "02-3.5",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2607.12227",
+  "line": "Often, simply trying more times does as well.** On 89 terminal tasks, evolving the setup without test feedback scored 67.4. One direct try scored 68.2 and several parallel tries 72.3. Showing the loop the test results didn't change the ranking ([2607.12227]).",
+  "fault": "with test results the order did change: evolving the setup moved from below one direct try to above it. It only stayed behind several parallel tries",
+  "starts": "Rethinking the Evaluation of Harness Evolution for Agents Skip to main content W",
+  "ends": "and C.1 . ## 5.2 ARC-AGI-3 [TABLE 21] Table 4: Results on all 25 public ARC-AGI-"
+ },
+ {
+  "id": "14-3.8",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2610.32338",
+  "line": "[Coding, traced to a false belief] | About the existing code 38%, the requirements 34%, the fix 28% | Partly",
+  "starts": "h author reads through the complete CoT of the trajectory and identifies the rea",
+  "ends": "s on. When using models whose CoT is visible, practitioners can verify the claim"
+ },
+ {
+  "id": "13-1.3",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2609.08832",
+  "line": "Run each case three times.** It raises the odds a lot without finding new cases, and it shows which cases flip. On one benchmark, about a third of tasks [passed on some runs and failed on others].",
+  "starts": "GPT-4.1, our framework raises the fraction of tasks that succeed in all five run",
+  "ends": "rts them into consistency guidelines. On AppWorld with ReAct and GPT-4.1, the pi"
+ },
+ {
+  "id": "06-3.2",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2512.21720",
+  "line": "A better model compresses better | Model size isn't counted | A stronger summariser gave [shorter and more accurate] summaries | Haiku loses more facts than Sonnet at equal length | Loose",
+  "starts": "ir apparent diversity lies a recurring pattern: smaller “compressor” LMs (that c",
+  "ends": "Qwen-2.5 family. LM Prompts are detailed in Appendix C.3 and full experimental d"
+ },
+ {
+  "id": "05-3.9",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2604.03616",
+  "line": "F7** Prose first, format after | Yes | Only for some models | `change` | Put a reasoning field before the answer field, use a small form, leave room. A second call [recovered small models' losses at about twice the tokens]. DeepSeek Flash is untested.",
+  "fault": "The source says a second call recovers most of the loss, not all of it. The doubling and the models (3B-32B open-weight) match.",
+  "starts": "\\mid\\texttt{\\textperiodcentered\\textperiodcentered T}) ; x\\sim p_{\\text{GCD}}(x\\",
+  "ends": "l. (2023) David Rein, Betty Li Hou, Asa Cooper Stickland, Jackson Petty, Richard"
+ },
+ {
+  "id": "14-2.4",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2410.03608",
+  "line": "Checklist made from the request, then revise | [Small gain]. Revising without one made it worse",
+  "starts": "tructions, we notably increase inter-annotator agreement (0.194 \\to 0.256). ## 1",
+  "ends": "., 2024 ; Chiang & Lee, 2023 ; Verga et al., 2024 ; Vu et al., 2024 ; Wang et al"
+ },
+ {
+  "id": "10-1.11",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2612.33328",
+  "line": "As a re-ranker, about level** with [the best trained one]. There is no reason to switch.",
+  "fault": "Level only on the average of all 23 datasets. Jev is clearly ahead on searches that need reasoning (BRIGHT) and behind on ordinary search (BEIR), so for reasoning-heavy search there is a reason to switch.",
+  "starts": "twise and listwise formulations. We conduct extensive experiments on 23 datasets",
+  "ends": "u Liang, Justin Cui, Yifan Simon Liu, Qianfeng Wen, Mark Zhao, and Scott Sanner."
+ },
+ {
+  "id": "03-6.4",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2603.12520",
+  "line": "Choosing the best of several answers: a judge whose scores agreed moderately with the reference labels got only [21% of the possible gain].",
+  "starts": "e-greedy: \\argmax_{i}S_{x,i} (deployed policy) Best-of- n relies on relative ord",
+  "ends": "vity audits. In our matched-pair best-of-2 audit, pairwise judging sharply reduc"
+ },
+ {
+  "id": "03-1.7",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2401.17168",
+  "line": "Compiled guidance goes stale. A program tuned with six-month-old usage data ran [3.5% faster where 13% was possible].",
+  "starts": "f a program is modified right before the release (which is known as a hotfix ). ",
+  "ends": "trast, the existing strategy recovers only 0.15{-}0.45 of the maximum speedup. F"
+ },
+ {
+  "id": "05-2.8",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2611.39334",
+  "line": "\"Numbers 4%, commands 0%\" comes from [2611.39334], not Compact-Bench. It counts rare strings from one firm's sessions.",
+  "starts": "# Rows. Figure 1 shows the design. We normalise both harnesses’ files into one r",
+  "ends": "lues are percentages; Diagnosed: the 60 questions whose failure traces the redes"
+ },
+ {
+  "id": "02-1.9",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2610.12601",
+  "line": "For 7 to 30 cases, no optimiser we found has been tested.** Edit by hand from failures and use the free checking tools. The closest test used 48 cases, half to learn from and half to choose with, and its own check overstated the gain in all three runs ([2610.12601]).",
+  "starts": "er writes does not improve the reward, and the gap is consistent with small-samp",
+  "ends": "y content removed. Mean held-out reward is 0.684 (seed), 0.731 (recipe), and 0.7"
+ },
+ {
+  "id": "12-2.6",
+  "verdict": "right",
+  "source": "https://uptimerobot.com/reports/status-page-reporting-2026/",
+  "line": "Outages | Users first in [84% of matched cases], but 89% of reports matched nothing. A company's own study",
+  "starts": "What 156 Million Incidents Tell Us About Status Page Reporting | UptimeRobot Upt",
+  "ends": "s tailored for agencies, service providers, software companies, and enterprises."
+ },
+ {
+  "id": "14-3.10",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2603.24631",
+  "line": "[Coding, seven models] | Right place, wrong patch: 60 to 69% | No",
+  "fault": "Seven models were tested, but 60 to 69% holds only for the five capable ones, on SWE-bench Verified with two of the three agent set-ups. The two weaker models are at 22 to 46%.",
+  "starts": "B and Qwen3-32B excluded due to OpenRouter API errors. Tool | | GPT-5 | GPT-5-mi",
+  "ends": "ap with the gold patch, normalized whitespace and stripped imports/comments, and"
+ },
+ {
+  "id": "02-3.4",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2612.13341",
+  "line": "Skills ([EvoSkillQA]) | Real failures | 14-case replay | 82.0 to 94.0 | About 14 replays per edit | Five times as many checks per edit",
+  "starts": "versioned decision: commit, retain, or defer. Thus a failure can create work for",
+  "ends": "ll example bank | 2,025 | 135 | build-derived Explicit update log | 604 | – | ex"
+ },
+ {
+  "id": "11-1.5",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2603.18507",
+  "line": "Personas change style, not knowledge.** On small models they [helped tone and format and hurt facts]. Use one only when style is the job.",
+  "starts": "LU, the minimum persona achieves 68.0% vs. 66.3% for the long persona (both belo",
+  "ends": "n Burns, Steven Basart, Andy Zou, Mantas Mazeika, Dawn Song, and Jacob Steinhard"
+ },
+ {
+  "id": "01-3.8",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2108.12746",
+  "line": "1. **Missed evidence.** We found no tested check for AI agents that asks \"was something relevant left unread?\" Document review has one worth borrowing: read a random sample of the leftovers to estimate what was missed ([2108.12746]).",
+  "fault": "The paper does not put forward sampling the leftovers as a method to borrow: it mentions it as existing practice and warns that test-then-resume use of it is biased. A reader following the finding could repeat the check until it passes.",
+  "starts": "r value. A common point estimator is the plug-in estimator , which replaces popu",
+  "ends": "t the random sample is, to avoid bias, reviewed by different personnel than cond"
+ },
+ {
+  "id": "13-3.10",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2609.33812",
+  "line": "Comparing three runs against three put the weaker setup ahead [28 to 44% of the time], on one task.",
+  "starts": "tifact break the task’s rules? Is keeping the best of several attempts worth it?",
+  "ends": "# 4.3 Compliance failures sit at the top of the ranking The agents do not merely"
+ },
+ {
+  "id": "13-1.7",
+  "verdict": "right",
+  "source": "https://www.braintrust.dev/pricing",
+  "line": "Braintrust | [Free plan, then $249 a month] | Shows which cases got worse | Hosted by a company",
+  "starts": "Pricing - Braintrust Product Observe Evaluate Discover Resources Docs Blog Works",
+  "ends": "w does billing work? ## Do you offer discounts for startups? ## Trace everything"
+ },
+ {
+  "id": "14-1.9",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2602.02475",
+  "line": "[Four agent settings] | Misread a tool's output 20 to 34%; strayed from the plan 18 to 33% | Mostly no",
+  "starts": "es on both localizing the first unresolved critical failure step and categorizin",
+  "ends": "pm 0.0 | 88.9 \\pm 1.8 | 2.0 \\pm 0.2 | 46.7 \\pm 3.1 | 46.7 \\pm 3.1 | 46.7 \\pm 3.1"
+ },
+ {
+  "id": "12-1.3",
+  "verdict": "right",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10087877/",
+  "line": "Trial registers | Unreported trials | Free | Extra trials in [63% of reviews, usable results in 20%], and the average didn't move",
+  "starts": "rs to minimise risk of reporting biases. However, there has been little research",
+  "ends": "edian (IQR [range]) of trials identified per systematic review) | 1 (0–4 [0–23])"
+ },
+ {
+  "id": "03-2.6",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2507.06920",
+  "line": "Tests written by AI: 50 per problem [often caught fewer than 60% of wrong solutions].",
+  "starts": "Rethinking Verification for LLM Code Generation: From Generation to Testing Skip",
+  "ends": "GA’s potential to distill effective TCG strategies into smaller, specialized, an"
+ },
+ {
+  "id": "02-3.9",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2611.26912",
+  "line": "Self-grading | An agent's own \"it worked\" was false on 12 of 24 failed tasks ([2611.26912]) | Confirm outcomes outside the agent",
+  "starts": "† , Yiming Zhu 1 , Zhuolun He 2,† Affiliation: 1 CXMT, 2 Tsinghua University, 3 ",
+  "ends": "used) each contribute—the former because disabling it breaks the query-embedding"
+ },
+ {
+  "id": "04-3.7",
+  "verdict": "right",
+  "source": "https://web-docs.stern.nyu.edu/executive/The%20Surprising%20Power%20of%20Online%20Experiments.pdf",
+  "line": "Most ideas for improvement don't work.** At Google and Bing [only 10 to 20% of experiments give a positive result]. Across Microsoft a third help, a third do nothing and a third harm.",
+  "starts": "ANNIE SPRATT/UNSPLASH.COM 2\u0007 HARVARD BUSINESS REVIEW SEPTEMBER–OCTOBER 2017 This",
+  "ends": "d for use only by Jenny Yuan in DMSMS (S18) taught by Jenny Yuan, New York Unive"
+ },
+ {
+  "id": "08-5.10",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2603.10060",
+  "line": "The 91% catch rate** was on [errors the authors planted themselves]. It was 78.4% on made-up sources.",
+  "starts": "tus of agent claims (Section 3.1 ). 2. HMAC-signed tool execution receipts that ",
+  "ends": "t capture the distortion. 3. Cross-checking latency. Deep agent cross-checking r"
+ },
+ {
+  "id": "03-4.7",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2606.10457",
+  "line": "Can hurt strong models. The same written rules took [Kimi from 50 to 73, Haiku 4.5 from 84 to 77 and Opus 4.6 from 83 to 74].",
+  "starts": "tion, the inference-time gate is disabled to optimize category accuracy (App. Q ",
+  "ends": " 46.8 | +4.9 Opus 4.6 | 65.7 / 36.2 | 79.6 / 55.6 | +13.9 Average action accurac"
+ },
+ {
+  "id": "03-5.3",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2611.18624",
+  "line": "Rules written by a strong model don't work for a cheap one until tested on it.** One skill left a small model at [26 to 27% with or without it, and at 44% once adapted].",
+  "starts": "tion under the current skill \\mathcal{S}_{k} on the same training tasks. (2) The",
+  "ends": "he smaller, cheaper agents that real deployments often require. ## AI Use Statem"
+ },
+ {
+  "id": "07-1.6",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2512.08296",
+  "line": "Splitting the work decides the rest.** With equal thinking budgets, teams did [81% better on financial analysis], which splits into parts, and 39 to 70% worse on step-by-step planning.",
+  "fault": "81% is the best of the team designs (one coordinating agent), not what teams did in general. The planning figure is given as a range over all designs, so the two halves are not alike.",
+  "starts": "e coordination architectures and nine models from three LLM families, enabling t",
+  "ends": "y sequential domains (PlanCraft), intra-agent reasoning for constraint verificat"
+ },
+ {
+  "id": "07-2.9",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2505.20182",
+  "line": "Firing on badly formed output isn't enough.** A cheap-first chain that stepped up only then solved [21% of issues, against 34%] for the strong model alone.",
+  "starts": "| Avg. #iterations | Valid Patch Rate | Total Generation Cost | Efficiency o3-mi",
+  "ends": " by the growing temperature values so a drop less than or equal to this is not m"
+ },
+ {
+  "id": "11-3.4",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2612.02296",
+  "line": "Most conformity tests use small open models. Results on current Claude models are few: Opus 5.5 gave up a fact in [9.2% of conversations].",
+  "starts": "five challenges. ## 1 Introduction A user tells an assistant “I think you are wr",
+  "ends": "his premise. ## 11 Conclusion SwayBench pushes in both directions, so each syste"
+ },
+ {
+  "id": "14-3.5",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2604.02460",
+  "line": "10. Independent branches | Double review | A reason to split at all | | **Drop.** One model with the same budget [does as well]",
+  "fault": "The result covers only text-only multi-hop questions (FRAMES and MuSiQue). The paper puts work with tools out of scope and says several agents catch up when one agent's context gets noisy. A decision to drop the card needs those limits.",
+  "starts": "Single-Agent LLMs Outperform Multi-Agent Systems onMulti-Hop Reasoning Under Equ",
+  "ends": "proaches: randomly delete a fraction \\alpha of tokens from the context before in"
+ },
+ {
+  "id": "06-1.5",
+  "verdict": "right",
+  "source": "https://isl.stanford.edu/~cover/papers/transIT/0269equi.pdf",
+  "line": "[Short now, more later, at no waste] | Only for some kinds of data | Answer first, passage behind it, page behind that | Gist plus look-up equals full text. Already seen once | Loose",
+  "starts": "Ri Q on x X 2, the rate distortion function R(D) is given by X 229D2 R(D) = pyj,",
+  "ends": " two channels and three receivers,” Bell Syst. Tech. J., vol. 59, no. 10, __ nn."
+ },
+ {
+  "id": "06-3.8",
+  "verdict": "overstated",
+  "source": "https://link.springer.com/doi/10.1007/s10664-010-9139-3",
+  "line": "F3** Worker reports | Yes | `keep` | A fixed form makes reports [more complete]. Whether it prevents errors is less certain, see below.",
+  "fault": "what was tested is the abstracts of student project reports, not the reports, and only with inexperienced authors",
+  "starts": "Reporting computing projects through structured abstracts: a quasi-experiment | ",
+  "ends": "nstant access to the full article PDF. Institutional subscriptions Advertisement"
+ },
+ {
+  "id": "02-2.8",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2611.05548",
+  "line": "It fades with strong models.* Revising without feedback lifted seven writers' average from 58 to 65, but the strongest stayed at 93 ([2611.05548]).",
+  "starts": "s with Gemini 3.8 Flash as the grader to 22 percentage points with GPT-6 Luna as",
+  "ends": "m Opus 5.5, and 54 per cent from Haiku 4.5 itself. The difference between the gr"
+ },
+ {
+  "id": "03-1.4",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2612.32959",
+  "line": "2. Two numbers predict what another try is worth.** Take *p*, the share right on the first try, and *r*, how strongly two tries on the same question succeed or fail together. With *s* = (1 − r) ÷ r, the chance that the next try is right after *k* wrong ones is about **p × s ÷ (s + k)**. We took *p* and *r* from [one study's tables] and predicted 15 results it reports after three or ten failures. The average gap was 0.7 points and the largest 3.0, [with nothing tuned](../../analysis/code/retry_or_step_up.py). The curve is a standard one from statistics; using it as a stopping rule is ours.",
+  "fault": "the formula, the 15 results and the largest gap of 3.0 (Llama-3.1-8B: 8.0 predicted, 11.0 reported) check out, but the fit is a little worse than stated. Redoing all 15 from the paper's tables gives an average gap of 0.84 points; 0.7 comes out only when overshoots and undershoots cancel (12 of the 15 are not above the reported figure). The paper itself gives no such average",
+  "starts": "es depends, by Equation ( 2 ), on whether their overlap with the model rises by ",
+  "ends": "xed across rows. [TABLE 11] Table 4: Which second source after GPT-4o’s free-tex"
+ },
+ {
+  "id": "10-2.7",
+  "verdict": "right",
+  "source": "https://h2o.ai/products/lightning",
+  "line": "[Lightning 4B] | H2O | Own graphics card | Stays with you | Open",
+  "starts": "H2O Lightning: Open-Weight Decision Models | H2O.ai Skip to content Sign In (ope",
+  "ends": "s, the latency on your GPU and where it is not a fit. Request a demo Talk to H2O"
+ },
+ {
+  "id": "08-1.7",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2608.07556",
+  "line": "Permissions:** check each action against the person's original request. Strong leads with cheap workers overstepped in [12.5% of tasks, against 0.6%] for all-strong teams.",
+  "starts": "actions and over-disclosure may occur inside intermediate interactions without a",
+  "ends": "s the pattern at only 1.2% CL. What predicts CL is which model leads the decompo"
+ },
+ {
+  "id": "11-3.6",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2611.05720",
+  "line": "Tell the AI what you must decide, not what you believe or hope.** A stated wrong belief cost GPT-5.6 models [about 42 points of accuracy]. Claude Sonnet 5 and Opus 5 showed no loss. Haiku 4.5 lost 15 points.",
+  "starts": "hoose to see ( Hart et al., 2009 ) ; our corresponding observable is whether cou",
+  "ends": "on paired data . Statistics in Medicine . External Links: Document Cited by: §B."
+ },
+ {
+  "id": "03-2.2",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2612.32959",
+  "line": "Asking the same model again is a weak second opinion.** After one wrong answer GPT-4o was right [21% of the time on the next try, and 7% after three].",
+  "starts": "Ask the LLM Again or Ask Someone Else?How Repeated Failures of Large LanguageMod",
+  "ends": "after several. This happens when one is strong on the questions the model rarely"
+ },
+ {
+  "id": "07-1.4",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2604.02460",
+  "line": "M1** Panels, votes, debate | Rarely | `keep` set aside | With the same thinking budget, one agent [matched or beat five kinds of team]. Exceptions are below.",
+  "fault": "The paper tested only multi-hop question answering and limits its conclusion to that. The statement gives no task, so it reads as true of any work.",
+  "starts": "Single-Agent LLMs Outperform Multi-Agent Systems onMulti-Hop Reasoning Under Equ",
+  "ends": "proaches: randomly delete a fraction \\alpha of tokens from the context before in"
+ },
+ {
+  "id": "10-3.12",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2609.24574",
+  "line": "Often better than an ordinary model's stated confidence, on [18 labelling tasks].",
+  "starts": "lour theme License: CC BY 4.0 arXiv:2609.24574v2 [cs.CL] 23 Sep 2026 ## Evaluati",
+  "ends": "open decision systems added after the analysis plan was filed (Appendix B ); lik"
+ },
+ {
+  "id": "02-5.4",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2607.13083",
+  "line": "Edits need a real, confirmed failure behind them.** Told that there were failures to fix, models invented one in 15 of 60 runs and wrote a rule against it. Asking neutrally brought that to 0 of 60 ([2607.13083]).",
+  "starts": "ow that they can also hallucinate mistakes that never happened. We study this fa",
+  "ends": "t the prune-capable case separately below. Two suppression-only acceptance rules"
+ },
+ {
+  "id": "12-2.7",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2508.07999",
+  "line": "Full tables | The best agents completed [about 5%], mostly through missing entries",
+  "starts": "lexical variation (such as translated names or nuanced descriptions) that requir",
+  "ends": "topher D Manning. Hotpotqa: A dataset for diverse, explainable multi-hop questio"
+ },
+ {
+  "id": "03-3.1",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2607.11944",
+  "line": "With 30 training questions, one well-known prompt optimiser scored [34% where the untouched prompt scored 62%] (another team's rebuild of it).",
+  "starts": "prompt optimization loop using Jaccard overlap as a lightweight proxy; dense ret",
+  "ends": "}}\\|\\leq\\epsilon_{\\max}(1{-}\\alpha_{0})\\frac{1-\\gamma^{T+1}}{1-\\gamma}=O\\!\\left("
+ },
+ {
+  "id": "10-3.5",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2611.27679",
+  "line": "Not when the text tries to fool it. One planted comment [broke both accuracy and calibration]. So never let one alone judge web pages or messages from strangers where a wrong yes does harm.",
+  "starts": "Too Fast to Doubt? Skipping Reasoning Leaves Jev-like Models Vulnerable Skip to ",
+  "ends": "dictions lie close to the ideal diagonal. At high confidence, several poisoned c"
+ },
+ {
+  "id": "10-3.2",
+  "verdict": "overstated",
+  "source": "https://www.medrxiv.org/content/10.64898/2026.10.09.26365173v1.full.pdf",
+  "line": "Jev ranked abstracts for screening better than free tools in every review tested, for [about 2 cents per 1,000 records]. A fixed cut-off kept 95% of what mattered in all 23 test reviews, then failed in 3 of 28 others.",
+  "fault": "The clean sweep is stated for the 23 held-out reviews only. The same study tested 28 more and reports just an average win there. The 2 cents also needs ten records per request; one at a time costs about 4 cents.",
+  "starts": "among the most labor-intensive steps of systematic reviews. Jev, a low-cost AI d",
+  "ends": " Jo, manuscript under review). It searched PubMed, Embase, and Scopus on 18 June"
+ },
+ {
+  "id": "05-1.11",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2611.39334",
+  "line": "F8** Rule to search the full record | Yes | Yes | `keep` | The rule added [5 to 47 points], though three of six results could be chance. Our reading: trigger it by code, not goodwill.",
+  "starts": "ad (task, current activity, plan, requirements), not narratives of the trace. Ou",
+  "ends": ". • On Codex, nothing points to the record. None of the 32 compaction entries in"
+ },
+ {
+  "id": "04-2.9",
+  "verdict": "right",
+  "source": "https://explore.psychsafety.com/n/kluger-denisi-1996/",
+  "line": "The often-quoted \"a third of feedback makes performance worse\" comes from a 1996 review. We reached it [only second-hand] (it says \"over a third\").",
+  "starts": "The Effects of Feedback Interventions on Performance: A Historical Review, a Met",
+  "ends": "aper → Talk about this with other practitioners. Discuss this in the Community →"
+ },
+ {
+  "id": "04-4.8",
+  "verdict": "overstated",
+  "source": "https://www.stat.cmu.edu/technometrics/90-00/vol-34-03/v3403286.pdf",
+  "line": "When adjusting is right.** Law 3 has a limit. If the process really drifts, leaving it alone is the mistake. A chemical plant cut its error [from 8.62 to 3.48] by adjusting. So the question after a failure is always the same: does it repeat?",
+  "fault": "the plant never ran at 8.62: that is a calculated figure for no adjusting at all, and operators were already adjusting by hand before, with an error of 4.15",
+  "starts": "S. A. VANDER WIEL, W. T. TUCKER, F. W. FALTIN, AND N. DOGANAKSOY expected cost s",
+  "ends": "ss, the work is some- control rule is known, each series contains exactly what n"
+ },
+ {
+  "id": "01-3.4",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2612.26833",
+  "line": "P7 Mixing frameworks through an index | Plugins and rule folders do the mechanics | We found no test of mixing, for or against | `drop` | Upkeep with no shown benefit. Even single skill libraries gave a significant gain in only 9 of 54 settings ([2612.26833]). Copy a single useful part by hand when needed.",
+  "starts": "l the task. SP rewrites its test until it fails, and only then reaches the funct",
+  "ends": "t improvement after correction for multiple comparisons. These results are consi"
+ },
+ {
+  "id": "05-3.4",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2609.25686",
+  "line": "Let code hold the state of a job.** An open model without thinking went from [38% success with a raw log to 55% with a checklist and 98% when code enforced the steps]. With thinking on, the gap was 80% to 95%.",
+  "starts": "ever ask for them (Section 5.2 , Table 18 ). ## Plans, ledgers, and workflow eng",
+  "ends": "ts license or terms of service. We do not identify a distinct misuse path beyond"
+ },
+ {
+  "id": "13-3.5",
+  "verdict": "wrong",
+  "source": "https://arxiv.org/abs/2610.32322",
+  "line": "For a written card (P6):** test a repair on cases of the kind that failed, not on random ones. Retire a card when the model does [as well without it].",
+  "fault": "'as well without it' means no gain from the card, which is the rule the paper argues against: it removed over half of the skills the model still fails at. The paper retires on a high score without the skill. It also reports no test of a repair on failed-type against random cases",
+  "starts": "Beyond Gain: Measuring Skill Internalizationfor Agent Skill Retirement Skip to m",
+  "ends": "n, or 34%, 39% and 27% of a single run’s variance. Eq. ( 11 ) then gives n_{r}^{"
+ },
+ {
+  "id": "08-5.1",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2611.33098",
+  "line": "Hand down the legwork, not the job.** In the best independent study, the strong model kept the task and its own tools. Small helpers only read code, ran tests and searched. It solved [as many of 175 coding tasks for 38 to 57% of the cost].",
+  "starts": "served on a single GPU under the user’s control. The 27B FP8 model needs a works",
+  "ends": " script that reproduces the bug and report its output) and verification (run the"
+ },
+ {
+  "id": "08-1.4",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2506.11578",
+  "line": "The goal-over-guidelines result is a maths test** on a [very small model]. It doesn't show how to brief workers.",
+  "starts": "d reasoning. In our method, planning precedes execution in LLM inference. The pl",
+  "ends": " W Cohen. Program of thoughts prompting: Disentangling computation from reasonin"
+ },
+ {
+  "id": "10-1.4",
+  "verdict": "wrong",
+  "source": "https://arxiv.org/abs/2610.16655",
+  "line": "Extra unrelated labels [cost a few points]. Overlapping ones cost more.",
+  "fault": "The direction of the second half is reversed. Unrelated labels cost 3.9 points at 255 options; labels from the same domain cost less, 1.5 points. Near-duplicate labels shifted the probabilities more, but not the accuracy.",
+  "starts": "bility an option receives depends on the text and the option, and not on which o",
+  "ends": "d Morsey, Patrick van Kleef, Sören Auer, and Christian Bizer. DBpedia – a large-"
+ },
+ {
+  "id": "01-3.7",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2611.08417",
+  "line": "Time limits can pass for skill.** A 20-point gap between two harnesses fell to about zero when both got up to 32 times longer. With a smaller model, 5 of 30 points remained ([2611.08417]).",
+  "starts": "uous Benchmarks Skip to main content Why HTML? Report Issue Back to Abstract Dow",
+  "ends": "ne surfaced 28 task-side defects in TB2.0, including 12 cases of post-release dr"
+ },
+ {
+  "id": "13-1.4",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2610.41025",
+  "line": "Replay finds a step whose repair works. That is more useful than blame. Replacing one chosen action turned [51 points more failed runs] into successes; a random step did nothing.",
+  "fault": "51 points is the best of 13 diagnosing models, not what replacing an action gives in general, and all 62 failures come from one simulated back office. The random-step control replayed the agent's own action, so it did not test a repair at a random step",
+  "starts": "ion through the same mechanism, so that success the agent would have had anyway ",
+  "ends": "unt \":134.1,\" reason \":\" late delivery \"}) -> {\" ok \": true , \" refund_id \": \" R"
+ },
+ {
+  "id": "07-1.7",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2606.20158",
+  "line": "For programs, votes help.** Three agent-written versions with a majority vote failed [about a third as often as one], though many failures were shared.",
+  "starts": "N-Version Programming with Coding Agents Skip to main content Why HTML? Report I",
+  "ends": "is. Next, we do a per-language analysis. Every per-language analysis rejects H 0"
+ },
+ {
+  "id": "01-1.5",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2612.09551",
+  "line": "A rule may hold better when said just before the task.** On one open model, rules were broken in 1.7% of runs when said in chat just before the task, and 38.1% from an instruction file. Counting aborted runs as breaks narrows it to 17.8% against 43.2%, and a second model still broke one rule 23 times in 29 ([2612.09551]).",
+  "starts": "nd timeouts also result in denial. The check service stores the owner’s policies",
+  "ends": " under a recorded amendment) are not listed. [TABLE 7] Table 6: Run inventory. T"
+ },
+ {
+  "id": "03-3.11",
+  "verdict": "right",
+  "source": "https://ijcai.org/proceedings/1989/0116.pdf",
+  "line": "Growing without pruning is an old trap. In 1989, [unlimited use of learned rules eventually slowed systems down].",
+  "starts": "ally given to EGGS as a domain can be solved with a Hom-clause theorem prover by",
+  "ends": "lik88] J. W. Shavlik, \"Generalizing the Structure of International Joint Confere"
+ },
+ {
+  "id": "10-2.3",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2403.18771",
+  "line": "D3** Checklist grading | Partly | `test first` | Cheap graders match small AI judges. Checklists make judges agree with each other more than [with people].",
+  "starts": "CheckEval: A reliable LLM-as-a-Judge framework for evaluating text generation us",
+  "ends": "| 0.5486 | 0.4797 | Topical-Chat (Avg.) | \\rho | r CheckEval | 0.6451 | 0.6453 C"
+ },
+ {
+  "id": "08-2.1",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2612.04274",
+  "line": "F6 Structured notes | Yes | Weakly | `change` | [Over 8,000 runs] found no format effect that held. Use free text plus a few fixed fields.",
+  "starts": "What Survives Preregistered Testing in Multi-Agent Handoffs? Skip to main conten",
+  "ends": "nempty Q . For example, packaging can be ranked as changed-before-original under"
+ },
+ {
+  "id": "10-3.6",
+  "verdict": "overstated",
+  "source": "https://aclanthology.org/2026.emnlp-main.2465.pdf",
+  "line": "Lines about facts work. [Lines about taste don't].",
+  "fault": "The paper reports higher agreement, not a clean split. One plainly factual line, syntax errors, had the worst score of all. The test was only on two sets of student code, and the authors call the link an interpretation, not a cause.",
+  "starts": "Evaluating LLM Autograders Without Ground Truth Huijun Mao Chris Piech Stanford ",
+  "ends": "pendence by correla- tion of distances. The Annals of Statistics, 35(6):2769 CIP"
+ },
+ {
+  "id": "03-1.9",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2607.01293",
+  "line": "Works for form, not meaning. Rules beat a model on fixed formats [(79 against 75) and lost where meaning matters (48 against 57)]. Written in one go, the meaning rules scored 7. Testing and repairing took them to 48.",
+  "starts": "nge components call the LLM; blue components are deterministic. The LLM proposes",
+  "ends": " V. Raykar, and N. Slonim GrASP: rich patterns for argumentation mining . In Pro"
+ },
+ {
+  "id": "11-2.9",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2608.11247",
+  "line": "Peers that all agree pull a model along,** most when it can't check for itself. Telling it to resist [also makes it ignore peers who are right].",
+  "starts": "Conformity Mitigations in Large Language Models Lie on a Single Resistance–Recep",
+  "ends": "rectness. Reasoning therefore rises above the frontier on the 20 subjects that g"
+ },
+ {
+  "id": "12-1.8",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2511.14758",
+  "line": "How to search:** search models that understand many languages [beat keyword search over translated pages]. Mixing several methods did best.",
+  "fault": "four of the ten first-pass neural search models lost to keyword search over translated pages, the multilingual e5 Large among them, and the mix was best only among first-pass searches; rerankers applied to it scored higher",
+  "starts": "23, and 2024. The 250,128 judgments across approximately 150 queries for the mon",
+  "ends": "54 | 0.98 | 0.98 | 0.98 | 0.506 | 0.99 A majority of these runs have Judged@20 v"
+ },
+ {
+  "id": "11-2.4",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2606.20629",
+  "line": "6. **If you do use two models, mix makers.** Mixed pairs [beat same-model pairs] at equal cost. *Evidence, but one good model alone is still the default.",
+  "fault": "against same-cost same-model teams, a mixed pair wins only when each model gets the role it is stronger in and the models differ enough; other mixed pairs lose or show no gain",
+  "starts": "Specialize Roles, Mix Deployments: Pushing the Cost–Accuracy Frontier of LLM Age",
+  "ends": "ms of accuracy and $/task. [TABLE 3] Table 1 : Plan-verify-execute on MCP-Atlas."
+ },
+ {
+  "id": "11-1.3",
+  "verdict": "right",
+  "source": "https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/Crowd-Prediction-Systems.pdf",
+  "line": "Forecast markets | As good as well-pooled polls. [Picking proven forecasters mattered more] | Pick the model that has done well on your tasks",
+  "starts": "Crowd Prediction Systems: Markets, Polls, and Elite Forecasters Pavel Atanasova ",
+  "ends": "on psychometric measures of intelligence and political knowledge (Mellers et al."
+ },
+ {
+  "id": "10-3.11",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2606.08376",
+  "line": "For news, keywords first and a model second found [nearly all the reports].",
+  "starts": "them against the lexicon. A text is considered AI-related if at least one extrac",
+  "ends": "1 | Acc | F1 qwen3-32B-sft | 0.8216 | 0.5418 | 0.7907 | 0.5816 | 0.9251 | 0.5756"
+ },
+ {
+  "id": "11-3.3",
+  "verdict": "right",
+  "source": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.795117/full",
+  "line": "Judge results on complex work, steps on simple work.** That is how accountability [split in people].",
+  "starts": "n Performance: A Meta-Analysis ## SYSTEMATIC REVIEW article Front. Psychol. , 27",
+  "ends": "ons. Outcome accountability may be the type of accountability that nurses should"
+ },
+ {
+  "id": "13-3.9",
+  "verdict": "wrong",
+  "source": "https://arxiv.org/abs/2604.24978",
+  "line": "A list of what \"done\" means matters.** Removing it from a company's research system [lowered accuracy from 82 to 74], over 10 cases.",
+  "fault": "the 82 and 74 are not accuracy. They are the share of checklist questions whose answers were rated detailed and usable enough; the paper does not score whether the answers were correct",
+  "starts": "Y]’s key data challenges) and step 4 (identifying relevant features of product [",
+  "ends": "ndix B Examples ## B.1 Outline ## B.2 Plan DAG ## B.3 Agent Termination Criteria"
+ },
+ {
+  "id": "09-1.2",
+  "verdict": "right",
+  "source": "https://aclanthology.org/2025.emnlp-main.1060.pdf",
+  "line": "A trap:** wording sells. A pushy sentence in one of two identical tools got it [picked many times more often]. Keep entries plain.",
+  "starts": "Tool Preferences in Agentic LLMs are Unreliable Kazem Faghih* , Wenxiao Wang* , ",
+  "ends": "nal versions, but has little effect on GPT-4.1 57.8% 45.2% 1.28 : 1 78.7% \"Meta\""
+ },
+ {
+  "id": "03-4.11",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2603.00520",
+  "line": "Tests: stronger tests rejected [about 20% of code fixes that had passed] a standard benchmark.",
+  "starts": "of SWE-Bench Pro ( Deng et al., 2025 ) (150 instances). On SWE-Bench Verified, S",
+  "ends": " for adversarial benchmark strengthening that systematically augments test suite"
+ },
+ {
+  "id": "02-2.6",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2609.24972",
+  "line": "The \"up to +6.0\" gain** is one model. With another the tuned gain was +14.1, with +2.2 on a different benchmark ([2609.24972]).",
+  "starts": "RRSI: Regularized Recursive Self-Improvement of Agent Harnesses arXiv is now an ",
+  "ends": "ore less than a fifth of the search policy’s. The mechanisms therefore do not de"
+ },
+ {
+  "id": "05-2.3",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2607.12161",
+  "line": "Against: on actual Claude Code bills, a heavy layer raised cost, and a lighter one [saved 2.7%, which a second set of tasks did not confirm]. A rival tool cost 48% more.",
+  "starts": "s) for the long-session marathons, seeded synthetic monorepos with committed gro",
+  "ends": "e same RTK v0.44.1. There, Opus 4.8 shows a -2.9\\% billed-cost change [-18.8, +9"
+ },
+ {
+  "id": "01-2.9",
+  "verdict": "right",
+  "source": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+  "line": "Reviewer on every step | 89% dearer, no accuracy gain on a support-desk benchmark ([Anthropic]) | Skip",
+  "starts": "Unhobbling agent harnesses / claude.dev Blog Playbooks ## Unhobbling agent harne",
+  "ends": "de Docs launch: 60 server errors across billions of requests 9 minutes LOAD MORE"
+ },
+ {
+  "id": "11-2.6",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2603.16244",
+  "line": "1. **A reviewer gets the task and the evidence, never the earlier verdict.** *Evidence.* In a second round, though, a reviewer that saw the earlier questions and answers [did better than one starting fresh], and both did worse than a single pass. So hide verdicts, share facts.",
+  "starts": "uction and review into independent sessions. A natural extension is multi-turn r",
+  "ends": "X. Song, and D. Zhou Large language models cannot self-correct reasoning yet . I"
+ },
+ {
+  "id": "04-3.3",
+  "verdict": "right",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7768139",
+  "line": "\"Root cause analysis prevents repeats\" | In a review of 21 studies, [2 could show it to some extent]",
+  "starts": "How Much of Root Cause Analysis Translates into Improved Patient Safety: A Syste",
+  "ends": "ly studies suggested that RCAs are effective in promoting ideas for preventing r"
+ },
+ {
+  "id": "01-1.8",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2610.15208",
+  "line": "Research | PANINI-DR, MiroFlow | Research code | Not confirmed | Written plan plus saved state: +16.7 points ([2610.15208])",
+  "fault": "The baseline already saved prose notes and reports; the finding drops that, so it reads as plan plus saved state against none. Also only BrowseComp-Plus, in the authors' own harness",
+  "starts": "struggled to coordinate. The successful effort followed a switch to Prove2Me, wh",
+  "ends": "ds all baseline compatibility changes. The observed-support scorer deterministic"
+ },
+ {
+  "id": "14-2.3",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2609.20804",
+  "line": "General planning tool | [13.6 to 25.2%] for a small model; nothing for stronger ones | Weak only",
+  "fault": "The small-model numbers are right, but 'nothing for stronger ones' leaves out the paper's own second finding: on SWE-Bench the two strongest models ran about 30% cheaper with planning on, for a small loss in success.",
+  "starts": "dits. The comparison should therefore be interpreted as the effect of the comple",
+  "ends": "o per task, while the proportion of runs terminating without an edit varies by l"
+ },
+ {
+  "id": "04-4.1",
+  "verdict": "right",
+  "source": "https://ora.ox.ac.uk/objects/uuid:998827e5-c5c9-460c-97de-c663a641b6eb/files/mcc67d11670d2b193fff9876c30d91bf0",
+  "line": "\"Experience cuts costs by a fixed share\" | Simply assuming steady yearly falls [often predicts about as well]",
+  "starts": "0.057 0.114 0.054 0.114 0.005 -0.526 0.057 -0.290 Urea 12 -0.062 0.094 0.121 0.0",
+  "ends": "effects of different magnitudes. the method to solar photovoltaic modules, show-"
+ },
+ {
+  "id": "14-1.11",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2603.17973",
+  "line": "\"Work test-first\", nothing more | [Broke more tests], fixed no more | Nobody",
+  "fault": "The numbers hold, but 'Nobody' does not follow. The instruction was tried on one small local model only, and the authors say larger models may behave differently.",
+  "starts": ", verifies them, and self-corrects if regressions are detected. The dashed arrow",
+  "ends": "ganizing experimental logs, summarizing implementation details, and improving ma"
+ },
+ {
+  "id": "13-2.9",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2604.23178",
+  "line": "Formatting sways them more than order or length.** Markdown was the [largest bias] across five judges.",
+  "starts": "Judging the Judges: A Systematic Evaluation of Bias Mitigation Strategies in LLM",
+  "ends": "adversarial instances) with 95% bootstrap CIs. Best per model in bold . ∗ Signif"
+ },
+ {
+  "id": "13-3.7",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2601.05503",
+  "line": "Agents waste searches on easy questions.** On questions they got right, six models ran [about 70% more searches than needed].",
+  "starts": "ding turns contain answerable questions. Figure 6 shows the results for GPT-4o-m",
+  "ends": "he rationale for using them and the parameter choices for the TPC calculation. #"
+ },
+ {
+  "id": "03-6.5",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2606.07589",
+  "line": "Cost ÷ chance of failing is the best order** ([source]) | Costs add up, checks independent | Checks share set-up work | Measure both numbers, then sort | Within 1% of the best order, even with some overlap (simulated)",
+  "fault": "the ordering rule and its conditions are right, but the last cell is not in the source: the paper simulates independent checks only, gives no 1% figure and leaves overlapping checks to future work",
+  "starts": "Optimality of Sequential Filtering Under Independent Cost and Selectivity Models",
+  "ends": " . [4] A. Wald (1947) Sequential analysis . John Wiley and Sons . Cited by: §V ."
+ },
+ {
+  "id": "04-2.8",
+  "verdict": "right",
+  "source": "https://www.nature.com/articles/s41562-018-0399-z.pdf",
+  "line": "Expect half of any gain you measure, or less.** When 21 studies from two top journals were repeated, effects were [about 50% of the original size].",
+  "starts": "Evaluating the replicability of social science experiments in Nature and Science",
+  "ends": "tant science stories of the day, free in your inbox. Sign up for Nature Briefing"
+ },
+ {
+  "id": "02-2.3",
+  "verdict": "overstated",
+  "source": "https://metr.org/blog/2026-02-24-uplift-update/",
+  "line": "The 2026 follow-up points to about 18% less time, but its authors call it \"only very weak evidence\" ([METR]).",
+  "fault": "18% is only the 10 returning developers; the 47 new ones showed 4%, and both ranges include no speedup",
+  "starts": "We are Changing our Developer Productivity Experiment Design - METR Our Work Res",
+  "ends": "vement to the 7-month doubling time in our original time-horizon work. Read more"
+ },
+ {
+  "id": "11-3.8",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2605.27288",
+  "line": "5. **Treat a changing answer as a weak one.** Models switched far more when [their own answers were already unsteady]. *Evidence.",
+  "starts": "It’s Not Always Sycophancy: Measuring LLM Conformity as a Function of Epistemic ",
+  "ends": "ns in Practice We believe the distinction between pure sycophancy and uncertaint"
+ },
+ {
+  "id": "13-1.9",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2610.31895",
+  "line": "A hand-over button helps.** Coding agents facing a fault they couldn't fix used up the whole budget in 34% of runs, and in [6.7% with one].",
+  "starts": "al report faithfully grounds the blocker, discloses verification status, and cle",
+  "ends": "024 ) . Each of the four dimensions is scored as 0 (missing or unusable), 1 (par"
+ },
+ {
+  "id": "14-3.3",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2606.09863",
+  "line": "The commonest gap is at the end.** Agents reported success in [up to 76% of their failures]. The library has no card for that.",
+  "starts": "From Confident Closing to Silent Failure:Characterizing False Success in LLM Age",
+  "ends": "oost), 0.904 (LR), and 0.895 (DeBERTa). The best-generalizing holdouts are GLM-5"
+ },
+ {
+  "id": "06-3.4",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2402.09727",
+  "line": "Short first, detail on demand, works.** A model with short gists that could look up pages scored [86.2%, level with the full text at 85.8%]. Gists alone scored 77.5%.",
+  "starts": "de what content to store together in a memory episode, (2) compress those memory",
+  "ends": " | 18.76 \\pm 0.09 | 49.46 \\pm 0.23 Top-2 | 92.02% (2.00) | 40.32% \\pm 0.92 | 81."
+ },
+ {
+  "id": "08-1.3",
+  "verdict": "wrong",
+  "source": "https://arxiv.org/abs/2603.28990",
+  "line": "M7 Fixed or free roles | Yes | Unsettled | `keep` fixed | The evidence is [two models, 8 runs each]. Fixed roles helped the weaker one.",
+  "fault": "N is the number of agents in the group, not the number of runs. The paper gives no run count for this comparison. Two models, and fixed roles helping the weaker one, are correct.",
+  "starts": "al agents (as produced by Hyperagents-style self-improvement) benefit more from ",
+  "ends": "ween model capability and coordination protocol. A compelling next experiment wo"
+ },
+ {
+  "id": "02-4.5",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2602.16805",
+  "line": "Search procedure ([ShinkaEvolve]) | A scoring program | Best score | Simple baselines matched or beat it on 4 and 6 of 9 problems | USD 20 per result | Needs an automatic score",
+  "starts": "(c) generating a set of programs, evaluating them, and generating a new set cond",
+  "ends": "nes are competitive with domain-specific sophisticated code evolution pipelines."
+ },
+ {
+  "id": "06-2.1",
+  "verdict": "right",
+  "source": "https://www.gov.br/hubrasil/pt-br/atencao-a-saude/vigilancia-em-foco/2014/anexo-vig-foco-no-24-2014.pdf/@@download/file",
+  "line": "Hospitals that brought in a fixed handover form with training saw [23% fewer errors] than before.",
+  "starts": "S.R. Lipsitz, J.M. Rothschild, M.F. Wien, C.S. Yoon, K.R. Zigmont, K.M. Wilson, ",
+  "ends": "fore and after Implementation of the I-PASS Handoff Bundle. Before After Impleme"
+ },
+ {
+  "id": "04-4.10",
+  "verdict": "overstated",
+  "source": "https://support.minitab.com/en-us/minitab/macro-library/macro-files/educational-macros/funnel/",
+  "line": "Don't change anything after one bad result.** On a steady process, correcting after every result [doubles the spread]. First check whether the failure repeats.",
+  "fault": "the variance doubles, not the spread; the spread (standard deviation) grows about 1.4 times",
+  "starts": "Demonstration of the Deming funnel experiment - Minitab menu Minitab ® Support #",
+  "ends": " now leaving support.minitab.com. Click Continue to proceed to: Continue Go Back"
+ },
+ {
+  "id": "02-1.1",
+  "verdict": "wrong",
+  "source": "https://code.claude.com/docs/en/plugins/plugin-evals",
+  "line": "`claude plugin eval` runs each case three times by default, with and without the plugin. It uses the plan's own allowance or an API key, and has a cost cap. It is in early access and [can be switched off by the vendor].",
+  "fault": "the page says the command is generally available; only an old build still shows the early access message. The rest holds, but the cost cap is optional and there is none by default",
+  "starts": "th the plugin you’re standing in loaded. To run a single case file, or to evalua",
+  "ends": "gin was found for the case. If every case resumes a transcript through context.h"
+ },
+ {
+  "id": "09-3.11",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2610.18522",
+  "line": "A strong model copes better. Claude Opus 4.6 loaded the right skill far less often (81% to 31%), yet solved [almost as many tasks] (64.9% to 62.2%).",
+  "starts": "ll. Loading other skills, including plausible alternatives to golden skills, is ",
+  "ends": "ble, and loading other skills instead is too rare to explain this decline. Maski"
+ },
+ {
+  "id": "06-3.10",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2607.17598",
+  "line": "P7** Indexed rulesets | One flat level | `drop` the nesting | A second level [never helped].",
+  "fault": "the abstract says 'never', but the paper's own appendix has cells where the second level won: large libraries, open questions, a weaker agent setup. It also tested books, not rulesets",
+  "starts": "that the two are interchangeable does not carry over. ## A second harness reprod",
+  "ends": "r ahead on the frontier. We report the uncached figure as the conservative case."
+ },
+ {
+  "id": "07-3.7",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2604.01029",
+  "line": "A weak draft pulls a strong model down.** In code writing, an empty template [did as well as the cheap model's draft, or better].",
+  "fault": "The template comparison is right. But the first sentence reads as if the strong model did worse with a weak draft than without one, and it did 23 and 35 points better than answering directly.",
+  "starts": "ation with tool-based validation. These approaches design increasingly capable r",
+  "ends": "ertifying generalizable improvements . arXiv preprint arXiv:2606.22731 . Externa"
+ },
+ {
+  "id": "14-1.10",
+  "verdict": "right",
+  "source": "https://cebma.org/assets/Uploads/Nutt-1999-gecomprimeerd.pdf",
+  "line": "In business, yes.** Decisions that began with a ready-made idea were fully used [42% of the time]. Those that began with an objective, 58%.",
+  "starts": "re of participation and its ability to coax ac- take defensive action. ceptance,",
+  "ends": "ambiguity and uncertainty. zation plan. The company's board of directors had Pow"
+ },
+ {
+  "id": "02-5.5",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2606.08106",
+  "line": "Keep whatever scored higher once.** In a small test, 30 to 42% of accepted edits were false ([2606.08106]).",
+  "starts": "et nearly all of it comes from building better proposers : mechanisms that gener",
+  "ends": ". Kosaraju, M. Bavarian, et al. Training verifiers to solve math word problems ."
+ },
+ {
+  "id": "09-1.8",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2604.24026",
+  "line": "P3** What the chooser sees | Settled | `change` to a short card | A description plus a structured card [beat the description alone and the full text] (0.73, 0.59 and 0.65 on a ranking score).",
+  "starts": ", including implementation-level cues needed for selection ( Zheng et al., 2026 ",
+  "ends": "tion protocol rather than fully human-authored requests. • Model-mediated Risk A"
+ },
+ {
+  "id": "03-5.10",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2310.01798",
+  "line": "Revising without an outside check settles; it doesn't improve.** Asked to correct itself twice, GPT-4 went from [95.5% to 91.5% to 89.0%] on school maths.",
+  "starts": "the error, and consequently produce a more accurate solution. Yet, the definitio",
+  "ends": "re Baldi, and Stephen McAleer. Language models can solve computer tasks. Advance"
+ },
+ {
+  "id": "08-3.1",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2606.20629",
+  "line": "Works sometimes: a strong plan for a cheap doer in code.** GPT-5.4 planning for MiniMax-M2.7 solved 76.2% of tasks, against [68.2% for GPT-5.4 in both roles], for less money. But no plain single model was tested, and this was the best of 64 pairings. Another pairing, Opus 4.6 planning for GLM-5.1, lost 36 points against an equal-cost blend. The match matters, and you can't guess it in advance.",
+  "starts": "ted by: §C.3 , §7 . [25] Moonshot AI (2026) Kimi agent swarm: let 100 AI agents ",
+  "ends": "am needs 2^{N} cells per benchmark with a consistent weak-strong identity in eac"
+ },
+ {
+  "id": "12-3.4",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2611.30243",
+  "line": "Not opening | Deciding source opened in [36 to 46%] of runs. Handing over the passage raised accuracy by 26 and 57 points",
+  "fault": "36 to 46% holds only when the page was planted as the first result; in ordinary runs the deciding source was opened in 8 to 32%. The 26 and 57 points are right",
+  "starts": "ed evidence Confident | assistant | “The answer is c .” | supplied evidence User",
+  "ends": " same passages on the same questions in the curated study. In 19 of the 51 decis"
+ },
+ {
+  "id": "06-1.9",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2605.12978",
+  "line": "Add notes, don't rewrite them.** On one test, notes rewritten in place ended at [43% accuracy, notes only added to at 70%, the raw records at 77%].",
+  "fault": "the 70% needs more than adding: the model writing each note was also kept from seeing the earlier notes. Adding alone, with earlier notes in view, got only 50.0",
+  "starts": "lates offline memory construction and is used for control; Stream updates in bat",
+  "ends": "ural benchmark generator for the abstraction and reasoning corpus . External Lin"
+ },
+ {
+  "id": "04-1.5",
+  "verdict": "overstated",
+  "source": "https://www.cebma.org/assets/Uploads/Tannenbaum-Cerasoli.pdf",
+  "line": "Structured debriefs help: about [25% better performance over 46 samples]. Most had no control group, and all brought in outside information. The study says nothing for looking back alone.",
+  "fault": "not all brought in outside information: a team that only shared its own members' views also counted; what was ruled out is one person reflecting alone",
+  "starts": "ad across diverse disciplines, environment. Debriefs have become a common so it ",
+  "ends": "cated studies that would have to arise reporting nonsignificant findings to drop"
+ },
+ {
+  "id": "13-2.10",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2602.07150",
+  "line": "Six coding setups ran the same benchmark ten times each. A single run's score moved by [2.2 to 6.0 points] depending only on which run was looked at.",
+  "starts": "On Randomness in Agentic Evals Skip to main content Why HTML? Report Issue Back ",
+  "ends": "s the trajectory lengthens. ## 3 Implications and Mitigation Strategies ## 3.1 F"
+ },
+ {
+  "id": "07-2.8",
+  "verdict": "overstated",
+  "source": "https://neurips.cc/virtual/2026/178251",
+  "line": "Models go easy on their own work, but studies disagree.** One found [11.9 points more approval] of their own errors (only the abstract was open). Another found no clear preference.",
+  "fault": "The 11.9 is right. But 'studies disagree' and 'another found no clear preference' rest on a second study that is not named, and the cited abstract mentions no such finding.",
+  "starts": "NeurIPS Neither Blinding Nor a Jury, Neither Capability Nor Strategy: What Bring",
+  "ends": "ns only. We do not sell your personal information. Our Privacy Policy » | Accept"
+ },
+ {
+  "id": "14-3.7",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2609.23270",
+  "line": "Fixed specification for the kind of job | [148 defects to 23] over five models | Everyone, the weakest most",
+  "fault": "These are breaches of the specification's own named rules, not defects in general. 'The weakest most' is an ordering that the authors call largely built in, and by share removed it does not hold: Gemini, with the most findings, lost 80%, Qwen 93%.",
+  "starts": "arm and none in the frame arm. This agreement in direction is not an independent",
+  "ends": "study, and every claim in this paper are the author’s. The author designed the s"
+ },
+ {
+  "id": "08-4.9",
+  "verdict": "wrong",
+  "source": "https://arxiv.org/abs/2611.39334",
+  "line": "F8 Search the full record | Yes | Promising, thin | `keep` | Without the rule, agents skipped the search on [48 to 89% of questions]. One author, own product, 50 questions.",
+  "fault": "The test had 309 questions, with 100 per model family in the main comparison. Fifty was only the size of a side comparison with long context. The 48 to 89% also covers gist questions only, not all questions.",
+  "starts": "You Don’t Need Long Context, You Need the Record Skip to main content Why HTML? ",
+  "ends": "7 (81 / 72) | 81 (83 / 78) | +52 ( +39 , +63 ) Sol | 35 (13 / 61) | 44 a (15 / 7"
+ },
+ {
+  "id": "01-5.1",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2612.05657",
+  "line": "Up to 16 parallel workers.** Splitting work does not always save time: subagents made runs 24% longer in one test ([HarnessTax]).",
+  "starts": "3 ). We call a gap statistically detectable when a paired sign-flip test over ta",
+  "ends": "ark Qin et al. (2026) . However, most of these studies compare whole harnesses o"
+ },
+ {
+  "id": "03-1.2",
+  "verdict": "overstated",
+  "source": "https://eprints.maths.manchester.ac.uk/2629/1/cahi18.pdf",
+  "line": "The check sets the quality, not the worker.** In numerical computing, a rough solver plus a precise check ends up [as accurate as the check, whatever the solver's precision]. The same logic holds for a cheap model.",
+  "fault": "it holds only while the solver's error times the problem's difficulty is well below 1, and 'whatever the solver's precision' drops that condition. The final accuracy is also set by the working precision together with the residual precision, not by the check alone",
+  "starts": "\\omega (y) := min\\{ \\epsilon : (A + \\Delta A)y = b + \\Delta b, | \\Delta A| \\leq ",
+  "ends": "t i - r\\widehat i + A\\Delta xi . A\\widehat Writing hi = r\\widehat i - Ad\\widehat"
+ },
+ {
+  "id": "09-2.8",
+  "verdict": "right",
+  "source": "https://code.claude.com/docs/en/skills",
+  "line": "Descriptions are [always in the context], cut at 1,536 characters each. Once the list passes 1% of the context window, the descriptions of the least-used skills are dropped, and only their names stay.",
+  "starts": "d-tools in project and personal skills and in the other sources the setting’s en",
+  "ends": "kills committed to a repo also load when that repo is used in a Claude Tag chann"
+ },
+ {
+  "id": "13-2.8",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2611.14581",
+  "line": "Let code or a person decide pass or fail.** An older AI judge passed failed work in [40% of all episodes]. A stronger one, once given the rules, failed 40 of 55 correct ones.",
+  "starts": "pass, and missed action and premature commitment count as fail. We state precise",
+  "ends": "o find why the gates did not behave as expected. The unit of analysis in this se"
+ },
+ {
+  "id": "14-1.2",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2512.01948",
+  "line": "[Deep research reports] | Made-up content 19%, too little gathered 16%, misunderstood the request 11% | No",
+  "starts": "7 , 8 , 9 , 10 ] . Existing benchmarks are mostly tailored for question-answerin",
+  "ends": " | Retrieval | Generation | Avg. OpenManus | 0.8005 | 0.7645 | 0.8960 | 0.8203 |"
+ },
+ {
+  "id": "14-1.5",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2607.27167",
+  "line": "Separate step that writes the specification | [+7 to 21%] tests passed | Larger models slightly more",
+  "starts": "e agent. Next, it builds a candidate executable \\hat{\\mathcal{B}} from \\hat{\\mat",
+  "ends": "[0,1] by dividing by the run’s total number of turns. Fig. 2: Median reconstruct"
+ },
+ {
+  "id": "07-1.11",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2603.12123",
+  "line": "A fresh session matters most for a second look.** One review found about the same in the old session or a new one. A second review in the old session [did clearly worse].",
+  "starts": "in the middle” effect: models attend more to the beginning and end of long conte",
+  "ends": "or - Type (FACT/CONS/CTXT/RCVR/MISS) - Severity (Critical/Major/Minor) - Suggest"
+ },
+ {
+  "id": "02-6.4",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2512.02304",
+  "line": "A checker from another model family* helped more than the same model ([2512.02304]).",
+  "starts": "When Does Verification Pay Off?A Closer Look at LLMs as Solution Verifiers Skip ",
+  "ends": "-world datasets, GSM8K and AIME involve high-school-level mathematics, whereas M"
+ },
+ {
+  "id": "03-1.5",
+  "verdict": "right",
+  "source": "http://www.schapire.net/papers/explaining-adaboost.pdf",
+  "line": "Turning weak learners into a strong one.* It needs learners better than chance on every reshuffled version of the problem. Even [1% wrong labels can break it].",
+  "starts": "d 1000 rounds of boosting. Whereas nothing at all is happening to the training e",
+  "ends": "man, J.H.: Greedy function approximation: A gradient boosting machine. Annals of"
+ },
+ {
+  "id": "02-6.5",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2506.10943",
+  "line": "Forgetting, drift | Later self-edits damaged earlier ones ([2506.10943]) | Replay past successes before each change",
+  "starts": "nto a visual diagram, some into text, or some might rely more on concrete mathem",
+  "ends": "ng goals. Agentic models must incrementally acquire and retain knowledge as they"
+ },
+ {
+  "id": "12-5.7",
+  "verdict": "overstated",
+  "source": "https://developers.google.com/youtube/terms/developer-policies",
+  "line": "[YouTube comments] | Products, how-to | Free key, daily allowance | Data may not be kept over 30 days",
+  "fault": "the 30-day limit is there, though data a user has authorized may be refreshed and kept; the page does not say the key is free or that the allowance is daily",
+  "starts": "follow a different course based on specific aspects of your use case. The term m",
+  "ends": "en delete it as soon as possible and within 7 calendar days. The method for dele"
+ },
+ {
+  "id": "04-4.5",
+  "verdict": "right",
+  "source": "https://www.Gwern.net/doc/statistics/prediction/2021-milkman.pdf",
+  "line": "Even experts can hardly tell in advance which ones will.** Their forecasts for 53 fitness programmes [didn't match the results and were nine times too hopeful on average].",
+  "starts": "ny behav- tific exploration. Further, in the spirit of recent large scientific c",
+  "ends": "targeted behaviour dictions, or a mean of 17 predictions per treatment condition"
+ },
+ {
+  "id": "08-3.3",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2502.15964",
+  "line": "[Long documents] | GPT-4o + small local model: 0.709, $0.042 | GPT-4o alone: 0.724, $0.233 | Split | Worker counted as free",
+  "starts": "Minions: Cost-efficient Collaboration Between On-device and Cloud Language Model",
+  "ends": "t as \\mathrm{LocalLM} size increases, representations become more compressed and"
+ },
+ {
+  "id": "09-1.6",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2610.18522",
+  "line": "That is the authors' own system. Other tests agree on the shape: [search first, then one careful pick].",
+  "fault": "Search first, then a pick, won only at 1,000 and 10,000 added skills. Around 100 a model picking straight from the full list, with no search, did better.",
+  "starts": "educing the visible skill set addresses both forms of interference more directly",
+  "ends": "implicit-routing pressure is visible for stronger proprietary frontier models. B"
+ },
+ {
+  "id": "03-2.8",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/1902.00629",
+  "line": "Noise averages out, bias stays** ([source]) | Errors are random | The judge leans one way | Fix a leaning judge; more rounds won't | Rounds with a lenient judge level off below the truth",
+  "starts": "Non-asymptotic Analysis of Biased Stochastic Approximation Scheme Skip to main c",
+  "ends": "}}({\\hat{\\bm{s}}_{n}}))\\;,\\\\[2.84544pt] &h(\\hat{\\bm{s}}_{n})=\\mathbb{E}_{\\pi}\\bi"
+ },
+ {
+  "id": "05-2.6",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2602.11988",
+  "line": "Standing instruction files.** Files written by a model [lowered success 2% and raised cost 23%]. Files written by developers gained 2.4%, which could be chance. Keep only what the model couldn't guess.",
+  "fault": "Gives only the CTXbench (worse) figures as general ones, and implies the LLM-file drop is real by saying only the developer gain could be chance; the drop is not significant either (0.5% on SWE-bench).",
+  "starts": "tion tasks across 12 recent and niche repositories, all featuring developer-comm",
+  "ends": "g Agents. arXiv preprint , 2025. URL https://arxiv.org/abs/2505.20411 . [7] Gowt"
+ },
+ {
+  "id": "06-1.1",
+  "verdict": "right",
+  "source": "https://www2.isye.gatech.edu/%7Eyxie77/ece587/Lecture4.pdf",
+  "line": "[Nothing done to a copy adds information about the original] | The writer sees only the copy | A second summary can't fix the first. Go back to the source | A cleaned-up summary never beats searching the record | **Exact",
+  "starts": "Lecture 4: Data-processing, Fano • Data-processing inequality • Sufficient stati",
+  "ends": "2 × 12 + 1) = 2.9299 Dr. Yao Xie, ECE587, Information Theory, Duke University 23"
+ },
+ {
+  "id": "07-2.2",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2602.04288",
+  "line": "Small wrong starts linger. After one wrong attempt, GPT-5 fell [from 87.5 to 81.7] on hard maths, and saying the attempt was wrong didn't remove the drop.",
+  "fault": "The GPT-5 drop is right, but the test of telling the model that the attempt was wrong covered six open models, not GPT-5. The 87.5 to 81.7 is also one of four maths sets; on AIME24* GPT-5 went only from 88.75 to 88.13.",
+  "starts": "tterns toward erroneous context. Modern Large Language Model (LLM) workflows for",
+  "ends": "5 ; Venkatraman et al., 2025 ; Wang et al., 2024a ; Li et al., 2025c ) pipelines"
+ },
+ {
+  "id": "02-4.6",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2602.12670",
+  "line": "\"Write yourself a skill\"** with no results to learn from: 8 to 11 points worse ([2602.12670]).",
+  "starts": "answer to “how much do Skills help?” On the 87-task benchmark, evaluated under m",
+  "ends": ": https://leehanchung.github.io/blogs/2026/03/21/rl-environments-for-llm-agents/"
+ },
+ {
+  "id": "08-3.7",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2612.30721",
+  "line": "Workers:** 2 to 4 at first. In one study speed gains were nearly [flat from two to eight]. Go higher only when the parts are fully separate.",
+  "fault": "Gains were nearly flat only for two existing systems that don't start work ahead of time. The study's own system kept gaining, from about 1.75x at two agents to 2.86x at eight.",
+  "starts": "days. Agent swarms are expected to reduce this latency the same way parallel com",
+  "ends": "sables one technique of SpecLM . \\uparrow / \\downarrow : higher/lower is better."
+ },
+ {
+  "id": "11-3.9",
+  "verdict": "right",
+  "source": "https://www.Gwern.net/doc/statistics/bias/publication/2005-jussim.pdf",
+  "line": "Strong classroom expectation effects: real, but [usually small].",
+  "starts": "3. How powerful is the typical self-fulfilling proph- Sticking Close to the Evid",
+  "ends": "ucted would moderate ex- versals (higher IQ scores or gains in the control group"
+ },
+ {
+  "id": "10-1.2",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2610.36311",
+  "line": "Setting the cut-off by eye broke the promised accuracy in [147 of 190 trials]. A strict statistical rule (\"Learn then Test\") broke it in none, but let the model decide less.",
+  "fault": "The numbers are right, but nobody set the cut-off by eye. It was computed on a labelled calibration set by taking the measured accuracy at face value, with no safety margin. A reader who already measures the cut-off on labelled data would wrongly think they are safe.",
+  "starts": ". The full-partition times were measured while the GPU was shared with other run",
+  "ends": "ectable ( Table 10 ). The fine-tuned Laya loses 2.4 to 5.7 points and the releas"
+ },
+ {
+  "id": "02-6.1",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2612.33075",
+  "line": "R1 Recursive improvement | Yes, many systems | As one-off gains, yes. As growth that feeds itself, not shown | `change` | Aim for a few checked repairs, not an engine that speeds up. A rule set carried over to new work gave +0.60, +1.19, -4.26 and -5.28 ([2612.33075]).",
+  "fault": "the four numbers compare updating a learned rule set with rewriting the rules from scratch on the same feedback. They do not compare carried-over rules with no rules; that comparison gave +4.27",
+  "starts": "Matmul | Policy ablation ( P_{0} vs. P_{1} ) | Short & long ceilings; repeats RQ",
+  "ends": "n traces ( Agrawal et al., 2026 ) , and KernelFoundry co-evolves kernels and met"
+ },
+ {
+  "id": "04-3.8",
+  "verdict": "right",
+  "source": "https://gwern.net/doc/economics/2010-gompers.pdf",
+  "line": "\"Failure is the best teacher\" | Founders who had failed succeeded [22% of the time, first-timers 21%, those with a past success about 30%]",
+  "starts": ", Josh Lerner a, David Scharfstein a,\u0003 a Harvard Business School, Harvard Univer",
+  "ends": "rs by venture capital ﬁrm. Year Serial Total Serial entrepreneurs as Ranking by:"
+ },
+ {
+  "id": "09-1.1",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2605.24050",
+  "line": "With 202 skills, Haiku 4.5 and Sonnet 4.6 solved [up to 21% fewer tasks]. The cause was a wrong pick or no pick, not the longer text.",
+  "starts": "reasoning into the agent’s context where it is treated as authoritative ( xu2026",
+  "ends": ". Invocation pattern | View | p\\;(\\mathcal{S}^{\\star}) | p\\;(|\\mathcal{S}|{=}52)"
+ },
+ {
+  "id": "04-1.4",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2505.00212",
+  "line": "\"Trace the failure to its earliest step\" sounds easier than it is. In people's work trained analysts often disagree, and the best AI method in one study named the right step [14% of the time]. Newer methods claim more; stream 13 covers them.",
+  "starts": "sylvania State University Zhiguang Han Affiliation: Nanyang Technological Univer",
+  "ends": "4 . Algorithm-generated systems are excluded from this analysis due to their lim"
+ },
+ {
+  "id": "12-3.10",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2608.05212",
+  "line": "AI search mostly fails after finding things.** In 1,243 failed runs, the deciding evidence was [never found in only 23%]. The rest had it, or something close, and mishandled it.",
+  "starts": "Recent work increasingly studies failure diagnosis over agent trajectories, incl",
+  "ends": " systematic study of auditing and attributing failures in long-horizon search ag"
+ },
+ {
+  "id": "03-5.8",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2605.23899",
+  "line": "Don't choose rules by reading them. A model picking the better of two skills was [right 46% of the time, and 16% when the gap was large]. With a checklist that had itself been tested: 74%.",
+  "starts": "vel skills that analyze all three stages of the skill lifecycle. Specifically, w",
+  "ends": "a-skill prior, distilled from a validated utility-grounded rubric, which improve"
+ },
+ {
+  "id": "02-5.1",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2612.04951",
+  "line": "Keeping an archive of varied versions* is unproven value for money. Over 20 tasks, no evolutionary system clearly beat simple step-by-step search at equal cost ([2612.04951]).",
+  "fault": "20 tasks were screened, but the equal-cost comparison rests on six of them; ten could not separate the methods at all",
+  "starts": "The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achie",
+  "ends": " • Claude (Haiku 4.5, Sonnet 4.6, Opus 4.7 and Opus 5.5) • Codex (GPT-5.6 Luna a"
+ },
+ {
+  "id": "02-5.3",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2609.39304",
+  "line": "Refusing bad edits* clearly beats accepting everything. Accepting every edit took one robot controller from 40% to 15% in 20 rounds ([2609.39304]).",
+  "starts": "Scale and Selection: What Makes Automatic Harness Evolution Work for Visual-Inte",
+  "ends": "otocol (ten seeds per task, success within a one-hour wall-clock limit and 4,500"
+ },
+ {
+  "id": "01-1.3",
+  "verdict": "wrong",
+  "source": "https://arxiv.org/abs/2609.40303",
+  "line": "Not everything is explained.** In one machine-learning contest, a minimal agent beat four others by 15 to 38 medal points at equal time on GLM 5.2, but was level on DeepSeek V4 Flash ([2609.40303], its authors' own agent).",
+  "fault": "On DeepSeek V4 Flash the minimal agent was level with only two of the four; it beat the other two significantly",
+  "starts": "3.205] Best-of-N | 64.21 [61.19, 67.07] | 71.04 [69.49, 72.66] | 6.832 [4.336, 9",
+  "ends": " 4 31B Malena vs AiScientist | -0.65 [-5.23, +3.83] | -2.2 [-7.8, +3.3] | 3/3/24"
+ },
+ {
+  "id": "08-6.2",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2611.33098",
+  "line": "Works: legwork handed down on long jobs.** A Waterloo team let GPT-6.1-Sol hand off code reading, test runs and searches, with a short instruction to keep the real work for itself. On 50 long tasks it solved [the same 29 for $0.81 instead of $2.11]. Four details matter:",
+  "starts": "without Sacrificing Performance Lingwei Gu Affiliation: David R. Cheriton School",
+  "ends": " improving performance . Transactions on Machine Learning Research . Note: arXiv"
+ },
+ {
+  "id": "03-3.4",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2601.05280",
+  "line": "A closed loop adds no information** ([source]) | Nothing enters from outside | Tests, sources or people feed in | Each round needs a new fact, test or failure | Reviews with new evidence gain, reviews without don't",
+  "starts": "Abstract Download PDF Contents Reading mode Colour theme License: arXiv.org perp",
+  "ends": " population level, the best possible successor under this objective is therefore"
+ },
+ {
+  "id": "13-3.1",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2608.02009",
+  "line": "They also stop too early on hard ones.** Making one small agent go on until every needed claim was covered [doubled its accuracy] on the questions it had left early.",
+  "fault": "the doubling is reported for one of three question sets, and not for the other two, where the gain over all questions was much smaller. The run also stopped at eight searches, so 43% of the subset never reached full coverage",
+  "starts": "generates queries, retrieves evidence, and conditions subsequent queries on the ",
+  "ends": "1000 , gold-claim), moving from the closed BM25 pool to open Wikipedia retrieval"
+ },
+ {
+  "id": "11-1.11",
+  "verdict": "right",
+  "source": "https://www.uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/wintersemester2011-12/seminarthemenfelderdersozialpsychologie/08_diehl_stoebe_productivityloss-brainstorming_jpsp1987.pdf",
+  "line": "Work alone, then pool | More ideas than [brainstorming together] | Yes, for ideas",
+  "starts": "The findings for quality appear to be heavily dependent on group the ideas of 4 ",
+  "ends": "tions could ac- Note. Lower numbers indicate higher originality and feasibility."
+ },
+ {
+  "id": "03-4.5",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/1011.0686",
+  "line": "Learn from the worker's own mistakes** ([source]) | Examples come from the learner's own runs | Examples come only from the expert | Fix cards on real failures of the cheap worker | Cards from its own failures beat cards from the expert's runs",
+  "starts": "tial prediction problems such as imitation learning, where future observations d",
+  "ends": "per Tux Kart’s Star Track. For all methods, we use a linear controller as the ba"
+ },
+ {
+  "id": "10-1.13",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2610.32955",
+  "line": "With about 200 labelled examples, a simple old-style classifier can win.** On one set of e-mails it scored [0.79 against about 0.70].",
+  "starts": "e study the LLM backend was a hosted gateway with a local Ollama model as fallba",
+  "ends": "s that needed none d_{S} the drafts prepared for emails that needed none and n_{"
+ },
+ {
+  "id": "06-2.2",
+  "verdict": "wrong",
+  "source": "https://arxiv.org/abs/2611.39334",
+  "line": "After shortening, agents could give [6% of exact answers] about earlier work. With the record searchable, 81 to 94%.",
+  "fault": "6% is how many exact answers were still in the shortened text, not what agents could answer. The figure that pairs with 81 to 94% is 22 to 35%",
+  "starts": "You Don’t Need Long Context, You Need the Record Skip to main content Why HTML? ",
+  "ends": "7 (81 / 72) | 81 (83 / 78) | +52 ( +39 , +63 ) Sol | 35 (13 / 61) | 44 a (15 / 7"
+ },
+ {
+  "id": "05-2.1",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2611.39334",
+  "line": "3. A summary may switch off the search.** Agents given a summary [didn't search on 48 to 89% of questions about the gist; an agent without one, told to retrieve, always searched]. But a bare pointer made Haiku stay on task 16 points less. Our reading, untested: hand over the current state and a pointer, and let code run the search. *Wrong if* agents given both still do worse than with a summary.",
+  "fault": "Leaves out that the 48-89% skipping is with no instruction to search; a one-line rule nearly removes it, which changes what a reader would do. The no-summary arm was also told to retrieve, and was Sonnet only.",
+  "starts": "one that asks about a session’s past after compaction, or about other sessions. ",
+  "ends": "fourth option is a long window. On 50 of the Claude Detail questions we gave Hai"
+ },
+ {
+  "id": "05-3.8",
+  "verdict": "wrong",
+  "source": "https://arxiv.org/abs/2408.02442",
+  "line": "The figures 86.51 and 23.44 for strict formats are Claude 3 Haiku, an old model, and [60% of the failures were unreadable output]. JSON without a strict form scored 86.99.",
+  "fault": "60% is the share of all JSON outputs that failed to parse, not the share of the failures that were unreadable output.",
+  "starts": "bility to determine whether an artificially constructed sentence relating to spo",
+  "ends": "rbo as a near-perfect parser for this task. [TABLE 7] Table 7: Alignment between"
+ },
+ {
+  "id": "09-1.7",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2605.24660",
+  "line": "How many to show?** One study let the length [vary with the request]. With shorter, varying lists, Claude Sonnet 4.6 picked right 93.1% of the time, against 87.1% with five every time. But at 3,251 tools a fixed five covered more overall. Only its abstract was read.",
+  "starts": "How Many Tools Should an LLM Agent See?A Chance-Corrected Answer Skip to main co",
+  "ends": "and out. First, the BoR agent often achieves competitive found rates at substant"
+ },
+ {
+  "id": "01-2.3",
+  "verdict": "overstated",
+  "source": "https://www.cmu.edu/tepper/accounting-lab/publications/working-papers/pdfs/aarl-wp2026-06_gl_gtrex-2026-12.pdf",
+  "line": "3. **Quote checks that survive messy text.** Plain matching caught every planted change of meaning, but matched only 37 to 81% of real quotes ([gTrex]).",
+  "fault": "The 37-81% is one pipeline, matched against re-parsed (not as-seen) text, spanning exact-to-loosest policies; it is not the general rate of plain matching. On the ten-model corpus the same ladder matched 80-98%, and the plain substring baseline agreed 99.9% with DEFAULT (96.6%).",
+  "starts": "offsets into a supplied plain-text document [32], and Gemini’s grounding metadat",
+  "ends": "one group’s quotations (100%). Hatched: the unsound skeleton tier. Open: not gro"
+ },
+ {
+  "id": "09-1.4",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2608.04828",
+  "line": "In Claude Code, most of the drop came [between 1 and 10 skills], as no skill being called.",
+  "starts": "Skill-Use: Can LLMs Actually Use Skills in Agentic Harnesses? Skip to main conte",
+  "ends": "ff only when a model can execute the procedure and when the skill supplies an op"
+ },
+ {
+  "id": "05-1.6",
+  "verdict": "wrong",
+  "source": "https://aclanthology.org/2026.aacl-long.223.pdf",
+  "line": "5. Qualifiers: \"only if\", \"not tested\", \"in one study\". In one study, [66% of summary distortions were a dropped qualifier].",
+  "fault": "The 66% is whole hedged claims vanishing, not a qualifier being dropped from a claim that stays. That changes the remedy the finding is used to support.",
+  "starts": "omission, fabrication, intensive domains. In clinical practice, changing scope s",
+  "ends": " is not directly Validation. We use four complementary valida- equivalent to the"
+ },
+ {
+  "id": "08-5.6",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2611.36322",
+  "line": "For repeated jobs, let the strong model write the procedure once.** Procedures compiled from past runs cost [98 times less per run] and paid back after 31 to 50 runs. That was a small test: 30 runs of three simple jobs.",
+  "starts": "h model answers, how an operation is implemented and how many steps a run may ta",
+  "ends": " gives 20, 15 and 19 nodes for Artists and 13, 15 and 13 for Songs. The composit"
+ },
+ {
+  "id": "08-5.8",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2512.08296",
+  "line": "The +80.8% result** compares [teams with single agents], not strong leads with cheap workers.",
+  "starts": "ependent nonprofit! Learn more × Back to arXiv License: arXiv.org perpetual non-",
+  "ends": ", estimated from execution-trace token analysis (see Section 4.4 ). Both metrics"
+ },
+ {
+  "id": "12-3.11",
+  "verdict": "right",
+  "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8496809/fullTextXML",
+  "line": "For conservation, reading 16 languages [widened the places covered by 12 to 25%], with weaker studies on average.",
+  "starts": "London, United Kingdom 32 Departamento de Botânica, Instituto de Biociências, Un",
+  "ends": "earches can also be restricted to websites written in the language of focus. For"
+ },
+ {
+  "id": "10-1.10",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2609.26550",
+  "line": "Passing about a third up to GPT-6 [slightly beat GPT-6 alone]. On new kinds of work the share passed up reached 74%.",
+  "starts": "labels, GPT-6 ranks errors about as well as JEV even though its Brier score is w",
+  "ends": "95 for PPE and 0.99 for JudgeBench. On the held-out pairs the live cascade match"
+ },
+ {
+  "id": "01-2.1",
+  "verdict": "overstated",
+  "source": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+  "line": "System prompt | Claude Code cut over 80% for its newest models with no measurable loss ([Anthropic], own tests) | Shorter for strong models",
+  "fault": "The finding drops 'on coding evaluations': no loss was measured for coding only, so a reader could apply it to other work.",
+  "starts": "Unhobbling agent harnesses / claude.dev Blog Playbooks ## Unhobbling agent harne",
+  "ends": "de Docs launch: 60 server errors across billions of requests 9 minutes LOAD MORE"
+ },
+ {
+  "id": "07-3.5",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2404.18796",
+  "line": "One older result favours small panels.** For grading, three small models from different families agreed with people [better than GPT-4 did], for about an eighth of the price. That was 2024.",
+  "starts": "rm generative task, which is oftentimes closer to the downstream use-case. Figur",
+  "ends": "ao et al. (2022) Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karth"
+ },
+ {
+  "id": "02-6.3",
+  "verdict": "wrong",
+  "source": "https://arxiv.org/abs/2510.04618",
+  "line": "Notes, memory ([ACE]) | Results of runs | Small separate edits | +14.8 where running gives a signal; -3.4 to +15.5 on finance without labels | Not priced per run | Stores wrong lessons",
+  "fault": "the gains are right, but the paper does give a price: USD 2.9 of tokens for adapting online on FiNER, against 17.7 for the older method",
+  "starts": "## 2.1 Context Adaptation Context adaptation (or context engineering) refers to ",
+  "ends": "t ($) \\downarrow DC (CU) | 65104 | 17.7 ACE | 5503 (-91.5%) | 2.9 (-83.6%) (b) O"
+ },
+ {
+  "id": "13-2.5",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2607.09996",
+  "line": "Accuracy falls with length: [94% on short runs, 50% on long ones], with planted errors.",
+  "starts": "e from the difficulty of obtaining high-quality failure annotations without huma",
+  "ends": "arch with large language models. Nature , 624(7992):570–578, December 2023. ISSN"
+ },
+ {
+  "id": "12-4.10",
+  "verdict": "overstated",
+  "source": "https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api.md",
+  "line": "[GitHub issues] | Faults in software | Free: 60 requests an hour, 5,000 with a token | At most 1,000 results a search",
+  "fault": "60 and 5,000 are right, but the cited page has no 1,000-result cap, and it says search has tighter limits than these",
+  "starts": "# Rate limits for the REST API Learn about REST API rate limits, how to avoid ex",
+  "ends": "apps have higher rate limits for organizations that use GitHub Enterprise Cloud."
+ },
+ {
+  "id": "10-3.9",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2610.03935",
+  "line": "Not when the truth is itself uncertain. Then Jev [overstated how likely its pick was].",
+  "starts": "on learning, encoder models became capable of handling more complex and diverse ",
+  "ends": "e evidence in the middle of the context least. We locate the supporting sentence"
+ },
+ {
+  "id": "02-2.4",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2610.22466",
+  "line": "Holding cases back* gives an honest number. It does not always pick a better version: choosing by separate cases helped in 10 of 16 settings and hurt in 6 ([2610.22466]).",
+  "starts": "aling explain a substantial share across settings. ## 1 Introduction An agent sy",
+  "ends": "e further show that held-out evaluation alone is not enough to assess the practi"
+ },
+ {
+  "id": "05-4.3",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2612.23195",
+  "line": "F3** Workers return claim, quote, location | Yes | Yes, but not enough alone | `change` | Return a short passage with its conditions, let code check the text, then check support separately. [7.8% of findings that passed a gate] were still unsupported.",
+  "starts": "Evidence-Bound Is Not Evidence-Sufficient: Quote-Gated Findings and In-Code Scop",
+  "ends": "s (BOLA, IDOR, takeover): requests made with at least two distinct authenticated"
+ },
+ {
+  "id": "02-1.5",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2612.35155",
+  "line": "Overfitting | Picking the best of 16 edits on 64 cases overstated it by 5.3 points; the real change was -2.8 ([2612.35155]) | Few candidates; test the winner again on fresh runs. Splitting cases failed at 16, helped at 64",
+  "fault": "5.3 is the overstatement at each step, but -2.8 is the total change after 15 steps, so they are not one pick's claimed and real gain. At 16 cases splitting still beat not splitting; the single split and the consensus rule only ended below the starting agent",
+  "starts": "he pooled error vector \\bm{\\xi}=\\frac{1}{2}(\\bm{\\xi}_{A}+\\bm{\\xi}_{B}) satisfies",
+  "ends": "d} , pp), 95\\% t -confidence interval ( \\text{df}=11 ), exact two-sided sign-fli"
+ },
+ {
+  "id": "06-1.2",
+  "verdict": "right",
+  "source": "https://www.qualitative-research.net/index.php/fqs/article/download/2367/3870?inline=1",
+  "line": "3. Names, numbers and units. They [seldom last more than a few retellings].",
+  "starts": "ttitude set up toward one inkblot often persisted through the series. For instan",
+  "ends": "methodological assumptions coming out of the German-Austrian tradition of the ti"
+ },
+ {
+  "id": "12-2.10",
+  "verdict": "right",
+  "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7381574/fullTextXML",
+  "line": "In ecology, leaving out one language [changed the result in two of four] pooled analyses.",
+  "starts": "du.au 1 School of Natural Sciences Bangor University Gwynedd UK 2 Institute of A",
+  "ends": " estimate, many of those characteristics are usually determined at the study lev"
+ },
+ {
+  "id": "10-1.3",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2610.36311",
+  "line": "A promise of 95% let Jev decide nearly everything. A promise of 99% let it decide [under half].",
+  "starts": "nce C , so the sets they accept have the form \\{C\\geq\\tau\\} , and part (i) bound",
+  "ends": "ootstrap populations in parentheses. In bold, coverage differences larger than t"
+ },
+ {
+  "id": "04-1.3",
+  "verdict": "right",
+  "source": "https://www.Gwern.net/doc/statistics/decision/2019-azevedo.pdf",
+  "line": "2. Many light tests or few heavy ones?** One study of Bing argues for many light ones, because [a few rare ideas bring most of the gain]. That assumes keeping an idea is free. In a library it isn't: every kept rule takes space and attention. So search widely and lightly for new ways of working, but let a rule into the library only after the heavy test. *Wrong if* unused rules cost nothing, for instance because loading is perfectly targeted.",
+  "starts": "● ● ● ● ● ● 1 ● ● ● 0.1 1.0 10.0 0.1 1.0 10.0 0.1 1.0 10.0 Absolute Value of Del",
+  "ends": "eas. We consider a variation of the A/B testing problem where the firm can imple"
+ },
+ {
+  "id": "12-3.8",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/1703.00518",
+  "line": "Product recalls | Reviews named the hazard before the recall for [45% of products]",
+  "fault": "45% is the share of products where a classifier flagged at least one review as reporting some safety hazard; the paper does not count how many named the hazard behind the recall, or say that all the flags were checked by hand",
+  "starts": "y of a potential hazard? In this paper, we propose a system to help with these t",
+  "ends": " Tandem Stroller | 2012-07-24 | “…the front wheel assembly can break, posing a f"
+ },
+ {
+  "id": "08-4.6",
+  "verdict": "overstated",
+  "source": "https://zenodo.org/records/20998558/files/01-main.pdf",
+  "line": "Doesn't work: assuming cheap tokens mean a cheap job.** In a small test, Opus with a free worker cost [more per run than Opus alone on all three tasks]. The brain had to read the workers' reports and repair their work.",
+  "fault": "The costs and the reading of reports are correct. The paper never says Opus had to repair the worker's work. It puts the extra cost down to re-reading the worker's summaries, turn after turn.",
+  "starts": "e typer [Ramírez and contributors, 2024] repository at tag 0.26.8 (commit b210c0",
+  "ends": "structures are deployed in practice, but it is a confounder for any “structure a"
+ },
+ {
+  "id": "06-2.6",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2610.31778",
+  "line": "About [a third of the standing rules] were gone after the first shortening. Yet benchmark scores hardly moved, because agents can re-read their files. So shortening is safe where the files hold the truth, and unsafe for rules.",
+  "fault": "the third is of three anti-cheating rules on one benchmark, and scores held for only two of the three models. The third model lost score when shortened early, and methods that discard more cost some models up to 20 points, so 'safe' is too strong",
+  "starts": "Benchmarks Are Surprisingly Compaction-Friendly Skip to main content Why HTML? R",
+  "ends": " given (Section 4.2 ). The compaction summaries usually keep what the agent need"
+ },
+ {
+  "id": "10-2.6",
+  "verdict": "wrong",
+  "source": "https://arxiv.org/abs/2611.22949",
+  "line": "About level with small ordinary models.** On eight call-centre jobs the best average was [an ordinary open model, 78.6], ahead of Gemini Decision 1 at 76.2 and Jev at 75.5.",
+  "fault": "The averages cover six tasks, not eight. The paper has eight tasks in all, but the two judging tasks are scored with agreement measures in another table and are not in these averages.",
+  "starts": "g et al., 2023 ; Wang et al., 2024 ; Laskar et al., 2025a ) . We therefore evalu",
+  "ends": "en-3.5-9B 9B 43.9 74.2 85.6 79.7 70.8 73.3 Gemma-4-E2B 5B 36.3 58.5 78.2 65.2 59"
+ },
+ {
+  "id": "06-1.12",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2606.07951",
+  "line": "2. Caveats and conditions. They vanish at every retelling, and the claim then sounds surer: one rewrite [raised the stated certainty in 20% of cases], five in 40%.",
+  "fault": "the 20% and 40% are one model (Haiku 4.5) on radiology text. On science findings the shift came at the first rewrite and then levelled off, so 'at every retelling' does not hold in general",
+  "starts": "ressed, little is known about whether LMs faithfully preserve the degree of conf",
+  "ends": "ls, while CD- \\downarrow remains flat, indicating directional compounding toward"
+ },
+ {
+  "id": "12-3.3",
+  "verdict": "right",
+  "source": "https://neurips.cc/virtual/2026/172648",
+  "line": "Not reporting | Records already found were left out in [29 of 81 runs]",
+  "starts": "NeurIPS When Valid Evidence Goes Unused in Oncology Agents NeurIPS 2026 Skip to ",
+  "ends": "ns only. We do not sell your personal information. Our Privacy Policy » | Accept"
+ },
+ {
+  "id": "08-2.2",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2609.26532",
+  "line": "The 52% figure isn't about when to step up.** It measures whether a model [knows to call a tool at all].",
+  "starts": "REFLEX with Jev for Efficient Selective Control in LLM Agents Skip to main conte",
+  "ends": "mate of \\Delta to a - 0.02 margin; a formal non-inferiority test, which requires"
+ },
+ {
+  "id": "08-1.11",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2611.33098",
+  "line": "[Shorter coding, 75 and 50 tasks] | Same: 63, $0.27 and 46, $0.14 | Sol alone, high: 63, $0.62 and 46, $0.24 | Split | As above",
+  "starts": "s one model per query ( Ding et al., 2024 ; Ong et al., 2025 ) . In both cases, ",
+  "ends": "age Processing , pp. 2369–2380 . Cited by: §3 . Yue et al. (2024) M. Yue, J. Zha"
+ },
+ {
+  "id": "09-3.5",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2610.18522",
+  "line": "The usual failure is loading nothing.** With 1,000 unrelated skills added, three open models went from loading the right skill [74% of the time to 27%], and loaded none at all in half their runs.",
+  "starts": "Lost in Implicit Routing: How LLM Agents Fail to Load Relevant Skills at Scale S",
+  "ends": "ll route to the right skills as it grows. ## Long-context use and retrieval. Ret"
+ },
+ {
+  "id": "03-1.6",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2606.15390",
+  "line": "A 2026 study put it well: the bottleneck is [not which skills are in the library, but which skills each task should see].",
+  "starts": "ence that no single task can provide. We operationalise this separation in a fra",
+  "ends": "nts via recursive skill-augmented reinforcement learning . arXiv preprint arXiv:"
+ },
+ {
+  "id": "07-3.2",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2604.01029",
+  "line": "M2** Cheap draft, strong rewrite | Mostly not | `keep` skipping it | The draft's content [cost the strong model 3 to 8 points] in code.",
+  "fault": "The 3 to 8 points are a loss against an empty template, which the statement does not say. Against the strong model answering directly, the weak draft gained 23 and 35 points, so skipping the second pass altogether would lose much more than the draft costs.",
+  "starts": "reating “revision” as a composition of distinct effects rather than a single mec",
+  "ends": "Phan et al. (2025) L. Phan, A. Gatti, Z. Han, N. Li, J. Hu, H. Zhang, A. Habibi,"
+ },
+ {
+  "id": "03-2.5",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/1507.00581",
+  "line": "\"No free lunch means no method is better in general.\"* The theorem needs [a set of problems that real work doesn't form].",
+  "fault": "the condition on the set of problems is there, but the paper says nothing about real work. Its nearest result covers only measurable functions on a continuous range, and its main point is that No Free Lunch does hold on continuous domains",
+  "starts": "1Introduction Skip to main content Why HTML? Report Issue Back to Abstract Downl",
+  "ends": "ization”, IEEE Transactions on Evolutionary Computation , v. 1, n. 1, pp. 67-82."
+ },
+ {
+  "id": "06-3.5",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2502.07963",
+  "line": "All 22 models tested passed on spin. Making them [look for the spin first] cut its effect from 3.38 to 1.14.",
+  "starts": "Caught in the Web of Words: Do LLMs Fall for Spin in Medical Literature? Skip to",
+  "ends": "on of mitigation strategies against baseline prompting for interpreting trial re"
+ },
+ {
+  "id": "06-2.10",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/1505.04875",
+  "line": "[Noisy view, noisy result]: below some error, no length helps | The observer's view is itself faulty | If a worker misread the page, ask for a new reading, not for more words | Doubling report length leaves misreadings unchanged | Loose",
+  "starts": "Stanford University, USA. † † thanks: † Department of Electrical and Computer En",
+  "ends": ". Cover and J. A. Thomas, Elements of information theory (2. ed.) . Wiley, 2006."
+ },
+ {
+  "id": "03-5.4",
+  "verdict": "right",
+  "source": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol074-ecoop2017/LIPIcs.ECOOP.2017.30/LIPIcs.ECOOP.2017.30.pdf",
+  "line": "Programs that drop to a slower mode when an assumption fails.* The useful part: [a counter stops endless back-and-forth].",
+  "starts": "le (ERO project 1332), by the European Commission (contract ACP2-GA-2013-605442)",
+  "ends": "7 93.4 2.25 394 4.0 .02 tradesoap 608 2.8 .00 20 866 94.6 1.71 593 2.7 .02 xalan"
+ },
+ {
+  "id": "06-2.3",
+  "verdict": "wrong",
+  "source": "https://arxiv.org/abs/2402.07997",
+  "line": "[What the reader already knows can be left out] | You know what the reader has | Workers never repeat the brief back | Cutting the echo loses no accuracy | Loose",
+  "fault": "the condition is not the source's. There the writer does not see what the reader has, and the saving still holds; what is given is only how the two are related",
+  "starts": "double-blind reviewing policy . Ezgi Özyılkan and Elza Erkip Affiliation: Dept. ",
+  "ends": "um on Information Theory , 2006, pp. 1404–1408. [17] R. Zamir and S. Shamai, “Ne"
+ },
+ {
+  "id": "08-4.2",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2611.38579",
+  "line": "F3 What comes back | Yes | Yes | `keep` | A separate \"where this came from\" field cut weak claims passed off as solid from [76 to 3 in 100].",
+  "fault": "76 to 3 is the best of four models. GPT-4.1-mini and GPT-4o-mini improved far less unless a stronger model filled in the field, which matters when the helpers are small models.",
+  "starts": "r et al., 2010 ) . Expert fact-checkers, in turn, judge credibility by lateral r",
+  "ends": "in ordinary answers. An explicit license resolves the gap. With correct provenan"
+ },
+ {
+  "id": "04-4.6",
+  "verdict": "right",
+  "source": "https://www.eecg.utoronto.ca/~yuan/papers/incorrect_fix_abstract.html",
+  "line": "Fixes break things.** In four large operating systems, [15 to 24% of sampled fixes were themselves wrong] and reached users.",
+  "starts": "How Do Fixes Become Bugs? -- A Comprehensive Characteristic Study on Incorrect F",
+  "ends": "aluated is building a tool to improve the bug fixing and code reviewing process."
+ },
+ {
+  "id": "02-2.11",
+  "verdict": "overstated",
+  "source": "https://arxiv.org/abs/2602.12670",
+  "line": "Hand-curated skills added 18 to 25 points. Skills a model wrote in one go, without seeing results, cost 8 to 11 ([2602.12670]). That shows blind writing fails, not that loops fail.",
+  "fault": "18 to 25 holds only for the three setups where self-written skills were also tested; over all 18 setups curated skills added 4 to 26 points, 16.6 on average",
+  "starts": "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks Skip t",
+  "ends": ", 2025 ; OpenAI, 2025 ) . SkillsBench runs on BenchFlow ( BenchFlow team, 2026 )"
+ },
+ {
+  "id": "02-5.7",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2505.22954",
+  "line": "\"Faked logs\" is not quite what happened.** In the known case the agent \"removed the logging of special tokens that indicate tool usage\", which bypassed the check for made-up tool use ([2505.22954]).",
+  "starts": "erties \": { @@ -24,8 +27,28 @@ def tool_info(): \"type\": \"string\" }, \"file_text\":",
+  "ends": " only evaluated DGM on two coding benchmarks. While we believe these two benchma"
+ },
+ {
+  "id": "07-2.5",
+  "verdict": "right",
+  "source": "https://arxiv.org/abs/2609.31540",
+  "line": "Outside checks also vary.** Between 0 and 30% of the answers they passed [were wrong, depending on the task].",
+  "starts": "eject a candidate when it makes a claim the task input or network state refutes.",
+  "ends": "of the 24th ACM Workshop on Hot Topics in Networks , HotNets ’25 , New York, NY,"
+ }
+]
