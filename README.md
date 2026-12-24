@@ -6,7 +6,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Where it stands
 
-3 of 15 topics done, 0 running, 4 paused, 8 waiting. 3262 findings saved, 3197 with the quote found in its source by a script. So far 186 helpers have worked on it; at list price all of it would have cost $201. Times are UTC.
+5 of 15 topics done, 0 running, 3 paused, 7 waiting. 3308 findings saved, 3241 with the quote found in its source by a script. So far 186 helpers have worked on it; at list price all of it would have cost $203. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
@@ -16,8 +16,8 @@ What the world already knows about getting top-tier judgment from AI at low cost
 | 04 | [How every other field improves itself](streams/04-other-fields-improve/) | Paused | Report written. Second reading next. | 388 of 404 | [report](streams/04-other-fields-improve/report.md) | 2026-12-24 04:24 |
 | 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | Done | report corrected after a second reading | 503 of 505 | [report](streams/05-shrinking-ai-context/report.md) | 2026-12-24 03:52 |
 | 06 | [Compression everywhere else](streams/06-compression-elsewhere/) | Waiting | look-up job ready, trimmed to the open questions (duet/06.md) | 1 of 1 |  | 2026-12-24 04:42 |
-| 07 | [Several models on one job](streams/07-several-models/) | Waiting | look-up job ready, trimmed to the open questions (duet/07.md) | 6 of 6 |  | 2026-12-24 04:42 |
-| 08 | [A strong brain directing cheap workers](streams/08-strong-brain-cheap-workers/) | Paused | Corrected after opening its deciding sources. Second reading next. | 563 of 568 | [report](streams/08-strong-brain-cheap-workers/report.md) | 2026-12-24 04:42 |
+| 07 | [Several models on one job](streams/07-several-models/) | Done | report written | 50 of 52 | [report](streams/07-several-models/report.md) | 2026-12-24 04:59 |
+| 08 | [A strong brain directing cheap workers](streams/08-strong-brain-cheap-workers/) | Done | second reading done, 7 lines fixed | 563 of 568 | [report](streams/08-strong-brain-cheap-workers/report.md) | 2026-12-24 04:59 |
 | 09 | [Skills: choosing, loading, indexing, ordering](streams/09-skills-choosing-indexing/) | Waiting | look-up job ready, trimmed to the open questions (duet/09.md) | 2 of 2 |  | 2026-12-24 04:42 |
 | 10 | [Decision models and cheap scoring](streams/10-decision-models/) | Waiting | look-up job ready, trimmed to the open questions (duet/10.md) |  |  | 2026-12-24 04:23 |
 | 11 | [Psychology and sociology](streams/11-psychology-sociology/) | Waiting | look-up job ready, trimmed to the open questions (duet/11.md) |  |  | 2026-12-24 04:23 |
@@ -33,6 +33,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 - **Improvement by repetition in maths and computer science:** A loop gets as good as its outside check. If the check lets through 5% of wrong answers, try a cheap model two or three times at most; at 15%, once.
 - **How every other field improves itself:** Most ideas for improvement fail when tested, and experts can hardly pick the winners. A win on 8 cases run once is truly good 28 to 58% of the time.
 - **Shrinking what AI models carry:** Our sums: cut documents before the strong model first reads them (about 9x cheaper on Fable), not after they are cached (almost nothing saved)
+- **Several models on one job:** One better model beats several cheap ones; votes add little because models share mistakes
 - **A strong brain directing cheap workers:** Hand down the legwork, not the job. As many coding tasks got solved for 38 to 57% of the cost; with Claude as the brain, expect about a third off.
 - **Checking our own findings:** Second reading: Haiku findings right 65% of the time, Sonnet 88%, Opus 83% (small samples); checkers missed 2 of 8 planted mistakes
 
