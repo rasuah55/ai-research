@@ -2,18 +2,18 @@
  "parts": {
   "333b64": {
    "lead": {
-    "turns": 649,
+    "turns": 655,
     "start_tokens": 80635,
     "largest": 367008,
-    "fresh": 1376,
-    "written": 8157458,
-    "reread": 154780405,
-    "out": 1692832,
+    "fresh": 1388,
+    "written": 8171562,
+    "reread": 156096504,
+    "out": 1695424,
     "searches": 27,
-    "tool_calls": 1339,
-    "usd": 130.3479,
+    "tool_calls": 1346,
+    "usd": 130.7758,
     "model": "opus",
-    "minutes": 1855.9
+    "minutes": 1860.0
    },
    "helpers": [
     {
@@ -51,18 +51,18 @@
     {
      "job": "Check three blind sessions' logs",
      "kind": "general-purpose",
-     "turns": 1,
+     "turns": 7,
      "start_tokens": 62291,
-     "largest": 62291,
-     "fresh": 2,
-     "written": 62289,
-     "reread": 0,
-     "out": 544,
+     "largest": 92016,
+     "fresh": 14,
+     "written": 92014,
+     "reread": 461532,
+     "out": 7155,
      "searches": 0,
-     "tool_calls": 3,
-     "usd": 0.0081,
+     "tool_calls": 11,
+     "usd": 0.0197,
      "model": "haiku",
-     "minutes": 1.9
+     "minutes": 2.6
     },
     {
      "job": "Break the workflow",
@@ -209,6 +209,22 @@
      "minutes": 19.1
     },
     {
+     "job": "See how one session listed its environment",
+     "kind": "general-purpose",
+     "turns": 6,
+     "start_tokens": 62166,
+     "largest": 70561,
+     "fresh": 12,
+     "written": 23643,
+     "reread": 380167,
+     "out": 2716,
+     "searches": 0,
+     "tool_calls": 6,
+     "usd": 0.0081,
+     "model": "haiku",
+     "minutes": 3.2
+    },
+    {
      "job": "Cut the workflow down",
      "kind": "general-purpose",
      "turns": 4,
@@ -291,12 +307,12 @@
    ]
   }
  },
- "usd_total": 142.73,
- "helpers_total": 17,
+ "usd_total": 143.17,
+ "helpers_total": 18,
  "usd_by_model": {
-  "opus": 141.43,
-  "haiku": 0.37,
+  "opus": 141.86,
+  "haiku": 0.39,
   "sonnet": 0.93
  },
- "usd_lead": 130.35
+ "usd_lead": 130.78
 }

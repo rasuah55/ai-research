@@ -35,10 +35,11 @@
    "proof": "Three questions, two answers each, made apart. All six are filed word for word"
   },
   "4": {
-   "is": "on"
+   "is": "done",
+   "proof": "Each pair compared and attacked, three cards written, conflicts named, the whole updated and its script run in Claude Code"
   },
   "5": {
-   "is": "no"
+   "is": "on"
   },
   "6": {
    "is": "no"
@@ -192,6 +193,17 @@
    "id": "S14",
    "step": "4",
    "role": "analyst",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
+   "is": "in",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S15",
+   "step": "5",
+   "role": "gatekeeper",
    "model": "opus",
    "gap": null,
    "pass": 1,
@@ -405,6 +417,22 @@
   [
    "2026-12-24 19:42",
    "S14 opened: analyst, opus"
+  ],
+  [
+   "2026-12-24 19:46",
+   "S14 handed in"
+  ],
+  [
+   "2026-12-24 19:46",
+   "Step 4 done: Each pair compared and attacked, three cards written, conflicts named, the whole updated and its script run in Claude Code"
+  ],
+  [
+   "2026-12-24 19:46",
+   "Step 5 started: Check the whole"
+  ],
+  [
+   "2026-12-24 19:46",
+   "S15 opened: gatekeeper, opus"
   ]
  ]
 }
