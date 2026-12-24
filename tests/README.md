@@ -32,3 +32,13 @@ If every Sonnet and Opus run disagrees with our answer key on a claim, the passa
 1. A question flips if five runs of the same model are not all right or all wrong. If more than a fifth of the questions flip, comparisons with one run per case stop.
 2. The retry formula from [report 03](../streams/03-repetition-maths-cs/report.md) gets only the share right and how strongly two tries go together. It predicts how often a fourth try is right after three wrong ones. If it misses by more than 5 points, it is dropped.
 3. If fewer than ten questions have three or more wrong answers, the set is too small to judge the formula. Then Haiku alone gets a second set of harder questions, made by script.
+
+## Added after the first results
+
+These change no pass mark.
+
+- **Whole text instead of the passage (test 1).** The same 100 claims, each against about 15,000 tokens of its source. In real use nobody cuts the passage out first.
+- **Does Haiku catch its own mistakes? (test 2).** Real wrong answers by Haiku at low effort go back to Haiku as "proposed answers", mixed with right ones. Written down before it was run.
+- **Second question set (test 2).** It ran as planned, because only 7 of the 40 questions had three or more wrong answers. The second set had 5 such questions, so the formula is judged on both sets together: 12 questions. High effort was asked only about the questions that low effort got wrong. A third set, sums over whole tables, was tried on 40 questions. Haiku got 96% right, so it was dropped.
+- **Two wrong keys (test 1).** Both among the practice claims, see `wrong_keys.json`. They were left out when Opus repaired its checklists. The score doesn't change.
+- **Money.** Test 1 may use $5 instead of $4, test 2 $9 instead of $10. Together they still stop at $14.

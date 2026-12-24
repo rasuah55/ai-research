@@ -7,13 +7,14 @@ OUT = set(json.load(open(f"{HERE}/wrong_keys.json"))) if os.path.exists(f"{HERE}
 got = collections.defaultdict(dict); usd = collections.Counter(); odd = 0
 for r in rows:
     got[r["arm"], r["item"]][r["run"]] = v = verdict(r["answer"]); usd[r["arm"]] += r["usd"]; odd += v is None
-arms = [a for a in ("plain-low", "plain-high", "list1", "list2", "list3", "fixed1", "fixed2", "fixed3", "sonnet-low", "opus-low") if any(k[0] == a for k in got)]
+full = lambda a: all(got.get((a, i + s)) for i, x in items.items() if x["set"] == "score" for s in ("-right", "-wrong"))
+arms = [a for a in ("plain-low", "plain-high", "list1", "list2", "list3", "fixed1", "fixed2", "fixed3", "sonnet-low", "opus-low", "whole-low", "whole-high") if full(a)]
 
 
 def rejects(arm, item, how="mean"):
     """Share of runs that reject the claim. A checklist rejects when one line gets a no."""
     v = list(got[arm, item].values())
-    if arm[:4] in ("list", "fixe"): return float(not all(v))
+    if arm[:4] in ("list", "fixe"): return float(sum(not x for x in v) >= {"two": 2, "three": 3}.get(how, 1))
     no = [not x for x in v]
     return {"mean": sum(no) / len(no), "any": float(any(no)), "most": float(sum(no) * 2 > len(no)), "all": float(all(no))}[how]
 
@@ -39,15 +40,22 @@ for a in arms: line(a, [a])
 for g in ("list", "fixed"):
     if g + "3" in arms: line(f"{g}s, average of three", [g + n for n in "123"])
 print()
-for a in ("plain-low", "plain-high", "sonnet-low"):
+for a in ("plain-low", "plain-high", "whole-low", "whole-high", "sonnet-low"):
     if a in arms and len(got[a, test[0] + "-right"]) >= 3: line(a + ", any of 3 no", [a], "any", 3); line(a + ", 2 of 3 no", [a], "most", 3); line(a + ", all 3 no", [a], "all", 3)
+for g in ("list", "fixed"):
+    if g + "3" in arms: line(f"{g}s, two lines say no", [g + n for n in "123"], "two"); line(f"{g}s, three lines say no", [g + n for n in "123"], "three")
 if "fixed3" in arms:
     gain = lambda s: score(["fixed1", "fixed2", "fixed3"], s)[2] - score(["plain-low"], s)[2]; print(f"\nRepaired checklist minus plain question, claims judged right: {gain(test):+.1f} points (90% range {spread(gain, test)}). Mark: +10")
 print("\nThe same claim asked again: share of claims where the runs don't all agree")
-for a in ("plain-low", "plain-high", "sonnet-low", "opus-low"):
+for a in ("plain-low", "plain-high", "whole-low", "whole-high", "sonnet-low", "opus-low"):
     if a in arms: v = [set(got[a, i + s].values()) for i in items for s in ("-right", "-wrong")]; print(f"   {a:12s} {100 * sum(len(x) > 1 for x in v) / len(v):.0f}% of 100 claims")
 if "opus-low" in arms:
     print("\nEvery Sonnet and Opus run disagrees with our key (to be read again):"); [print("  ", i + s) for i in items for s in ("-right", "-wrong") if {(not v) for a in ("sonnet-low", "opus-low") for v in got[a, i + s].values()} == {s == "-right"}]
+if "--lines" in sys.argv:
+    L = json.load(open(f"{HERE}/checklists.json")); print("\nEach checklist line: how often it says no to a correct claim, and to a faulty one")
+    for a in L:
+        if a in arms:
+            for k, t in enumerate(L[a], 1): print(f"   {a} line {k}: {100 * sum(got[a, i + '-right'][k] is False for i in test) / len(test):3.0f}% {100 * sum(got[a, i + '-wrong'][k] is False for i in test) / len(test):4.0f}%   {t[:110]}")
 if "--detail" in sys.argv:
     print("\nWhat plain-low (three runs), plain-high, the repaired lists, Sonnet and Opus missed or wrongly rejected, share of runs")
     for i in test:
