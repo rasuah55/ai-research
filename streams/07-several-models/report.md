@@ -6,14 +6,14 @@
 - **Votes add little because models make the same mistakes.** Nine AI judges were worth [about two independent votes](https://arxiv.org/abs/2605.29800), and the best single judge did as well as all nine.
 - **Trying cheap first works if something reliable says when to step up.** Haiku 4.5 marked school maths talks and sent only 7% of decisions to Opus 4.6, for [about 76% less money and no clear loss](https://arxiv.org/abs/2604.19781). The same method lost accuracy with another small model.
 - **Review once, in a fresh session, and don't let the reviewer rewrite.** A review raises [about two false alarms for each real error](https://arxiv.org/abs/2603.12123). Research agents that revised a finished report on feedback broke [a fifth to a third](https://arxiv.org/abs/2601.13217) of what had been right.
-- **A weak draft pulls a strong model down.** In code writing, an empty template [did as well as the cheap model's draft, or better](https://arxiv.org/abs/2604.01029).
+- **A cheap draft's content holds a strong model back.** In code writing, an empty template [did better than the cheap model's draft](https://arxiv.org/abs/2604.01029). A second pass over either one still beat answering once, by 23 to 35 points.
 
 ## What this means for the plan
 
 | Idea | Does it hold up? | Verdict | Why |
 |---|---|---|---|
-| **M1** Panels, votes, debate | Rarely | `keep` set aside | With the same thinking budget, one agent [matched or beat five kinds of team](https://arxiv.org/abs/2604.02460). Exceptions are below. |
-| **M2** Cheap draft, strong rewrite | Mostly not | `keep` skipping it | The draft's content [cost the strong model 3 to 8 points](https://arxiv.org/abs/2604.01029) in code. |
+| **M1** Panels, votes, debate | Rarely | `keep` set aside | With the same thinking budget, one agent [matched or beat five kinds of team](https://arxiv.org/abs/2604.02460) on questions that join several facts. Exceptions are below. |
+| **M2** Cheap draft, strong rewrite | Mostly not | `keep` skipping it | In code, the draft's content [cost the strong model 3 to 8 points](https://arxiv.org/abs/2604.01029) against an empty template. Keep the second pass, not the draft. |
 | **M3** Routing and cascades | Simple rules hold their own | `keep` fixed rules | A trained router scored [no better than random mixing](https://arxiv.org/abs/2611.15911) at the same cost. |
 | **M4** Step up on a failed check | Yes, and wider than planned | `change` | Use an outside check where there is one. A model's own confidence may be used too, but only after measuring it on that kind of task. |
 | **M5** One review pass | Some gain, many false alarms | `test` | One round only. The reviewer lists problems; the author checks each one before changing anything. |
@@ -33,8 +33,8 @@
 
 ### Groups against one better model
 
-- **With equal money on code repair, results go both ways.** GPT-4o-mini with many attempts solved [less than half as many issues as o4-mini](https://arxiv.org/abs/2505.20182). But five attempts from a cheap DeepSeek model solved [29.6% for $10.80, against 24.0% for $39](https://arxiv.org/abs/2407.21787) from GPT-4o. That counts a win if any attempt passes the tests. The size of the gap between the models decides it.
-- **Splitting the work decides the rest.** With equal thinking budgets, teams did [81% better on financial analysis](https://arxiv.org/abs/2512.08296), which splits into parts, and 39 to 70% worse on step-by-step planning.
+- **With equal or less money on code repair, results go both ways.** GPT-4o-mini with many attempts solved [less than half as many issues as o4-mini](https://arxiv.org/abs/2505.20182). But five attempts from a cheap DeepSeek model solved [29.6% for $10.80, against 24.0% for $39](https://arxiv.org/abs/2407.21787) from GPT-4o. That counts a win if any attempt passes the tests. The size of the gap between the models may explain it, but neither study tests that.
+- **Splitting the work decides the rest.** With equal thinking budgets, teams did [57 to 81% better on financial analysis](https://arxiv.org/abs/2512.08296), which splits into parts, and 39 to 70% worse on step-by-step planning. The 81% was one coordinator with helpers.
 - **For programs, votes help.** Three agent-written versions with a majority vote failed [about a third as often as one](https://arxiv.org/abs/2606.20158), though many failures were shared.
 - **For open tasks, picking beats merging.** Three different strong models with a judge choosing the best answer beat a single Opus answer 81% of the time, and [61% with independent judges](https://arxiv.org/abs/2603.20324). Three Opus answers gained nothing. Merging the answers did much worse. The team also cost over three times as much.
 - **One older result favours small panels.** For grading, three small models from different families agreed with people [better than GPT-4 did](https://arxiv.org/abs/2404.18796), for about an eighth of the price. That was 2024.
@@ -49,7 +49,7 @@
 
 ### Drafts
 
-- Small wrong starts linger. After one wrong attempt, GPT-5 fell [from 87.5 to 81.7](https://arxiv.org/abs/2602.04288) on hard maths, and saying the attempt was wrong didn't remove the drop.
+- Small wrong starts linger. After one wrong attempt, GPT-5 fell [from 87.5 to 81.7](https://arxiv.org/abs/2602.04288) on one hard maths set. In six open models, saying the attempt was wrong didn't remove the drop.
 - The best case for drafting is one small company test: cheap drafts checked by Opus cost [45.8% less](https://arxiv.org/abs/2606.22840) and passed as many of 20 tasks. The authors were testing their own product.
 
 ### Reviews
@@ -58,7 +58,7 @@
 - **A second round isn't worth it.** It added [one real error for every nine false ones](https://arxiv.org/abs/2603.16244).
 - **Two families find more than one.** One review from each caught [57% of planted errors, against 43%](https://arxiv.org/abs/2610.01471) for two reviews by the same model. That may be skill, not family.
 - **"Are you sure?" can hurt.** Asking a model to reconsider lowered accuracy in [39 of 82 tests](https://arxiv.org/abs/2609.35832), all on open models.
-- **Models go easy on their own work, but studies disagree.** One found [11.9 points more approval](https://neurips.cc/virtual/2026/178251) of their own errors (only the abstract was open). Another found no clear preference.
+- **Models go easy on their own work.** One study found [11.9 points more approval](https://neurips.cc/virtual/2026/178251) of their own errors (only the abstract was open).
 
 ### People
 

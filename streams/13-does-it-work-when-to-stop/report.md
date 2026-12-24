@@ -5,8 +5,8 @@
 - **Seven cases can't show which of two ways is better.** In our sums, a strict test on 7 cases with one run each never found even a 30-point gain. With 30 cases run three times each, it found a 20-point gain 70% of the time.
 - **Run each case three times.** It raises the odds a lot without finding new cases, and it shows which cases flip. On one benchmark, about a third of tasks [passed on some runs and failed on others](https://arxiv.org/abs/2609.08832).
 - **Let code or a person decide pass or fail.** An older AI judge passed failed work in [40% of all episodes](https://arxiv.org/abs/2611.14581). A stronger one, once given the rules, failed 40 of 55 correct ones.
-- **Find where a run broke by replaying it, not by reading it.** The best of six models named the first mistake in only [27 to 32% of long runs](https://arxiv.org/abs/2609.17930). Replaying from a suspected step with a fix [did better on all four tests](https://arxiv.org/abs/2606.09071).
-- **Put the stopping rule in code.** Agents called results useless almost every time and [rarely stopped](https://arxiv.org/abs/2610.06191). A rule written in the prompt didn't help. A forced stop did.
+- **Find where a run broke by replaying it, not by reading it.** The best of six models named the first mistake in only [27 to 32% of long runs](https://arxiv.org/abs/2609.17930). With the same checking model, replaying from a suspected step with a fix [did better on all four tests](https://arxiv.org/abs/2606.09071) of another study. On one of the four, a stronger model that only read the runs beat it, 60% to 34%.
+- **Put the stopping rule in code.** Agents called useless results useless almost every time, yet most [rarely stopped](https://arxiv.org/abs/2610.06191). A rule in the prompt was followed only in part. A forced stop worked better.
 
 ## What this means for the plan
 
@@ -60,7 +60,7 @@ Our own sums, from `analysis/few_cases.py`. They assume a starting pass rate of 
 
 **Example.** The new way wins 7 cases, loses 1 and ties 7. That is six net wins, but the strict test gives 7%, so the answer is "can't tell". Keep the simpler way, or add cases. With 8 wins and 1 loss it would pass.
 
-**For a written card (P6):** test a repair on cases of the kind that failed, not on random ones. Retire a card when the model does [as well without it](https://arxiv.org/abs/2610.32322).
+**For a written card (P6):** test a repair on cases of the kind that failed (our own judgment). Retire a card when the model [does well without it](https://arxiv.org/abs/2610.32322). If it fails both with and without, repair the card.
 
 ## When an AI judge is good enough
 
@@ -75,15 +75,15 @@ Our own sums, from `analysis/few_cases.py`. They assume a starting pass rate of 
 
 - Accuracy falls with length: [94% on short runs, 50% on long ones](https://arxiv.org/abs/2607.09996), with planted errors.
 - Often there is no single broken step. A second team found that [14 of 29 cases](https://arxiv.org/abs/2512.06749) had no clear one.
-- Replay finds a step whose repair works. That is more useful than blame. Replacing one chosen action turned [51 points more failed runs](https://arxiv.org/abs/2610.41025) into successes; a random step did nothing.
+- Replay finds a step whose repair works. That is more useful than blame. On 62 failed runs in one simulated office, replacing one chosen action raised success [by 32 to 51 points](https://arxiv.org/abs/2610.41025), depending on which of 13 models chose it.
 - For ordinary programs that fail the same way each time, automatic narrowing works very well: [896 lines to one in 57 tests](https://www.st.cs.uni-saarland.de/publications/files/zeller-tse-2002.pdf).
 
 ## When to stop searching
 
 - **Agents waste searches on easy questions.** On questions they got right, six models ran [about 70% more searches than needed](https://arxiv.org/abs/2601.05503).
-- **They also stop too early on hard ones.** Making one small agent go on until every needed claim was covered [doubled its accuracy](https://arxiv.org/abs/2608.02009) on the questions it had left early.
+- **They also stop too early on hard ones.** On one of three question sets, making a small agent go on until every needed claim was covered [doubled its accuracy](https://arxiv.org/abs/2608.02009), from 16% to 32%, on the questions it had left early. Over all questions the gain was 3 to 8 points.
 - **Forcing an answer after five useless results in a row** took Haiku 4.5 [from 50% to 60%](https://arxiv.org/abs/2610.06191) in simulated failures.
-- **A list of what "done" means matters.** Removing it from a company's research system [lowered accuracy from 82 to 74](https://arxiv.org/abs/2604.24978), over 10 cases.
+- **A list of what "done" means matters.** Removing it from a company's research system [cut the share of questions answered in usable detail](https://arxiv.org/abs/2604.24978) from 82% to 74%, over 10 cases. Whether the answers were right wasn't scored.
 - **A hand-over button helps.** Coding agents facing a fault they couldn't fix used up the whole budget in 34% of runs, and in [6.7% with one](https://arxiv.org/abs/2610.31895).
 - **Screening papers:** of 15 stopping methods, only one [never stopped too early](https://pmc.ncbi.nlm.nih.gov/articles/PMC12825451/), at the price of much more reading.
 
@@ -97,7 +97,7 @@ Our own sums, from `analysis/few_cases.py`. They assume a starting pass rate of 
 | promptfoo | [Free, runs locally](https://raw.githubusercontent.com/promptfoo/promptfoo/main/README.md) | Two versions [side by side](https://www.promptfoo.dev/docs/usage/web-ui/) | Belongs to OpenAI now |
 | Inspect | [Free](https://raw.githubusercontent.com/UKGovernmentBEIS/inspect_ai/main/LICENSE) | Larger, scripted tests | Seems to have no view for two runs |
 | Braintrust | [Free plan, then $249 a month](https://www.braintrust.dev/pricing) | Shows which cases got worse | Hosted by a company |
-| DeepEval | [Free](https://raw.githubusercontent.com/confident-ai/deepeval/main/README.md) | Ready-made measures | Comparing runs needs its hosted service |
+| DeepEval | [Free](https://raw.githubusercontent.com/confident-ai/deepeval/main/README.md) | Ready-made measures | The automatic comparison is in its hosted service |
 
 We found no mention of a significance test in any of the last four. None of the tools was tried. **Choice:** `plugin eval` for skills, a short script of our own for everything else.
 
@@ -105,4 +105,4 @@ We found no mention of a significance test in any of the last four. None of the 
 
 - No study measured whether checks placed between steps help trace a failure.
 - Our sums assume a 60% starting pass rate and moderate flipping. Test 2 in the [test plan](../../results/Test-plan.md) will measure the real flipping.
-- The quotes were found in the sources by script. The surrounding numbers have not been read a second time.
+- A second reading judged 30 statements: 77% right, 17% overstated, 7% wrong. Every fault it found is fixed here.

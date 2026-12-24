@@ -1,0 +1,17 @@
+1. Cost of one session's choices (dollars): the strong model carries the list, or a scorer reads it once per job
+ skills  list tokens  carried on Opus  scorer, list  scorer, all full texts  scorer, 20 full texts
+     12        1,200            0.019        0.0002           0.0037 (36k)          0.0061
+     60        6,000            0.096        0.0007           0.0181 (180k)          0.0061
+    200       20,000            0.320        0.0021           0.0601 (600k)          0.0061
+   1000      100,000            1.600        0.0101           0.3001 (3000k)          0.0061
+
+2. Three choosers against the best one. 12 cards, one right. Each score = signal + shared error + own error.
+ shared error  best alone   vote  mean of z  rank fusion |  all z>1.5 names one card  right when it does
+            0         61%    88%        87%          83% |                       14%                100%
+          0.4         61%    75%        70%          68% |                       25%                 94%
+          0.8         61%    62%        59%          58% |                       46%                 76%
+
+3. How long before a self-learning chooser knows anything? Uses needed to try each skill 90 times (30 cases, three runs):
+    12 skills:  1,080 uses; at 20 a day, 2 months
+    60 skills:  5,400 uses; at 20 a day, 9 months
+   200 skills: 18,000 uses; at 20 a day, 30 months

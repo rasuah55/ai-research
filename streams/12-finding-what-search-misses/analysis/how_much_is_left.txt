@@ -1,0 +1,9 @@
+Worked example: search A finds 20 useful sources, search B finds 15, 10 are in both.
+  found together: 25; estimated total: 30; probably still unfound: 5
+
+100 useful sources really exist. Each search finds a source with the chance shown.
+case                                                        found  estimate  worst 1 in 20
+independent searches, every source equally findable (40%)      64        98             79
+half easy (70%), half hard (10%), same for both                55        64             55
+40 sources neither search can reach at all                     50        60             52
+searches that favour different kinds                           73       212            146

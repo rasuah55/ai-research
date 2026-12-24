@@ -1,0 +1,27 @@
+1. Share of facts left after repeated rewriting, by the share kept each time
+   kept per rewrite        1       2       3       5      10
+                98%      98%     96%     94%     90%     82%
+                95%      95%     90%     86%     77%     60%
+                90%      90%     81%     73%     59%     35%
+                80%      80%     64%     51%     33%     11%
+
+2. Fixed total length: how many workers? Error left for the decider (0 = perfect, 1 = knows nothing).
+   Each worker sees the truth plus own noise, reports R/L bits, and nobody compares notes. Part of the noise can be shared by all.
+   good workers (noise 0.1), shared 0%,  6 bits: 1:0.091  2:0.055  3:0.055  5:0.067  10:0.087  20:0.100  50:0.110   best 3
+   good workers (noise 0.1), shared 0%, 24 bits: 1:0.091  2:0.048  3:0.032  5:0.020  10:0.014  20:0.018  50:0.025   best 10
+   good workers (noise 0.1), shared 40%,  6 bits: 1:0.091  2:0.073  3:0.078  5:0.094  10:0.116  20:0.130  50:0.140   best 2
+   good workers (noise 0.1), shared 40%, 24 bits: 1:0.091  2:0.065  3:0.057  5:0.050  10:0.048  20:0.053  50:0.061   best 10
+   poor workers (noise 1), shared 0%,  6 bits: 1:0.500  2:0.340  3:0.274  5:0.227  10:0.203  20:0.196  50:0.194   best 50
+   poor workers (noise 1), shared 0%, 24 bits: 1:0.500  2:0.333  3:0.250  5:0.167  10:0.097  20:0.068  50:0.059   best 50
+   poor workers (noise 1), shared 40%,  6 bits: 1:0.500  2:0.417  3:0.392  5:0.380  10:0.380  20:0.384  50:0.388   best 5
+   poor workers (noise 1), shared 40%, 24 bits: 1:0.500  2:0.412  3:0.375  5:0.342  10:0.319  20:0.312  50:0.312   best 20
+
+3. A cheap model rewrites the context every turn. One call's input cost in dollars.
+   Fable 5.2   60,000 cached 0.0120 | 4,000 fresh 0.0320 | plus Haiku reading 60,000 fresh and writing 4,000: 0.0400 (3.3x) | even when cached history passes 160,000 tokens without the helper, 200,000 with it
+   Opus 5.6    60,000 cached 0.0120 | 4,000 fresh 0.0160 | plus Haiku reading 60,000 fresh and writing 4,000: 0.0240 (2.0x) | even when cached history passes 80,000 tokens without the helper, 120,000 with it
+   Sonnet 5.6  60,000 cached 0.0060 | 4,000 fresh 0.0080 | plus Haiku reading 60,000 fresh and writing 4,000: 0.0160 (2.7x) | even when cached history passes 80,000 tokens without the helper, 160,000 with it
+   Haiku 5.5   60,000 cached 0.0006 | 4,000 fresh 0.0004 | plus Haiku reading 60,000 fresh and writing 4,000: 0.0084 (14.0x) | even when cached history passes 40,000 tokens without the helper, 840,000 with it
+
+4. 'Shorten at 60 to 75% of the window', cost of one cached re-read on Opus:
+   window 200,000: 120,000 to 150,000 tokens, $0.024 to $0.030 a call
+   window 1,000,000: 600,000 to 750,000 tokens, $0.120 to $0.150 a call

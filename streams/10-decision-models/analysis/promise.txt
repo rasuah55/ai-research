@@ -1,0 +1,15 @@
+Accepted answers you must check by hand to say, 95% sure, that at least this share is right:
+ promise  0 wrong  1 wrong  2 wrong  3 wrong
+     80%       14       22       30       37
+     90%       29       46       61       76
+     95%       59       93      124      153
+     99%      299      473      628      773
+
+Cost of sorting 1,000 items of 800 tokens (dollars; answers of about 10 tokens where charged):
+  Jev 1.16, list price                        0.034
+  Gemini Decision 2 or GPT-6 Luna decisions   0.080
+  Haiku 5.5, one-word answer                  0.085
+  Sonnet 5.6, one-word answer                 1.700
+
+Grading one output of 3,000 tokens with 25 yes/no lines of 40 tokens:
+  all lines in one request, decision model at $0.10: $0.00040;  one line per call, Haiku: $0.0077
