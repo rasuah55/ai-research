@@ -1,6 +1,6 @@
 # Findings
 
-The main ones per topic, each with its source. They are evidence, not advice. More detail is in `streams/<number>-*/report.md`. Don't open `withdrawn/`.
+The main ones per topic, each with its source. They are evidence. Where one sounds like advice, it is what a study or a test suggested, not a decision. More detail is in `streams/<number>-*/report.md`. Don't open `withdrawn/`.
 
 ## 01. What people have built around models
 

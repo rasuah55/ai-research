@@ -2,18 +2,18 @@
  "parts": {
   "333b64": {
    "lead": {
-    "turns": 614,
+    "turns": 616,
     "start_tokens": 80635,
     "largest": 367008,
-    "fresh": 1294,
-    "written": 7964498,
-    "reread": 147542291,
-    "out": 1664080,
+    "fresh": 1298,
+    "written": 7971402,
+    "reread": 148193886,
+    "out": 1666925,
     "searches": 27,
-    "tool_calls": 1285,
-    "usd": 126.7812,
+    "tool_calls": 1287,
+    "usd": 127.0237,
     "model": "opus",
-    "minutes": 1838.8
+    "minutes": 1840.3
    },
    "helpers": [
     {
@@ -211,18 +211,18 @@
     {
      "job": "Look for leftover verdicts, reports 1-7",
      "kind": "general-purpose",
-     "turns": 2,
+     "turns": 4,
      "start_tokens": 62632,
-     "largest": 68097,
-     "fresh": 4,
-     "written": 68095,
-     "reread": 62630,
-     "out": 928,
+     "largest": 144025,
+     "fresh": 8,
+     "written": 144023,
+     "reread": 237872,
+     "out": 35513,
      "searches": 0,
-     "tool_calls": 9,
-     "usd": 0.0096,
+     "tool_calls": 11,
+     "usd": 0.1523,
      "model": "haiku",
-     "minutes": 11.2
+     "minutes": 13.6
     },
     {
      "job": "Page back through chat one",
@@ -275,12 +275,12 @@
    ]
   }
  },
- "usd_total": 139.01,
+ "usd_total": 139.39,
  "helpers_total": 16,
  "usd_by_model": {
-  "opus": 137.86,
-  "haiku": 0.22,
+  "opus": 138.1,
+  "haiku": 0.36,
   "sonnet": 0.93
  },
- "usd_lead": 126.78
+ "usd_lead": 127.02
 }

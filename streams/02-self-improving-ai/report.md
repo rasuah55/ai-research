@@ -84,7 +84,7 @@ Our reading, with moderate to low confidence: do one review against concrete che
 | Skills ([EvoSkillQA](https://arxiv.org/abs/2612.13341)) | Real failures | 14-case replay | 82.0 to 94.0 | About 14 replays per edit | Five times as many checks per edit |
 | Harness, the code around the model ([RRSI](https://arxiv.org/abs/2609.24972)) | Run logs | Size and scope limits | +1.8 where it had tuned +6.0 | Millions of tokens per trial | Task-specific tricks |
 | Search procedure ([ShinkaEvolve](https://arxiv.org/abs/2602.16805)) | A scoring program | Best score | Simple baselines matched or beat it on 4 and 6 of 9 problems | USD 20 per result | Needs an automatic score |
-| Model weights ([SEAL](https://arxiv.org/abs/2506.10943)) | Own training data | Reward | Real, but outside this plan | Training hardware | Forgetting |
+| Model weights ([SEAL](https://arxiv.org/abs/2506.10943)) | Own training data | Reward | Real; not looked at further here | Training hardware | Forgetting |
 | The improver itself ([DGM](https://arxiv.org/abs/2505.22954)) | Own past versions | Benchmark score | 20.0 to 50.0 on SWE-bench; 14.2 to 30.7 on Polyglot, in a separate run tuned there | About USD 22,000 for the SWE-bench run | Removes its own checks |
 
 A related warning: with the model fixed, changing the harness barely changes success but changes cost a lot ([2612.05657](https://arxiv.org/abs/2612.05657), stream 01). So harness tuning here should mostly aim at cost.

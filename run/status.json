@@ -4,17 +4,20 @@
  "pass": 1,
  "steps": {
   "A1": {
-   "is": "on"
+   "is": "done",
+   "proof": "21 pages of verdicts moved to withdrawn/, summaries reworded to what was found. Two fresh readers went through all reports; lines that judged the old plan were reworded, advice that follows from a study stays"
   },
   "A2": {
    "is": "done",
    "proof": "A separate session received nothing about this project. It could look things up with its tools, so it is told not to and its log is checked"
   },
   "A3": {
-   "is": "no"
+   "is": "done",
+   "proof": "Both sets are in run/packets. The blind one names no finding, idea or repository; the other says nothing about whose ideas they are"
   },
   "A4": {
-   "is": "no"
+   "is": "done",
+   "proof": "The coordinator started S2 and read its answer, and a scheduled wake-up reached it on 23 December. Still open: this repo's settings would block a replacement coordinator, so restarts go to the same session"
   },
   "A5": {
    "is": "no"
@@ -93,6 +96,26 @@
   [
    "2026-12-24 19:24",
    "Step A2 done: A separate session received nothing about this project. It could look things up with its tools, so it is told not to and its log is checked"
+  ],
+  [
+   "2026-12-24 19:26",
+   "Step A1 done: 21 pages of verdicts moved to withdrawn/, summaries reworded to what was found. Two fresh readers went through all reports; lines that judged the old plan were reworded, advice that follows from a study stays"
+  ],
+  [
+   "2026-12-24 19:26",
+   "Step A3 started: Prepare what each session gets"
+  ],
+  [
+   "2026-12-24 19:26",
+   "Step A3 done: Both sets are in run/packets. The blind one names no finding, idea or repository; the other says nothing about whose ideas they are"
+  ],
+  [
+   "2026-12-24 19:26",
+   "Step A4 started: Make sure the run can start and restart"
+  ],
+  [
+   "2026-12-24 19:26",
+   "Step A4 done: The coordinator started S2 and read its answer, and a scheduled wake-up reached it on 23 December. Still open: this repo's settings would block a replacement coordinator, so restarts go to the same session"
   ]
  ]
 }

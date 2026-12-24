@@ -90,7 +90,7 @@ The price of screening is that it misses more: it finds 44% of the good ideas in
 
 **2. Many light tests or few heavy ones?** One study of Bing argues for many light ones, because [a few rare ideas bring most of the gain](https://www.Gwern.net/doc/statistics/decision/2019-azevedo.pdf). That assumes keeping an idea is free. In a library it isn't: every kept rule takes space and attention. So search widely and lightly for new ways of working, but let a rule into the library only after the heavy test. *Wrong if* unused rules cost nothing, for instance because loading is perfectly targeted.
 
-**3. A fifth to two fifths of an untested library is probably dead weight.** Idaho's rulebook lost about 20% of its pages when all of it had to be approved again. In medicine, 40% of the tests of an established practice went against it. *Wrong if* nearly every card was written after a confirmed failure.
+**3. In two other fields, a fifth to two fifths of untested rules turned out to be dead weight.** Idaho's rulebook lost about 20% of its pages when all of it had to be approved again. In medicine, 40% of the tests of an established practice went against it. *Wrong if* nearly every card was written after a confirmed failure.
 
 **4. Halving is not pessimism.** Repeats in psychology and social science kept about half of the effect, and so did [tuned AI systems on new tasks](../02-self-improving-ai/report.md). Cancer biology and government nudges kept far less, about 15%. The cause is the same everywhere. We notice an idea because it did well, and part of that was luck. *Wrong if* the gain was measured on cases nobody had looked at before.
 
