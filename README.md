@@ -6,7 +6,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Where it stands
 
-9 of 15 topics done, 0 running, 0 paused, 6 waiting. 3774 findings saved, 3601 with the quote found in its source by a script. So far 187 helpers have worked on it; at list price all of it would have cost $263. Times are UTC.
+9 of 15 topics done, 0 running, 0 paused, 6 waiting. 3775 findings saved, 3602 with the quote found in its source by a script. So far 187 helpers have worked on it; at list price all of it would have cost $265. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
@@ -15,15 +15,15 @@ What the world already knows about getting top-tier judgment from AI at low cost
 | 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | Done | second reading done, faulty lines fixed | 436 of 439 | [report](streams/03-repetition-maths-cs/report.md) | 2026-12-24 05:53 |
 | 04 | [How every other field improves itself](streams/04-other-fields-improve/) | Done | second reading done, faulty lines fixed | 388 of 404 | [report](streams/04-other-fields-improve/report.md) | 2026-12-24 05:53 |
 | 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | Done | report corrected after a second reading | 503 of 505 | [report](streams/05-shrinking-ai-context/report.md) | 2026-12-24 03:52 |
-| 06 | [Compression everywhere else](streams/06-compression-elsewhere/) | Waiting | look-up job ready, trimmed to the open questions (duet/06.md) | 56 of 85 |  | 2026-12-24 04:42 |
+| 06 | [Compression everywhere else](streams/06-compression-elsewhere/) | Waiting | look-up job ready, trimmed to the open questions (duet/06.md) | 56 of 85 | [report](streams/06-compression-elsewhere/report.md) | 2026-12-24 04:42 |
 | 07 | [Several models on one job](streams/07-several-models/) | Done | report written | 50 of 52 | [report](streams/07-several-models/report.md) | 2026-12-24 04:59 |
 | 08 | [A strong brain directing cheap workers](streams/08-strong-brain-cheap-workers/) | Done | second reading done, 7 lines fixed | 563 of 568 | [report](streams/08-strong-brain-cheap-workers/report.md) | 2026-12-24 04:59 |
-| 09 | [Skills: choosing, loading, indexing, ordering](streams/09-skills-choosing-indexing/) | Waiting | look-up job ready, trimmed to the open questions (duet/09.md) | 66 of 76 | [report](streams/09-skills-choosing-indexing/report.md) | 2026-12-24 04:42 |
+| 09 | [Skills: choosing, loading, indexing, ordering](streams/09-skills-choosing-indexing/) | Waiting | look-up job ready, trimmed to the open questions (duet/09.md) | 67 of 77 | [report](streams/09-skills-choosing-indexing/report.md) | 2026-12-24 04:42 |
 | 10 | [Decision models and cheap scoring](streams/10-decision-models/) | Waiting | look-up job ready, trimmed to the open questions (duet/10.md) | 55 of 70 | [report](streams/10-decision-models/report.md) | 2026-12-24 04:23 |
 | 11 | [Psychology and sociology](streams/11-psychology-sociology/) | Waiting | look-up job ready, trimmed to the open questions (duet/11.md) | 41 of 56 | [report](streams/11-psychology-sociology/report.md) | 2026-12-24 04:23 |
-| 12 | [Finding what normal search misses](streams/12-finding-what-search-misses/) | Waiting | look-up job ready, trimmed to the open questions (duet/12.md) | 63 of 79 |  | 2026-12-24 04:23 |
+| 12 | [Finding what normal search misses](streams/12-finding-what-search-misses/) | Waiting | look-up job ready, trimmed to the open questions (duet/12.md) | 63 of 79 | [report](streams/12-finding-what-search-misses/report.md) | 2026-12-24 04:23 |
 | 13 | [Knowing whether it works, and when to stop](streams/13-does-it-work-when-to-stop/) | Done | report written | 44 of 45 | [report](streams/13-does-it-work-when-to-stop/report.md) | 2026-12-24 05:53 |
-| 14 | [Choosing the proof before the work](streams/14-proof-before-work/) | Waiting | look-up job ready, trimmed to the open questions (duet/14.md) | 40 of 60 |  | 2026-12-24 04:23 |
+| 14 | [Choosing the proof before the work](streams/14-proof-before-work/) | Waiting | look-up job ready, trimmed to the open questions (duet/14.md) | 40 of 60 | [report](streams/14-proof-before-work/report.md) | 2026-12-24 04:23 |
 | 15 | [Checking our own findings](streams/15-checking/) | Done | r1 scored and disputed findings re-checked |  |  | 2026-12-23 22:54 |
 
 ## Latest finding per topic
@@ -45,6 +45,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Own analysis
 
+- [Common advice checked](analysis/Common-advice-checked.md)
 - [Our own sums](analysis/Our-own-sums.md)
 
 ## How it works
