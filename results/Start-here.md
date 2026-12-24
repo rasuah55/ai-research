@@ -1,6 +1,6 @@
 # Start here: what we know so far
 
-*24 December 2026. Seven of 15 topics are finished or have a report. The rest wait for look-ups, so some verdicts can still change.*
+*24 December 2026. Eight of 15 topics are finished or have a report. The rest wait for look-ups, so some verdicts can still change.*
 
 ## Do these now
 
@@ -26,8 +26,10 @@ None of these needs a test.
 | F9 Checks in plain code | Yes, first. Code proves form, not meaning. | 01, [03](../streams/03-repetition-maths-cs/report.md), 08 |
 | F10 No tuning while running | Yes. Keep the checker out of the editor's reach. | [02](../streams/02-self-improving-ai/report.md), 03 |
 | P1 Small index, skills on demand | Yes, and keep it small. With 202 skills loaded, [success fell by 21%](https://arxiv.org/abs/2605.24050), because the wrong one got picked. | 01, 05 |
-| M1 Panels and votes | Stay set aside. Models make the same mistakes: [nine AI judges were worth about two](https://arxiv.org/abs/2605.29800). | 03 |
-| M4 Step up when a check fails | Yes. The check must catch at least 82% of failures. | 03, 08 |
+| M1 Panels and votes | Stay set aside. Models make the same mistakes: [nine AI judges were worth about two](https://arxiv.org/abs/2605.29800). One better model beats several cheap ones. | 03, [07](../streams/07-several-models/report.md) |
+| M2 Cheap draft, strong rewrite | Keep skipping it. The weak draft pulls the strong model down. | 07 |
+| M3 Routing | Fixed rules. A trained router did [no better than random mixing](https://arxiv.org/abs/2611.15911). | 07 |
+| M4 Step up when a check fails | Yes. The check must catch at least 82% of failures. For bulk sorting, the model's own confidence can do, once measured. | 03, 07, 08 |
 | M7 Fixed roles for cheap models | Yes, on thin evidence. | 08 |
 
 **Change**
@@ -41,6 +43,7 @@ None of these needs a test.
 | F6 The brain's diary | One short handoff file. Code keeps the state. | 01, 05, 08 |
 | F7 Prose first, format after | A reasoning field before the answer field, in one call. | 05, 08 |
 | F11 Strong model as compiler | For recurring jobs only. Repair the rules with the actual cheap worker. | 03, 08 |
+| M6 Second model | A strong one from another family. A weak one doesn't help. | 07 |
 | P2 Process library | Keep only cards that fix a failure already seen. In two maths studies, a model's own library [gained nothing](https://arxiv.org/abs/2504.03048) once [cost was equal](https://arxiv.org/abs/2507.22069). | 01 |
 | P5 Order of checks | Sort by cost ÷ chance of failing. | 03 |
 | P6 Promoting a card | A repair: 14 chosen cases, three runs each. A general change: 8 cases, then 20 new ones three times. | 02, 04 |
@@ -49,9 +52,9 @@ None of these needs a test.
 
 **Test first:** F2 (where the strong model sits), M5 (one review pass), E3 (tracing a failure to its first step).
 
-**Drop:** P7 (mixing frameworks through an index) and Y2 (WHISPER endings). Probably also D6 (several decision models that agree), for the same reason as panels.
+**Drop:** P7 (mixing frameworks through an index) and Y2 (WHISPER endings). Also D6 (several decision models that agree), for the same reason as panels.
 
-**Waiting for look-ups:** M2, M3, M6, P3, P4, D1 to D5, D7, Y1, Y3 to Y5, N1 to N3, E2.
+**Waiting for look-ups:** P3, P4, D1 to D5, D7, Y1, Y3 to Y5, N1 to N3, E2.
 
 ## What the reports agree on
 
@@ -77,6 +80,6 @@ None of these needs a test.
 
 ## What comes next
 
-1. Twelve look-up and checking jobs (`duet/`).
+1. Ten more look-up and checking jobs (`duet/`). Two of twelve are back.
 2. Six tests, about $85 at list price ([test plan](Test-plan.md)).
 3. The final version of this page.

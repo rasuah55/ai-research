@@ -1,10 +1,11 @@
 {
  "id": "08",
  "title": "A strong brain directing cheap workers",
- "status": "paused",
- "step": "Corrected after opening its deciding sources. Second reading next.",
- "next": "fix the lines the second reading finds, then add notes/to-add.md",
+ "status": "done",
+ "step": "second reading done, 7 lines fixed",
+ "next": "14 statements not re-read: sources would not open",
  "headline": "Hand down the legwork, not the job. As many coding tasks got solved for 38 to 57% of the cost; with Claude as the brain, expect about a third off.",
- "updated": "2026-12-24 04:42",
- "started": "2026-12-23 18:03"
+ "updated": "2026-12-24 04:59",
+ "started": "2026-12-23 18:03",
+ "finished": "2026-12-24 04:59"
 }

@@ -1,6 +1,6 @@
 # Test plan
 
-The reports proposed 27 tests. These six decide the most, cheapest and most useful first. Costs are estimates at list price.
+The reports proposed 29 tests. These six decide the most, cheapest and most useful first. Costs are estimates at list price.
 
 **How they run.** One script, in a cloud session, with Claude models only. Every case is a separate short call (`claude -p`) with its own small prompt and no loaded tools, so no long chat gets re-read. Answers are checked by code. Each log line holds the cost.
 
@@ -36,6 +36,8 @@ The reports proposed 27 tests. These six decide the most, cheapest and most usef
 ## 4. Is one review better than one retry?
 
 30 short texts with four planted errors each, and their sources. Compare a second look in the same session, a fresh session, a fresh session with a checklist, a fresh session that first sees "looks good", and a plain retry.
+
+The reviewer only lists problems. Expect [about two false alarms for each real error](https://arxiv.org/abs/2603.12123).
 
 **Bar:** keep a review step only if it finds a fifth more errors than the retry, without more false alarms.
 

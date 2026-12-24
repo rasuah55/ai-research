@@ -1,0 +1,24 @@
+correlation implied: 9 judges worth 2.18 -> 0.39 | 10 worth 3.5 -> 0.21
+
+accuracy of one | shared mistakes | 3 votes | 9 votes | endless votes
+60% | 0.21 | 62.6% | 64.8% | 67.0%
+60% | 0.39 | 61.3% | 62.2% | 62.8%
+70% | 0.21 | 74.3% | 78.2% | 81.1%
+70% | 0.39 | 72.4% | 73.6% | 74.8%
+80% | 0.21 | 85.0% | 88.6% | 91.7%
+80% | 0.39 | 82.4% | 84.0% | 85.5%
+90% | 0.21 | 93.8% | 96.0% | 97.5%
+90% | 0.39 | 91.9% | 93.0% | 93.8%
+
+review pass: share of false alarms the author may accept before the pass does net harm
+(a wrongly accepted alarm is taken to cost as much as a fixed mistake gains)
+fresh session: precision 31.5%, 2.2 false alarms per real error, may accept at most 46%
+second family: precision 28.6%, 2.5 false alarms per real error, may accept at most 40%
+
+cheap draft checked by the strong model: cost against the strong model alone (accepted .20, rewritten 1.15)
+accepted 0%: 1.15
+accepted 16%: 1.00
+accepted 30%: 0.86
+accepted 50%: 0.67
+accepted 70%: 0.48
+accepted 90%: 0.29

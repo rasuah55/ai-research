@@ -1,9 +1,10 @@
 {
  "id": "07",
  "title": "Several models on one job",
- "status": "waiting",
- "step": "look-up job ready, trimmed to the open questions (duet/07.md)",
- "next": "findings, then the report; use notes/first-searches.md too",
- "headline": "",
- "updated": "2026-12-24 04:42"
+ "status": "done",
+ "step": "report written",
+ "next": "none",
+ "headline": "One better model beats several cheap ones; votes add little because models share mistakes",
+ "updated": "2026-12-24 04:59",
+ "finished": "2026-12-24 04:59"
 }

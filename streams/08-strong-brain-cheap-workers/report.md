@@ -3,7 +3,7 @@
 ## In short
 
 - **Hand down the legwork, not the job.** In the best independent study, the strong model kept the task and its own tools. Small helpers only read code, ran tests and searched. It solved [as many of 175 coding tasks for 38 to 57% of the cost](https://arxiv.org/abs/2611.33098).
-- **A brain that only reads reports does badly.** In another study the lead model had no tools of its own. Sonnet 5 leading Haiku 4.5 got 66.8% for $1.51 a question; Sonnet 5 alone got [79.6% for $1.25](https://arxiv.org/abs/2612.28759).
+- **A brain that only reads reports didn't rescue cheap workers.** In one small test, Sonnet 5 with no tools of its own, leading Haiku 4.5, got 66.8% for $1.51 a question; Sonnet 5 alone got [79.6% for $1.25](https://arxiv.org/abs/2612.28759). With Sonnet 5 workers, the same design scored level with Sonnet 5 alone (82.3% against 82.1%) but cost more.
 - **With Claude as the brain, expect to save about a third.** Two separate tests agree on that: [31%](https://arxiv.org/abs/2611.33098), not counting the helpers, and [32%](https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence). In the second it cost about 4 points, about what turning effort down would have cost.
 - **When results can be checked, "try low, redo the failures high" is better still.** It solved about 97% of coding tasks for about $0.17 each, against [95.3% for $0.29](https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence) at high effort throughout. By [our sums](analysis/redo_check.txt), the check must catch at least 82% of the failures.
 - **The split also pays when the material is too big for one session.** On 22 million tokens of code with planted faults, Opus 5.5 with Sonnet 5.5 workers matched Opus alone at medium effort (0.831 against 0.827, where 1 is perfect) for [$139 instead of $200](https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence). With Haiku 5.5 workers it fell to 0.677 but cost only $47.
@@ -17,18 +17,18 @@
 |---|---|---|---|---|
 | F1 The split itself | Yes, widely | In one form | `change` | The strong model keeps the job and its tools; helpers do legwork only. Compare it with lower effort first. [For](https://arxiv.org/abs/2611.33098), [against](https://arxiv.org/abs/2612.28759), [vendor tests](https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence). |
 | F2 Where the strong model sits | Partly | Depends on the job | `test` | No study moves one strong model through all the roles at a fixed budget. In [one study](https://arxiv.org/abs/2606.20629) the planner mattered most in medical tasks and the doer in finance. |
-| F3 What comes back | Yes | Yes | `keep` | A separate "where this came from" field cut weak claims passed off as solid from [76 to 3 in 100](https://arxiv.org/abs/2611.38579). |
+| F3 What comes back | Yes | Yes, if filled in correctly | `keep` | A separate "where this came from" field cut weak claims passed off as solid from [76 to 3 in 100](https://arxiv.org/abs/2611.38579) with GPT-4o, but only from 96 to 73 with GPT-4o-mini. When a stronger model filled it in, all four models fell to 0. |
 | F4 One growing session | Yes | Yes for cost, untested for quality | `keep` | Caching cuts the cost of long sessions by [41 to 80%](https://arxiv.org/abs/2601.06007). Start fresh for each job. |
 | F5 Effort, not caps | Yes | Yes | `keep` | The model [can't see a cap](https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence), so it doesn't economise. Cut-off work is still billed. |
 | F6 Structured notes | Yes | Weakly | `change` | [Over 8,000 runs](https://arxiv.org/abs/2612.04274) found no format effect that held. Use free text plus a few fixed fields. |
-| F7 Think first, format after | Yes | Depends how | `change` | Asking for JSON in the prompt [hurt Haiku 4.5](https://arxiv.org/abs/2606.09410). The vendor's built-in format setting [did not](https://arxiv.org/abs/2604.03616). |
-| F8 Search the full record | Yes | Promising, thin | `keep` | Without the rule, agents skipped the search on [48 to 89% of questions](https://arxiv.org/abs/2611.39334). One author, own product, 50 questions. |
+| F7 Think first, format after | Yes | Depends how | `change` | A heavy JSON form in the prompt [hurt Haiku 4.5](https://arxiv.org/abs/2606.09410) on hard maths, mostly because answers hit a 2,048-token limit. A light form did no harm. In a second study, [neither way of asking for JSON hurt it](https://arxiv.org/abs/2604.03616). |
+| F8 Search the full record | Yes | Promising, thin | `keep` | Without the rule, agents holding a summary skipped the search on [48 to 89% of questions about the gist](https://arxiv.org/abs/2611.39334). On exact details, the Claude models searched over 90% of the time. One author, own product, 309 questions. |
 | F9 Checks in code | Yes | Needed, not enough | `keep` | Rules in code caught [27 of 55 cheats](https://arxiv.org/abs/2611.23335). A model reading the record caught all 55. |
 | F10 Tuning itself | Other streams | Not studied here | none given | See streams 02, 03 and 13. |
 | F11 Strong model as compiler | Yes | Yes for repeated procedures, in small tests | `reuse` | [98 times cheaper](https://arxiv.org/abs/2611.36322) on three simple jobs; [93.8 against 96.8% finished at 24% less cost](https://arxiv.org/abs/2611.14492). |
 | M4 Step up on failed checks | Yes | Yes, with a real check | `keep` | [Low first, failures at high](https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence). The check must catch [at least 82% of failures](analysis/redo_check.txt). No test compares it directly with stepping up on confidence. |
 | Spend on the condenser (no code) | Yes | Yes for long documents, on older models | `keep` | A larger summariser was [1.6 times as accurate](https://arxiv.org/abs/2512.21720). A much larger answerer added 12% at most. |
-| M7 Fixed or free roles | Yes | Unsettled | `keep` fixed | The evidence is [two models, 8 runs each](https://arxiv.org/abs/2603.28990). Fixed roles helped the weaker one. |
+| M7 Fixed or free roles | Yes | Unsettled | `keep` fixed | The evidence is [two models in groups of 8 agents](https://arxiv.org/abs/2603.28990), with no run count given. Fixed roles helped the weaker one (0.574 against 0.519). |
 
 ## What works, what doesn't, and when
 
@@ -51,7 +51,11 @@ They never tried simply lowering the effort.
 
 **Doesn't work: assuming "wide reading" is enough.** On a wide-search test, one agent with a notebook beat a tuned team by [3.3 to 6.9 points](https://arxiv.org/abs/2612.28759) with all four models, though one gap was not clear. The team used one model throughout. So wide reading alone is no reason to split.
 
-**Doesn't work: assuming cheap tokens mean a cheap job.** In a small test, Opus with a free worker cost [more per run than Opus alone on all three tasks](https://zenodo.org/records/20998558/files/01-main.pdf). The brain had to read the workers' reports and repair their work.
+**Works: a strong plan with cheap hands, where a tool checks every edit.** On chip layouts, the cheapest model fixed 1 of 11 alone and [16 of 17 under a flagship planner](https://arxiv.org/abs/2610.24234). No fixed split was cheapest on every task. Without such a check it can lose: Opus 5.5 coding by itself passed 15 of 15, against [12 and 14 of 15](https://arxiv.org/abs/2610.34241) when a small open model did the coding.
+
+**Promising: a small model that asks a strong one for advice.** It matched or beat the strong one on most of 11 benchmarks, for [up to 94% less spent on the strong model](https://arxiv.org/abs/2612.08353). The small model's own cost isn't counted. In search tasks, delegating brought [no steady gain in accuracy](https://arxiv.org/abs/2611.16526).
+
+**Doesn't work: assuming cheap tokens mean a cheap job.** In a small test, Opus with a free worker cost [more per run than Opus alone on all three tasks](https://zenodo.org/records/20998558/files/01-main.pdf). The brain had to re-read the workers' reports on every later turn.
 
 **Writing in one voice.** We found no measured test of split writing against one writer.
 
@@ -108,7 +112,7 @@ These sums flatter the split. They assume one round of work and no repairs.
 
 Three more settings:
 
-- **Workers:** 2 to 4 at first. In one study speed gains were nearly [flat from two to eight](https://arxiv.org/abs/2612.30721). Go higher only when the parts are fully separate.
+- **Workers:** 2 to 4 at first. In one study, two existing systems gained [almost nothing from two to eight](https://arxiv.org/abs/2612.30721). The study's own system, which starts later work early on a guess, went from about 1.75 to 2.86 times faster. Go higher only when the parts are fully separate.
 - **Depth:** one layer. Most loss happens in the [first two or three hand-offs](https://arxiv.org/abs/2612.21020).
 - **Permissions:** check each action against the person's original request. Strong leads with cheap workers overstepped in [12.5% of tasks, against 0.6%](https://arxiv.org/abs/2608.07556) for all-strong teams.
 
