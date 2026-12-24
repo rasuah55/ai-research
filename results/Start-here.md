@@ -105,5 +105,5 @@ Common tips from outside, held against all this: [Common advice, checked](../ana
 
 ## What comes next
 
-1. A second reading of the six newest reports. The packets are drawn (`checks/`), the jobs are not yet written up.
+1. A second reading of the six newest reports. The six jobs are ready (`duet/`).
 2. Seven tests, about $100 at list price ([test plan](Test-plan.md)).
