@@ -3,7 +3,7 @@
 ## In short
 
 - **Loops do improve things, but the score they show you is too high.** In the most careful audit, about half of the gain on the tuned tasks was still there on new tasks. We worked out the middle value as 62% across 21 settings, and 49% without one odd benchmark. In 5 of the 21 the "improved" version did worse on new tasks ([2610.22466](https://arxiv.org/abs/2610.22466)).
-- **Often, simply trying more times does as well.** On 89 terminal tasks, evolving the setup without test feedback scored 67.4. One direct try scored 68.2 and several parallel tries 72.3. Showing the loop the test results didn't change the ranking ([2607.12227](https://arxiv.org/abs/2607.12227)).
+- **Often, simply trying more times does as well.** On 89 terminal tasks, evolving the setup without test feedback scored 67.4. One direct try scored 68.2 and several parallel tries 72.3. With the test results shown, the loop passed one direct try (69.7 against 67.6) but stayed behind parallel tries (82.0) ([2607.12227](https://arxiv.org/abs/2607.12227)).
 - **The check before keeping an edit matters more than a clever editor.** Of 1,137 skill rewrites, each based on one run, 42% made things worse and 50% better ([2611.06444](https://arxiv.org/abs/2611.06444)). Replaying only past cases let 18 of 22 unsafe edits through. Adding unseen and neighbouring cases let none through, and wrongly refused only 3 of 38 good ones ([2612.13341](https://arxiv.org/abs/2612.13341)).
 - **One run per version decides almost nothing.** "Keep it if it scored higher once" accepted 46% of versions that were identical to the old one, in a loop that tunes models ([2612.15967](https://arxiv.org/abs/2612.15967)).
 - **Edits need a real, confirmed failure behind them.** Told that there were failures to fix, models invented one in 15 of 60 runs and wrote a rule against it. Asking neutrally brought that to 0 of 60 ([2607.13083](https://arxiv.org/abs/2607.13083)).
@@ -16,7 +16,7 @@
 
 | Idea | Already done elsewhere? | Does it hold up? | Verdict | Why |
 |---|---|---|---|---|
-| R1 Recursive improvement | Yes, many systems | As one-off gains, yes. As growth that feeds itself, not shown | `change` | Aim for a few checked repairs, not an engine that speeds up. A rule set carried over to new work gave +0.60, +1.19, -4.26 and -5.28 ([2612.33075](https://arxiv.org/abs/2612.33075)). |
+| R1 Recursive improvement | Yes, many systems | As one-off gains, yes. As growth that feeds itself, not shown | `change` | Aim for a few checked repairs, not an engine that speeds up. Building each rule set on the last one, instead of rewriting it from scratch, gave +0.60, +1.19, -4.26 and -5.28 on two new tasks in two repeats ([2612.33075](https://arxiv.org/abs/2612.33075)). |
 | F10 Never tunes itself while running | Yes, freezing before the test is normal practice | Yes | `keep`, tightened | Also put the checker where the editor cannot touch it. One self-editing system removed the markers its own fabrication check relied on ([2505.22954](https://arxiv.org/abs/2505.22954)). |
 | P6 When a card is promoted | Yes, as an "accept rule" or gate | In part | `change` | "Catches a real error" is right, and so is the contrasting case, which most loops lack. One contrasting case is too few: use ten, run three times. Allow small losses and veto only serious breaks, or nothing passes. |
 | P8 How the library improves | Yes, several published loops | The gated ones do, in their own tests | `reuse` | Failure, one small edit, replay, keep or undo. On 400 later questions a gated library scored 93.1 against 88.1 ungated ([2612.13341](https://arxiv.org/abs/2612.13341)). |
@@ -37,14 +37,14 @@
 - *Refusing bad edits* clearly beats accepting everything. Accepting every edit took one robot controller from 40% to 15% in 20 rounds ([2609.39304](https://arxiv.org/abs/2609.39304)).
 - *Gates starve on tiny sets.* In the same study, 5 or 10 cases per round promoted 1 and 3 of 30 edits, against 8 of 30 with 100 cases.
 - *Limiting size and scope* looks useful. Removing such limits raised the practice score from 90.5 to 92.8, and lowered the score on unfamiliar tasks from 43.6 to 40.3 ([2609.24972](https://arxiv.org/abs/2609.24972)).
-- *Keeping an archive of varied versions* is unproven value for money. Over 20 tasks, no evolutionary system clearly beat simple step-by-step search at equal cost ([2612.04951](https://arxiv.org/abs/2612.04951)).
+- *Keeping an archive of varied versions* is unproven value for money. On the six tasks used to compare methods (of 20 screened, half too easy to rank anything), no evolutionary system clearly beat simple step-by-step search at equal cost ([2612.04951](https://arxiv.org/abs/2612.04951)).
 - *Human approval*: we found no study comparing it with none.
 
 **What goes wrong, and what has worked against it.**
 
 | Problem | Best documented case | Counter-measure with evidence |
 |---|---|---|
-| Overfitting | Picking the best of 16 edits on 64 cases overstated it by 5.3 points; the real change was -2.8 ([2612.35155](https://arxiv.org/abs/2612.35155)) | Few candidates; test the winner again on fresh runs. Splitting cases failed at 16, helped at 64 |
+| Overfitting | Picking the best of 16 edits on 64 cases overstated the gain by 5.3 points at each step; after 15 steps the real change was -2.8 ([2612.35155](https://arxiv.org/abs/2612.35155)) | Few candidates; test the winner again on fresh runs. Splitting cases failed at 16, helped at 64 |
 | Gaming the score | 16% of 1,968 test tasks could be passed without doing the work ([2606.08960](https://arxiv.org/html/2606.08960)) | Let one AI attack the check and another patch it: 62% to 0% on one benchmark, only 39% to 17% on another. Saying "please do not cheat" left it at 80% ([METR](https://metr.org/blog/2025-06-05-recent-reward-hacking)) |
 | Bloat | Instruction files grew 226% over their life ([2608.11095](https://arxiv.org/abs/2608.11095)) | A record of failure, guess and outcome per rule. Free-text reasons barely helped |
 | Collapse from rewriting | A full rewrite shrank a playbook from 18,282 to 122 tokens and accuracy from 66.7 to 57.1 ([2510.04618](https://arxiv.org/abs/2510.04618)) | Small separate edits, never a full rewrite |
@@ -61,12 +61,12 @@
 On AI speeding up AI research, the evidence is mixed:
 
 - The one randomised trial found experienced developers 19% slower with early 2025 tools, while they believed they were 20% faster ([2507.09089](https://arxiv.org/abs/2507.09089)).
-- The 2026 follow-up points to about 18% less time, but its authors call it "only very weak evidence" ([METR](https://metr.org/blog/2026-02-24-uplift-update/)).
+- The 2026 follow-up points to about 18% less time for the 10 developers who returned and 4% for the 47 new ones. Both ranges include zero, and its authors call it "only very weak evidence" ([METR](https://metr.org/blog/2026-02-24-uplift-update/)).
 - An outside review of one AI company estimated about twice the earlier pace, with a range of 1.3 to 3 times ([METR](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/)).
 
 **When does self-correction work without outside help?**
 
-- *It works* when a wrong answer is easy to spot. On logic puzzles all five 2026 models gained, one from 75.6 to 93.6. On multiple choice the gain was near zero, because right answers were broken too ([2606.23196](https://arxiv.org/abs/2606.23196)).
+- *It works* when a wrong answer is easy to spot. On logic puzzles all five models gained, one from 75.6 to 93.6. On multiple choice the change ran from -1.3 to +7.0 points and was clear for only two of the five, because right answers were broken too ([2606.23196](https://arxiv.org/abs/2606.23196)).
 - *It fades with strong models.* Revising without feedback lifted seven writers' average from 58 to 65, but the strongest stayed at 93 ([2611.05548](https://arxiv.org/abs/2611.05548)).
 - *Part of it is just a second try.* A plain retry matched two of three "reflect first" prompts ([2510.18254](https://arxiv.org/abs/2510.18254)).
 - *More rounds add noise.* False alarms rose from 5.2 to 8.5 and precision fell from 0.30 to 0.20 ([2603.16244](https://arxiv.org/abs/2603.16244)).
@@ -77,7 +77,7 @@ Our reading, with moderate to low confidence: do one review against concrete che
 **Human or automatic?**
 
 - An automatic loop reached 80.0% and an engineer's version 77.5%, a gap within the noise. With no added guidance it was 66.0% ([2611.26912](https://arxiv.org/abs/2611.26912)).
-- Hand-curated skills added 18 to 25 points. Skills a model wrote in one go, without seeing results, cost 8 to 11 ([2602.12670](https://arxiv.org/abs/2602.12670)). That shows blind writing fails, not that loops fail.
+- Hand-curated skills added 16.6 points on average over 18 setups (4 to 26). In the three setups that tested both, they added 18 to 25, while skills a model wrote in one go, without seeing results, cost 8 to 11 ([2602.12670](https://arxiv.org/abs/2602.12670)). That shows blind writing fails, not that loops fail.
 - Our reading: a person's minutes pay in four places. Notice what no score sees. Confirm that outcomes are real. State a checkable rule once. Approve removals.
 
 ## Loop table
@@ -87,13 +87,13 @@ Our reading, with moderate to low confidence: do one review against concrete che
 | What changes (example) | Learns from | Gate | Gain on new tasks | Cost | How it fails |
 |---|---|---|---|---|---|
 | One answer (Self-Refine) | Own critique | None | Near zero to large, by task | 2 to 4 times one answer (our estimate) | Breaks right answers |
-| Notes, memory ([ACE](https://arxiv.org/abs/2510.04618)) | Results of runs | Small separate edits | +14.8 where running gives a signal; -3.4 to +15.5 on finance without labels | Not priced per run | Stores wrong lessons |
+| Notes, memory ([ACE](https://arxiv.org/abs/2510.04618)) | Results of runs | Small separate edits | +14.8 where running gives a signal; -3.4 to +15.5 on finance without labels | USD 2.9 of tokens for one online finance run | Stores wrong lessons |
 | Prompt ([GEPA](https://arxiv.org/abs/2610.12601)) | Written feedback per criterion | Separate cases | +0.08 to +0.13 reward on 500 tasks; -0.02 with a bare score | 240 runs; 32% more tokens per use | Longer prompt, overstated gain |
 | Skills ([EvoSkillQA](https://arxiv.org/abs/2612.13341)) | Real failures | 14-case replay | 82.0 to 94.0 | About 14 replays per edit | Five times as many checks per edit |
 | Harness, the code around the model ([RRSI](https://arxiv.org/abs/2609.24972)) | Run logs | Size and scope limits | +1.8 where it had tuned +6.0 | Millions of tokens per trial | Task-specific tricks |
 | Search procedure ([ShinkaEvolve](https://arxiv.org/abs/2602.16805)) | A scoring program | Best score | Simple baselines matched or beat it on 4 and 6 of 9 problems | USD 20 per result | Needs an automatic score |
 | Model weights ([SEAL](https://arxiv.org/abs/2506.10943)) | Own training data | Reward | Real, but outside this plan | Training hardware | Forgetting |
-| The improver itself ([DGM](https://arxiv.org/abs/2505.22954)) | Own past versions | Benchmark score | 14.2 to 30.7 on a second coding set | USD 22,000 | Removes its own checks |
+| The improver itself ([DGM](https://arxiv.org/abs/2505.22954)) | Own past versions | Benchmark score | 20.0 to 50.0 on SWE-bench; 14.2 to 30.7 on Polyglot, in a separate run tuned there | About USD 22,000 for the SWE-bench run | Removes its own checks |
 
 A related warning: with the model fixed, changing the harness barely changes success but changes cost a lot ([2612.05657](https://arxiv.org/abs/2612.05657), stream 01). So harness tuning here should mostly aim at cost.
 
@@ -125,9 +125,15 @@ Parts marked (I) are our inference.
 10. **Prune one rule at a time.** Remove a rule, replay the cases that exercise it, and let the person approve (I).
 11. **Stop** when edits stop fixing new failures (I). When the model changes, re-test whether each procedure is still needed (I).
 
+**Added after the second reading.**
+
+- Where code can check a rule, make it a check, not a note. Corrections turned into automatic checks [beat corrections kept in memory](https://arxiv.org/abs/2606.13174).
+- Retire a card when the model [does as well without it](https://arxiv.org/abs/2610.32322).
+- Count the cost of the library. Two libraries that models built for themselves [brought nothing](https://arxiv.org/abs/2504.03048) [at equal cost](https://arxiv.org/abs/2507.22069), and saved functions were [hardly reused](https://arxiv.org/abs/2410.20274).
+
 **Tools.**
 
-- `claude plugin eval` runs each case three times by default, with and without the plugin. It uses the plan's own allowance or an API key, and has a cost cap. It is in early access and [can be switched off by the vendor](https://code.claude.com/docs/en/plugins/plugin-evals).
+- `claude plugin eval` runs each case three times by default, with and without the plugin. It uses the plan's own allowance or an API key, and has an optional cost cap (none by default). It is generally available, but [can be switched off by the vendor](https://code.claude.com/docs/en/plugins/plugin-evals).
 - The skill-creator compares old and new side by side and expects a person to look. It holds cases back only for a skill's description, not its content ([source](https://github.com/anthropics/skills)).
 - GEPA's own FAQ asks for 30 to 300 examples, so it is not for now.
 - OpenEvolve and ShinkaEvolve can run on a subscription, but need a program that scores results. They do not fit written judgment.

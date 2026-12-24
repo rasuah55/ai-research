@@ -4,7 +4,7 @@
 
 ## In short
 
-- **The check sets the quality, not the worker.** In numerical computing, a rough solver plus a precise check ends up [as accurate as the check, whatever the solver's precision](https://eprints.maths.manchester.ac.uk/2629/1/cahi18.pdf). The same logic holds for a cheap model.
+- **The check sets the quality, not the worker.** In numerical computing, a rough solver plus a precise check reaches [an accuracy that doesn't depend on the solver's precision](https://eprints.maths.manchester.ac.uk/2629/1/cahi18.pdf), as long as the problem isn't too hard for the rough solver. We think the same logic holds for a cheap model.
 - **Real AI checks leak a lot.** GPT-4o as a judge, shown only the answers, passed [37 to 66% of the wrong ones](https://arxiv.org/abs/2510.01591) in hard maths contests. A frontier model passed [14% of claims its source didn't support, a cheap one 23%](https://arxiv.org/abs/2610.20634).
 - **To match a strong model that is right 95% of the time, a check on a 70%-right cheap model may let through only 2.5 to 11% of the wrong answers**, by [our sums](../../analysis/code/retry_or_step_up.py). Few AI judges are that good. Tests and exact comparisons can be.
 - **Asking the same model again is a weak second opinion.** After one wrong answer GPT-4o was right [21% of the time on the next try, and 7% after three](https://arxiv.org/abs/2612.32959).
@@ -40,6 +40,8 @@
 - Judges from another model family [help more than the same family](https://arxiv.org/abs/2512.02304).
 - Choosing the best of several answers: a judge whose scores agreed moderately with the reference labels got only [21% of the possible gain](https://arxiv.org/abs/2603.12520).
 - Even formal proof has a gap. One agent's maths statements compiled 87% of the time but [said the right thing only 58%](https://arxiv.org/abs/2611.01357).
+
+**When votes work.** Three agent-written programs with a majority vote failed [about a third as often as one](https://arxiv.org/abs/2606.20158), though many failures were shared. That needs outputs that can be compared exactly. For judgment, nine AI judges were worth [about two votes](https://arxiv.org/abs/2605.29800).
 
 **Try again, repair, or ask someone else?**
 - With real tests, trying again works. One model solved [16% of coding issues with one try and 56% with 250](https://arxiv.org/abs/2407.21787). With a leaky check the best number is [very low, often five or fewer](https://arxiv.org/abs/2411.17501).
@@ -84,7 +86,7 @@
 | **Noise averages out, bias stays** ([source](https://arxiv.org/abs/1902.00629)) | Errors are random | The judge leans one way | Fix a leaning judge; more rounds won't | Rounds with a lenient judge level off below the truth |
 | **A closed loop adds no information** ([source](https://arxiv.org/abs/2601.05280)) | Nothing enters from outside | Tests, sources or people feed in | Each round needs a new fact, test or failure | Reviews with new evidence gain, reviews without don't |
 | **Learn from the worker's own mistakes** ([source](https://arxiv.org/abs/1011.0686)) | Examples come from the learner's own runs | Examples come only from the expert | Fix cards on real failures of the cheap worker | Cards from its own failures beat cards from the expert's runs |
-| **Cost ÷ chance of failing is the best order** ([source](https://arxiv.org/abs/2606.07589)) | Costs add up, checks independent | Checks share set-up work | Measure both numbers, then sort | Within 1% of the best order, even with some overlap (simulated) |
+| **Cost ÷ chance of failing is the best order** ([source](https://arxiv.org/abs/2606.07589)) | Costs add up, checks independent | Checks share set-up work | Measure both numbers, then sort | Within 1% of the best order, even with some overlap (our own simulation, not in the source) |
 | **A test wears out with use** ([source](https://arxiv.org/abs/1905.10360)) | Choices depend on earlier scores | Many cases or few looks | New cases for each decision | Kept changes shrink by about half on new tasks |
 | **No checker is both never fooled and never too strict** ([source](https://arxiv.org/abs/2610.21646)) | Runs and changes are unlimited | Budgets are fixed: then it can be done | Decide which error you accept, and keep the checker outside the loop | A self-graded score rises while the true one doesn't |
 
@@ -105,7 +107,7 @@
 
 **Wrong.** Don't use these:
 - *"Keep refining and it converges on the truth."* We found no study showing this for a model without an outside check.
-- *"No free lunch means no method is better in general."* The theorem needs [a set of problems that real work doesn't form](https://arxiv.org/abs/1507.00581).
+- *"No free lunch means no method is better in general."* The theorem needs [a set of problems closed under reshuffling](https://arxiv.org/abs/1507.00581). In our view real work doesn't form such a set, but this source doesn't show that.
 - *"Logic forbids self-improvement."* What is proved is narrower: with unlimited runs, no checker can accept every real improvement and nothing else. Improvement measured from outside is possible, but it can be expensive: one self-rewriting agent went [from 20% to 50% on coding tasks at about $22,000 a run](https://arxiv.org/abs/2505.22954). It also once scored well on its own measure without fixing the problem.
 
 ## Our analysis
@@ -122,7 +124,7 @@ The table shows the largest share of wrong answers a check may let through and s
 
 *Wrong if* the strong model is much weaker than 95% on your tasks. Then the budget grows, and cheap-first gets easier.
 
-**2. Two numbers predict what another try is worth.** Take *p*, the share right on the first try, and *r*, how strongly two tries on the same question succeed or fail together. With *s* = (1 − r) ÷ r, the chance that the next try is right after *k* wrong ones is about **p × s ÷ (s + k)**. We took *p* and *r* from [one study's tables](https://arxiv.org/abs/2612.32959) and predicted 15 results it reports after three or ten failures. The average gap was 0.7 points and the largest 3.0, [with nothing tuned](../../analysis/code/retry_or_step_up.py). The curve is a standard one from statistics; using it as a stopping rule is ours.
+**2. Two numbers predict what another try is worth.** Take *p*, the share right on the first try, and *r*, how strongly two tries on the same question succeed or fail together. With *s* = (1 − r) ÷ r, the chance that the next try is right after *k* wrong ones is about **p × s ÷ (s + k)**. We took *p* and *r* from [one study's tables](https://arxiv.org/abs/2612.32959) and predicted 15 results it reports after three or ten failures. The average gap was 0.8 points in size (0.7 too low on balance) and the largest 3.0, [with nothing tuned](../../analysis/code/retry_or_step_up.py). The curve is a standard one from statistics; using it as a stopping rule is ours.
 
 Tries worth making before stepping up, when the strong model costs 10 times as much and solves 80% of the leftovers:
 

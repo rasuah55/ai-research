@@ -115,24 +115,6 @@ STATEMENTS
 """
 
 JOBS = [
- dict(nn="08", kind="check", title='Check the report on a strong brain with cheap workers'),
- dict(nn="07", kind="find", title='Several models on one job', codes="M1 M2 M3 M4 M5 M6",
-  start='2609.26532, 2609.07786, 2606.27288, 2602.09902, 2602.19509 (version 4 of December 2026 only: its authors withdrew earlier results), 2606.22840, 2512.08296, 2503.13657, 2608.25152, 2305.14325, 2502.08788, 2404.18796, 2407.21787, 2408.03314.',
-  q=['(M1) Studies that give a group (several models, or several samples of one) and one better model the same money or tokens. Record the budget and the score of both sides, for three kinds of task: with an automatic check (code, maths), with one right answer and no check, and open writing or research.',
-     '(M3, M4) Routers that pick a model up front, and chains that try a cheap one first: money saved and quality lost, against always using the strong model and against a fixed rule. What triggers the step up, and how many wrong answers does the trigger let through? Models of 2025 and 2026 first.',
-     '(M2) Cheap draft, strong edit: cost and quality against the strong model alone. Does a poor draft pull the strong model down?',
-     '(M5, M6) One review pass: real errors found, false alarms, right answers made wrong, and cost. Compare the same model in the same session, the same model in a fresh session, and a model from another family.',
-     '(M1, M5) People, measured results only: double reading in radiology, second opinions in pathology, code review, independently written programs that fail together (Knight and Leveson), averaging forecasts.']),
- dict(nn="02", kind="check", title='Check the report on AI that improves itself'),
- dict(nn="03", kind="check", title='Check the report on improving by repetition'),
- dict(nn="04", kind="check", title='Check the report on how other fields improve'),
- dict(nn="13", kind="find", title='Knowing whether it works, and when to stop', codes="E1 E2 E3",
-  start='2306.05685, 2411.15594, 2404.13076, 2505.00212, 2503.13657, 2612.05657; Zeller on delta debugging.',
-  q=['(E1) How much do results change when the same model gets the same task again? Agent and coding tests from 2025 and 2026, with the share of tasks that flip between runs. How much of the gap between two entries on a leaderboard is noise?',
-     '(E1) AI as judge, 2025 and 2026: the share of wrong work it passes and of right work it rejects, agreement with human experts, and the size of each known bias (own output, length, order, confident tone). What did a small number of human labels add?',
-     '(E3) Finding the step where an agent went wrong: how often automatic methods name the right step and the right agent, best results to date, and what helps (replaying with one step changed, tests in between).',
-     '(E2) When do research and search agents stop, too early or too late? Measured results of stopping rules, and what each rule saved.',
-     '(E1) Tools one person could use to compare two versions case by case: promptfoo, Inspect, Braintrust, DeepEval. From their own pages: price, licence and date of the last release.']),
  dict(nn="14", kind="find", title='Choosing the proof before the work', codes="P2 P6 E3",
   start='2503.13657, 2505.00212, 2402.03620, 2602.12670, 2608.11888, 2602.11988; Graber and others on diagnostic error; Bossavit, The Leprechauns of Software Engineering; Coulthart, and the RAND reviews, on structured analytic techniques; Walton, Reed and Macagno on argument schemes.',
   q=['(E3) Where do failures of AI agents begin? Find studies that sort failures into kinds and count them. Record every kind with its share, and which kind each study calls the first or root cause: misreading the task, choosing what would count as proof, planning, doing, checking or reporting. Look also for studies where most failures come from doing or checking.',
@@ -180,6 +162,8 @@ JOBS = [
      '(C1, F3) What summaries lose: spin in abstracts, dropped caveats in science news, overgeneral AI summaries. Shares and sample sizes.',
      '(F6, R1) Summarising again and again: serial reproduction, iterated learning, chains of language models that rewrite each other. How much is left after each round, and what does it drift towards?',
      '(C1) People: how many chunks working memory holds, gist against exact wording (fuzzy-trace theory), the near-constant information rate of languages. Organising so that little must be read: indexes, facets, tables of contents. Main numbers and criticism.']),
+ dict(nn="07", kind="check", title='Check the report on several models on one job'),
+ dict(nn="13", kind="check", title='Check the report on knowing whether it works')
 ]
 
 

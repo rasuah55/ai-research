@@ -1,6 +1,6 @@
 # Start here: what we know so far
 
-*24 December 2026. Eight of 15 topics are finished or have a report. The rest wait for look-ups, so some verdicts can still change.*
+*24 December 2026. Nine of 15 topics are finished or have a report. The rest wait for look-ups, so some verdicts can still change.*
 
 ## Do these now
 
@@ -48,13 +48,15 @@ None of these needs a test.
 | P5 Order of checks | Sort by cost ÷ chance of failing. | 03 |
 | P6 Promoting a card | A repair: 14 chosen cases, three runs each. A general change: 8 cases, then 20 new ones three times. | 02, 04 |
 | P8 How the library improves | One small edit at a time, with reason, result and expiry date. Test removing cards too. | 02, 03, 04 |
-| E1 Comparing with few cases | 7 or 8 cases show what is broken, not which is better. Halve any gain. | 02, 04 |
+| E1 Comparing with few cases | 7 or 8 cases show what is broken, not which is better. Use 15 to 30, three runs each. Halve any gain. | 02, 04, [13](../streams/13-does-it-work-when-to-stop/report.md) |
+| E2 When to stop | Write down what the answer needs. Let code stop the search after five useless results in a row. | 13 |
+| E3 Tracing a failure | Change one suspected step and replay. Reading the log finds the step in [27 to 32% of long runs](https://arxiv.org/abs/2609.17930). | 13 |
 
-**Test first:** F2 (where the strong model sits), M5 (one review pass), E3 (tracing a failure to its first step).
+**Test first:** F2 (where the strong model sits), M5 (one review pass).
 
 **Drop:** P7 (mixing frameworks through an index) and Y2 (WHISPER endings). Also D6 (several decision models that agree), for the same reason as panels.
 
-**Waiting for look-ups:** P3, P4, D1 to D5, D7, Y1, Y3 to Y5, N1 to N3, E2.
+**Waiting for look-ups:** P3, P4, D1 to D5, D7, Y1, Y3 to Y5, N1 to N3.
 
 ## What the reports agree on
 
@@ -80,6 +82,6 @@ None of these needs a test.
 
 ## What comes next
 
-1. Ten more look-up and checking jobs (`duet/`). Two of twelve are back.
+1. The remaining look-up and checking jobs (`duet/`). Six of the first twelve are back.
 2. Six tests, about $85 at list price ([test plan](Test-plan.md)).
 3. The final version of this page.

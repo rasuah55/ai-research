@@ -1,10 +1,11 @@
 {
  "id": "04",
  "title": "How every other field improves itself",
- "status": "paused",
- "step": "Report written. Second reading next.",
- "next": "fix the lines the second reading finds",
+ "status": "done",
+ "step": "second reading done, faulty lines fixed",
+ "next": "none",
  "headline": "Most ideas for improvement fail when tested, and experts can hardly pick the winners. A win on 8 cases run once is truly good 28 to 58% of the time.",
- "updated": "2026-12-24 04:24",
- "started": "2026-12-23 22:44"
+ "updated": "2026-12-24 05:53",
+ "started": "2026-12-23 22:44",
+ "finished": "2026-12-24 05:53"
 }

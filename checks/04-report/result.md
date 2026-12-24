@@ -1,0 +1,16 @@
+# Blind second reading, round 04-report
+
+| Written by | Checked | Right | Overstated | Wrong or not there |
+|---|---|---|---|---|
+| report | 41 | 85% (72 to 93) | 12% (5 to 26) | 2% (0 to 13) |
+
+Planted mistakes: 4 of 4 caught. In brackets: the range the true rate probably lies in (95%).
+
+## Corrections
+
+- `04 line 34` (report, wrong): the 1,155 and 297 are not from people asked to improve something: about half the people were asked to make it worse, and they gave most of the ideas that remove; the other figures are right Better: 5. Rules grow; pruning needs a push | Law (above). US federal rules: [54,834 pages in 1970, 186,644 in 2020]. Software: a company with 56,000 switches has [1,659 it knows are dead]. Psychology: asked to improve something or to make it worse, people gave [1,155 ideas that add and 297 that remove], though this [doesn't show in every task]. | Strong | Expiry by default
+- `04 line 11` (report, overstated): the variance doubles, not the spread; the spread (standard deviation) grows about 1.4 times Better: Don't change anything after one bad result. On a steady process, correcting after every result [doubles the variance, which makes the spread about 40% wider]. First check whether the failure repeats.
+- `04 line 32` (report, overstated): the student experiment and the theory are right, but neither source says the spread doubles; the Minitab page cited in 4.10 shows the variance doubling (from σ² to 2σ²), which makes the spread about 1.4 times as large Better: 3. Reacting to noise makes things worse | Process control: variance doubles, so the spread grows about 1.4 times. A student experiment: [11 inches became 28]. Theory: with a cost per change, the best policy is to [act only outside a set band]. | Strong for steady processes | One failure isn't a signal
+- `04 line 41` (report, overstated): the plant never ran at 8.62: that is a calculated figure for no adjusting at all, and operators were already adjusting by hand before, with an error of 4.15 Better: When adjusting is right. Law 3 has a limit. If the process really drifts, leaving it alone is the mistake. In a chemical plant, adjusting held the error to [3.48, against a calculated 8.62 without any adjusting]; operators adjusting by hand had managed 4.15 the year before. So the question after a failure is always the same: does it repeat?
+- `04 line 46` (report, overstated): 42% and 73% are uncoached and coached facilities at 2 months, not before and after, and that was the peak: by 12 months the gap had shrunk from 31 to 18 points Better: In India, good practice was higher with coaching than without [73% against 42% after 2 months, 62% against 44% after 12 months, with no fall in deaths].
+- `04 line 51` (report, overstated): not all brought in outside information: a team that only shared its own members' views also counted; what was ruled out is one person reflecting alone Better: Structured debriefs help: about [25% better performance over 46 samples]. Most had no control group, and all drew on more than one source: either team members sharing their views, or one person plus an outside source such as an observer or a recording. The study says nothing for looking back alone.
