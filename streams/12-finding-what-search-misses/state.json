@@ -1,9 +1,10 @@
 {
  "id": "12",
  "title": "Finding what normal search misses",
- "status": "waiting",
- "step": "look-up job ready, trimmed to the open questions (duet/12.md)",
- "next": "findings, then the report",
+ "status": "done",
+ "step": "report written, second reading not done",
+ "next": "second reading (checks/12-report)",
  "headline": "",
- "updated": "2026-12-24 04:23"
+ "updated": "2026-12-24 07:13",
+ "finished": "2026-12-24 07:13"
 }

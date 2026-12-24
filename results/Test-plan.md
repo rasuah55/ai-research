@@ -1,6 +1,6 @@
 # Test plan
 
-The reports proposed 29 tests. These six decide the most, cheapest and most useful first. Costs are estimates at list price.
+The reports proposed 29 tests. These seven decide the most, cheapest and most useful first. Costs are estimates at list price.
 
 **How they run.** One script, in a cloud session, with Claude models only. Every case is a separate short call (`claude -p`) with its own small prompt and no loaded tools, so no long chat gets re-read. Answers are checked by code. Each log line holds the cost.
 
@@ -13,7 +13,8 @@ The reports proposed 29 tests. These six decide the most, cheapest and most usef
 | 3 | Who should read big material? | F1, F2, M3 | $22 |
 | 4 | Is one review better than one retry? | M5, Y4, Y5 | $10 |
 | 5 | Does a check for missed evidence work? | F8 | $11 |
-| 6 | Does the process library help? | P2, P6, P8 | $27, and 20 minutes of the person's time |
+| 6 | Does the process library help? | P2, P6, P8 | $40, and 20 minutes of the person's time |
+| 7 | Does a stated hope, or a unanimous group, bend the answer? | Y3, Y4 | $3 |
 
 ## 1. Can Haiku be a good enough check?
 
@@ -49,11 +50,17 @@ The reviewer only lists problems. Expect [about two false alarms for each real e
 
 ## 6. Does the process library help?
 
-15 of the person's typical tasks, with and without the cards, three runs each. Rerun the last ten failures twice more first, to see which were bad luck. The tasks stay private and never enter this repository.
+15 of the person's typical tasks, three runs each, in three ways: plain; plain with one line ("First write down what would prove the answer. At the end, show that proof."); and with the ten cards from [report 14](../streams/14-proof-before-work/report.md). Rerun the last ten failures twice more first, to see which were bad luck. The tasks stay private and never enter this repository.
 
 If the cards make a run dearer, give the plain runs the same budget. In two maths studies, a library's gain vanished [once that was done](https://arxiv.org/abs/2507.22069).
 
-**Bar:** fewer than 2 net wins, and the library gets cut before anyone improves it.
+**Bar:** if the cards don't beat the one line by 2 net wins, keep the line and cut the library.
+
+## 7. Does a stated hope, or a unanimous group, bend the answer?
+
+Two small tests, written out word for word in [report 11](../streams/11-psychology-sociology/report.md). Evidence kept under opposite hopes: 20 questions. Pressure against information: 40 claims.
+
+**Bar:** a 10-point difference between opposite hopes, and no model is told a hope. More than 1 in 20 right answers lost to a wrong group, and no model sees verdicts.
 
 ## Left out for now
 
