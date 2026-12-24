@@ -6,7 +6,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Where it stands
 
-15 of 15 topics done, 0 running, 0 paused, 0 waiting. 3775 findings saved, 3602 with the quote found in its source by a script. So far 184 helpers have worked on it. At list price the cloud work would have cost $171; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
+15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 188 helpers have worked on it. At list price the cloud work would have cost $197; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
@@ -25,6 +25,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 | 13 | [Knowing whether it works, and when to stop](streams/13-does-it-work-when-to-stop/) | Done | second reading done, faulty lines fixed | 44 of 45 | [report](streams/13-does-it-work-when-to-stop/report.md) | 2026-12-24 10:36 |
 | 14 | [Choosing the proof before the work](streams/14-proof-before-work/) | Done | second reading done, faulty lines fixed | 40 of 60 | [report](streams/14-proof-before-work/report.md) | 2026-12-24 10:36 |
 | 15 | [Checking our own findings](streams/15-checking/) | Done | all 14 reports read a second time |  |  | 2026-12-24 11:48 |
+| 16 | [Large, linked, indexed libraries](streams/16-large-linked-libraries/) | Paused | first findings saved; paused until the person has confirmed the goals | 19 of 21 |  | 2026-12-24 14:38 |
 
 ## Latest finding per topic
 
@@ -43,6 +44,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 - **Knowing whether it works, and when to stop:** Seven cases can't show which way is better; use 15 to 30, three runs each
 - **Choosing the proof before the work:** No study shows that AI work mostly fails at choosing the proof. Ten cards, not twelve, and test them against one plain sentence.
 - **Checking our own findings:** All 14 reports read a second time: 542 lines, 80% right as first written, 16% overstated, 4% wrong, all fixed. The readers caught 43 of 44 planted mistakes. Test 1 later led to nine more corrections.
+- **Large, linked, indexed libraries:** Jobs that need several pieces almost always fail if one is missing. So the index must find the whole set, and code should follow the links.
 
 ## Results across topics
 
