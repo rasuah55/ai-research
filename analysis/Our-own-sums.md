@@ -10,7 +10,8 @@ From this project's own logs ([code](code/where_the_money_went.py)):
 |---|---|---|---|---|
 | 7 topic sessions, mostly on Opus | $33 | 57% | 25% | 18% |
 | 62 Sonnet helpers | $30 | 54% | 21% | 26% |
-| 123 Haiku helpers | $6 | 25% | 47% | 28% |
+| 122 Haiku helpers | $6 | 25% | 47% | 28% |
+| The one long chat that directed it all | $75 | 52% | 22% | 26% |
 
 Every topic session began with about 84,000 tokens before doing anything: $0.67 on Opus, $0.34 on Sonnet. A helper inside a session began with about 8,000.
 

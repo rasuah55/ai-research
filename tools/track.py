@@ -64,8 +64,13 @@ def build():
         v, t = claims(d); tv += v; tt += t; b = os.path.basename(d)
         rep = f"[report](streams/{b}/report.md)" if os.path.exists(os.path.join(d, "report.md")) else ""
         rows.append(f"| {s['id']} | [{cell(s['title'])}](streams/{b}/) | {WORD[s['status']]} | {cell(s.get('step'))} | {f'{v} of {t}' if t else ''} | {rep} | {s.get('updated', '')} |")
-    cost = [json.load(open(p)) for p in glob.glob(os.path.join(ROOT, "streams", "*", "cost.json"))]
-    spent = f" So far {sum(c['helpers_total'] for c in cost)} helpers have worked on it; at list price all of it would have cost ${sum(c['usd_total'] for c in cost):.0f}." if cost else ""
+    usd = lambda q: sum(x["usd"] for x in [q["lead"], *q["helpers"]] if x)
+    once = {}                                                                             # a session that worked on several topics is in several files, each time with its running total: count it once
+    for p in glob.glob(os.path.join(ROOT, "streams", "*", "cost.json")):
+        for sid, q in json.load(open(p))["parts"].items():
+            if sid not in once or usd(q) > usd(once[sid]): once[sid] = q
+    cost = list(once.values())
+    spent = f" So far {sum(len(q['helpers']) for q in cost)} helpers have worked on it. At list price the cloud work would have cost ${sum(map(usd, cost)):.0f}; the look-ups done in Claude Duet are not in that." if cost else ""
     out = ["# AI research", "",
            "What the world already knows about getting top-tier judgment from AI at low cost. Research comes first, so that nothing gets built or tested that others have already settled.", "",
            *(["**[Start here: what we know so far](results/Start-here.md)**", ""] if os.path.exists(os.path.join(ROOT, "results", "Start-here.md")) else []),

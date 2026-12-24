@@ -10,9 +10,12 @@ S = {"sonnet-lead": (2, 4, .1, 10)}
 def parts(x, lead):
     p = S["sonnet-lead"] if lead and x["model"] == "sonnet" else P[x["model"]]
     return [x["fresh"] * p[0] / 1e6, x["written"] * p[1] / 1e6, x["reread"] * p[2] / 1e6, x["out"] * p[3] / 1e6]
-groups, starts = {}, {}
-for f in sorted(glob.glob(R + "/streams/*/cost.json")):
-    for part in json.load(open(f))["parts"].values():
+groups, starts, once = {}, {}, {}
+for f in sorted(glob.glob(R + "/streams/*/cost.json")):                                    # one session can be in several files, each time with its running total: keep the largest
+    for sid, part in json.load(open(f))["parts"].items():
+        if sid not in once or part["lead"]["usd"] > once[sid]["lead"]["usd"]: once[sid] = part
+if once:
+    for part in once.values():
         L = part["lead"]; who = "coordinator (this plan's main chat)" if L["turns"] > 150 else "topic leads"
         for x, name, lead in [(L, who, True)] + [(h, h["model"].capitalize() + " helpers", False) for h in part["helpers"]]:
             if x["model"] not in P: continue

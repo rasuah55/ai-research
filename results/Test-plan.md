@@ -2,7 +2,7 @@
 
 The reports proposed 29 tests. These seven decide the most, cheapest and most useful first. Costs are estimates at list price.
 
-**How they run.** One script, in a cloud session, with Claude models only. Every case is a separate short call (`claude -p`) with its own small prompt and no loaded tools, so no long chat gets re-read. Answers are checked by code. Each log line holds the cost.
+**How they run.** One script, in a cloud session, with Claude models only. Every case is a separate short call (`claude -p`) with its own small prompt and no loaded tools, so no long chat gets re-read. Answers are checked by code. Each log line holds the cost. In the cloud, that comes out of the plan's usage limits, not a bill. For scale: all the cloud work so far came to about $154 at list price.
 
 **Where the questions come from.** From our own saved findings. Each has a source, an exact quote and usually a number, so the right answer is already known.
 
