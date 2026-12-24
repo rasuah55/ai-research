@@ -2,20 +2,36 @@
  "parts": {
   "333b64": {
    "lead": {
-    "turns": 524,
+    "turns": 600,
     "start_tokens": 80635,
     "largest": 367008,
-    "fresh": 1094,
-    "written": 7026208,
-    "reread": 124056302,
-    "out": 1477927,
-    "searches": 17,
-    "tool_calls": 1115,
-    "usd": 110.7538,
+    "fresh": 1264,
+    "written": 7873268,
+    "reread": 143739339,
+    "out": 1640179,
+    "searches": 27,
+    "tool_calls": 1254,
+    "usd": 124.8126,
     "model": "opus",
-    "minutes": 1552.2
+    "minutes": 1833.4
    },
    "helpers": [
+    {
+     "job": "Blind design from scratch",
+     "kind": "general-purpose",
+     "turns": 6,
+     "start_tokens": 63703,
+     "largest": 91752,
+     "fresh": 14,
+     "written": 91750,
+     "reread": 378917,
+     "out": 5794,
+     "searches": 0,
+     "tool_calls": 9,
+     "usd": 0.6505,
+     "model": "opus",
+     "minutes": 19.2
+    },
     {
      "job": "Page back through chat two",
      "kind": "general-purpose",
@@ -31,6 +47,22 @@
      "usd": 0.0153,
      "model": "haiku",
      "minutes": 4.0
+    },
+    {
+     "job": "Break the workflow",
+     "kind": "general-purpose",
+     "turns": 4,
+     "start_tokens": 63791,
+     "largest": 95181,
+     "fresh": 10,
+     "written": 95179,
+     "reread": 218829,
+     "out": 10346,
+     "searches": 0,
+     "tool_calls": 6,
+     "usd": 0.7266,
+     "model": "opus",
+     "minutes": 19.5
     },
     {
      "job": "Where transcripts are stored",
@@ -81,6 +113,86 @@
      "minutes": 87.7
     },
     {
+     "job": "Plain reader check",
+     "kind": "general-purpose",
+     "turns": 3,
+     "start_tokens": 64252,
+     "largest": 71912,
+     "fresh": 6,
+     "written": 71910,
+     "reread": 135059,
+     "out": 9529,
+     "searches": 0,
+     "tool_calls": 3,
+     "usd": 0.0151,
+     "model": "haiku",
+     "minutes": 16.2
+    },
+    {
+     "job": "Learn from military methods",
+     "kind": "general-purpose",
+     "turns": 10,
+     "start_tokens": 63883,
+     "largest": 139616,
+     "fresh": 22,
+     "written": 139614,
+     "reread": 881899,
+     "out": 14490,
+     "searches": 16,
+     "tool_calls": 42,
+     "usd": 1.3243,
+     "model": "opus",
+     "minutes": 19.2
+    },
+    {
+     "job": "Count sessions, cost and loops",
+     "kind": "general-purpose",
+     "turns": 9,
+     "start_tokens": 64093,
+     "largest": 114223,
+     "fresh": 20,
+     "written": 114221,
+     "reread": 693166,
+     "out": 19721,
+     "searches": 0,
+     "tool_calls": 9,
+     "usd": 0.5521,
+     "model": "sonnet",
+     "minutes": 19.6
+    },
+    {
+     "job": "Dry run on one question",
+     "kind": "general-purpose",
+     "turns": 6,
+     "start_tokens": 63960,
+     "largest": 97910,
+     "fresh": 14,
+     "written": 97908,
+     "reread": 381808,
+     "out": 9938,
+     "searches": 0,
+     "tool_calls": 6,
+     "usd": 0.3824,
+     "model": "sonnet",
+     "minutes": 19.1
+    },
+    {
+     "job": "Cut the workflow down",
+     "kind": "general-purpose",
+     "turns": 4,
+     "start_tokens": 63783,
+     "largest": 93636,
+     "fresh": 10,
+     "written": 93634,
+     "reread": 216893,
+     "out": 8545,
+     "searches": 0,
+     "tool_calls": 6,
+     "usd": 0.6825,
+     "model": "opus",
+     "minutes": 19.3
+    },
+    {
      "job": "Page back through chat one",
      "kind": "general-purpose",
      "turns": 4,
@@ -95,15 +207,48 @@
      "usd": 0.0112,
      "model": "haiku",
      "minutes": 3.7
+    },
+    {
+     "job": "Fresh check of refined workflow",
+     "kind": "general-purpose",
+     "turns": 2,
+     "start_tokens": 68681,
+     "largest": 76847,
+     "fresh": 4,
+     "written": 76845,
+     "reread": 68679,
+     "out": 5439,
+     "searches": 0,
+     "tool_calls": 2,
+     "usd": 0.5068,
+     "model": "opus",
+     "minutes": 21.4
+    },
+    {
+     "job": "Check quotes on source pages",
+     "kind": "web-fetch",
+     "turns": 3,
+     "start_tokens": 4970,
+     "largest": 132298,
+     "fresh": 6,
+     "written": 132296,
+     "reread": 100989,
+     "out": 9461,
+     "searches": 0,
+     "tool_calls": 15,
+     "usd": 0.0557,
+     "model": "haiku",
+     "minutes": 0.9
     }
    ]
   }
  },
- "usd_total": 118.05,
- "helpers_total": 5,
+ "usd_total": 137.01,
+ "helpers_total": 14,
  "usd_by_model": {
-  "opus": 117.94,
-  "haiku": 0.11
+  "opus": 135.89,
+  "haiku": 0.19,
+  "sonnet": 0.93
  },
- "usd_lead": 110.75
+ "usd_lead": 124.81
 }

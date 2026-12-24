@@ -1,0 +1,38 @@
+{
+ "steps": [
+  {"id": "A1", "title": "Withdraw the wrong verdicts", "who": "Coordinator", "needs": [],
+   "done_when": "No page in the repo still judges a narrower version of an idea, and a fresh look-up finds none left. The findings themselves stay"},
+  {"id": "A2", "title": "Check that blind is blind", "who": "One test session", "needs": [],
+   "done_when": "A separate session lists everything it received, and nothing of ours is in it beyond what we sent"},
+  {"id": "A3", "title": "Prepare what each session gets", "who": "Coordinator", "needs": ["A1"],
+   "done_when": "Two sets are saved in run/packets: one with only the intent and the problems, one that adds the findings and the ideas without saying whose they are"},
+  {"id": "A4", "title": "Make sure the run can start and restart", "who": "Coordinator", "needs": [],
+   "done_when": "A coordinator working from this repo has started a session and received its answer, and a scheduled check has woken it once. The repo's settings block both today"},
+  {"id": "A5", "title": "Pick three real tasks", "who": "The person", "needs": [], "person": true,
+   "done_when": "The person says they have three. Nobody else learns what they are before step 6"},
+  {"id": "1", "title": "Two whole drafts", "who": "Two sessions, apart", "needs": ["A1", "A2", "A3", "A4"],
+   "done_when": "Both drafts are in, each about one page and covering the whole"},
+  {"id": "2", "title": "Compare", "who": "Analyst, then gatekeeper", "needs": ["1"],
+   "done_when": "The better draft is picked, up to three gaps are named, and the gatekeeper has checked both"},
+  {"id": "3", "title": "Teams work on the gaps", "who": "Up to three teams", "needs": ["2"],
+   "done_when": "Every gap has its answers on the board"},
+  {"id": "4", "title": "Put it together", "who": "Analyst", "needs": ["3"],
+   "done_when": "The answers are compared and attacked, conflicts are marked, and the whole is updated"},
+  {"id": "5", "title": "Check the whole", "who": "Gatekeeper", "needs": ["4"],
+   "done_when": "The whole is checked against the intent, the key sources are opened, and every gap is settled or parked"},
+  {"id": "6", "title": "Try it", "who": "Nine trial sessions, the gatekeeper, the person", "needs": ["5", "A5"],
+   "done_when": "The person has said which results are what they meant, and has seen what each cost"}
+ ],
+ "limits": {"sessions": 30, "kept_for_trial": 10, "gaps": 3, "passes": 2, "changes_after_trial": 1},
+ "roles": {
+  "A2": {"blind check": {"max": 1, "models": ["haiku", "sonnet", "opus"]}},
+  "1": {"blind draft": {"max": 1, "models": ["opus"], "must": 1}, "ideas draft": {"max": 1, "models": ["opus"], "must": 1}},
+  "2": {"analyst": {"max": 2, "models": ["opus"], "must": 1}, "gatekeeper": {"max": 1, "models": ["opus"], "must": 1}},
+  "3": {"blind team": {"max": 1, "models": ["sonnet"], "must": 1, "per_gap": true, "pass": 1}, "ideas team": {"max": 1, "models": ["sonnet"], "must": 1, "per_gap": true, "pass": 1},
+        "second look": {"max": 1, "models": ["opus"], "must": 1, "per_gap": true, "pass": 2}},
+  "4": {"analyst": {"max": 1, "models": ["opus"], "must": 1}},
+  "5": {"gatekeeper": {"max": 1, "models": ["opus"], "must": 1}},
+  "6": {"trial": {"max": 9, "models": ["haiku", "sonnet", "opus"], "must": 9, "same_model": true}, "gatekeeper": {"max": 1, "models": ["opus"], "must": 1}},
+  "after": {"change": {"max": 1, "models": ["opus"]}}
+ }
+}
