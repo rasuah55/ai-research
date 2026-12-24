@@ -12,7 +12,7 @@ A is the better whole. It costs next to nothing on small and middling requests, 
 
 **What I tested.** I ran B's script on sample inputs. It does what B says, but it moves the finished job file *after* the last turn, so nobody commits the move. By my reading, a new cloud copy would then show a finished job as unfinished. The documentation confirms the events and fields it uses ([hooks](https://code.claude.com/docs/en/hooks)).
 
-**What the sources carry.** I opened the abstracts of eight of B's papers and one of these is also A's; for seven I read the full abstract. B quotes their numbers correctly, but three support less than they seem to:
+**What the sources carry.** I read the abstracts of six of B's papers and one of A's. The numbers are quoted correctly, but three of B's support less than they seem to:
 
 - Rules shown just before the task were broken in 1.7% of runs, against 38.1% from an instruction file ([2612.09551](https://arxiv.org/abs/2612.09551)). This is one open model, and B reminds at the end, not before. It supports a reminder, not B's version of it.
 - Fresh review was not clearly better than one look in the same session ([2603.12123](https://arxiv.org/abs/2603.12123)). So neither a checker nor a look back is proven.

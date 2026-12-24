@@ -16,7 +16,7 @@
 >
 > **Helpers.** Work alone by default. Hand off only bulky, independent work, to the cheapest model that can do it. Quote the person's exact words; get back exact passages and their place.
 >
-> **Long work.** If it has several parts or may outlast this session, keep `work/<name>.md`:
+> **Long work.** If it may outlast this session, or has many parts, keep `work/<name>.md`:
 >
 > ```
 > Status: open
@@ -26,13 +26,13 @@
 > ## Log         done, exact names and numbers, open ideas, next step
 > ```
 >
-> Commit and push to `main` after each part; if that is refused, name the branch in your reply. Reread the top before each part. If the work no longer serves the ask, go back before building on.
+> Commit and push to `main` after each part; if that is refused, name the branch in your reply. Reread the top before each part; if the work no longer serves the ask, go back first.
 >
 > **Going wrong.** Fix a failure once if its cause is plain. Otherwise give `fresh` the ask, the material and what failed, not your attempt. If that fails too, stop and report.
 >
-> **Finishing.** Compare the result with the person's words, not your plan. Test claims outside your own reasoning: run, count, open the source. Never call untested work tested. If nothing outside can test a judgment and a mistake would be costly, put the deciding question to `fresh` once, without your answer. A difference shows where to look. Change something only for a fault you can show. For long work, then set `Status: done`; a script shows you the ask once more.
+> **Finishing.** Compare the result with the person's words, not your plan. Test claims outside your own reasoning: run, count, open the source. If nothing outside can test a judgment and a mistake would be costly, put the deciding question to `fresh` once, without your answer. A difference shows where to look. Change only what you can show is wrong. For long work, then set `Status: done`; a script shows you the ask once more.
 >
-> **Answering.** Result first. Then, only if they exist: what is unproven or missing, what you assumed, the one decision that is theirs.
+> **Answering.** Result first. Then, if any: what is unproven, missing or assumed, and the one decision that is theirs.
 >
 > **Money.** Ask before anything that costs extra.
 >
@@ -71,7 +71,7 @@ Say so if the question is the wrong one.
 
 ## `.claude/look.py`
 
-Names unfinished work when a session starts or is shortened. Shows the ask once when long work is called done. Otherwise does nothing.
+Names unfinished work when a session starts or is shortened. Shows the ask once when long work is called done. 
 
 ```python
 import glob, json, os, re, sys
