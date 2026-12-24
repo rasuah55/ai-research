@@ -14,11 +14,11 @@
 |---|---|---|---|
 | **D1** Do the named ones exist? | All eight | settled | Table below. |
 | **D2** Picking skills | Works, not needed | `drop` | It pays only with thousands of skills. See report [09](../09-skills-choosing-indexing/report.md). |
-| **D3** Checklist grading | Partly | `test first` | Cheap graders [come close to small AI judges](https://arxiv.org/abs/2609.29769). Checklists make judges agree with each other more than [with people](https://arxiv.org/abs/2403.18771). |
+| **D3** Checklist grading | Not for checking claims | `drop` | In [our test](../../results/Tests-1-and-2.md), checklists made Haiku reject 54% of the right claims, one plain question 12.5%. Elsewhere, checklists make judges agree with each other more than [with people](https://arxiv.org/abs/2403.18771). |
 | **D4** "Worth reading?" filter | Yes, as a sorter | `change` | Let it order the pile and drop only the clear misses. Read the 30 just below the line each month. |
 | **D5** Tagging a fixed list | Yes | `keep` | About nine in ten right with [151 distinct labels](https://arxiv.org/abs/2609.37647), eight in ten with 77 overlapping ones. |
 | **D6** Several that agree | No | `drop` | Same mistakes, so agreement proves little. |
-| **D7** Against older cheap tools | Depends on labels | `change` | No labels: a decision model or Haiku. 200 or more: train a small classifier. |
+| **D7** Against older cheap tools | Depends on labels | `change` | No labels: Haiku with one plain question ([tested](../../results/Tests-1-and-2.md)), or a decision model. 200 or more: train a small classifier. |
 
 ## The models, checked on their makers' pages, 24 December 2026
 
@@ -71,12 +71,14 @@ This is the useful pattern: the cheap model decides the clear cases and passes t
 
 ## One pick for each job
 
-**D3, checklist grading.** Haiku 5.5 with 5 to 10 yes/no lines, each holding one idea, and code for everything code can check.
+**D3, checklist grading.** Dropped for checking claims. In [our test](../../results/Tests-1-and-2.md), checklists written and repaired by Opus made Haiku reject 54% of the right claims, against 12.5% with one plain question: each extra line is one more chance to say no. Rejecting only at three or more “no” brought them level, at eight times the cost.
+
+For grading whole outputs, which we didn't test, the studies say:
+- Cheap graders [come close to small AI judges](https://arxiv.org/abs/2609.29769).
 - Splitting a score into yes/no questions raised agreement between judges [a lot, and with people a little](https://arxiv.org/abs/2403.18771).
 - Four or five lines in one call [lowered accuracy](https://arxiv.org/abs/2606.29920) for every ordinary model tested on coding agents' work, often by 10 points or more. On research reports the loss was smaller, and one model gained. So ask Haiku one line per call: by our sums, 25 lines on one output cost under a cent. A decision model takes all lines in one request, for a twentieth of that.
 - On student code, AI and human graders agreed more on lines about facts than on [lines about taste](https://aclanthology.org/2026.emnlp-main.2465.pdf). One factual line, syntax errors, failed too. So try each line on a few graded examples first.
 - A system trained against a checklist [learns to game it](https://arxiv.org/abs/2605.12474). Don't let the worker see the lines.
-- Test 1 in the [test plan](../../results/Test-plan.md) decides whether any of this is good enough.
 
 **D4, "worth reading?".** A keyword list first, then a scorer that sorts, then you read from the top.
 - Jev ranked abstracts for screening better than free tools in all 23 test reviews, for [about 2 cents per 1,000 records](https://www.medrxiv.org/content/10.64898/2026.10.09.26365173v1.full.pdf) sent ten at a time. A fixed cut-off kept 95% of what mattered in all 23, then failed in 3 of 28 others.

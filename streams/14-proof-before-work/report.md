@@ -43,7 +43,7 @@
 | What | Result | Helps whom |
 |---|---|---|
 | One fixed 267-word specification for 50 jobs | Breaches of its own rules fell [from 148 to 23](https://arxiv.org/abs/2609.23270). Whether the code worked wasn't measured | All five models |
-| Separate step that writes the specification | [+7 to 21%](https://arxiv.org/abs/2607.27167) tests passed | Larger models slightly more |
+| Separate step that writes the specification | [3 to 7 points](https://arxiv.org/abs/2607.27167) more tests passed, which is 7 to 21% more than before | Larger models slightly more |
 | Tests written from the rules, not from the task | [30 of 30 bugs, against 18 of 30](https://arxiv.org/abs/2607.06636) | Weak and strong alike |
 | Checklist made from the request, then revise | [Small gain](https://arxiv.org/abs/2410.03608). Revising without one made it worse | |
 | General planning tool | [13.6 to 25.2%](https://arxiv.org/abs/2609.20804) for a small model, at higher cost. The two strongest solved no more, but cost about 30% less | Weak ones on success, strong ones on cost |

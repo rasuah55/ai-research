@@ -30,7 +30,7 @@
 
 - Fifteen models picking from 10 to 500 skills all lost accuracy steadily, [about 3 points per doubling](https://arxiv.org/abs/2605.16508). There was no cliff.
 - In Claude Code, most of the drop came [between 1 and 10 skills](https://arxiv.org/abs/2608.04828), as no skill being called.
-- With 202 skills, Haiku 4.5 and Sonnet 4.6 solved [up to 21% fewer tasks](https://arxiv.org/abs/2605.24050). The cause was a wrong pick or no pick, not the longer text.
+- With 202 skills, the share of tasks solved fell by [26 points for Haiku 4.5 and 15 for Sonnet 4.6](https://arxiv.org/abs/2605.24050). The main cause was a wrong pick or no pick. That the longer text also hurt could not be shown.
 - A strong model copes better. Claude Opus 4.6 loaded the right skill far less often (81% to 31%), yet solved [almost as many tasks](https://arxiv.org/abs/2610.18522) (64.9% to 62.2%).
 
 ## What should the chooser see?
@@ -74,7 +74,7 @@ With 82 tasks, gaps under about 5 points can be chance (our estimate). So at 10 
 
 - **The filter matters.** Over 584 tools, a meaning-based filter beat the whole list, and [keyword filtering was worse than no filter](https://arxiv.org/abs/2606.17519).
 - **One by one or side by side?** No clear difference. In the first table, yes/no questions about each skill did slightly better than a large model reordering the list.
-- **How many to show?** One study let the length [vary with the request](https://arxiv.org/abs/2605.24660). With shorter, varying lists, Claude Sonnet 4.6 picked right 93.1% of the time, against 87.1% with five every time. But at 3,251 tools a fixed five covered more overall. Only its abstract was read.
+- **How many to show?** One study let the length [vary with the request](https://arxiv.org/abs/2605.24660). When the right tool was on the list, Claude Sonnet 4.6 picked it 93.1% of the time from these shorter lists, against 87.1% from a fixed five. But it was on them less often, so overall the fixed five did slightly better: 73.3% against 71.7%.
 - **Raw similarity scores are not probabilities.** A cut-off that works for one kind of request fails for the next.
 
 ### Do several choosers that agree do better?

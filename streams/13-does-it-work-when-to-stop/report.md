@@ -12,7 +12,7 @@
 
 | Idea | Does it hold up? | Verdict | Why |
 |---|---|---|---|
-| **E1** Comparing with few cases | For large gains only | `change` | Use 15 to 30 cases, three runs each, paired. With 7, look only for what is broken. |
+| **E1** Comparing with few cases | For large gains only | `change` | Use 15 to 30 cases, three runs each, paired. If runs are limited, new cases beat repeats ([tested](../../results/Tests-1-and-2.md)). With 7, look only for what is broken. |
 | **E2** When to stop | Yes, if enforced | `change` | List what the answer needs before searching. Stop when each item has a source, or after five useless results in a row. |
 | **E3** Tracing a failure | Not by reading | `change` | Change one suspected step, replay, and see whether the result turns around. |
 
@@ -80,7 +80,7 @@ Our own sums, from `analysis/few_cases.py`. They assume a starting pass rate of 
 
 ## When to stop searching
 
-- **Agents waste searches on easy questions.** On questions they got right, six models ran [about 70% more searches than needed](https://arxiv.org/abs/2601.05503).
+- **Agents search more than they need to.** On questions they got right, six models ran [about 70% more searches than needed](https://arxiv.org/abs/2601.05503).
 - **They also stop too early on hard ones.** On one of three question sets, making a small agent go on until every needed claim was covered [doubled its accuracy](https://arxiv.org/abs/2608.02009), from 16% to 32%, on the questions it had left early. Over all questions the gain was 3 to 8 points.
 - **Forcing an answer after five useless results in a row** took Haiku 4.5 [from 50% to 60%](https://arxiv.org/abs/2610.06191) in simulated failures.
 - **A list of what "done" means matters.** Removing it from a company's research system [cut the share of questions answered in usable detail](https://arxiv.org/abs/2604.24978) from 82% to 74%, over 10 cases. Whether the answers were right wasn't scored.
@@ -104,5 +104,5 @@ We found no mention of a significance test in any of the last four. None of the 
 ## Open and unverified
 
 - No study measured whether checks placed between steps help trace a failure.
-- Our sums assume a 60% starting pass rate and moderate flipping. Test 2 in the [test plan](../../results/Test-plan.md) will measure the real flipping.
+- Our sums assume a 60% starting pass rate and moderate flipping: two runs of the same case correlate at 0.4. [Test 2](../../results/Tests-1-and-2.md) measured 0.5 for Haiku 5.5 on look-ups, so they fit. Stronger models flipped far less.
 - A second reading judged 30 statements: 77% right, 17% overstated, 7% wrong. Every fault it found is fixed here.

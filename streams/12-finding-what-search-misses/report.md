@@ -56,7 +56,7 @@ Access as of 24 December 2026.
 | Topic | Result |
 |---|---|
 | New street drugs | Reddit first for [7 of 8](https://pmc.ncbi.nlm.nih.gov/articles/PMC8671170), by 8 months to over 4 years |
-| Outages | Users first in [84% of matched cases](https://uptimerobot.com/reports/status-page-reporting-2026/), but 89% of reports matched nothing. A company's own study |
+| Outages | Users first in [84% of matched cases](https://uptimerobot.com/reports/status-page-reporting-2026/), but only 19 cases matched, and 89% of reports matched nothing. A company's own study |
 | Product recalls | For [45% of products](https://arxiv.org/abs/1703.00518), a classifier flagged a review about a safety hazard before the recall |
 | Side effects, medical forums | Up to 38% of shared signals earlier, [half or more missed](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6280030/fullTextXML) |
 | Side effects, Twitter and Facebook | [No better than chance](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6223695/fullTextXML) |

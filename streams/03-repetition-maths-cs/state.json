@@ -4,8 +4,8 @@
  "status": "done",
  "step": "second reading done, faulty lines fixed",
  "next": "none",
- "headline": "A loop gets as good as its outside check. If the check lets through 5% of wrong answers, try a cheap model two or three times at most; at 15%, once.",
- "updated": "2026-12-24 05:53",
+ "headline": "A loop gets as good as its outside check. When the check fails the work, step up: asking the same model again repeats the mistake about half the time.",
+ "updated": "2026-12-24 11:48",
  "started": "2026-12-23 22:44",
- "finished": "2026-12-24 05:53"
+ "finished": "2026-12-24 11:48"
 }

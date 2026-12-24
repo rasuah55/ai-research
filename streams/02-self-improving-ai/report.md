@@ -62,7 +62,7 @@ On AI speeding up AI research, the evidence is mixed:
 
 - The one randomised trial found experienced developers 19% slower with early 2025 tools, while they believed they were 20% faster ([2507.09089](https://arxiv.org/abs/2507.09089)).
 - The 2026 follow-up points to about 18% less time for the 10 developers who returned and 4% for the 47 new ones. Both ranges include zero, and its authors call it "only very weak evidence" ([METR](https://metr.org/blog/2026-02-24-uplift-update/)).
-- An outside review of one AI company estimated about twice the earlier pace, with a range of 1.3 to 3 times ([METR](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/)).
+- An outside review of one AI company estimated that its models improve at about twice the earlier pace on well-specified tasks. It would not be surprised by 1.3 or 3 times ([METR](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/)).
 
 **When does self-correction work without outside help?**
 
@@ -173,7 +173,7 @@ Parts marked (I) are our inference.
 
 All can run in Claude cloud sessions.
 
-1. **How noisy are the cases?** One unchanged procedure, 7 to 10 cases, 10 runs each. If over a fifth of cases flip between runs, one-run trials should stop.
+1. **How noisy are the cases?** One unchanged procedure, 7 to 10 cases, 10 runs each. If over a fifth of cases flip between runs, one-run trials should stop. *Answered for look-ups by [test 2](../../results/Tests-1-and-2.md):* Haiku 5.5 flipped on 21.5% at low effort and 5% at high, Opus 5.6 on none of 40. Still open for whole procedures.
 2. **Does the library help at all?** With and without, 15 cases, 3 runs each. Fewer than 2 net wins: cut the library before improving it.
 3. **Does the replay gate catch harm?** Take 10 real edits and plant 5 harmful ones. If it passes more than 1 planted edit, add neighbouring cases.
 4. **Failure-led edits or general polishing?** 10 of each, judged on held-back cases. If polishing does as well, drop the confirmed-failure rule.

@@ -6,7 +6,7 @@ Tips that circulate about running AI agents, held against the evidence in this r
 |---|---|---|
 | Shortlist skills by search, tags or folders, then let a scorer pick | **Right, but only for large libraries** | The best tested order at [10,000 skills](https://arxiv.org/abs/2612.33864). Up to about 1,000, one first step that [reads the whole list](https://arxiv.org/abs/2610.18522) does as well. Use meaning-based search: [keyword filtering hurt](https://arxiv.org/abs/2606.17519). |
 | Use many small scorers for speed and agreement | **Skip** | One scores a whole list in under a second. More of them [repeat the same mistakes](https://arxiv.org/abs/2605.29800). |
-| Vary the shortlist's length with the request | **Reasonable, small** | Helped Claude Sonnet 4.6 [pick better, 93.1% against 87.1%](https://arxiv.org/abs/2605.24660). At 3,251 tools a fixed five covered more overall. |
+| Vary the shortlist's length with the request | **No gain shown** | Claude Sonnet 4.6 [picked better when the right tool was listed](https://arxiv.org/abs/2605.24660), 93.1% against 87.1%. But it was listed less often, so a fixed five did slightly better overall: 73.3% against 71.7%. |
 | Treat similarity scores as chances of being right | **Wrong** | They need calibrating on your own items first. Cut-offs [break on new kinds of data](https://arxiv.org/abs/2610.36311). |
 | Put stable text first, changing text last | **Right** | A change near the start makes everything after it cost full price. |
 | Give subtasks to helpers with their own context | **Right on long jobs** | Cheap helpers for legwork save [about a third](../streams/08-strong-brain-cheap-workers/report.md). On short jobs they add cost. |

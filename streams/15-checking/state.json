@@ -4,8 +4,8 @@
  "status": "done",
  "step": "all 14 reports read a second time",
  "next": "none",
- "headline": "All 14 reports read a second time: 542 lines, 80% right as first written, 16% overstated, 4% wrong, all fixed. The readers caught 43 of 44 planted mistakes.",
- "updated": "2026-12-24 10:36",
+ "headline": "All 14 reports read a second time: 542 lines, 80% right as first written, 16% overstated, 4% wrong, all fixed. The readers caught 43 of 44 planted mistakes. Test 1 later led to nine more corrections.",
+ "updated": "2026-12-24 11:48",
  "started": "2026-12-23 22:49",
- "finished": "2026-12-24 10:36"
+ "finished": "2026-12-24 11:48"
 }

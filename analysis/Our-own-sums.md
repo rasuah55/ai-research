@@ -27,11 +27,13 @@ Little, because models make the same mistakes ([code](code/correlated_votes.py))
 
 ## 4. Cheap first, then step up
 
-With a real test, this about halves the cost at no loss once the cheap model gets 55% right ([code](code/step_up.py)). With an AI judge that passes 30% of wrong answers, it loses 2 to 13 points.
+With a real test, this about halves the cost at no loss once the cheap model gets 55% right ([code](code/step_up.py)). With an AI judge that passes 30% of wrong answers, it loses 2 to 13 points. On look-ups, [our test](../results/Tests-1-and-2.md) lost nothing with Haiku as the judge.
 
 ## 5. Ask the cheap model again, or step up?
 
 If it failed *k* times, the chance that the next try is right falls in a predictable way ([formula and code](code/retry_or_step_up.py)). Checked against 15 published results, it was off by 0.7 points on average and 3.0 at most. With a perfect check, three to seven cheap tries pay. If the check lets 5% through, two or three. At 15%, one.
+
+**Tested since:** for Haiku 5.5 the formula was 10 points too optimistic, so the rule is dropped there. Step up after the first failed check ([test 2](../results/Tests-1-and-2.md)).
 
 ## 6. How good must a check be?
 

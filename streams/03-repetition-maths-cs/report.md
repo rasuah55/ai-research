@@ -8,7 +8,7 @@
 - **Real AI checks leak a lot.** GPT-4o as a judge, shown only the answers, passed [37 to 66% of the wrong ones](https://arxiv.org/abs/2510.01591) in hard maths contests. A frontier model passed [14% of claims its source didn't support, a cheap one 23%](https://arxiv.org/abs/2610.20634).
 - **To match a strong model that is right 95% of the time, a check on a 70%-right cheap model may let through only 2.5 to 11% of the wrong answers**, by [our sums](../../analysis/code/retry_or_step_up.py). Few AI judges are that good. Tests and exact comparisons can be.
 - **Asking the same model again is a weak second opinion.** After one wrong answer GPT-4o was right [21% of the time on the next try, and 7% after three](https://arxiv.org/abs/2612.32959).
-- **So the number of tries depends on the check.** With an exact check, about three to seven cheap tries pay off. If the check lets through 5% of wrong answers, stop after two or three. At 15%, try once and step up.
+- **So the number of tries depends on the check.** With an exact check, about three to seven cheap tries pay off. If the check lets through 5% of wrong answers, stop after two or three. At 15%, try once and step up. For Haiku 5.5, [our own test](../../results/Tests-1-and-2.md) was stricter: step up after the first failed check.
 - **Revising without an outside check settles; it doesn't improve.** Asked to correct itself twice, GPT-4 went from [95.5% to 91.5% to 89.0%](https://arxiv.org/abs/2310.01798) on school maths.
 - **Rules written by a strong model don't work for a cheap one until tested on it.** One skill left a small model at [26 to 27% with or without it, and at 44% once adapted](https://arxiv.org/abs/2611.18624).
 - **Few test cases plus many tries is self-deception.** Pick the best of ten equal versions on seven cases, and it [will seem to score 94% when the truth is 70%](analysis/2_small_tests.py).
@@ -65,7 +65,7 @@
 
 **Compile once, run many times (F11).**
 - Works: a coding agent wrote solvers for $0.85 to $2.00 once. Together they solved [85% of a hard puzzle set with no model calls](https://arxiv.org/abs/2605.05485), 16 points above repeated model calls.
-- Works for form, not meaning. Rules beat a model on fixed formats [(79 against 75) and lost where meaning matters (48 against 57)](https://arxiv.org/abs/2607.01293). Written in one go, the meaning rules scored 7. Testing and repairing took them to 48.
+- Works for form, not meaning. Rules were level with a model on fixed formats [(79 against 75) and lost where meaning matters (48 against 57)](https://arxiv.org/abs/2607.01293). These are single runs, which vary by about 3 points. Written in one go, the meaning rules scored 7. Testing and repairing took them to 48.
 - Fails on judgement: programs that label Yelp reviews cost $0.005 instead of $3.87, but accuracy fell [from 0.85 to 0.58](https://arxiv.org/abs/2407.11004). On two spam sets they did about as well as the model.
 - Can hurt strong models. The same written rules took [Kimi from 50 to 73, Haiku 4.5 from 84 to 77 and Opus 4.6 from 83 to 74](https://arxiv.org/abs/2606.10457).
 - Don't choose rules by reading them. A model picking the better of two skills was [right 46% of the time, and 16% when the gap was large](https://arxiv.org/abs/2605.23899). With a checklist that had itself been tested: 74%.
@@ -136,6 +136,8 @@ Tries worth making before stepping up, when the strong model costs 10 times as m
 
 *Wrong if* long jobs behave differently from the short questions tested, or if each try gets new information.
 
+**Tested since, and too optimistic for Haiku 5.5.** On 240 look-ups the formula promised 24% right after three wrong answers. It was 14%, because some mistakes repeat every time. High effort cost the same and was right 72% of the time at that point. So don't use the table for Haiku: step up after the first failed check ([test 2](../../results/Tests-1-and-2.md)).
+
 **3. Where a rewriting loop ends.** If each round fixes a share *f* of wrong answers and breaks a share *b* of right ones, quality heads for *f ÷ (f + b)*, wherever it starts. Others [published this first and matched it to real runs](https://arxiv.org/abs/2508.16456). What we add is the use: a draft already better than *f ÷ (f + b)* should not go round again. With the base model above (fixes 10% of wrong answers, breaks 30% of right ones) that point is about 24%, so nearly any draft gets worse. *Wrong if* rates change a lot from round to round.
 
 **4. Patching failures on the same small test.** In [our simulation](analysis/2_small_tests.py), forty rounds of "fix a failing case, keep the fix if the test improves" took a 7-case or 15-case test to 100%. The true score moved from 60% to only 61 or 62%. With new cases each round it reached 63% and 68%. *Wrong if* one fix usually cures many cases at once.
@@ -145,7 +147,7 @@ Tries worth making before stepping up, when the strong model costs 10 times as m
 ## Tests worth running later
 
 1. **The error budget.** Run Haiku 5.5 and Opus 5.6 on the same 100 tasks with known answers, and record what each check accepts. Count accepted tasks that only one of them got right. If "only Opus" is larger, that check isn't good enough for that kind of task.
-2. **The retry formula.** Run Haiku four times on 50 tasks. Work out *p* and *r* from the first two tries and predict the fourth. If the prediction is off by more than 5 points, drop the rule.
+2. **The retry formula.** Run Haiku four times on 50 tasks. Work out *p* and *r* from the first two tries and predict the fourth. If the prediction is off by more than 5 points, drop the rule. *Done, and dropped for Haiku 5.5: see above.*
 3. **Compile and repair.** Opus writes rules for Haiku on one recurring job. Compare no rules, rules as written, and rules repaired on 10 cases, on 40 new cases. If repaired doesn't beat as-written by 10 points, skip the repair step.
 4. **Should this draft go round again?** Take 40 drafts with planted faults and count fixes and breaks in one review round. Check whether two more rounds end where the formula says.
 5. **Order of checks.** Use logs only: cost and failure rate of each check. Re-sort, then compare the time spent. No model calls.
@@ -159,7 +161,7 @@ Tries worth making before stepping up, when the strong model costs 10 times as m
 
 ## Open and unverified
 
-- The retry formula was tested on short questions, mostly with small open models and GPT-4o. Nobody has published *p* and *r* for Claude or DeepSeek on longer work.
+- The retry formula was tested on short questions, mostly with small open models and GPT-4o. For Haiku 5.5 at low effort we measured *p* = 96% and *r* = 0.50 on look-ups. For longer work nobody has published either.
 - We found no study of a full cheap, check, strong loop on research or writing that reports how much its check lets through.
 - How often a strong model fails where a cheap one succeeds decides the error budget. For the current Claude models that number isn't published.
 - Many sources are preprints on one benchmark. The studies behind the main verdicts were opened again for this report; the rest rest on a scripted quote check.

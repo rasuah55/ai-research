@@ -23,10 +23,10 @@
 | F6 Structured notes | Yes | Weakly | `change` | [Over 8,000 runs](https://arxiv.org/abs/2612.04274) found no format effect that held. Use free text plus a few fixed fields. |
 | F7 Think first, format after | Yes | Depends how | `change` | A heavy JSON form in the prompt [hurt Haiku 4.5](https://arxiv.org/abs/2606.09410) on hard maths, mostly because answers hit a 2,048-token limit. A light form did no harm. In a second study, [neither way of asking for JSON hurt it](https://arxiv.org/abs/2604.03616). |
 | F8 Search the full record | Yes | Promising, thin | `keep` | Without the rule, agents holding a summary skipped the search on [48 to 89% of questions about the gist](https://arxiv.org/abs/2611.39334). On exact details, the Claude models searched over 90% of the time. One author, own product, 309 questions. |
-| F9 Checks in code | Yes | Needed, not enough | `keep` | Rules in code caught [27 of 55 cheats](https://arxiv.org/abs/2611.23335). A model reading the record caught all 55. |
+| F9 Checks in code | Yes | Needed, not enough | `keep` | Rules in code caught [27 of 55 cheats](https://arxiv.org/abs/2611.23335). A model reading the record caught all 55. In [our test](../../results/Tests-1-and-2.md), Haiku 5.5 caught all 40 faulty claims when it got one claim and its passage at a time. |
 | F10 Tuning itself | Other streams | Not studied here | none given | See streams 02, 03 and 13. |
-| F11 Strong model as compiler | Yes | Yes for repeated procedures, in small tests | `reuse` | [98 times cheaper](https://arxiv.org/abs/2611.36322) on three simple jobs; [93.8 against 96.8% finished at 24% less cost](https://arxiv.org/abs/2611.14492). |
-| M4 Step up on failed checks | Yes | Yes, with a real check | `keep` | [Low first, failures at high](https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence). The check must catch [at least 82% of failures](analysis/redo_check.txt). No test compares it directly with stepping up on confidence. |
+| F11 Strong model as compiler | Yes | Yes for repeated procedures, in small tests | `reuse` | [98 times cheaper](https://arxiv.org/abs/2611.36322) on three simple jobs; [93.8 against 96.8% finished at 24% less cost](https://arxiv.org/abs/2611.14492). Not for checking claims: [checklists lost](../../results/Tests-1-and-2.md) to one plain question. |
+| M4 Step up on failed checks | Yes | Yes, with a real check | `keep` | [Low first, failures at high](https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence). The check must catch [at least 82% of failures](analysis/redo_check.txt). [Our test](../../results/Tests-1-and-2.md) on 40 look-ups: Haiku checked by Haiku, rejects to Sonnet, none wrong at a seventh of Sonnet's cost. No test compares it directly with stepping up on confidence. |
 | Spend on the condenser (no code) | Yes | Yes for long documents, on older models | `keep` | A larger summariser was [1.6 times as accurate](https://arxiv.org/abs/2512.21720). A much larger answerer added 12% at most. |
 | M7 Fixed or free roles | Yes | Unsettled | `keep` fixed | The evidence is [two models in groups of 8 agents](https://arxiv.org/abs/2603.28990), with no run count given. Fixed roles helped the weaker one (0.574 against 0.519). |
 
@@ -108,13 +108,13 @@ These sums flatter the split. They assume one round of work and no repairs.
 | F6 Notes | Free text plus fixed fields for source and status. Copy the person's limits word for word into every brief. | Evidence for the fields and limits, inference for the rest |
 | F7 Output | The vendor's built-in format setting. No second formatting call. | Evidence on Haiku 4.5, not 5.5 |
 | F8 Before finishing | One standing line: search the full record first. | Thin evidence |
-| F9 Checks | Code checks first, then the brain checks the claims that decide the answer against the source. Hide the worker's own "success" message from it. | Evidence |
+| F9 Checks | Code checks first. Then Haiku checks each claim against its passage, and the brain looks at what Haiku rejects and at the claims that decide the answer. Hide the worker's own "success" message from it. | Evidence |
 
 Three more settings:
 
 - **Workers:** 2 to 4 at first. In one study, two existing systems gained [almost nothing from two to eight](https://arxiv.org/abs/2612.30721). The study's own system, which starts later work early on a guess, went from about 1.75 to 2.86 times faster. Go higher only when the parts are fully separate.
 - **Depth:** one layer. Most loss happens in the [first two or three hand-offs](https://arxiv.org/abs/2612.21020).
-- **Permissions:** check each action against the person's original request. Strong leads with cheap workers overstepped in [12.5% of tasks, against 0.6%](https://arxiv.org/abs/2608.07556) for all-strong teams.
+- **Permissions:** check each action against the person's original request. In one study, a strong lead with cheap workers overstepped in [12.5% of tasks, against 0.6%](https://arxiv.org/abs/2608.07556) for an all-strong team.
 
 ## Plain verdict on F1
 
@@ -155,7 +155,7 @@ The rows come from different test sets, so only big gaps mean anything. *Wrong i
 ## Tests worth running later
 
 1. **Does the split beat one model today?** Compare Opus 5.6 low, Sonnet 5.6 low and high, Haiku 5.5 alone, and Opus 5.6 with Haiku helpers for legwork only, keeping its own tools. Use 40 questions with known answers, half fitting in one session and half not. If the split isn't above the single-model curve on the big half, drop it.
-2. **Low first, redo failures.** Use the same 40 questions. Compare redoing on a failed check, on low confidence, and at random, with equal numbers redone. This settles M4.
+2. **Low first, redo failures.** Use the same 40 questions. Compare redoing on a failed check, on low confidence, and at random, with equal numbers redone. *Partly answered by [test 2](../../results/Tests-1-and-2.md): redoing on a failed check works for look-ups. Confidence and chance weren't compared.*
 3. **Haiku or Sonnet workers?** Take 20 oversized jobs with the same Opus lead. Include two Haiku passes as a third arm. This decides where the money goes.
 4. **Where should the strong model sit?** Take 30 jobs with fixed workers and budget. Compare planner, final checker and rescuer. This settles F2. Run it only if test 1 favours the split.
 5. **Do compiled procedures last?** Have Opus write a procedure for one repeated job, run it with Haiku for 50 cases, and recheck a month later. This shows whether F11 fades.

@@ -12,7 +12,7 @@ One fact drives most of it. Text sent before can be **cached**: the provider kee
 - **A summary loses exact things first.** After real Claude Code shortenings, the text kept [0% of rare commands and error messages, 4% of numbers, 38% of decisions](https://arxiv.org/abs/2611.39334).
 - **Keep the full record, and make searching it a rule.** With search over the record, agents recalled [81 to 94% of facts, against 22 to 35% from the summary alone](https://arxiv.org/abs/2611.39334).
 - **A quote proves the words exist, not that they support the claim.** One model gave verbatim quotes for [98% of its claims, but the quote alone supported every detail for only 37%](https://arxiv.org/abs/2609.15964). With better quotes from the same sources it was 85%.
-- **Let code hold the state of a job.** An open model without thinking went from [38% success with a raw log to 55% with a checklist and 98% when code enforced the steps](https://arxiv.org/abs/2609.25686). With thinking on, the gap was 80% to 95%.
+- **Let code hold the state of a job.** An open model without thinking went from [38% success with a raw log to 55% with a checklist and 98% when code enforced the steps](https://arxiv.org/abs/2609.25686). With thinking on, the gap was 80% to 95%, and 63% to 93% on larger jobs.
 - **Don't build a memory layer while the record fits.** On conversations of about 27,000 tokens, sending everything beat plain search by [19 points, and two memory products by 28 and 34](https://raw.githubusercontent.com/Hagraeso/narva-memory-bench/main/README.md).
 
 ## What this means for the plan

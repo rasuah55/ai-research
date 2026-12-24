@@ -1,15 +1,15 @@
 # Test plan
 
-The reports proposed 29 tests. These seven decide the most, cheapest and most useful first. Costs are estimates at list price.
+The reports proposed 29 tests. These seven decide the most, cheapest and most useful first. **Tests 1 and 2 are done** ([results](Tests-1-and-2.md)). The other five would cost about $86 at list price.
 
-**How they run.** One script, in a cloud session, with Claude models only. Every case is a separate short call (`claude -p`) with its own small prompt and no loaded tools, so no long chat gets re-read. Answers are checked by code. Each log line holds the cost. In the cloud, that comes out of the plan's usage limits, not a bill. For scale: all the cloud work so far came to about $154 at list price.
+**How they run.** One script, in a cloud session, with Claude models only. Every case is a separate short call (`claude -p`) with its own small prompt and no loaded tools, so no long chat gets re-read. Answers are checked by code. Each log line holds the cost. In the cloud, that comes out of the plan's usage limits, not a bill. For scale: all the cloud work before the tests came to about $154 at list price.
 
 **Where the questions come from.** From our own saved findings. Each has a source, an exact quote and usually a number, so the right answer is already known.
 
 | # | Question | Settles | Cost |
 |---|---|---|---|
-| 1 | Can Haiku be a good enough check? | F9, F11, M4, D3, D7 | $4 |
-| 2 | How often does the same question flip, and does a retry help? | E1, M4, the retry rule | $10 |
+| 1 | Can Haiku be a good enough check? | F9, F11, M4, D3, D7 | **Done**, $7 |
+| 2 | How often does the same question flip, and does a retry help? | E1, M4, the retry rule | **Done**, $7 |
 | 3 | Who should read big material? | F1, F2, M3 | $22 |
 | 4 | Is one review better than one retry? | M5, Y4, Y5 | $10 |
 | 5 | Does a check for missed evidence work? | F8 | $11 |
@@ -22,15 +22,19 @@ The reports proposed 29 tests. These seven decide the most, cheapest and most us
 
 **Bar:** a Haiku check that catches at least 82% of the faults becomes the standard gate. If the repaired checklist isn't 10 points better than the plain question, drop checklists.
 
+**Result:** passed for exact claims (all 40 faults caught, 9% false alarms). Failed on 200 finished lines from our own reports, and so did Opus. Checklists are dropped.
+
 ## 2. How often does the same question flip?
 
 40 questions, each on one document of about 15,000 tokens. Haiku answers five times, Sonnet and Opus at low effort twice. Expect flips: on one coding task, [identical runs differed more than the agents did](https://arxiv.org/abs/2609.33812).
 
 **Bar:** if more than a fifth of the questions flip, trials with one run per case stop. If the retry formula misses the fourth try by more than 5 points, drop it.
 
+**Result:** Haiku at low effort flipped on 21.5%, at high effort on 5%, Opus on none. The formula missed by 10 points and is dropped.
+
 ## 3. Who should read big material?
 
-10 bundles of sources, about 200,000 tokens each, two questions per bundle. Compare Haiku alone in parts, Sonnet low, Opus low, and Opus low with Haiku helpers for legwork.
+10 bundles of sources, about 200,000 tokens each, two questions per bundle. Compare Haiku alone in parts, Sonnet low, Opus low, and Opus low with Haiku helpers for legwork. Run Haiku at high effort and let a fresh Haiku call check each answer: test 2 showed that this costs almost nothing extra.
 
 **Bar:** if Haiku alone comes within 2 of 20, no strong model for this kind of reading. If the helpers cost Opus more than one right answer, use Opus alone at low effort. Twenty questions show only big differences.
 
@@ -38,7 +42,7 @@ The reports proposed 29 tests. These seven decide the most, cheapest and most us
 
 30 short texts with four planted errors each, and their sources. Compare a second look in the same session, a fresh session, a fresh session with a checklist, a fresh session that first sees "looks good", and a plain retry.
 
-The reviewer only lists problems. Expect [about two false alarms for each real error](https://arxiv.org/abs/2603.12123).
+The reviewer only lists problems. Expect [about two false alarms for each real error](https://arxiv.org/abs/2603.12123). Read every false alarm before counting it: in test 1, 9 of 34 turned out to be fair.
 
 **Bar:** keep a review step only if it finds a fifth more errors than the retry, without more false alarms.
 
@@ -66,5 +70,5 @@ Two small tests, written out word for word in [report 11](../streams/11-psycholo
 
 - **Moot:** connecting DeepSeek Flash, because it is no longer the cheap choice.
 - **Only if test 3 favours helpers:** where the strong model should sit; Haiku or Sonnet as helpers.
-- **Later, at no extra design:** do compiled checklists last? Repeat test 1 after a month.
+- **Moot since test 1:** do compiled checklists last? They lost to one plain question.
 - **When there are edits to test:** the replay gate, failure-led edits against polishing, blind judging.

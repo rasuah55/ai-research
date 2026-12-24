@@ -1,6 +1,6 @@
 # Tests 1 and 2: design
 
-Written and saved before the first real run. The pass marks don't move afterwards.
+Written and saved before the first real run. The pass marks don't move afterwards. **The outcome is on [one page](../results/Tests-1-and-2.md).** The score sheets are the `.txt` files next to the scripts.
 
 **Shared set-up.** Claude models only, in the cloud. Every question is a separate short call with no tools and no memory ([ask.py](ask.py)). Claude Code 2.1.358, list prices. Together the runs stop at $14.
 
@@ -44,3 +44,6 @@ These change no pass mark.
 - **Money.** Test 1 may use $5 instead of $4, test 2 $9 instead of $10. Together they still stop at $14.
 - **Our own report lines (test 1).** All models caught every faulty claim, so the 100 claims can't show where Haiku stops being good enough. A [published test](https://arxiv.org/abs/2610.20634) was harder: a frontier model let through 14% of the claims its source didn't support. So Haiku also gets 200 lines from our own reports, as they stood before the second reading: 67 faulty ones, 133 right ones, none picked by hand. High effort, three runs, 15,000 tokens of the source. **Same mark: at least 82% caught, at most 30% of the right ones rejected.** If it fails, Haiku is a first sweep here, not the gate. Written down before it was run.
 - **Result of that, and one last step.** Haiku failed the mark: 91% caught, but 63% of the right lines rejected. Written down before it was run: Opus at low effort gets only the passages that hold the evidence, about 1,900 characters, for the 67 faulty lines and 63 right ones. **Same mark, for Opus alone and for "Haiku first, Opus decides what it rejects".** Haiku also gets the same passages once, to see whether the long text was the problem.
+- **How that ended.** Both missed the mark: Opus alone 90% caught and 40% rejected, the two together 85% and 32%. Haiku on the passages rejected 78%, so the long text wasn't the problem. The run stopped at its cost cap after 55 of the 63 right lines. Six passages were empty or incomplete; without those lines the two together reach 84% and 29%.
+- **Left out of the self-check (test 2).** Two answers marked wrong that a careful reader could accept: a fair second reading of one question (q39), and one that only lost its decimal point (h017).
+- **Total:** 10,505 calls, $14.11. The cap was passed by 11 cents, because 16 calls run side by side and the last ones had already started.
