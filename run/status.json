@@ -27,10 +27,11 @@
    "proof": "Two drafts, about a page each, both cover the whole. The blind one's log shows only public pages opened"
   },
   "2": {
-   "is": "on"
+   "is": "done",
+   "proof": "Draft picked, best parts of the other taken over. The gatekeeper opened the sources, ran the script and sent it back once; the three faults are fixed and tested. Three gaps named"
   },
   "3": {
-   "is": "no"
+   "is": "on"
   },
   "4": {
    "is": "no"
@@ -116,12 +117,100 @@
    "model": "opus",
    "gap": null,
    "pass": 1,
+   "is": "in",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S8",
+   "step": "3",
+   "role": "blind team",
+   "model": "sonnet",
+   "gap": "G1",
+   "pass": 1,
+   "is": "running",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S9",
+   "step": "3",
+   "role": "ideas team",
+   "model": "sonnet",
+   "gap": "G1",
+   "pass": 1,
+   "is": "running",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S10",
+   "step": "3",
+   "role": "blind team",
+   "model": "sonnet",
+   "gap": "G2",
+   "pass": 1,
+   "is": "running",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S11",
+   "step": "3",
+   "role": "ideas team",
+   "model": "sonnet",
+   "gap": "G2",
+   "pass": 1,
+   "is": "running",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S12",
+   "step": "3",
+   "role": "blind team",
+   "model": "sonnet",
+   "gap": "G3",
+   "pass": 1,
+   "is": "running",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S13",
+   "step": "3",
+   "role": "ideas team",
+   "model": "sonnet",
+   "gap": "G3",
+   "pass": 1,
    "is": "running",
    "stops": 0,
    "saved": ""
   }
  ],
- "gaps": [],
+ "gaps": [
+  {
+   "id": "G1",
+   "q": "When a request concerns files in another repository or folder, which setups make the instructions, lessons, helper and script available, on a computer and in the cloud, and what does each cost to set up and keep?",
+   "changes": "Where the files live, and whether the script can be relied on",
+   "is": "open",
+   "answer": ""
+  },
+  {
+   "id": "G2",
+   "q": "For a judgment that nothing outside can test, how do one pass, more effort, a second look in the same session, a review by a fresh reader and a separate second answer compare, in the quality of the final answer and in cost?",
+   "changes": "What the helper is given and when, or whether it is used for this at all",
+   "is": "open",
+   "answer": ""
+  },
+  {
+   "id": "G3",
+   "q": "How accurately do current models judge, before or during work, how much a request needs, and what changes that accuracy?",
+   "changes": "The wording of Need, when the work file starts, and the starting effort",
+   "is": "open",
+   "answer": ""
+  }
+ ],
  "questions": [],
  "changes": 0,
  "log": [
@@ -220,6 +309,54 @@
   [
    "2026-12-24 19:34",
    "S7 opened: analyst, opus"
+  ],
+  [
+   "2026-12-24 19:37",
+   "S7 handed in"
+  ],
+  [
+   "2026-12-24 19:37",
+   "G1 named: When a request concerns files in another repository or folder, which setups make the instructions, lessons, helper and script available, on a computer and in the cloud, and what does each cost to set up and keep?"
+  ],
+  [
+   "2026-12-24 19:37",
+   "G2 named: For a judgment that nothing outside can test, how do one pass, more effort, a second look in the same session, a review by a fresh reader and a separate second answer compare, in the quality of the final answer and in cost?"
+  ],
+  [
+   "2026-12-24 19:37",
+   "G3 named: How accurately do current models judge, before or during work, how much a request needs, and what changes that accuracy?"
+  ],
+  [
+   "2026-12-24 19:37",
+   "Step 2 done: Draft picked, best parts of the other taken over. The gatekeeper opened the sources, ran the script and sent it back once; the three faults are fixed and tested. Three gaps named"
+  ],
+  [
+   "2026-12-24 19:37",
+   "Step 3 started: Teams work on the gaps"
+  ],
+  [
+   "2026-12-24 19:37",
+   "S8 opened: blind team, sonnet, G1"
+  ],
+  [
+   "2026-12-24 19:37",
+   "S9 opened: ideas team, sonnet, G1"
+  ],
+  [
+   "2026-12-24 19:37",
+   "S10 opened: blind team, sonnet, G2"
+  ],
+  [
+   "2026-12-24 19:37",
+   "S11 opened: ideas team, sonnet, G2"
+  ],
+  [
+   "2026-12-24 19:37",
+   "S12 opened: blind team, sonnet, G3"
+  ],
+  [
+   "2026-12-24 19:37",
+   "S13 opened: ideas team, sonnet, G3"
   ]
  ]
 }
