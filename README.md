@@ -6,13 +6,13 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Next**
 
-- Step 2, compare: S5 still working.
+- Step 2, compare: S6 still working.
 
 **For the person**
 
 - Think of three real tasks, as different from each other as possible. Don't say what they are; say only when there are three. Needed before step 6.
 
-**Sessions used:** 5 of 20 for building, 0 of 10 for the trial.
+**Sessions used:** 6 of 20 for building, 0 of 10 for the trial.
 
 ## Map
 
@@ -71,7 +71,8 @@ flowchart TD
 | S2 | A2 | blind check | Haiku | In |
 | S3 | 1 | blind draft | Opus | In |
 | S4 | 1 | ideas draft | Opus | In |
-| S5 | 2 | analyst | Opus | Running |
+| S5 | 2 | analyst | Opus | In |
+| S6 | 2 | gatekeeper | Opus | Running |
 
 ## What keeps it on course
 
@@ -84,14 +85,14 @@ flowchart TD
 
 ## Latest changes
 
+- 2026-12-24 19:32 UTC: S6 opened: gatekeeper, opus
+- 2026-12-24 19:32 UTC: S5 handed in
 - 2026-12-24 19:29 UTC: S5 opened: analyst, opus
 - 2026-12-24 19:29 UTC: Step 2 started: Compare
 - 2026-12-24 19:29 UTC: Step 1 done: Two drafts, about a page each, both cover the whole. The blind one's log shows only public pages opened
 - 2026-12-24 19:29 UTC: S4 handed in
 - 2026-12-24 19:29 UTC: S3 handed in
 - 2026-12-24 19:26 UTC: S4 opened: ideas draft, opus
-- 2026-12-24 19:26 UTC: S3 opened: blind draft, opus
-- 2026-12-24 19:26 UTC: Step 1 started: Two whole drafts
 
 ## The research so far
 
