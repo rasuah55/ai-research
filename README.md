@@ -6,13 +6,13 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Next**
 
-- Step 4, put it together: S14 still working.
+- Step 5, check the whole: S15 still working.
 
 **For the person**
 
 - Think of three real tasks, as different from each other as possible. Don't say what they are; say only when there are three. Needed before step 6.
 
-**Sessions used:** 14 of 20 for building, 0 of 10 for the trial.
+**Sessions used:** 15 of 20 for building, 0 of 10 for the trial.
 
 ## Map
 
@@ -28,8 +28,8 @@ flowchart TD
   s1["1. Two whole drafts"]:::done
   s2["2. Compare"]:::done
   s3["3. Teams work on the gaps"]:::done
-  s4["4. Put it together"]:::now
-  s5["5. Check the whole"]:::todo
+  s4["4. Put it together"]:::done
+  s5["5. Check the whole"]:::now
   s6["6. Try it"]:::todo
   sA1 --> sA3
   sA2 --> s1
@@ -59,8 +59,8 @@ flowchart TD
 | 1. Two whole drafts | Two sessions, apart | Both drafts are in, each about one page and covering the whole | Done: Two drafts, about a page each, both cover the whole. The blind one's log shows only public pages opened |
 | 2. Compare | Analyst, then gatekeeper | The better draft is picked, up to three gaps are named, and the gatekeeper has checked both | Done: Draft picked, best parts of the other taken over. The gatekeeper opened the sources, ran the script and sent it back once; the three faults are fixed and tested. Three gaps named |
 | 3. Teams work on the gaps | Up to three teams | Every gap has its answers on the board | Done: Three questions, two answers each, made apart. All six are filed word for word |
-| 4. Put it together | Analyst | The answers are compared and attacked, conflicts are marked, and the whole is updated | **Working** |
-| 5. Check the whole | Gatekeeper | The whole is checked against the intent, the key sources are opened, and every gap is settled or parked | Not started |
+| 4. Put it together | Analyst | The answers are compared and attacked, conflicts are marked, and the whole is updated | Done: Each pair compared and attacked, three cards written, conflicts named, the whole updated and its script run in Claude Code |
+| 5. Check the whole | Gatekeeper | The whole is checked against the intent, the key sources are opened, and every gap is settled or parked | **Working** |
 | 6. Try it | Nine trial sessions, the gatekeeper, the person | The person has said which results are what they meant, and has seen what each cost | Not started |
 
 ## Gaps
@@ -88,7 +88,8 @@ flowchart TD
 | S11 | 3 | ideas team G2 | Sonnet | In |
 | S12 | 3 | blind team G3 | Sonnet | In |
 | S13 | 3 | ideas team G3 | Sonnet | In |
-| S14 | 4 | analyst | Opus | Running |
+| S14 | 4 | analyst | Opus | In |
+| S15 | 5 | gatekeeper | Opus | Running |
 
 ## What keeps it on course
 
@@ -101,21 +102,21 @@ flowchart TD
 
 ## Latest changes
 
+- 2026-12-24 19:46 UTC: S15 opened: gatekeeper, opus
+- 2026-12-24 19:46 UTC: Step 5 started: Check the whole
+- 2026-12-24 19:46 UTC: Step 4 done: Each pair compared and attacked, three cards written, conflicts named, the whole updated and its script run in Claude Code
+- 2026-12-24 19:46 UTC: S14 handed in
 - 2026-12-24 19:42 UTC: S14 opened: analyst, opus
 - 2026-12-24 19:42 UTC: Step 4 started: Put it together
 - 2026-12-24 19:42 UTC: Step 3 done: Three questions, two answers each, made apart. All six are filed word for word
 - 2026-12-24 19:41 UTC: S13 handed in
-- 2026-12-24 19:41 UTC: S12 handed in
-- 2026-12-24 19:41 UTC: S11 handed in
-- 2026-12-24 19:41 UTC: S10 handed in
-- 2026-12-24 19:41 UTC: S9 handed in
 
 ## The research so far
 
 <details>
 <summary>Topics, findings and reports</summary>
 
-15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 200 helpers have worked on it. At list price the cloud work would have cost $222; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
+15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 201 helpers have worked on it. At list price the cloud work would have cost $222; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
