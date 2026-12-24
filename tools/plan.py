@@ -259,6 +259,8 @@ def page():
     out += ["**For the person**", "", *(["- " + x for x in ask] or ["- Nothing."]), ""]
     out += [f"**Sessions used:** {b} of {share} for building, {t} of {lim['kept_for_trial']} for the trial." + (" This is the second and last pass." if st["pass"] > 1 else ""), ""]
     out += [x + "\n" for x in short]
+    if os.path.exists(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "run", "board", "whole.md")):
+        out += ["**The result so far:** [the way of working](run/board/whole.md)" + (". Checked, but not yet tried on real tasks." if S["5"]["is"] == "done" and S["6"]["is"] != "done" else ""), ""]
     kind = {"no": "todo", "on": "now", "done": "done", "skip": "done", "cut": "done"}
     lab = lambda i: f'"{i}. {title(p, i)}"'
     need = {s["id"]: s["needs"] for s in p["steps"]}

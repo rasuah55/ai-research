@@ -39,7 +39,8 @@
    "proof": "Each pair compared and attacked, three cards written, conflicts named, the whole updated and its script run in Claude Code"
   },
   "5": {
-   "is": "on"
+   "is": "done",
+   "proof": "PASS. The gatekeeper read the whole against the intent, opened the sources, ran the script and small tasks with Opus, and settled all three gaps in the first pass"
   },
   "6": {
    "is": "no"
@@ -207,7 +208,7 @@
    "model": "opus",
    "gap": null,
    "pass": 1,
-   "is": "running",
+   "is": "in",
    "stops": 0,
    "saved": ""
   }
@@ -217,22 +218,22 @@
    "id": "G1",
    "q": "When a request concerns files in another repository or folder, which setups make the instructions, lessons, helper and script available, on a computer and in the cloud, and what does each cost to set up and keep?",
    "changes": "Where the files live, and whether the script can be relied on",
-   "is": "open",
-   "answer": ""
+   "is": "settled",
+   "answer": "Start in the private repository and add the other folder; in the cloud select both, where no script runs and CLAUDE.md does its jobs. Unproven until first real use: that a real two-repository cloud session loads it"
   },
   {
    "id": "G2",
    "q": "For a judgment that nothing outside can test, how do one pass, more effort, a second look in the same session, a review by a fresh reader and a separate second answer compare, in the quality of the final answer and in cost?",
    "changes": "What the helper is given and when, or whether it is used for this at all",
-   "is": "open",
-   "answer": ""
+   "is": "settled",
+   "answer": "One pass at default effort. If a mistake would be costly, one separate answer without showing the first, then look up what decides the difference"
   },
   {
    "id": "G3",
    "q": "How accurately do current models judge, before or during work, how much a request needs, and what changes that accuracy?",
    "changes": "The wording of Need, when the work file starts, and the starting effort",
-   "is": "open",
-   "answer": ""
+   "is": "settled",
+   "answer": "It can be judged only roughly, so no rating step: start at the default and let failures and surprises raise the effort"
   }
  ],
  "questions": [],
@@ -433,6 +434,26 @@
   [
    "2026-12-24 19:46",
    "S15 opened: gatekeeper, opus"
+  ],
+  [
+   "2026-12-24 19:50",
+   "S15 handed in"
+  ],
+  [
+   "2026-12-24 19:50",
+   "G1 settled"
+  ],
+  [
+   "2026-12-24 19:50",
+   "G2 settled"
+  ],
+  [
+   "2026-12-24 19:50",
+   "G3 settled"
+  ],
+  [
+   "2026-12-24 19:50",
+   "Step 5 done: PASS. The gatekeeper read the whole against the intent, opened the sources, ran the script and small tasks with Opus, and settled all three gaps in the first pass"
   ]
  ]
 }
