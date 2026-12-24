@@ -2,37 +2,48 @@
 
 What the world already knows about getting top-tier judgment from AI at low cost. Research comes first, so that nothing gets built or tested that others have already settled.
 
+**[Start here: what we know so far](results/Start-here.md)**
+
 ## Where it stands
 
-3 of 15 topics done, 1 running, 3 paused, 8 waiting. 3239 findings saved, 3174 with the quote found in its source by a script. So far 185 helpers have worked on it; at list price all of it would have cost $150. Times are UTC.
+3 of 15 topics done, 0 running, 4 paused, 8 waiting. 3239 findings saved, 3174 with the quote found in its source by a script. So far 186 helpers have worked on it; at list price all of it would have cost $195. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
 | 01 | [Harnesses people have built](streams/01-harnesses/) | Done | report corrected after a second reading | 762 of 801 | [report](streams/01-harnesses/report.md) | 2026-12-24 03:52 |
-| 02 | [AI that improves itself](streams/02-self-improving-ai/) | Paused | draft report written; second reading handed out | 528 of 528 | [report](streams/02-self-improving-ai/report.md) | 2026-12-24 03:52 |
-| 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | Paused | Report written. Second reading by Duet next. | 436 of 439 | [report](streams/03-repetition-maths-cs/report.md) | 2026-12-24 04:02 |
-| 04 | [How every other field improves itself](streams/04-other-fields-improve/) | **Running** | findings collected; report being written | 388 of 404 |  | 2026-12-24 03:52 |
+| 02 | [AI that improves itself](streams/02-self-improving-ai/) | Paused | Corrected after opening its deciding sources. Second reading next. | 528 of 528 | [report](streams/02-self-improving-ai/report.md) | 2026-12-24 04:24 |
+| 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | Paused | Report written. Second reading by Duet next. | 436 of 439 | [report](streams/03-repetition-maths-cs/report.md) | 2026-12-24 04:24 |
+| 04 | [How every other field improves itself](streams/04-other-fields-improve/) | Paused | Report written. Second reading next. | 388 of 404 | [report](streams/04-other-fields-improve/report.md) | 2026-12-24 04:24 |
 | 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | Done | report corrected after a second reading | 501 of 503 | [report](streams/05-shrinking-ai-context/report.md) | 2026-12-24 03:52 |
-| 06 | [Compression everywhere else](streams/06-compression-elsewhere/) | Waiting | look-up job written (duet/06.md) |  |  | 2026-12-24 03:52 |
-| 07 | [Several models on one job](streams/07-several-models/) | Waiting | look-up job written (duet/07.md) |  |  | 2026-12-24 03:52 |
-| 08 | [A strong brain directing cheap workers](streams/08-strong-brain-cheap-workers/) | Paused | draft report written; second reading handed out | 559 of 564 | [report](streams/08-strong-brain-cheap-workers/report.md) | 2026-12-24 03:52 |
-| 09 | [Skills: choosing, loading, indexing, ordering](streams/09-skills-choosing-indexing/) | Waiting | look-up job written (duet/09.md) |  |  | 2026-12-24 03:52 |
-| 10 | [Decision models and cheap scoring](streams/10-decision-models/) | Waiting | look-up job written (duet/10.md) |  |  | 2026-12-24 03:52 |
-| 11 | [Psychology and sociology](streams/11-psychology-sociology/) | Waiting | look-up job written (duet/11.md) |  |  | 2026-12-24 03:52 |
-| 12 | [Finding what normal search misses](streams/12-finding-what-search-misses/) | Waiting | look-up job written (duet/12.md) |  |  | 2026-12-24 03:52 |
-| 13 | [Knowing whether it works, and when to stop](streams/13-does-it-work-when-to-stop/) | Waiting | look-up job written (duet/13.md) |  |  | 2026-12-24 03:52 |
-| 14 | [Choosing the proof before the work](streams/14-proof-before-work/) | Waiting | look-up job written (duet/14.md) |  |  | 2026-12-24 03:52 |
+| 06 | [Compression everywhere else](streams/06-compression-elsewhere/) | Waiting | look-up job ready, trimmed to the open questions (duet/06.md) |  |  | 2026-12-24 04:23 |
+| 07 | [Several models on one job](streams/07-several-models/) | Waiting | look-up job ready, trimmed to the open questions (duet/07.md) |  |  | 2026-12-24 04:23 |
+| 08 | [A strong brain directing cheap workers](streams/08-strong-brain-cheap-workers/) | Paused | Corrected after opening its deciding sources. Second reading next. | 559 of 564 | [report](streams/08-strong-brain-cheap-workers/report.md) | 2026-12-24 04:24 |
+| 09 | [Skills: choosing, loading, indexing, ordering](streams/09-skills-choosing-indexing/) | Waiting | look-up job ready, trimmed to the open questions (duet/09.md) |  |  | 2026-12-24 04:23 |
+| 10 | [Decision models and cheap scoring](streams/10-decision-models/) | Waiting | look-up job ready, trimmed to the open questions (duet/10.md) |  |  | 2026-12-24 04:23 |
+| 11 | [Psychology and sociology](streams/11-psychology-sociology/) | Waiting | look-up job ready, trimmed to the open questions (duet/11.md) |  |  | 2026-12-24 04:23 |
+| 12 | [Finding what normal search misses](streams/12-finding-what-search-misses/) | Waiting | look-up job ready, trimmed to the open questions (duet/12.md) |  |  | 2026-12-24 04:23 |
+| 13 | [Knowing whether it works, and when to stop](streams/13-does-it-work-when-to-stop/) | Waiting | look-up job ready, trimmed to the open questions (duet/13.md) |  |  | 2026-12-24 04:23 |
+| 14 | [Choosing the proof before the work](streams/14-proof-before-work/) | Waiting | look-up job ready, trimmed to the open questions (duet/14.md) |  |  | 2026-12-24 04:23 |
 | 15 | [Checking our own findings](streams/15-checking/) | Done | r1 scored and disputed findings re-checked |  |  | 2026-12-23 22:54 |
 
 ## Latest finding per topic
 
 - **Harnesses people have built:** Reuse a finished harness; cheap workers under a strong brain look promising for search but are unproven once workers are paid for
-- **AI that improves itself:** About half of a tuned gain survives on new tasks, very unevenly; confirmed failures and a replay check matter more than a clever optimiser
+- **AI that improves itself:** About half of a tuned gain survives on new tasks. Test a repair on 14 chosen cases, three times each; one contrasting case is too few.
 - **Improvement by repetition in maths and computer science:** A loop gets as good as its outside check. If the check lets through 5% of wrong answers, try a cheap model two or three times at most; at 15%, once.
-- **How every other field improves itself:** Most proposed improvements do not help when tested, and experts cannot pick the ones that will
+- **How every other field improves itself:** Most ideas for improvement fail when tested, and experts can hardly pick the winners. A win on 8 cases run once is truly good 28 to 58% of the time.
 - **Shrinking what AI models carry:** Our sums: cut documents before the strong model first reads them (about 9x cheaper on Fable), not after they are cached (almost nothing saved)
-- **A strong brain directing cheap workers:** No test found shows the split beating one good mid-priced model at equal money; it pays when material is too big for one session (Opus + Sonnet workers 0.831 for $139 v Opus alone 0.827 for $200).
+- **A strong brain directing cheap workers:** Hand down the legwork, not the job. As many coding tasks got solved for 38 to 57% of the cost; with Claude as the brain, expect about a third off.
 - **Checking our own findings:** Second reading: Haiku findings right 65% of the time, Sonnet 88%, Opus 83% (small samples); checkers missed 2 of 8 planted mistakes
+
+## Results across topics
+
+- [Start here](results/Start-here.md)
+- [Test plan](results/Test-plan.md)
+
+## Own analysis
+
+- [Our own sums](analysis/Our-own-sums.md)
 
 ## How it works
 
