@@ -15,7 +15,7 @@
 | **D1** Do the named ones exist? | All eight | settled | Table below. |
 | **D2** Picking skills | Works, not needed | `drop` | It pays only with thousands of skills. See report [09](../09-skills-choosing-indexing/report.md). |
 | **D3** Checklist grading | Partly | `test first` | Cheap graders [come close to small AI judges](https://arxiv.org/abs/2609.29769). Checklists make judges agree with each other more than [with people](https://arxiv.org/abs/2403.18771). |
-| **D4** "Worth reading?" filter | Yes, as a sorter | `change` | Let it order the pile and drop only the clear misses. Check a sample of what it dropped. |
+| **D4** "Worth reading?" filter | Yes, as a sorter | `change` | Let it order the pile and drop only the clear misses. Read the 30 just below the line each month. |
 | **D5** Tagging a fixed list | Yes | `keep` | About nine in ten right with [151 distinct labels](https://arxiv.org/abs/2609.37647), eight in ten with 77 overlapping ones. |
 | **D6** Several that agree | No | `drop` | Same mistakes, so agreement proves little. |
 | **D7** Against older cheap tools | Depends on labels | `change` | No labels: a decision model or Haiku. 200 or more: train a small classifier. |
@@ -82,7 +82,7 @@ This is the useful pattern: the cheap model decides the clear cases and passes t
 - Jev ranked abstracts for screening better than free tools in all 23 test reviews, for [about 2 cents per 1,000 records](https://www.medrxiv.org/content/10.64898/2026.10.09.26365173v1.full.pdf) sent ten at a time. A fixed cut-off kept 95% of what mattered in all 23, then failed in 3 of 28 others.
 - For news, keywords first and a model second found [nearly all the reports](https://arxiv.org/abs/2606.08376).
 - If every item matters, no filter saves much. GPT-5 ranked a few relevant studies [so low that nearly the whole pile had to be read](https://formative.jmir.org/2026/1/e82896).
-- **Your check:** once a month, look at 29 dropped items. If none was worth reading, it drops at most one good item in ten.
+- **Your check:** once a month, read the 30 items just below the line. If one was worth it, move the line down by 30. If the last 30 you kept held nothing, move it up by 30. Looking at dropped items at random tells you little. In our [simulation](analysis/near_misses.py), a filter that lost 28% of the good items showed none among 30 random ones in over half the months. After a year of this rule it lost 11%.
 
 **D5, tagging.** All labels in one question, to a decision model or Haiku.
 - Padding the list to 255 labels cost [about 4 points with unrelated labels, 1.5 with related ones](https://arxiv.org/abs/2610.16655). So list length is a small worry.

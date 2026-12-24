@@ -97,7 +97,7 @@ With shared mistakes, poor workers never got below 0.31 on an error scale from 0
 
 Copy these by code, word for word:
 
-1. Standing rules, limits and approvals. Shortening loses these first.
+1. Standing rules, limits and approvals. Shortening keeps the goal and drops some of these.
 2. Caveats and conditions. Retelling drops them, and the claim then sounds surer. In medical texts, one rewrite by Haiku 4.5 [raised the stated certainty in 20% of cases](https://arxiv.org/abs/2606.07951), five in 40%. In science texts, most of the shift came at the first rewrite.
 3. Names, numbers and units. Names and numbers [seldom last more than a few retellings](https://www.qualitative-research.net/index.php/fqs/article/download/2367/3870?inline=1).
 4. Quotes that carry a claim, with their place. About [one in six citations](https://peerreviewcongress.org/abstract/quotation-inaccuracy-in-medicine-a-systematic-review-and-meta-analysis/) doesn't match its source.

@@ -63,7 +63,7 @@ None of these needs a test.
 | P5 Order of checks | Sort by cost ÷ chance of failing. | 03, 09 |
 | P6 Promoting a card | A repair: 14 chosen cases, three runs each. A general change: 8 cases, then 20 new ones three times. | 02, 04, 14 |
 | P8 How the library improves | One small edit at a time, with reason, result and expiry date. Test removing cards too. | 02, 03, 04 |
-| D4 "Worth reading?" filter | Let it sort the pile and drop only clear misses. Look at 29 dropped items a month. | 10 |
+| D4 "Worth reading?" filter | Let it sort the pile and drop only clear misses. Once a month, read the 30 just below the line. If one was worth it, lower the line by 30. | 10 |
 | D7 Decision models or older tools | No labels: a decision model or Haiku. About 200 labels: a small trained classifier. | 10 |
 | Y3 Telling the AI your intent | The decision and the kind of need, not the belief. | 11 |
 | Y4 Conformity | It is real. Pass on evidence, not opinions. | 11 |
