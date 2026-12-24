@@ -56,7 +56,7 @@ Both sides are mostly right, about different comparisons.
 |---|---|---|
 | System prompt | Claude Code cut over 80% for its newest models with no measurable loss on coding ([Anthropic](https://claude.dev/blog/unhobbling-agent-harnesses/), own tests) | Shorter for strong models |
 | Tools | On one coding test, bash alone took a 550B model from 65.8 to 69.4 at half the cost, but a 30B model from 25.2 to 10.2 and a 128B one from 68.6 to 45.4; on a second test the 128B one gained ([2609.20804](https://arxiv.org/abs/2609.20804)) | Fit to model and task |
-| Planning step | Removing it cut that 30B model from 25.2 to 13.6 ([same](https://arxiv.org/abs/2609.20804)); others moved little | May help weak models; one case |
+| Planning step | Removing it cut that 30B model from 25.2 to 13.6 ([same](https://arxiv.org/abs/2609.20804)). For the two strongest it changed little in success (2.0 and 0.4 points lower with it) but cut the cost by about 30% | May help weak models, and may save money on strong ones; one study |
 | Subagents | Same-price helpers: 3 times the cost, no visible gain ([HarnessTax](https://arxiv.org/abs/2612.05657)). Cheap ones told what to take on: a coding task fell from $2.11 to $0.81 in all, 29 of 50 solved both ways ([2611.33098](https://arxiv.org/abs/2611.33098)) | Off by default; test cheap ones |
 | Instruction files | Written by a model: no gain, 20 to 23% dearer. Written by people: +2.4 points, not significant ([2602.11988](https://arxiv.org/abs/2602.11988)) | Short, by hand |
 | Finish check | A stronger checker on a weaker worker: +3.4 to +6.5 ([2609.33987](https://arxiv.org/abs/2609.33987)); no cost given | Worth it when the checker is better |

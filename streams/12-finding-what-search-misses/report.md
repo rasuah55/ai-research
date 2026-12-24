@@ -40,16 +40,16 @@ Access as of 24 December 2026.
 
 | Place | Good for | How to reach it | Trap |
 |---|---|---|---|
-| [Hacker News](https://github.com/HackerNews/API) | Software, tools, outages | Free, no key; text search through Algolia | Loud, technical crowd |
-| [GitHub issues](https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api.md) | Faults in software | Free: 60 requests an hour, 5,000 with a token | At most 1,000 results a search |
+| [Hacker News](https://github.com/HackerNews/API) | Software, tools, outages | Free, no key, no rate limit. Text search [through Algolia](https://hn.algolia.com/api) also needs no key (we tried it) | Loud, technical crowd |
+| [GitHub issues](https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api.md) | Faults in software | Free: 60 requests an hour, 5,000 with a token. [Search](https://docs.github.com/en/rest/search/search): 10 a minute, 30 with a token | At most 1,000 results a search |
 | [Stack Exchange](https://apis.io/rate-limits/stackexchange/stackexchange-rate-limits/) | Known problems and fixes | Free: 300 a day, 10,000 with a key | Limits are from an outside page |
-| [Mastodon](https://docs.joinmastodon.org/api/rate-limits/), [Lemmy](https://join-lemmy.org/docs/contributors/04-api.html) | Smaller communities | Open, set per server | Small and uneven |
-| [YouTube comments](https://developers.google.com/youtube/terms/developer-policies) | Products, how-to | Free key, daily allowance | Data may not be kept over 30 days |
-| [Reddit](https://support.reddithelp.com/hc/en-us/articles/42728983564564-Responsible-Builder-Policy) | Drugs, products, health | Needs approval; logged-out traffic is blocked | AI use is barred without permission |
-| [X](https://docs.x.com/x-api/getting-started/pricing.md) | Breaking events | $0.005 per post read | Paid, heavy with bots |
-| [Discord](https://support-dev.discord.com/hc/en-us/articles/8563934450327), [app store reviews](https://developers.google.com/android-publisher/reply-to-reviews) | Your own server or app | Only your own | No use for research |
+| [Mastodon](https://docs.joinmastodon.org/api/rate-limits/), [Lemmy](https://join-lemmy.org/docs/contributors/04-api.html) | Smaller communities | Mastodon: 300 calls per 5 minutes by default. Lemmy limits each internet address | Small and uneven |
+| [YouTube comments](https://developers.google.com/youtube/terms/developer-policies) | Products, how-to | A key from a Google account: [100 searches a day, 10,000 units for the rest](https://developers.google.com/youtube/v3/getting-started) | Most data may not be kept over 30 days |
+| [Reddit](https://support.reddithelp.com/hc/en-us/articles/42728983564564-Responsible-Builder-Policy) | Drugs, products, health | Needs approval | AI use is barred without permission |
+| [X](https://docs.x.com/x-api/getting-started/pricing.md) | Breaking events | $0.005 per post read | Paid |
+| [Discord](https://support-dev.discord.com/hc/en-us/articles/8563934450327), [app store reviews](https://developers.google.com/android-publisher/reply-to-reviews) | Your own app | Google Play: only your own app's reviews, from the last week. Discord: no scraping | No use for research |
 | Trial registers | Unreported trials | Free | Extra trials in [63% of reviews, usable results in 20%](https://pmc.ncbi.nlm.nih.gov/articles/PMC10087877/), and the average didn't move |
-| Google Scholar | Forward citations | Web page only | Its export held [none of 84 reports](https://www.doi.org/10.1371/JOURNAL.PONE.0138237) found by hand on websites |
+| Google Scholar | Forward citations | Web page only | Its export held [none of 84 reports](https://www.doi.org/10.1371/JOURNAL.PONE.0138237) found by hand on websites, though 61 turned up when looked for one by one |
 
 ## Forums: how early, how right? (N1)
 
@@ -57,20 +57,20 @@ Access as of 24 December 2026.
 |---|---|
 | New street drugs | Reddit first for [7 of 8](https://pmc.ncbi.nlm.nih.gov/articles/PMC8671170), by 8 months to over 4 years |
 | Outages | Users first in [84% of matched cases](https://uptimerobot.com/reports/status-page-reporting-2026/), but 89% of reports matched nothing. A company's own study |
-| Product recalls | Reviews named the hazard before the recall for [45% of products](https://arxiv.org/abs/1703.00518) |
+| Product recalls | For [45% of products](https://arxiv.org/abs/1703.00518), a classifier flagged a review about a safety hazard before the recall |
 | Side effects, medical forums | Up to 38% of shared signals earlier, [half or more missed](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6280030/fullTextXML) |
 | Side effects, Twitter and Facebook | [No better than chance](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6223695/fullTextXML) |
 | Cause of the 2019 vaping injuries | Reddit [wasn't first](https://pmc.ncbi.nlm.nih.gov/articles/PMC8728682) |
 
-Forums are filling with AI text, unevenly: [37% of Medium, 39% of Quora, 2.45% of Reddit comments](https://arxiv.org/abs/2412.18148) by October 2024. An estimated [11 to 15% of shop reviews](https://assets.publishing.service.gov.uk/media/6447c00c529eda000c3b03c5/fake-online-reviews-research.pdf) in three categories were fake.
+Forums are filling with AI text, unevenly. By one [detector's count](https://arxiv.org/abs/2412.18148) it made up 37% of Medium in October 2024, and 2.45% of Reddit comments in July 2024. On Quora it peaked at 39% in August 2023 and was near 20% by October 2024. An estimated [11 to 15% of shop reviews](https://assets.publishing.service.gov.uk/media/6447c00c529eda000c3b03c5/fake-online-reviews-research.pdf) in three categories were fake.
 
 ## Other languages (N2)
 
 - For conservation, reading 16 languages [widened the places covered by 12 to 25%](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8496809/fullTextXML), with weaker studies on average.
 - In ecology, leaving out one language [changed the result in two of four](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7381574/fullTextXML) pooled analyses.
 - Citations rarely lead there. Non-English conservation papers had [a median of zero](https://ecoevorxiv.org/repository/object/7916/download/14941) citations from English work. So step 5 won't replace step 4.
-- **How to search:** search models that understand many languages [beat keyword search over translated pages](https://arxiv.org/abs/2511.14758). Mixing several methods did best.
-- **Expect worse answers.** Agents lost [16 to 23 points](https://arxiv.org/abs/2606.15345) when the evidence wasn't in English, even when handed the right pages. So quote the original line beside its translation.
+- **How to search:** six of ten search models that understand many languages [beat keyword search over translated pages](https://arxiv.org/abs/2511.14758). The weaker four didn't. Mixing three good ones was the best first pass, and strong re-ranking improved it further.
+- **Expect worse answers.** Agents lost [16 to 23 points](https://arxiv.org/abs/2606.15345) when the evidence wasn't in English, and still 4 to 13 when handed the right pages. So quote the original line beside its translation.
 - A chatbot asked in another language still [ran some searches in English in 78% of sessions](https://docs.peec.ai/research/chatgpt-searches-in-english.md) (a company's data). It may not go the other way unless told to.
 
 ## Where AI search agents fail
@@ -78,7 +78,7 @@ Forums are filling with AI text, unevenly: [37% of Medium, 39% of Quora, 2.45% o
 | Stage | Measured |
 |---|---|
 | Not looking | Evidence never retrieved in [22.8%](https://arxiv.org/abs/2608.05212) of failed runs |
-| Not opening | Deciding source opened in [36 to 46%](https://arxiv.org/abs/2611.30243) of runs. Handing over the passage raised accuracy by 26 and 57 points |
+| Not opening | Deciding source opened in [36 to 46%](https://arxiv.org/abs/2611.30243) of runs even when it was the first result, 8 to 32% otherwise. Handing over the passage raised accuracy by 26 and 57 points |
 | Not noticing | Supporting evidence used within three rounds [under a third of the time](https://arxiv.org/abs/2605.28721) |
 | Not reporting | Records already found were left out in [29 of 81 runs](https://neurips.cc/virtual/2026/172648) |
 | Full tables | The best agents completed [about 5%](https://arxiv.org/abs/2508.07999), mostly through missing entries |
@@ -104,8 +104,8 @@ More searching isn't the cure. Models ran [70.5% more searches than needed](http
 
 ## Checking a source
 
-- **Leave the page and see what others say about it.** [Professional fact checkers](https://www.hendrix.edu/uploadedFiles/Academics/Faculty_Resources/Teaching_and_Learning/EvaluatingDigitalInformation.pdf) did this and beat historians. Taught to people it [works at once](https://epub.ub.uni-muenchen.de/129131/1/1-s2.0-S104160802500158X-main.pdf), then [fades within weeks](https://www.psychologicalscience.org/journals/psychological-science/09567976261453813/). For an AI, write it into the procedure.
-- **Copies are not confirmation.** Reworded copies of one false page raised the share of agents publishing it [from 0.71 to 0.83](https://aclanthology.org/2026.emnlp-main.509.pdf), as much as pages that looked independent. When several pages led back to one weak source, seven of twelve models still presented it [as established](https://arxiv.org/abs/2611.38579).
+- **Leave the page and see what others say about it.** [Professional fact checkers](https://www.hendrix.edu/uploadedFiles/Academics/Faculty_Resources/Teaching_and_Learning/EvaluatingDigitalInformation.pdf) did this and beat historians. Taught to people it [helps at once](https://epub.ub.uni-muenchen.de/129131/1/1-s2.0-S104160802500158X-main.pdf). In [one trial](https://www.psychologicalscience.org/journals/psychological-science/09567976261453813/) the lead over untrained people was gone after two weeks, because both groups had improved. For an AI, write it into the procedure.
+- **Copies are not confirmation.** Reworded copies of one false page made an agent publish it [83% of the time instead of 71%](https://aclanthology.org/2026.emnlp-main.509.pdf), as much as pages that looked independent. When several pages led back to one weak source, seven of twelve models presented it as established in [29 to 96% of cases](https://arxiv.org/abs/2611.38579). The three Claude models did so in 0 to 2%.
 - **Open what is cited.** About [one in six citations](https://peerreviewcongress.org/abstract/quotation-inaccuracy-in-medicine-a-systematic-review-and-meta-analysis/) in medical journals didn't match the paper cited.
 
 ## Open and unverified
@@ -113,4 +113,5 @@ More searching isn't the cure. Models ran [70.5% more searches than needed](http
 - Whether "let the results choose the language" works. A test: 20 questions tied to a place, with and without step 4, counting deciding sources found.
 - No study measures forum signals for the general "what's new" questions a news scan asks.
 - Access rules change often. Check the page before building on one.
-- Sixteen of 79 findings are marked `reported`. The surrounding text has not been read a second time.
+- Sixteen of 79 findings are marked `reported`.
+- A second reading judged 46 statements: 72% right, 24% overstated, 4% not in the source. Every fault it found is fixed here.

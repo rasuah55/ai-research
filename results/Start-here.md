@@ -1,6 +1,6 @@
 # Start here: what we know so far
 
-*24 December 2026. All 15 topics have a report. Nine have had a second reading. The six newest (06, 09, 10, 11, 12, 14) have not: earlier ones had about one line in four to correct, so treat their finer numbers as provisional.*
+*24 December 2026. All 14 topics have a report. Every line in them that cites a source was read a second time against it: of 542 lines, 80% were right as written. The rest are fixed. None of the verdicts below changed.*
 
 ## Do these now
 
@@ -51,13 +51,13 @@ None of these needs a test.
 | Idea | Change it to | Reports |
 |---|---|---|
 | R1 Recursive improvement | Many small repairs tried, few kept. Never "rewrite it better" in a loop. | 02, 03, [04](../streams/04-other-fields-improve/report.md), 06 |
-| C1 Compression | Choose and copy. Don't squeeze or rewrite. | 05, 06 |
+| C1 Compression | Choose and copy. Don't squeeze or rewrite: the first rewrite does the most damage. | 05, 06 |
 | F1 Strong brain, cheap workers | Hand down legwork, not the job. | 08 |
 | F4 One long session | One per connected job, shortened in time. Fresh calls for separate jobs. | 05, 08 |
-| F6 The brain's diary | A log that is only added to, plus one short page of current state. | 01, 05, 06, 08 |
+| F6 The brain's diary | A log that is only added to, each entry written from the work and not from older entries. Plus one short page of current state. | 01, 05, 06, 08 |
 | F7 Prose first, format after | A reasoning field before the answer field, in one call. | 05, 08 |
 | F11 Strong model as compiler | For recurring jobs only. Repair the rules with the actual cheap worker. | 03, 08 |
-| M6 Second model | A strong one from another family. A weak one doesn't help. | 07 |
+| M6 Second model | A strong one from another family, on the part it does better. A weak one doesn't help. | 07 |
 | P2 Process library | Ten cards, not twelve. Then test them against one plain sentence. | 01, [14](../streams/14-proof-before-work/report.md) |
 | P3 What the chooser sees | A short card: what, when, when not, one example. | 09 |
 | P5 Order of checks | Sort by cost ÷ chance of failing. | 03, 09 |
@@ -105,5 +105,4 @@ Common tips from outside, held against all this: [Common advice, checked](../ana
 
 ## What comes next
 
-1. A second reading of the six newest reports. The six jobs are ready (`duet/`).
-2. Seven tests, about $100 at list price ([test plan](Test-plan.md)).
+The reading is finished. What is left is seven tests, about $100 at list price ([test plan](Test-plan.md)). They start only when the person says so.

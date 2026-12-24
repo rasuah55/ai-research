@@ -18,7 +18,7 @@ The reports proposed 29 tests. These seven decide the most, cheapest and most us
 
 ## 1. Can Haiku be a good enough check?
 
-100 claims, each with its passage. Half are right. Half have one planted fault: a changed number, a flipped direction or a dropped condition. Haiku 5.5 judges them three ways: a plain question, a checklist written by Opus, and the same checklist after repair on 20 claims. Score on the other 80. Sonnet and Opus at low effort serve as yardsticks.
+100 claims, each with its passage. Half are right. Half have one planted fault: a changed number, a flipped direction or a dropped condition. Haiku 5.5 judges them three ways: a plain question, a checklist written by Opus (one line per call), and the same checklist after repair on 20 claims. Score on the other 80. Sonnet and Opus at low effort serve as yardsticks.
 
 **Bar:** a Haiku check that catches at least 82% of the faults becomes the standard gate. If the repaired checklist isn't 10 points better than the plain question, drop checklists.
 

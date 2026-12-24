@@ -2,9 +2,9 @@
  "id": "10",
  "title": "Decision models and cheap scoring",
  "status": "done",
- "step": "report written, second reading not done",
- "next": "second reading job ready (duet/10.md)",
- "headline": "",
- "updated": "2026-12-24 09:35",
- "finished": "2026-12-24 09:35"
+ "step": "second reading done, faulty lines fixed",
+ "next": "none",
+ "headline": "Decision models work and cost almost nothing, but Haiku costs about as little. Useful for sorting public material, not needed yet.",
+ "updated": "2026-12-24 10:36",
+ "finished": "2026-12-24 10:36"
 }

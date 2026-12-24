@@ -9,7 +9,7 @@
   python3 tools/sample.py score ROUND           error rate per model, planted mistakes caught, corrections
 
 A packet mixes the models' findings in random order and does not say who wrote them, nor which quote they rest on.
-Each packet hides one planted mistake (two numbers swapped), so we also learn how much the checkers miss.
+Each packet hides one planted mistake (two numbers swapped, or one changed), so we also learn how much the checkers miss.
 """
 import collections, glob, json, math, os, random, re, sys
 
@@ -41,12 +41,23 @@ def pool(streams):
 
 
 def swap(text):
-    """Swap the first two different numbers, or None if there are not two that look alike."""
+    """Swap the first two different numbers, or None if there are not two that look alike. The two ends of a range don't count."""
     m = [x for x in re.finditer(r"(?<![\w.:])\d+(?:\.\d+)?(?=%| points| of | times|x\b)", text)]
-    for i in range(len(m) - 1):
-        a, b = m[i], m[i + 1]
-        if a.group() != b.group(): return text[:a.start()] + b.group() + text[a.end():b.start()] + a.group() + text[b.end():]
+    for a, b in zip(m, m[1:]):
+        gap, before = re.sub(r"^(%| points)", "", text[a.end():b.start()]).strip(), text[:a.start()].rstrip().lower()
+        if a.group() == b.group() or gap in ("to", "-", "\u2013") and not before.endswith("from") or gap == "and" and before.endswith("between"): continue
+        return text[:a.start()] + b.group() + text[a.end():b.start()] + a.group() + text[b.end():]
     return None
+
+
+def plant(c):
+    """A finding with one mistake in it: two numbers swapped, else one number changed by about half. None if it holds no number."""
+    text = c["claim"] + (f" ({c['number']})" if c.get("number") else ""); s = swap(text)
+    if s: return s
+    m = re.search(r"(?<![\w.:,/-])\d+(?:\.\d+)?(?=%| points| times)", text)
+    if not m: return None
+    n = m.group(); d = len(n.split(".")[1]) if "." in n else 0; x = float(n)
+    return text[:m.start()] + f"{x * 1.5 if x * 1.5 < 100 else x * 0.6:.{d}f}" + text[m.end():]
 
 
 def draw(rnd, a):
@@ -61,8 +72,8 @@ def draw(rnd, a):
             if c["id"] not in used and ok(c): used.add(c["id"]); return c
     for p in range(1, n + 1):
         items = [(m, c, None) for m, k in MIX.items() for c in (take(m) for _ in range(k)) if c]
-        bad = take(r.choice(["haiku", "sonnet"]), lambda c: swap(c["claim"]))
-        if bad: items.append(("planted", bad, swap(bad["claim"])))
+        bad = take(r.choice(["haiku", "sonnet"]), plant)
+        if bad: items.append(("planted", bad, plant(bad)))
         r.shuffle(items); out = [f"# Packet {p}\n"]
         for i, (m, c, t) in enumerate(items, 1):
             key[f"{p}.{i}"] = {"id": c["id"], "by": m}
@@ -80,12 +91,12 @@ def report(nn, a):
         urls = re.findall(r"\]\((https?://[^)\s]+)\)", l)
         if urls: items.append((no, head, re.sub(r"\[([^\]]*)\]\((https?://[^)\s]+)\)", r"[\1]", l.strip(" -*|")), list(dict.fromkeys(urls))))
     for f in glob.glob(d + "/*"): os.remove(f)
-    r.shuffle(items); traps = [c for m in ("haiku", "sonnet") for c in by[m] if swap(c["claim"])]; r.shuffle(traps); key = {}
+    r.shuffle(items); traps = [c for m in ("haiku", "sonnet", "opus") for c in by[m] if plant(c)]; r.shuffle(traps); key = {}
     packets = [items[i:i + per] for i in range(0, len(items), per)]
     if len(packets) > 1 and len(packets[-1]) < per / 2: last = packets.pop(); [packets[i % len(packets)].append(x) for i, x in enumerate(last)]
     for p, its in enumerate(packets, 1):
         rows = [(f"{nn} line {no}", "report", t, u, h) for no, h, t, u in its]
-        if traps: c = traps.pop(); rows.append((c["id"], "planted", swap(c["claim"]), [c["url"]], c.get("where", "")))
+        if traps: c = traps.pop(); rows.append((c["id"], "planted", plant(c), [c["url"]], c.get("where", "")))
         r.shuffle(rows); out = [f"# Packet {p}\n"]
         for i, (cid, who, t, u, h) in enumerate(rows, 1):
             key[f"{p}.{i}"] = {"id": cid, "by": who}

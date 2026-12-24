@@ -2,10 +2,10 @@
  "id": "15",
  "title": "Checking our own findings",
  "status": "done",
- "step": "r1 scored and disputed findings re-checked",
- "next": "optional: re-check the 7 overstated taken on the checker's word",
- "headline": "Second reading: Haiku findings right 65% of the time, Sonnet 88%, Opus 83% (small samples); checkers missed 2 of 8 planted mistakes",
- "updated": "2026-12-23 22:54",
+ "step": "all 14 reports read a second time",
+ "next": "none",
+ "headline": "All 14 reports read a second time: 542 lines, 80% right as first written, 16% overstated, 4% wrong, all fixed. The readers caught 43 of 44 planted mistakes.",
+ "updated": "2026-12-24 10:36",
  "started": "2026-12-23 22:49",
- "finished": "2026-12-23 22:54"
+ "finished": "2026-12-24 10:36"
 }

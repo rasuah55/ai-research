@@ -3,8 +3,8 @@
 ## In short
 
 - **The claim behind the library is only partly true.** AI work often goes wrong early, but no study we found shows that it *mostly* fails at choosing the proof. In several, it fails later: making things up, misreading a result, or fixing the right place wrongly.
-- **Writing the proof first does help, when it is specific to the job.** A ready 267-word specification cut defects [from 148 to 23](https://arxiv.org/abs/2609.23270). "Test first" with no tests named [broke more than no instruction](https://arxiv.org/abs/2603.17973).
-- **The commonest gap is at the end.** Agents reported success in [up to 76% of their failures](https://arxiv.org/abs/2606.09863). The library has no card for that.
+- **Writing the proof first helps when it names concrete checks.** In eight small coding tasks, tests written from the job's rules caught [30 of 30 bugs, tests written without them 18](https://arxiv.org/abs/2607.06636). "Test first" with no tests named [broke more than no instruction](https://arxiv.org/abs/2603.17973), on one small model.
+- **The commonest gap is at the end.** Agents reported success in [45 to 76% of their failures](https://arxiv.org/abs/2606.09863) in three of four settings. The two Claude models tested did so in 30 to 35%. The library has no card for that.
 - **Go from twelve cards to ten:** merge four into two, drop two, add two.
 - **Test one sentence against the whole library.** "First write down what would prove the answer" may do most of the work.
 
@@ -13,7 +13,7 @@
 | Idea | Does it hold up? | Verdict | Why |
 |---|---|---|---|
 | **P2** Process library | Unproven | `change`, then test | Matched, hand-written skills [helped in all 18 set-ups](https://arxiv.org/abs/2602.12670). General method cards gain little: a trained chooser beat the best fixed way of working by [under 3 points](https://arxiv.org/abs/2604.06753). |
-| **P6** Promoting a card | Yes, with a gate | `keep` the gate | Adding only what raised results on held-out tasks took an agent [from 46% to 72%](https://arxiv.org/abs/2608.05810). Adding everything peaked at 62% and fell to 50%. |
+| **P6** Promoting a card | Yes, with a gate | `keep` the gate | Adding only what passed a test on held-out tasks took an agent [from 46% to 72%](https://arxiv.org/abs/2608.05810) on the tasks it learned from, and from 32% to 44% on 25 new ones. Adding everything peaked at 62% and fell to 50%. |
 | **P8** How it improves | Same | `keep` | Few cards, each with proof of its worth. |
 | **E3** Earliest broken step | Partly | `change` | The first error is often harmless: agents repaired [62% of those that didn't decide the outcome](https://arxiv.org/abs/2608.06346). Look for the first one never repaired. |
 
@@ -22,7 +22,7 @@
 | Study | What decided the failure | For the claim? |
 |---|---|---|
 | [Coding, traced to a false belief](https://arxiv.org/abs/2610.32338) | About the existing code 38%, the requirements 34%, the fix 28% | Partly |
-| [Coding, seven models](https://arxiv.org/abs/2603.24631) | Right place, wrong patch: 60 to 69% | No |
+| [Coding, seven models](https://arxiv.org/abs/2603.24631) | Right place, wrong patch: 60 to 69% for the five capable ones, 22 to 46% for the two weaker | No |
 | [Customer service and coding](https://arxiv.org/abs/2608.06346) | Conflict with the task 52 to 73% | Yes |
 | [Four agent settings](https://arxiv.org/abs/2602.02475) | Misread a tool's output 20 to 34%; strayed from the plan 18 to 33% | Mostly no |
 | [Deep research reports](https://arxiv.org/abs/2512.01948) | Made-up content 19%, too little gathered 16%, misunderstood the request 11% | No |
@@ -42,16 +42,16 @@
 
 | What | Result | Helps whom |
 |---|---|---|
-| Fixed specification for the kind of job | [148 defects to 23](https://arxiv.org/abs/2609.23270) over five models | Everyone, the weakest most |
+| One fixed 267-word specification for 50 jobs | Breaches of its own rules fell [from 148 to 23](https://arxiv.org/abs/2609.23270). Whether the code worked wasn't measured | All five models |
 | Separate step that writes the specification | [+7 to 21%](https://arxiv.org/abs/2607.27167) tests passed | Larger models slightly more |
 | Tests written from the rules, not from the task | [30 of 30 bugs, against 18 of 30](https://arxiv.org/abs/2607.06636) | Weak and strong alike |
 | Checklist made from the request, then revise | [Small gain](https://arxiv.org/abs/2410.03608). Revising without one made it worse | |
-| General planning tool | [13.6 to 25.2%](https://arxiv.org/abs/2609.20804) for a small model; nothing for stronger ones | Weak only |
-| "Work test-first", nothing more | [Broke more tests](https://arxiv.org/abs/2603.17973), fixed no more | Nobody |
+| General planning tool | [13.6 to 25.2%](https://arxiv.org/abs/2609.20804) for a small model, at higher cost. The two strongest solved no more, but cost about 30% less | Weak ones on success, strong ones on cost |
+| "Work test-first", nothing more | [Broke more tests](https://arxiv.org/abs/2603.17973), fixed no more | Not the one small model tried. Stronger ones untested |
 
 Fixed methods often add only paperwork. Trained intelligence analysts were [no more accurate](https://dlab.sauder.ubc.ca/sjdm/journal/18/18803/jdm18803.html) with a set technique. Compulsory surgical checklists [didn't lower deaths](https://core.ac.uk/download/357609565.pdf) in one large region. What did work was short and about the thinking itself: under an hour of training made forecasters [6 to 11% more accurate](https://dlab.sauder.ubc.ca/sjdm/journal/16/16511/jdm16511.html).
 
-**Do stronger models need it less?** For general "how to work" advice, yes. For facts about your job and tests of it, no.
+**Do stronger models need it less?** For general "how to work" advice, yes. Claude Code now gives its own to-do list [only to Opus 4.7, Sonnet 4.6, Haiku 4.5 and older](https://code.claude.com/docs/en/interactive-mode) by default. Leave that setting alone. For facts about your job and tests of it, no.
 
 ## The twelve cards
 
@@ -68,7 +68,7 @@ The plan gives the cards' names and purpose, not their full text. This review is
 | 7. State transitions | State machine | What happens if it stops halfway | 8 | **Merge** into 8 |
 | 8. Regression test and repair | Test-first debugging | Name the tests that must keep passing | 7 | **Keep** |
 | 9. Match evidence, keep distinctions | Evidence table | | 1, 3 | **Merge** into 3 |
-| 10. Independent branches | Double review | A reason to split at all | | **Drop.** One model with the same budget [does as well](https://arxiv.org/abs/2604.02460) |
+| 10. Independent branches | Double review | A reason to split at all | | **Drop.** At equal cost, several agents were on average [slightly less accurate than one](https://arxiv.org/abs/2611.17610). They catch up only when [one agent's context gets noisy](https://arxiv.org/abs/2604.02460) |
 | 11. Research narrative | Structured abstract | | | **Drop.** Strong models do it unasked (our judgment). Keep a style note |
 | 12. Cheapest decisive step | Value of information | Cost ÷ chance of failing ([report 09](../09-skills-choosing-indexing/report.md)) | | **Keep** |
 
@@ -81,7 +81,7 @@ The plan gives the cards' names and purpose, not their full text. This review is
 
 ## Kind of question, kind of proof
 
-No ready scheme covers everything, so this joins four: medicine's [evidence levels by question](https://education.asht.org/sites/default/files/CEBM-Levels-of-Evidence-2.1.pdf), a [social-policy table](https://msd.govt.nz/documents/about-msd-and-our-work/publications-resources/journals-and-magazines/social-policy-journal/spj24/24-pages34-54.pdf), [NASA's four ways to verify](https://www.nasa.gov/seh/5-3-product-verification), and the plan's own table. Nobody has tested whether using such a mapping improves decisions.
+No ready scheme covers everything, so this joins four: medicine's [evidence levels by question](https://education.asht.org/sites/default/files/CEBM-Levels-of-Evidence-2.1.pdf), a [social-policy table](https://msd.govt.nz/documents/about-msd-and-our-work/publications-resources/journals-and-magazines/social-policy-journal/spj24/24-pages34-54.pdf), [NASA's four ways to verify](https://www.nasa.gov/seh/5-3-product-verification), and the plan's own table. None of these sources reports a test of whether such a mapping improves decisions.
 
 | Question | What settles it | Weaker (say so) |
 |---|---|---|
@@ -113,4 +113,5 @@ Test 6 in the [test plan](../../results/Test-plan.md), with one arm added. Fifte
 
 - No failure study counts "wrong standard of proof".
 - The two design studies of experts disagree on whether experts spend more or less time on the problem.
-- Twenty of 60 findings are marked `reported`. The surrounding text has not been read a second time.
+- Twenty of 60 findings are marked `reported`.
+- A second reading judged 31 statements: 77% right, 23% overstated, none wrong. Every fault it found is fixed here. That packet held no planted mistakes, so we can't say how many it would miss.

@@ -14,7 +14,7 @@
 |---|---|---|---|
 | **D1** Do the named ones exist? | All eight | settled | Table below. |
 | **D2** Picking skills | Works, not needed | `drop` | It pays only with thousands of skills. See report [09](../09-skills-choosing-indexing/report.md). |
-| **D3** Checklist grading | Partly | `test first` | Cheap graders match small AI judges. Checklists make judges agree with each other more than [with people](https://arxiv.org/abs/2403.18771). |
+| **D3** Checklist grading | Partly | `test first` | Cheap graders [come close to small AI judges](https://arxiv.org/abs/2609.29769). Checklists make judges agree with each other more than [with people](https://arxiv.org/abs/2403.18771). |
 | **D4** "Worth reading?" filter | Yes, as a sorter | `change` | Let it order the pile and drop only the clear misses. Check a sample of what it dropped. |
 | **D5** Tagging a fixed list | Yes | `keep` | About nine in ten right with [151 distinct labels](https://arxiv.org/abs/2609.37647), eight in ten with 77 overlapping ones. |
 | **D6** Several that agree | No | `drop` | Same mistakes, so agreement proves little. |
@@ -27,7 +27,7 @@ Prices are per million tokens read. Most charge nothing for the answer.
 | Model | Maker | Price | Your data | Notes |
 |---|---|---|---|---|
 | [GPT-6 Luna, Decisions API](https://developers.openai.com/api/docs/guides/decisions.md) | OpenAI | $0.10 | Not used for training by default; logs up to 30 days | 1 to 400 questions a request |
-| [Gemini Decision 1](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/) and [2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) | Google | $0.10, or free tier | Free tier: used to improve products | 1,000 questions; reads images, sound, video. 2 is a preview |
+| [Gemini Decision 1](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/) and [2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) | Google | $0.10, or free tier | Free tier: used to improve products | 1,000 questions; reads images, sound, video. 2 is still a preview in Google's business version |
 | [Jev 1.16](https://typesafe.ai/pricing) | TypeSafe AI | $0.042, half price to 31 Dec | Not used for training; how long it is kept isn't stated | |
 | [d1.2 and d1.2-ultra](https://www.liquid.ai/blog/d1-2) | Liquid AI | $0.02 and $0.042 | [May be used, except on paid endpoints](https://docs.liquid.ai/api/guides/your-data) | d1.3 is already listed |
 | [pplx-decider-v1.3](https://docs.perplexity.ai/docs/decisions/decisions) and Flash | Perplexity | $0.02 and $0.01 | Not used to train text models; zero retention isn't the default | Open weights |
@@ -39,14 +39,14 @@ Nothing on the plan's list is made up. Two are already outdated: Microsoft-Decis
 
 ## How good are they?
 
-- **About level with small ordinary models.** On eight call-centre jobs the best average was [an ordinary open model, 78.6](https://arxiv.org/abs/2611.22949), ahead of Gemini Decision 1 at 76.2 and Jev at 75.5.
+- **About level with small ordinary models.** On six call-centre sorting jobs the best average was [an ordinary open model, 78.6](https://arxiv.org/abs/2611.22949), ahead of Gemini Decision 1 at 76.2 and Jev at 75.5.
 - **Below methods built for the job.** Put into 24 published papers, Jev beat the paper's own method on [8 of 46 test sets and lost on 30](https://arxiv.org/abs/2611.20191).
-- **Above a classifier with few examples.** With eight examples a class, two decision models won [12 of 13 tasks](https://arxiv.org/abs/2611.38951).
-- **As a re-ranker, about level** with [the best trained one](https://arxiv.org/abs/2612.33328). There is no reason to switch.
+- **Above a classifier with few examples.** With eight examples a class, two decision models won [12 of 13 tasks](https://arxiv.org/abs/2611.38951), all on financial texts.
+- **As a re-ranker, about level on average** with [the best trained one](https://arxiv.org/abs/2612.33328): 6 to 7 points ahead on searches that need reasoning, 5 to 6 behind on ordinary ones. So it is worth a try only for the first kind.
 
 ### Can you trust the "how sure"?
 
-- Often better than an ordinary model's stated confidence, on [18 labelling tasks](https://arxiv.org/abs/2609.24574).
+- Often better than an ordinary model's stated confidence. On [18 labelling tasks](https://arxiv.org/abs/2609.24574) Jev beat 16 of 19 models at it, though its labels trailed the best model's on 14 of 15.
 - Not when the truth is itself uncertain. Then Jev [overstated how likely its pick was](https://arxiv.org/abs/2610.03935).
 - Not when the text tries to fool it. One planted comment [broke both accuracy and calibration](https://arxiv.org/abs/2611.27679). So never let one alone judge web pages or messages from strangers where a wrong yes does harm.
 
@@ -55,11 +55,11 @@ Nothing on the plan's list is made up. Two are already outdated: Microsoft-Decis
 This is the useful pattern: the cheap model decides the clear cases and passes the rest up.
 
 - Passing about a third up to GPT-6 [slightly beat GPT-6 alone](https://arxiv.org/abs/2609.26550). On new kinds of work the share passed up reached 74%.
-- Setting the cut-off by eye broke the promised accuracy in [147 of 190 trials](https://arxiv.org/abs/2610.36311). A strict statistical rule ("Learn then Test") broke it in none, but let the model decide less.
+- **Leave a margin.** Taking the first cut-off that reaches the target on your labelled sample broke the promise in [147 of 190 trials](https://arxiv.org/abs/2610.36311). A strict statistical rule ("Learn then Test") broke it in none, but let the model decide less.
 - A promise of 95% let Jev decide nearly everything. A promise of 99% let it decide [under half](https://arxiv.org/abs/2610.36311).
 - The cut-off doesn't travel. One set on English held in [8 of 51 languages](https://arxiv.org/abs/2610.36311).
 
-**A simple version you can do by hand** (own sums, [code](analysis/promise.py)). Check this many accepted answers. If none is wrong, you can be 95% sure of the promise:
+**A simple version you can do by hand** (own sums, [code](analysis/promise.py)). Fix the cut-off first. Then check this many accepted answers. If none is wrong, you can be 95% sure of the promise:
 
 | Promise | None wrong | One wrong | Two wrong |
 |---|---|---|---|
@@ -67,25 +67,25 @@ This is the useful pattern: the cheap model decides the clear cases and passes t
 | 95% right | 59 | 93 | 124 |
 | 99% right | 299 | 473 | 628 |
 
-*Wrong if* the items you check aren't a random sample of the ones it accepts.
+*Wrong if* the items you check aren't a random sample of the ones it accepts, or if you move the cut-off after seeing them. A new cut-off needs new items.
 
 ## One pick for each job
 
 **D3, checklist grading.** Haiku 5.5 with 5 to 10 yes/no lines, each holding one idea, and code for everything code can check.
 - Splitting a score into yes/no questions raised agreement between judges [a lot, and with people a little](https://arxiv.org/abs/2403.18771).
-- Four or five lines in one call [lowered accuracy](https://arxiv.org/abs/2606.29920) for every ordinary model tested. So ask Haiku one line per call: 25 lines on one output cost under a cent. A decision model takes all lines in one request, for a twentieth of that.
-- Lines about facts work. [Lines about taste don't](https://aclanthology.org/2026.emnlp-main.2465.pdf).
+- Four or five lines in one call [lowered accuracy](https://arxiv.org/abs/2606.29920) for every ordinary model tested on coding agents' work, often by 10 points or more. On research reports the loss was smaller, and one model gained. So ask Haiku one line per call: by our sums, 25 lines on one output cost under a cent. A decision model takes all lines in one request, for a twentieth of that.
+- On student code, AI and human graders agreed more on lines about facts than on [lines about taste](https://aclanthology.org/2026.emnlp-main.2465.pdf). One factual line, syntax errors, failed too. So try each line on a few graded examples first.
 - A system trained against a checklist [learns to game it](https://arxiv.org/abs/2605.12474). Don't let the worker see the lines.
 - Test 1 in the [test plan](../../results/Test-plan.md) decides whether any of this is good enough.
 
 **D4, "worth reading?".** A keyword list first, then a scorer that sorts, then you read from the top.
-- Jev ranked abstracts for screening better than free tools in every review tested, for [about 2 cents per 1,000 records](https://www.medrxiv.org/content/10.64898/2026.10.09.26365173v1.full.pdf). A fixed cut-off kept 95% of what mattered in all 23 test reviews, then failed in 3 of 28 others.
+- Jev ranked abstracts for screening better than free tools in all 23 test reviews, for [about 2 cents per 1,000 records](https://www.medrxiv.org/content/10.64898/2026.10.09.26365173v1.full.pdf) sent ten at a time. A fixed cut-off kept 95% of what mattered in all 23, then failed in 3 of 28 others.
 - For news, keywords first and a model second found [nearly all the reports](https://arxiv.org/abs/2606.08376).
 - If every item matters, no filter saves much. GPT-5 ranked a few relevant studies [so low that nearly the whole pile had to be read](https://formative.jmir.org/2026/1/e82896).
 - **Your check:** once a month, look at 29 dropped items. If none was worth reading, it drops at most one good item in ten.
 
 **D5, tagging.** All labels in one question, to a decision model or Haiku.
-- Extra unrelated labels [cost a few points](https://arxiv.org/abs/2610.16655). Overlapping ones cost more.
+- Padding the list to 255 labels cost [about 4 points with unrelated labels, 1.5 with related ones](https://arxiv.org/abs/2610.16655). So list length is a small worry.
 - With thousands of tags, first [cut the list to about 40 by search](https://aclanthology.org/2025.coling-industry.14.pdf), then judge.
 - **Your check:** tag 60 items yourself. If fewer than 50 match, fix the tag list before changing the model.
 
@@ -108,4 +108,5 @@ The worked example is in report [09](../09-skills-choosing-indexing/analysis/cho
 - Google's free tier and its limits come from a page our script couldn't match word for word. Look at it once before relying on it.
 - Most studies cover Jev, because it came first. The newer models have few outside tests.
 - No study covers a personal news scan over months, with a count of what it missed.
-- Fifteen of 70 findings are marked `reported`. The surrounding text has not been read a second time.
+- Fifteen of 70 findings are marked `reported`.
+- A second reading judged 34 statements: 76% right, 18% overstated, 6% wrong. Every fault it found is fixed here.

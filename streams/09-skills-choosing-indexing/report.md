@@ -3,10 +3,10 @@
 ## In short
 
 - **The usual failure is loading nothing.** With 1,000 unrelated skills added, three open models went from loading the right skill [74% of the time to 27%](https://arxiv.org/abs/2610.18522), and loaded none at all in half their runs.
-- **Make choosing its own first step.** Asked to choose before starting work, a model reading the list still brought up [74% of the right skills](https://arxiv.org/abs/2610.18522) out of 1,000.
+- **With a big library, make choosing its own first step.** Asked only to choose, the same models still brought up [74% of the right skills](https://arxiv.org/abs/2610.18522) out of 1,000. With only 10 extra skills, a separate step brought nothing.
 - **Keep the library small and the entries distinct.** Look-alike entries cause errors [even at 20 skills](https://arxiv.org/abs/2601.04748). Every doubling costs [about 3 points](https://arxiv.org/abs/2605.16508) of picking accuracy.
 - **Show the chooser a short card:** what it does, when to use it, when not to, one example. Not the full text.
-- **One good chooser, not a vote.** Up to about 60 procedures, the model can read the whole list. At 200 or more, a search picks 20 and one careful look picks up to three.
+- **One good chooser, not a vote.** Up to about 1,000 procedures, it can read the whole list. Beyond that, a search picks 20 and one careful look picks up to three.
 
 ## What this means for the plan
 
@@ -16,7 +16,7 @@
 | **P3** What the chooser sees | Settled | `change` to a short card | A description plus a structured card [beat the description alone and the full text](https://arxiv.org/abs/2604.24026) (0.73, 0.59 and 0.65 on a ranking score). |
 | **P4** Several scorers that agree | No | `drop` as a way to choose | Extra judges [repeat each other's mistakes](https://arxiv.org/abs/2605.29800). Agreement is only useful as a warning light. |
 | **P5** Order of steps | Yes | `change` the formula | Sort by cost ÷ chance of failing. Worked example below. |
-| **P7** Indexed rulesets | Only as one flat list | `drop` | One level of index helps when a collection is too big to read. [A second level never did](https://arxiv.org/abs/2607.17598). |
+| **P7** Indexed rulesets | Only as one flat list | `drop` | One level of index helps when a collection is too big to read. A second level [never helped on a single book](https://arxiv.org/abs/2607.17598), and won only in some tests with many books and a weaker set-up. |
 | **D2** Decision model as chooser | As good as a large model, and faster | `drop` for now | It only matters with thousands of skills. See below. |
 
 ## Do skills help at all?
@@ -61,10 +61,19 @@ With [10,000 skills](https://arxiv.org/abs/2612.33864), how often a right skill 
 | The agent searches by itself | 61.8% | |
 | Keyword search | 59.8% | 6 ms |
 
-That is the authors' own system. Other tests agree on the shape: [search first, then one careful pick](https://arxiv.org/abs/2610.18522).
+That is the authors' own system. [Another test](https://arxiv.org/abs/2610.18522) agrees for big libraries and shows where the change comes. Share of tasks solved (our averages over three open models):
+
+| Unrelated skills added | No separate step | A first step reads the whole list | Search first, then one pick |
+|---|---|---|---|
+| 10 | 54.3% | 52.4% | 53.7% |
+| 100 | 49.4% | 54.9% | 50.0% |
+| 1,000 | 38.6% | 51.6% | 52.8% |
+| 10,000 | too long to fit | too long to fit | 50.4% |
+
+With 82 tasks, gaps under about 5 points can be chance (our estimate). So at 10 skills no extra step helped, and up to about 1,000 reading the whole list first did as well as searching.
 
 - **The filter matters.** Over 584 tools, a meaning-based filter beat the whole list, and [keyword filtering was worse than no filter](https://arxiv.org/abs/2606.17519).
-- **Compare candidates side by side.** Scoring each one alone got [43% right, scoring them as a list 74%](https://arxiv.org/abs/2603.22455).
+- **One by one or side by side?** No clear difference. In the first table, yes/no questions about each skill did slightly better than a large model reordering the list.
 - **How many to show?** One study let the length [vary with the request](https://arxiv.org/abs/2605.24660). With shorter, varying lists, Claude Sonnet 4.6 picked right 93.1% of the time, against 87.1% with five every time. But at 3,251 tools a fixed five covered more overall. Only its abstract was read.
 - **Raw similarity scores are not probabilities.** A cut-off that works for one kind of request fails for the next.
 
@@ -88,14 +97,15 @@ That is the authors' own system. Other tests agree on the shape: [search first, 
 
 1. **One flat list.** Each entry has one line for what it does, one for when to use it, one for when not to, and one example. *Evidence.*
 2. **Merge look-alikes first.** If you can't say in one line how two differ, they are one. *Evidence.*
-3. **Choosing is the first step of every real job:** "Name up to three procedures that fit, or say none, and why." *Evidence for the separate step; the wording is ours.*
+3. **Choosing is the first line of every real job:** "Name up to three procedures that fit, or say none, and why." *Thin evidence at this size: one 26-skill test, below. The solid evidence starts at about 100 skills. But it costs one line.*
 4. **Load only those, in full.** *Evidence.*
 5. **"None" is a normal answer.** Strong models [reach for skills they don't need](https://arxiv.org/abs/2608.04828). *Evidence.*
 6. **Write down what was chosen.** When a job fails, this shows whether the choice or the procedure was at fault. *Inference.*
 
-### 200 or more
+### More than that
 
-- Search the full texts by meaning and by keyword together, keep 20, then one careful pick of up to three.
+- **Up to about 1,000:** one separate first step reads the whole list, outside the working session. Load only what it picks.
+- **Beyond that:** search the full texts by meaning and by keyword together, keep 20, then one careful pick of up to three.
 - Better: don't get there. Remove what hasn't been used.
 
 ### In Claude Code
@@ -103,7 +113,7 @@ That is the authors' own system. Other tests agree on the shape: [search first, 
 - Descriptions are [always in the context](https://code.claude.com/docs/en/skills), cut at 1,536 characters each. Once the list passes 1% of the context window, the descriptions of the least-used skills are dropped, and only their names stay.
 - In a 200,000-token window that is room for about 20 entries of 100 tokens (our sum). Skills beyond that become names only.
 - With 26 skills, Claude loaded the right one first in [15% of reworded requests, and 62%](https://towardsdatascience.com/a-session-start-hook-raised-claude-code-skill-firing-from-15-to-62/) once a hook told it at session start to use skills. One author, one set-up.
-- A blogger's hook that forces a yes or no per skill got [84%, a plain reminder 20%](https://scottspence.com/posts/how-to-make-claude-code-skills-activate-reliably).
+- A blogger's hook that forces a yes or no per skill got [84%](https://scottspence.com/posts/how-to-make-claude-code-skills-activate-reliably). Take it as a hint only: these were test calls, not Claude Code itself, and the post's own figures for a plain reminder disagree (20% and about 40%).
 - **So:** switch off what you don't use, and add a session-start line that makes choosing the first step.
 
 ## What the index costs
@@ -116,7 +126,7 @@ Own sums at list prices ([code](analysis/choose_skills.py)), 100 tokens an entry
 | 60 | $0.10 | $0.0007 | $0.006 |
 | 200 | $0.32 | $0.002 | $0.006 |
 
-**So:** below 60, cost doesn't matter. At 200, the list costs a third of a dollar a session, and it also picks worse. *Wrong if* sessions are much shorter than 40 calls.
+**So:** below 60, cost doesn't matter. At 200, carrying the list costs a third of a dollar a session, and the model also picks worse. Reading it once, in a separate first step, costs a fraction of a cent. *Wrong if* sessions are much shorter than 40 calls.
 
 **Letting it learn from use** (a "bandit") doesn't suit one person. Trying each of 60 procedures 90 times takes 5,400 jobs, nine months at 20 a day. A trained chooser of working methods gained [only 2.8 points over the best fixed one](https://arxiv.org/abs/2604.06753).
 
@@ -149,4 +159,5 @@ In this order the expected cost is 0.1 + 0.9 × 2 + 0.63 × 10 = **8.2 minutes**
 - Whether the twelve cards are distinct enough. Report [14](../14-proof-before-work/report.md) finds overlaps.
 - Most large-library tests use thousands of public skills, many of them poor. A small hand-made library should do better.
 - Ten of the 74 findings could not be matched to their source by script, among them the pushy-wording, 20-skill, 26-skill and hook results. They are marked `reported`.
-- The surrounding text has not been read a second time.
+- The tests on where search should take over used open models, not Claude.
+- A second reading judged 33 statements: 91% right, 9% overstated, none wrong. Every fault it found is fixed here. That packet held no planted mistakes, so we can't say how many it would miss.
