@@ -1,20 +1,14 @@
 # Knowing whether it works, and when to stop
 
+> **Evidence only.** What this report used to recommend was judged against a narrower aim, so it has been [withdrawn](../../withdrawn/13.md). The findings and their sources stand.
+
 ## In short
 
 - **Seven cases can't show which of two ways is better.** In our sums, a strict test on 7 cases with one run each never found even a 30-point gain. With 30 cases run three times each, it found a 20-point gain 70% of the time.
-- **Run each case three times.** It raises the odds a lot without finding new cases, and it shows which cases flip. On one benchmark, about a third of tasks [passed on some runs and failed on others](https://arxiv.org/abs/2609.08832).
-- **Let code or a person decide pass or fail.** An older AI judge passed failed work in [40% of all episodes](https://arxiv.org/abs/2611.14581). A stronger one, once given the rules, failed 40 of 55 correct ones.
-- **Find where a run broke by replaying it, not by reading it.** The best of six models named the first mistake in only [27 to 32% of long runs](https://arxiv.org/abs/2609.17930). With the same checking model, replaying from a suspected step with a fix [did better on all four tests](https://arxiv.org/abs/2606.09071) of another study. On one of the four, a stronger model that only read the runs beat it, 60% to 34%.
-- **Put the stopping rule in code.** Agents called useless results useless almost every time, yet most [rarely stopped](https://arxiv.org/abs/2610.06191). A rule in the prompt was followed only in part. A forced stop worked better.
-
-## What this means for the plan
-
-| Idea | Does it hold up? | Verdict | Why |
-|---|---|---|---|
-| **E1** Comparing with few cases | For large gains only | `change` | Use 15 to 30 cases, three runs each, paired. If runs are limited, new cases beat repeats ([tested](../../results/Tests-1-and-2.md)). With 7, look only for what is broken. |
-| **E2** When to stop | Yes, if enforced | `change` | List what the answer needs before searching. Stop when each item has a source, or after five useless results in a row. |
-| **E3** Tracing a failure | Not by reading | `change` | Change one suspected step, replay, and see whether the result turns around. |
+- **Running each case three times helps.** It raises the odds a lot without finding new cases, and it shows which cases flip. On one benchmark, about a third of tasks [passed on some runs and failed on others](https://arxiv.org/abs/2609.08832).
+- **AI judges get pass or fail wrong, in both directions.** An older AI judge passed failed work in [40% of all episodes](https://arxiv.org/abs/2611.14581). A stronger one, once given the rules, failed 40 of 55 correct ones.
+- **Replaying finds where a run broke better than reading it, mostly.** The best of six models named the first mistake in only [27 to 32% of long runs](https://arxiv.org/abs/2609.17930). With the same checking model, replaying from a suspected step with a fix [did better on all four tests](https://arxiv.org/abs/2606.09071) of another study. On one of the four, a stronger model that only read the runs beat it, 60% to 34%.
+- **A stopping rule in the prompt is followed only in part.** Agents called useless results useless almost every time, yet most [rarely stopped](https://arxiv.org/abs/2610.06191). A forced stop worked better.
 
 ## How much a result can move by itself
 

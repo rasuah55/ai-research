@@ -2,7 +2,7 @@
 
 **The question.** A script already makes sure that every quote exists in its source. That does not show that the finding *says what the source says*. How often do our helpers misread, does it depend on the model, and which one-line rule for the helpers would have prevented the most mistakes?
 
-**Why it matters.** Every verdict in this project rests on these findings. The answer also decides how much work the cheap model can be trusted with (F1 in `IDEAS.md`), measured on our own work.
+**Why it matters.** Every verdict in this project rests on these findings. The answer also decides how much work the cheap model can be trusted with (F1 in `withdrawn/IDEAS.md`), measured on our own work.
 
 **What is known.** In a first check by a second reader, six of ten findings written by a lead needed softer wording. That is one lead's findings on one paper, so it says little about the rest.
 

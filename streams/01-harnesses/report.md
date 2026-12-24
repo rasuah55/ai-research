@@ -1,30 +1,18 @@
 # Harnesses people have built: what to reuse, and what is worth adding
 
+> **Evidence only.** What this report used to recommend was judged against a narrower aim, so it has been [withdrawn](../../withdrawn/01.md). The findings and their sources stand.
+
 A harness is everything around the model: code, tools, memory, checks and loops.
 
 ## In short
 
-- **Don't build a harness.** Swapping one finished harness for another mostly changes the bill. On one task, two agents on the same model differed [more than twentyfold in cost](https://arxiv.org/abs/2609.33812), mostly through the prompt cache. Across 7,092 runs, the typical spread in success was 1.8 points between harnesses and 15.9 between models ([HarnessTax](https://arxiv.org/abs/2612.05657)). For a single model the study could only see gaps of about 12 points or more.
+- **Swapping one finished harness for another mostly changes the bill.** On one task, two agents on the same model differed [more than twentyfold in cost](https://arxiv.org/abs/2609.33812), mostly through the prompt cache. Across 7,092 runs, the typical spread in success was 1.8 points between harnesses and 15.9 between models ([HarnessTax](https://arxiv.org/abs/2612.05657)). For a single model the study could only see gaps of about 12 points or more.
 - **Finished harnesses usually differ less than models do, but not always.** In 21 published gaps we sorted by hand, the middle value was 7.5 points between finished harnesses and 14.1 against a bare or ill-fitting setup ([our script](analysis/swings.py)). That difference could still be chance, and some finished pairs differed by over 10.
 - **Time limits can pass for skill.** A 20-point gap between two harnesses fell to about zero when both got up to 32 times longer. With a smaller model, 5 of 30 points remained ([2611.08417](https://arxiv.org/abs/2611.08417)).
-- **Cheap workers under a strong brain are promising, with mixed results.** On 694 search questions, a strong model got 663 right both alone and with a small worker, and its own cost fell to 41% ([2611.33098](https://arxiv.org/abs/2611.33098)). The worker ran on the authors' own graphics card, about 194 calls a question, and its cost was not counted. In a coding study by others, a cheaper helper gave -2.4 points [-5.5, +0.4] at 1.7 times the cost ([2611.33893](https://arxiv.org/abs/2611.33893)). We found no test on writing.
-- **The rival to beat is one cheap model alone.** In a small reading test, Sonnet with DeepSeek workers cost $0.017 a task against $0.087 for Sonnet alone. Haiku alone cost $0.0044, with the same perfect score ([OpenRouter](https://openrouter.ai/blog/tutorials/subagents/); 10 questions, 3 runs).
+- **Cheap workers under a strong brain: mixed results so far.** On 694 search questions, a strong model got 663 right both alone and with a small worker, and its own cost fell to 41% ([2611.33098](https://arxiv.org/abs/2611.33098)). The worker ran on the authors' own graphics card, about 194 calls a question, and its cost was not counted. In a coding study by others, a cheaper helper gave -2.4 points [-5.5, +0.4] at 1.7 times the cost ([2611.33893](https://arxiv.org/abs/2611.33893)). We found no test on writing.
+- **One cheap model alone did as well in one small test.** In a small reading test, Sonnet with DeepSeek workers cost $0.017 a task against $0.087 for Sonnet alone. Haiku alone cost $0.0044, with the same perfect score ([OpenRouter](https://openrouter.ai/blog/tutorials/subagents/); 10 questions, 3 runs).
 - **A rule may hold better when said just before the task.** On one open model, rules were broken in 1.7% of runs when said in chat just before the task, and 38.1% from an instruction file. Counting aborted runs as breaks narrows it to 17.8% against 43.2%, and a second model still broke one rule 23 times in 29 ([2612.09551](https://arxiv.org/abs/2612.09551)).
 - **A check pays when the checker knows something the worker doesn't:** a test, a script, a matching quote, a clearly stronger model. Same-model second opinions gave +0.4 to +6.2 points ([2609.33987](https://arxiv.org/abs/2609.33987)).
-- **Recommended base:** Claude Code as the brain, calling Pi (free, MIT licence) with DeepSeek Flash as a plain command. Nobody has shown this pair working, so run one small test first.
-
-## What this means for the plan
-
-| Idea | Already done elsewhere? | Does it hold up? | Verdict | Why |
-|---|---|---|---|---|
-| H1 Harnesses | Yes, dozens | Finished ones usually score close; costs differ | `reuse` | Model choice usually matters more ([HarnessTax](https://arxiv.org/abs/2612.05657)). Spend effort on checks and fit, not on a new loop. |
-| F1 Strong brain, cheap workers | Yes, by settings in [OpenCode](https://opencode.ai/docs/agents) and [Goose](https://raw.githubusercontent.com/aaif-goose/goose/main/documentation/docs/guides/environment-variables.md); in Claude Code for Claude models only | Mixed in coding, promising for search, untested for writing | `test` | It saves when the brain reads and does less ([2611.33098](https://arxiv.org/abs/2611.33098)). Alone, the small models solved 5 and 0 of 30 coding tasks; on search they were not tried alone. So it must still beat Haiku alone. |
-| F6 The brain's diary | Partly: Claude Code keeps [memory files](https://code.claude.com/docs/en/memory.md) and resumes sessions | Handoff notes save effort; patches, data format and backup plans are unproven | `change` | Notes cut prompt tokens by 42 to 63%, against handing over the files alone; the raw log did as well ([2606.02875](https://arxiv.org/abs/2606.02875)). Keep one short handoff file. |
-| F8 Search the record, check for missed evidence | The rule is one line; a Claude Code [stop hook](https://code.claude.com/docs/en/hooks) can enforce it | Rule: small gain on Claude. Check: untested for AI agents | `keep` the rule, `test` the check | +5 to +8 points on Claude, with ranges that touch zero ([2611.39334](https://arxiv.org/abs/2611.39334)). |
-| F9 Checks in plain code | Yes: [Claude Code hooks](https://code.claude.com/docs/en/hooks) run them | Yes, if they report rather than block on doubt | `keep` | In one small study every repair came from a plain-code check and none from the second model ([2612.31933](https://arxiv.org/abs/2612.31933)). |
-| P1 Small index, skills on demand | Yes: Claude Code [skills](https://code.claude.com/docs/en/skills.md) and path-scoped rules | The mechanism works; success gains are uneven | `reuse` | Nothing to build. Repeating must-follow rules next to the task is cheap and may help. |
-| P2 Process library | Similar packs exist, all aimed at coding | No independent proof for any pack | `change` | Keep only cards that fix a failure already seen, stored as skills. |
-| P7 Mixing frameworks through an index | Plugins and rule folders do the mechanics | We found no test of mixing, for or against | `drop` | Upkeep with no shown benefit. Even single skill libraries gave a significant gain in only 9 of 54 settings ([2612.26833](https://arxiv.org/abs/2612.26833)). Copy a single useful part by hand when needed. |
 
 ## What works, what doesn't, and when
 
@@ -91,33 +79,12 @@ Checked 23 December 2026. "DeepSeek" means the documents say it works; we ran no
 | Personal | [Hermes Agent](https://raw.githubusercontent.com/NousResearch/hermes-agent/HEAD/README.md) | MIT, 0.19.0 | Yes | Model per helper, timed jobs |
 | Research | PANINI-DR, MiroFlow | Research code | Not confirmed | Structured plan over prose notes: +16.7 points on one search test ([2610.15208](https://arxiv.org/abs/2610.15208)) |
 
-## Don't rebuild
-
-| Instead of building | Use |
-|---|---|
-| An agent loop | Claude Code or Pi |
-| Model choice for each helper | Claude Code's `model` setting (Claude only) or OpenCode's agent settings |
-| A skill loader and index | Claude Code skills, plus rules that load for certain folders |
-| "Not done yet" enforcement | A stop hook, or `/goal` |
-| Permission gates | Claude Code's allow, ask and deny rules, and a hook before each tool call |
-| Resume and undo | `claude --resume` and checkpoints; Git for files changed by commands |
-| An advisor built on Claude Code's own advisor | Nothing: it [goes off by default on 5 January 2027](https://code.claude.com/docs/en/advisor.md), later for some accounts |
-
 ## Real gaps
 
 1. **Missed evidence.** We found no tested check for AI agents that asks "was something relevant left unread?" Document review has an idea worth borrowing: a random sample, drawn before the review starts, shows what share was found. Re-sampling the leftovers until the test passes is biased ([2108.12746](https://arxiv.org/abs/2108.12746)).
 2. **Brain and cheap workers on writing**, and on research against one cheap model alone.
 3. **Quote checks that survive messy text.** Matching caught every planted change of meaning and found about 97% of real quotes in one set. Against re-read text in another, it found only 37 to 81% ([gTrex](https://www.cmu.edu/tepper/accounting-lab/publications/working-papers/pdfs/aarl-wp2026-06_gl_gtrex-2026-12.pdf)).
 4. **A working Claude and DeepSeek pair** with a spending cap and a receipt for each worker job.
-
-## The recommended base
-
-**Claude Code as the brain, Pi as the worker, joined by one command.** Claude Code runs `pi --print` with DeepSeek Flash, a short job and a short list of allowed tools. The worker writes quotes to a file. Plain code checks them, and the brain reads only what passed. The search study worked much like this. On coding, about three fifths of its saving came from a short instruction on what to delegate, so write one ([2611.33098](https://arxiv.org/abs/2611.33098)).
-
-- **Why this split:** Claude Code does not natively give its helpers a different provider. A relay or OpenCode can, but a Claude plan login may not be [used through other tools](https://code.claude.com/docs/en/legal-and-compliance), so the brain would need paid API access. Calling Pi as a command should keep Claude on its normal login (our reading).
-- **Cost:** the brain comes from the existing plan's allowance. Pi with Flash averaged about $0.019 an attempt on ShellBench, an estimate at list prices.
-- **Missing:** the quote check, a spending cap, a job log, and a real run. DeepSeek returns an error if its thinking text is not sent back; Pi's [change log](https://raw.githubusercontent.com/badlogic/pi-mono/HEAD/packages/ai/CHANGELOG.md) says this is fixed.
-- **If it fails:** try OpenCode for the worker, where users have reported [that error](https://github.com/anomalyco/opencode/issues/24122). If Haiku alone does as well, skip DeepSeek.
 
 ## Our analysis
 
@@ -128,20 +95,6 @@ Checked 23 December 2026. "DeepSeek" means the documents say it works; we ran no
 **3. The saving comes from the brain doing less, not from the worker's price.** In the search study the brain's calls per question fell from 8.2 to 4.2 ([2611.33098](https://arxiv.org/abs/2611.33098)). In the coding study that lost money, directing alone cost 1.6 times a solo run ([2611.33893](https://arxiv.org/abs/2611.33893)). The worker's price still sets a limit: the search study saved $0.054 a question over about 194 worker calls, so the gain is gone if a paid worker call averages more than about $0.0003 (our sum). *It would be wrong if* a run with as many brain calls as before still cost much less.
 
 **4. Small trials can't settle harness questions.** If chance alone flips 13% of results, a true 10-point gap is found 4% of the time with 20 tasks, 49% with 100 and 83% with 200 ([script](analysis/tasks_needed.py)). So look for large effects, or compare cost.
-
-## Tests worth running later
-
-1. **Does the pair run at all?** One Claude Code session sends 5 reading jobs to Pi with Flash. If a tool call fails, try OpenCode.
-2. **Does the brain earn its place?** 30 reading questions with known answers and quotes, three ways: Haiku alone, Sonnet alone, Opus with Haiku workers. If Haiku alone is within one or two answers, drop the brain for this kind of work. Add DeepSeek only if the brain wins.
-3. **Does a missed-evidence check work?** 20 document sets, each with one planted fact that reverses the answer. Compare no check, the standing rule, and a keyword scan in code. Keep the scan if it finds at least 5 more than the rule.
-4. **Rule placement.** One rule, 40 runs each: in CLAUDE.md, or repeated just before the task. A gap as large as the published one would show clearly.
-
-## Corrections to the plan
-
-- **"The rule added 5 to 47 points".** For Claude it was 5 to 8, with ranges touching zero. The large gains were on Codex.
-- **The advisor pattern as nearest prior art.** Claude Code's advisor is off by default from 5 January 2027, and it recommends one strong model.
-- **The process library trial, 6 of 7 against 5 of 7.** Within chance.
-- **Up to 16 parallel workers.** Splitting work does not always save time: subagents made runs 24% longer in one test ([HarnessTax](https://arxiv.org/abs/2612.05657)).
 
 ## Open and unverified
 

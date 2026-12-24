@@ -1,33 +1,21 @@
 # Shrinking what AI models carry
 
+> **Evidence only.** What this report used to recommend was judged against a narrower aim, so it has been [withdrawn](../../withdrawn/05.md). The findings and their sources stand.
+
 A model has no memory between calls. Everything it "knows" about the job (rules, tool descriptions, files, earlier steps) is sent again each time. This report asks how to send less without losing judgment.
 
 One fact drives most of it. Text sent before can be **cached**: the provider keeps it and charges much less to read it again. On the newest Claude models a re-read costs [2.5% (Fable 5.2) or 5% (Opus 5.6, Sonnet 5.6) of the normal price](https://platform.claude.com/docs/en/build-with-claude/prompt-caching). Change anything early in the text, and everything after it is paid for in full again.
 
 ## In short
 
-- **Fewer tokens is not the same as less money.** In short Claude Code runs, one tool removed 38% of the tokens in tool output, and [the bill rose 6.8%](https://arxiv.org/abs/2607.12161). (Tokens are the word pieces models are billed by.) Judge every trick by cost per finished task.
+- **Fewer tokens is not the same as less money.** In short Claude Code runs, one tool removed 38% of the tokens in tool output, and [the bill rose 6.8%](https://arxiv.org/abs/2607.12161). (Tokens are the word pieces models are billed by.)
 - **Cut before the strong model reads, not after.** By [our sums](analysis/context_cost.py), having Haiku cut a 50,000-token document to a third before Fable reads it takes the cost over 30 calls from $0.80 to $0.28. Shrinking it even tenfold once Fable has it cached saves about a cent.
-- **For connected work, keep one session and only add to it.** Rewriting the history at every step cost [about the same on Sonnet 4.6 and an estimated 31% more on Opus 4.6](https://arxiv.org/abs/2609.35540). Leave automatic shortening at its default. On Haiku, keep every prompt under 100,000 tokens.
+- **Rewriting the history saves little.** Rewriting the history at every step cost [about the same on Sonnet 4.6 and an estimated 31% more on Opus 4.6](https://arxiv.org/abs/2609.35540).
 - **A summary loses exact things first.** After real Claude Code shortenings, the text kept [0% of rare commands and error messages, 4% of numbers, 38% of decisions](https://arxiv.org/abs/2611.39334).
-- **Keep the full record, and make searching it a rule.** With search over the record, agents recalled [81 to 94% of facts, against 22 to 35% from the summary alone](https://arxiv.org/abs/2611.39334).
+- **Searching the full record beats the summary.** With search over the record, agents recalled [81 to 94% of facts, against 22 to 35% from the summary alone](https://arxiv.org/abs/2611.39334).
 - **A quote proves the words exist, not that they support the claim.** One model gave verbatim quotes for [98% of its claims, but the quote alone supported every detail for only 37%](https://arxiv.org/abs/2609.15964). With better quotes from the same sources it was 85%.
-- **Let code hold the state of a job.** An open model without thinking went from [38% success with a raw log to 55% with a checklist and 98% when code enforced the steps](https://arxiv.org/abs/2609.25686). With thinking on, the gap was 80% to 95%, and 63% to 93% on larger jobs.
-- **Don't build a memory layer while the record fits.** On conversations of about 27,000 tokens, sending everything beat plain search by [19 points, and two memory products by 28 and 34](https://raw.githubusercontent.com/Hagraeso/narva-memory-bench/main/README.md).
-
-## What this means for the plan
-
-| Idea | Already done elsewhere? | Does it hold up? | Verdict | Why |
-|---|---|---|---|---|
-| **C1** Prompt compression | Yes, many tools | Partly | `change` | Pick whole passages before the first read. A word-deleting tool held at 3x [in its authors' test](https://arxiv.org/abs/2310.05736) but [lost about a third on maths at 2.7x](https://arxiv.org/abs/2503.19114) in another. |
-| **F3** Workers return claim, quote, location | Yes | Yes, but not enough alone | `change` | Return a short passage with its conditions, let code check the text, then check support separately. [7.8% of findings that passed a gate](https://arxiv.org/abs/2612.23195) were still unsupported. |
-| **F4** Fresh calls or one long session | Both common | One session, for connected work | `change` | Opus 5.5 did as well or nearly as well [with full history up to 426,000 tokens](https://arxiv.org/abs/2610.34425), though it cost more than shortening. Independent jobs should get fresh calls. |
-| **F5** Effort setting or cap | Built in | Yes | `keep`; level: `test` | Use effort, not a tight cap. Caps lose by cutting answers off: [one open model fell from 70% to 44% at 1,024 tokens](https://arxiv.org/abs/2507.04023). |
-| **F6** Diary as data with small patches, plus prepared plans | Partly | Code-held state yes; patches likely; prepared plans untested | `change` | Code should hold and enforce the state. In one case, free rewriting shrank notes [from 18,282 tokens to 122, and accuracy from 66.7 to 57.1](https://arxiv.org/abs/2510.04618). |
-| **F7** Prose first, format after | Yes | Only for some models | `change` | Put a reasoning field before the answer field, use a small form, leave room. A second call [recovered most of small models' losses at about twice the tokens](https://arxiv.org/abs/2604.03616). DeepSeek Flash is untested. |
-| **F8** Rule to search the full record | Yes | Yes | `keep` | The rule added [5 to 47 points](https://arxiv.org/abs/2611.39334), though three of six results could be chance. Our reading: trigger it by code, not goodwill. |
-| **P1** Small index, skills loaded by rule | Yes | Likely | `keep` | Unused tool descriptions were [9 to 31% of cost on short Claude Code tasks](https://arxiv.org/abs/2612.05657). Nobody has directly tested trimming them. Stream 09 owns the choosing. |
-| **Y2** WHISPER endings | One team | Partly; older models, not repeated by others | `drop` | Over four maths sets the average cut was [37% and 22% on two open models](https://arxiv.org/abs/2510.10528); on one set, about half on Claude 3.7 and Gemini 2.5 Pro. The effort setting does this job. |
+- **Code held the state of a job better than the model did.** An open model without thinking went from [38% success with a raw log to 55% with a checklist and 98% when code enforced the steps](https://arxiv.org/abs/2609.25686). With thinking on, the gap was 80% to 95%, and 63% to 93% on larger jobs.
+- **While the record fits, sending all of it did best.** On conversations of about 27,000 tokens, sending everything beat plain search by [19 points, and two memory products by 28 and 34](https://raw.githubusercontent.com/Hagraeso/narva-memory-bench/main/README.md).
 
 ## What works, what doesn't, and when
 
@@ -57,22 +45,6 @@ One fact drives most of it. Text sent before can be **cached**: the provider kee
 **Letting the model write code instead of calling tools one by one.** Good for large results or many items, bad for small jobs. A vendor measured [58% lower cost on long tasks, but 21 to 38% higher at five items on three of five tasks](https://pydantic.dev/articles/why-code-mode-is-the-future). Haiku 4.5 paid [twice as much per solved task](https://arxiv.org/abs/2612.15434).
 
 **Standing instruction files.** Files written by a model [raised cost by 20 to 23% and changed success by -0.5 to -2%](https://arxiv.org/abs/2602.11988). Files written by developers gained 2.4%. Neither change in success could be told from chance. Keep only what the model couldn't guess.
-
-## Decision table
-
-"Safe amount" is our reading of the evidence, not a guarantee.
-
-| Thing carried | Best way to shrink it | Safe amount | What is lost | When not to |
-|---|---|---|---|---|
-| Long documents | Cheap model or search picks whole passages before the first read | None proven. 3x was [nearly free on three question sets, but lost 18% on one that joins sources](https://arxiv.org/abs/2611.02766) | Links between passages | Questions that join several sources; short files |
-| Tool output | Save to a file, return the needed part and the path | Whatever is not needed next | Details nobody opens later | Output the next steps depend on |
-| Old tool results | Clear many at once, rarely | All but recent ones | Evidence for later checks | At every step; near the end of a job |
-| Session history | Shorten at a task boundary, keep recent turns and a pointer to the log | The default, except on Haiku | Commands, numbers, reasons, qualifiers | Mid-task; if few calls remain |
-| Workers' reports | Claim, short passage, location, conditions | One document per worker | Context around the passage | Judgments that need the whole text |
-| State of the job | Code-held fields, small patches | Any size, if the log stays | Whatever has no field | Open-ended thinking |
-| Tool list, skills | Load by rule; fix the list at the start | All that go unused | A tool the model didn't know of | Mid-session, since it rebuilds the cache |
-| Model's answers | Lower effort; ask for less explanation | One level at a time, tested | Skipped checks | Hard or final decisions; mid-session, as it can rebuild the cache |
-| Past conversations | Send all, then plain search | Whole, up to the sizes below | Search misses | Facts that change: keep a current value |
 
 ## Cost model
 
@@ -129,26 +101,6 @@ Code should copy these. A model should not retype them. In one study, putting ru
 **4. Quotes are cheap insurance for finding, not for truth.** A 60-token quote carried for 30 calls costs about a tenth of a cent on Fable. Reopening a 10,000-token source costs about 16 cents. The quote pays if it saves one reopening in 160. *Wrong if* leads stop opening sources because a quote looks convincing.
 
 **5. Several "format" losses are cut-off losses.** Tight caps and heavy forms both fail when the answer runs out of room. Check the stop reason before blaming the format. *Wrong if* losses remain with a generous cap, as they did for [GPT-4o-mini (28 points)](https://arxiv.org/abs/2606.09410).
-
-## Tests worth running later
-
-All can run in Claude cloud sessions.
-
-1. **Where does our money go?** Split existing session logs into output, writes and re-reads. About 20 sessions, no new runs. If re-reads exceed half, shorten earlier; if writes do, fix cache breaks first.
-2. **Pointer or summary?** Hand over (a) a summary, (b) state plus pointer, (c) the same with a search run by code. 30 finished sessions, 5 questions each. If (c) isn't at least 10 points better than (a), keep the built-in summary.
-3. **Quote report or summary report?** Same 40 claims, half subtly wrong. Compare the lead's errors and total cost. If quotes don't cut errors, drop the longer passage.
-4. **Effort level for workers.** Haiku 5.5 at low, medium and high on 50 search tasks with known answers, 10 of them with no answer. Take the lowest level that doesn't raise false "not found".
-5. **One session or fresh calls?** 20 connected jobs, one session against fresh calls with code-saved state. If fresh calls match on quality and cost less, reverse F4.
-
-## Corrections to the plan
-
-- The figures 86.51 and 23.44 for strict formats are Claude 3 Haiku, an old model, and [60% of its JSON answers could not be read at all](https://arxiv.org/abs/2408.02442). JSON without a strict form scored 86.99.
-- The Haiku 4.5 gap came mostly from a heavy form together with a tight cap, not from JSON itself.
-- "Numbers 4%, commands 0%" comes from [2611.39334](https://arxiv.org/abs/2611.39334), not Compact-Bench. It counts rare strings from one firm's sessions.
-- "17% of rules survive" is an average over [24 setups, ranging from 0 to 98%](https://arxiv.org/abs/2608.11242). It includes plain cutting-off. Don't use it as a forecast.
-- WHISPER's "2 to 3 times shorter" is its best case: 3 times on easy maths with one open model, about 2 on one harder set with two commercial ones.
-- Haiku 5.5 is cheaper than DeepSeek Flash for fresh input and output; DeepSeek is cheaper only for cached reading.
-- The shared timing script ignored Haiku's price jump at 100,000 tokens, so its Haiku advice was wrong.
 
 ## Open and unverified
 

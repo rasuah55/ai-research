@@ -4,7 +4,7 @@
  "pass": 1,
  "steps": {
   "A1": {
-   "is": "no"
+   "is": "on"
   },
   "A2": {
    "is": "no"
@@ -37,7 +37,19 @@
    "is": "no"
   }
  },
- "sessions": [],
+ "sessions": [
+  {
+   "id": "S1",
+   "step": "A1",
+   "role": "coordinator",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
+   "is": "running",
+   "stops": 0,
+   "saved": ""
+  }
+ ],
  "gaps": [],
  "questions": [],
  "changes": 0,
@@ -45,6 +57,14 @@
   [
    "2026-12-24 19:19",
    "Tracker set up from the agreed plan"
+  ],
+  [
+   "2026-12-24 19:22",
+   "S1 opened: coordinator, opus"
+  ],
+  [
+   "2026-12-24 19:22",
+   "Step A1 started: Withdraw the wrong verdicts"
   ]
  ]
 }

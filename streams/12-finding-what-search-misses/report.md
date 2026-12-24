@@ -1,22 +1,14 @@
 # Finding what normal search misses
 
+> **Evidence only.** What this report used to recommend was judged against a narrower aim, so it has been [withdrawn](../../withdrawn/12.md). The findings and their sources stand.
+
 ## In short
 
 - **AI search mostly fails after finding things.** In 1,243 failed runs, the deciding evidence was [never found in only 23%](https://arxiv.org/abs/2608.05212). The rest had it, or something close, and mishandled it.
-- **So the cheapest gain is to open the source, use it and check nothing was left out.** Two agents opened a deciding page in [36 to 46% of runs](https://arxiv.org/abs/2611.30243) when it was the first result.
-- **After that, follow references.** Without them, one AI paper finder [lost 23 to 32 points](https://arxiv.org/abs/2501.10120) of what it should find.
+- **The deciding source is often not opened.** Two agents opened a deciding page in [36 to 46% of runs](https://arxiv.org/abs/2611.30243) when it was the first result.
+- **Following references finds a lot.** Without them, one AI paper finder [lost 23 to 32 points](https://arxiv.org/abs/2501.10120) of what it should find.
 - **Other languages matter a lot when the topic is tied to a place, and little for general medicine.**
-- **Forums are early and unreliable.** Use them for leads, never as proof.
-- **Nothing here needs inventing.** The methods exist. The work is making an AI follow them.
-
-## What this means for the plan
-
-| Idea | Does it hold up? | Verdict | Why |
-|---|---|---|---|
-| **N1** Forums | For some topics | `change` | Good for new drugs, outages and faults. A forum finding must be confirmed elsewhere before it counts. |
-| **N2** Beyond English | Where the topic is local | `keep`, with a trigger | One medical topic had [97% of its trials](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3816048/fullTextXML) only in local databases. In 59 other reviews, leaving out non-English work [changed no conclusion](https://www.pubmed.gov/31698064/). |
-| **N3** Obscure primary sources | Yes | `keep` | References and citations found [51% of one large review's sources](https://pmc.ncbi.nlm.nih.gov/articles/PMC1283190), planned searching 30%, personal contacts 24%. |
-| **E2** Knowing when to stop | Only roughly | `change` | Stop on needs met, not on a feeling. Lawyers believed they had found 75%. [They had 20%](https://homes.luddy.indiana.edu/donbyrd/Teach/I548Site-Fall07/Blair+Maron_FulltextIREval.pdf). |
+- **Forums are early and unreliable.**
 
 ## The procedure, on one page
 

@@ -8,7 +8,7 @@ The aim is in `run/intent.md`. Read it in full before anything else: all work is
 - Every other session saves its work in `run/work/<its number>/` after each finished part, and changes nothing else.
 - If your question turns out to be the wrong one, stop and say so.
 - The person's trial tasks and their results never go into this repository, not even as a summary.
-- The verdicts in `results/`, `analysis/` and the reports may judge a narrower version of an idea. Until step A1 is done, use the findings, not the verdicts.
+- `withdrawn/` holds old recommendations that judged a narrower aim. Don't use them. The findings in `streams/` stand.
 
 **It is public.** Write nothing that could identify the person it is for: no name, email, username, place, job, health, or names of their other projects. Say "the person". `tools/save.sh` refuses a save that breaks this.
 

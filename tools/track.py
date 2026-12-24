@@ -77,15 +77,11 @@ def build():
            "Building a way of working with AI that gets the best judgment for the least cost, on whatever it is given, and corrects itself.", "",
            *plan.page(),
            "## The research so far", "", *warn, "<details>", "<summary>Topics, findings and reports</summary>", "",
-           *(["[What the research said](results/Start-here.md)", ""] if os.path.exists(os.path.join(ROOT, "results", "Start-here.md")) else []),
            f"{n['done']} of {len(st)} topics done, {n['running']} running, {n['paused']} paused, {n['waiting']} waiting. {tt} findings saved, {tv} with the quote found in its source by a script.{spent} Times are UTC.", "",
            "| # | Topic | Status | Step | Verified findings | Report | Last change |", "|---|---|---|---|---|---|---|", *rows, ""]
-    heads = [f"- **{s['title']}:** {s['headline']}" for _, s in st if s.get("headline")]
-    if heads:
-        out += ["### Latest finding per topic", "", *heads, ""]
     res = sorted(os.path.basename(p) for p in glob.glob(os.path.join(ROOT, "results", "*.md")))
     if res:
-        out += ["### Results across topics", "", *[f"- [{r[:-3].replace('-', ' ')}](results/{r})" for r in res], ""]
+        out += ["### Tests", "", *[f"- [{r[:-3].replace('-', ' ')}](results/{r})" for r in res], ""]
     ana = sorted(os.path.basename(p) for p in glob.glob(os.path.join(ROOT, "analysis", "*.md")))
     if ana:
         out += ["### Own analysis", "", *[f"- [{r[:-3].replace('-', ' ')}](analysis/{r})" for r in ana], ""]
@@ -94,7 +90,8 @@ def build():
             "- Cheap models search and copy quotes, stronger ones read hard papers and argue against, the strongest judge.",
             "- `tools/claim.py` saves a finding as verified only if it finds the quoted words in the source.",
             "- Work is saved here every few minutes, so a stopped session can be picked up where it left off.",
-            "- The idea codes (H1, F3 and so on) are explained in [IDEAS.md](IDEAS.md). The rules are in [kit/protocol.md](kit/protocol.md).", "",
+            "- The rules for a research topic are in [kit/protocol.md](kit/protocol.md).",
+            "- Earlier recommendations judged a narrower aim. They are kept in [withdrawn](withdrawn/README.md), as a record only.", "",
             "</details>", "", "This page is built by `tools/track.py` and `tools/plan.py`. Do not edit it by hand.", ""]
     p = os.path.join(ROOT, "README.md"); new = "\n".join(out)
     if not os.path.exists(p) or open(p, encoding="utf8").read() != new:

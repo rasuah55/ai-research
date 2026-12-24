@@ -1,22 +1,13 @@
 # Compression everywhere else
 
+> **Evidence only.** What this report used to recommend was judged against a narrower aim, so it has been [withdrawn](../../withdrawn/06.md). The findings and their sources stand.
+
 ## In short
 
-- **A rewrite can only lose.** Whatever a note left out, no later rewrite brings back. So keep the full record, and rewrite as rarely as possible.
-- **Add notes, don't rewrite them, and write each one from the work itself.** On one test, notes rewritten in place ended at [43% accuracy](https://arxiv.org/abs/2605.12978). Notes only added to got 50% if the writer saw the older notes first, and 70% if it didn't. The raw records got 77%.
+- **A rewrite can only lose.** Whatever a note left out, no later rewrite brings back.
+- **Notes that were only added to beat notes that were rewritten.** On one test, notes rewritten in place ended at [43% accuracy](https://arxiv.org/abs/2605.12978). Notes only added to got 50% if the writer saw the older notes first, and 70% if it didn't. The raw records got 77%.
 - **Short first, detail on demand, works.** A model with short gists that could look up pages scored [86.2%, level with the full text at 85.8%](https://arxiv.org/abs/2402.09727). Gists alone scored 77.5%.
 - **What gets lost first is the caveat.** Over half of the abstracts of trials with no clear result [put a favourable spin on it](https://scispace.com/pdf/reporting-and-interpretation-of-randomized-controlled-trials-293878lmqx.pdf). News kept a caveat [46% of the time if the press release had one, 10% if not](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5158314/fullTextXML).
-- **A longer report doesn't repair a misreading.** Money spent on a worker that reads correctly beats money spent on more words.
-
-## What this means for the plan
-
-| Idea | Does it hold up? | Verdict | Why |
-|---|---|---|---|
-| **C1** Compression | As "choose", not as "squeeze" | `change` | Decide what the reader needs, copy that exactly, keep the rest findable. |
-| **F3** Worker reports | Yes | `keep` | A fixed form made students' abstracts [more complete](https://link.springer.com/doi/10.1007/s10664-010-9139-3), and hospital handovers too. Whether it prevents errors is less certain, see below. |
-| **F6** The brain's notes | Only if added to | `change` | An added-to log, each entry written from the work itself, plus one short page of current state. |
-| **P7** Indexed rulesets | One flat level | `drop` the nesting | On a single book a second level [never helped](https://arxiv.org/abs/2607.17598) and sometimes hurt. It won only in some tests with many books, open questions and a weaker set-up. |
-| **R1** Self-improvement | Not by rewriting | `change` | Rewriting loops drift to the model's own habits, not to better text. |
 
 ## What the theory says, and how far it carries
 
@@ -82,16 +73,6 @@ With shared mistakes, poor workers never got below 0.31 on an error scale from 0
 - A model trained to overwrite its memory [kept most of its accuracy](https://arxiv.org/abs/2507.02259). You can't train Claude, so that doesn't apply.
 
 **Rewriting loops.** Retold by people, stories drift to [what the tellers expected](https://cocosci.princeton.edu/tom/papers/LabPublications/memorybias.pdf). Models repeatedly paraphrasing [flip between two versions](https://arxiv.org/abs/2502.15208). Asking a model to "improve" its own text over and over is this experiment.
-
-## Decided rules
-
-**Worker reports (F3).** The answer in one line. Then, for each claim: the exact passage, its place, and the conditions. "Not found" is a full answer. Limit the number of items, not the words. No echo of the brief.
-
-**The brain's notes (F6).** Code saves everything to a log that is only added to. Each entry is written from the work just done, not from older entries. One short page holds the current state: goal, decisions and why, done, next, open. Change single lines on that page. Never ask for "an updated version of the notes".
-
-**The index of rules (P7).** One flat list, one line each, full text opened when needed.
-
-**What the person reads.** The decision first. Then at most four points. Each caveat in the same sentence as its claim. A link to the full version. For a subject the person needs to *understand*, go to the source, not to a summary.
 
 ## Never summarise
 

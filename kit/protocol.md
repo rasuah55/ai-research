@@ -4,7 +4,7 @@ You lead one stream. Other leads run on other streams, and one coordinating sess
 
 ## What the person wants
 
-They are building a way of working with AI that gets top-tier judgment at low cost, and have a plan full of ideas (codes in `IDEAS.md`). Before anything is built or tested, they want to know what is already known, so that no work is pointless. For each idea your stream touches, answer:
+They are building a way of working with AI that gets top-tier judgment at low cost, and have a plan full of ideas (codes in `withdrawn/IDEAS.md`). Before anything is built or tested, they want to know what is already known, so that no work is pointless. For each idea your stream touches, answer:
 
 1. **Is it already done?** Which tool, paper, product or old field does this already? What should be reused as it is?
 2. **Does it hold up?** Evidence for and against, in which setting, how strong.
@@ -15,7 +15,7 @@ Their order of priorities: money first, then their own attention. What they read
 ## Set up (once per session)
 
 1. The private kit has the person's plan (`plan.md`) and a list of words that must not become public. Your start message says how to get it. Keep both outside the repository. The list goes into `.git/private_words.txt`, where `save.sh` looks for it. Write your own commit attribution lines into `.git/trailer.txt`.
-2. Read your brief, the plan sections it names, and `IDEAS.md`. You do not need the code in `tools/` or the helper files in `.claude/`: this page covers them.
+2. Read your brief, the plan sections it names, and `withdrawn/IDEAS.md`. You do not need the code in `tools/` or the helper files in `.claude/`: this page covers them.
 3. If `state.json` says work has started, pick it up: see CLAUDE.md.
 4. `python3 tools/track.py set NN --status running --step "scouting" --next "..."`
 

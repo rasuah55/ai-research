@@ -1,5 +1,7 @@
 # Improvement by repetition: what maths and computer science already know
 
+> **Evidence only.** What this report used to recommend was judged against a narrower aim, so it has been [withdrawn](../../withdrawn/03.md). The findings and their sources stand.
+
 "A cheap model works, something checks it, a strong model steps in" is a loop. Mathematicians and programmers have studied loops like it for decades: rough solvers corrected by exact checks, compilers that build themselves, test sets that wear out. This report asks which of their rules carry over to AI work, and which don't.
 
 ## In short
@@ -12,20 +14,6 @@
 - **Revising without an outside check settles; it doesn't improve.** Asked to correct itself twice, GPT-4 went from [95.5% to 91.5% to 89.0%](https://arxiv.org/abs/2310.01798) on school maths.
 - **Rules written by a strong model don't work for a cheap one until tested on it.** One skill left a small model at [26 to 27% with or without it, and at 44% once adapted](https://arxiv.org/abs/2611.18624).
 - **Few test cases plus many tries is self-deception.** Pick the best of ten equal versions on seven cases, and it [will seem to score 94% when the truth is 70%](analysis/2_small_tests.py).
-
-## What this means for the plan
-
-| Idea | Already done elsewhere? | Does it hold up? | Verdict | Why |
-|---|---|---|---|---|
-| **R1** Recursive improvement | Yes, in every field | Only under conditions | `change` | A loop needs a check from outside, something new to learn from each round, and a stopping rule. Without them it settles or drifts. |
-| **F9** Checks in plain code | Yes | Yes, for what code can decide | `keep` | Judge every check by one number: the share of wrong work it lets through. Code proves form, not meaning. |
-| **F10** No self-tuning while running | Yes | Yes | `keep`, sharper | Each acceptance needs new cases. Live tuning was made safer in databases with a floor at default performance: [91 to 99.5% fewer unsafe settings](https://arxiv.org/abs/2203.14473). |
-| **F11** Strong model as compiler | Yes | Partly | `change` | Compile, then test and repair with the actual cheap worker. Use it for recurring work that can be checked exactly. |
-| **M1** Panels and votes | Yes | Not among similar models | `keep` set aside | Votes need independent mistakes. AI mistakes overlap. By one estimate [21 to 90% of a single agent's error stays](https://arxiv.org/abs/2607.23931), however many vote. |
-| **M4** Step up on failed checks | Yes | Yes, if the check is good | `keep`, with a limit | Measure the check first. One confidence-based step-up matched the strong model at a third of the cost, but [stepping up at random did as well](https://arxiv.org/abs/2610.20634). |
-| **P5** Cheapest check that can rule out the most, first | Yes, [since 1960](https://arxiv.org/abs/2501.18010) | Yes | `change` | Right idea, wrong formula. Sort by cost ÷ chance of failing. See "Corrections". |
-| **P6** Promote on one win and no loss | Partly | No | `change` | With 7 cases it accepts 16% of useless changes. With 100 it rejects 87% of changes worth 10 points. Accept what wins on new cases, then compare with the original once. |
-| **P8** How the library improves | Yes, since the 1980s | Yes, with pruning | `change` | Let the library grow, but keep what each task sees small. Test cards per kind of task, and test removing them. |
 
 ## What works, what doesn't, and when
 
@@ -143,21 +131,6 @@ Tries worth making before stepping up, when the strong model costs 10 times as m
 **4. Patching failures on the same small test.** In [our simulation](analysis/2_small_tests.py), forty rounds of "fix a failing case, keep the fix if the test improves" took a 7-case or 15-case test to 100%. The true score moved from 60% to only 61 or 62%. With new cases each round it reached 63% and 68%. *Wrong if* one fix usually cures many cases at once.
 
 **5. The order rule survives overlap.** Sorting by cost ÷ chance of failing stayed [within 1% of the best order](analysis/4_order_checks.py) even when checks overlapped heavily. "Cheapest first" cost 4 to 6% more, "strictest first" 15 to 33% more.
-
-## Tests worth running later
-
-1. **The error budget.** Run Haiku 5.5 and Opus 5.6 on the same 100 tasks with known answers, and record what each check accepts. Count accepted tasks that only one of them got right. If "only Opus" is larger, that check isn't good enough for that kind of task.
-2. **The retry formula.** Run Haiku four times on 50 tasks. Work out *p* and *r* from the first two tries and predict the fourth. If the prediction is off by more than 5 points, drop the rule. *Done, and dropped for Haiku 5.5: see above.*
-3. **Compile and repair.** Opus writes rules for Haiku on one recurring job. Compare no rules, rules as written, and rules repaired on 10 cases, on 40 new cases. If repaired doesn't beat as-written by 10 points, skip the repair step.
-4. **Should this draft go round again?** Take 40 drafts with planted faults and count fixes and breaks in one review round. Check whether two more rounds end where the formula says.
-5. **Order of checks.** Use logs only: cost and failure rate of each check. Re-sort, then compare the time spent. No model calls.
-
-## Corrections to the plan
-
-- Section 9 says the cost of A then B is "A's cost plus (1 minus A's pass rate) times B's cost". B runs only if A passes, so it is A's cost plus A's **pass** rate times B's cost. The example there (5 against 5.5 minutes) already uses the right version.
-- Changing the order of checks changes the cost, never which work gets through.
-- "A win and no loss" gets stricter as the test grows. It suits neither small nor large tests.
-- Our own earlier note said a check could let through 11% (cheap model 70% right, strong 95%). That holds only if the two models' mistakes are unrelated. Since they overlap, plan for 2 to 5%.
 
 ## Open and unverified
 

@@ -1,33 +1,14 @@
 # Several models on one job
 
+> **Evidence only.** What this report used to recommend was judged against a narrower aim, so it has been [withdrawn](../../withdrawn/07.md). The findings and their sources stand.
+
 ## In short
 
-- **Buy one better model before you buy several cheap ones.** On hard science questions, one GPT-5 answer scored 87% for $7.24. Five GPT-4o answers put to a vote scored [55% for $12.60](https://arxiv.org/abs/2606.13003).
+- **One better model beat several cheap ones.** On hard science questions, one GPT-5 answer scored 87% for $7.24. Five GPT-4o answers put to a vote scored [55% for $12.60](https://arxiv.org/abs/2606.13003).
 - **Votes add little because models make the same mistakes.** Nine AI judges were worth [about two independent votes](https://arxiv.org/abs/2605.29800), and the best single judge did as well as all nine.
 - **Trying cheap first works if something reliable says when to step up.** Haiku 4.5 marked school maths talks and sent only 7% of decisions to Opus 4.6, for [about 76% less money and no clear loss](https://arxiv.org/abs/2604.19781). The same method lost accuracy with another small model.
-- **Review once, in a fresh session, and don't let the reviewer rewrite.** A review raises [about two false alarms for each real error](https://arxiv.org/abs/2603.12123). Research agents that revised a finished report on feedback broke [a fifth to a third](https://arxiv.org/abs/2601.13217) of what had been right.
+- **Reviews find errors and also raise false alarms, and rewriting on feedback breaks things.** A review raises [about two false alarms for each real error](https://arxiv.org/abs/2603.12123). Research agents that revised a finished report on feedback broke [a fifth to a third](https://arxiv.org/abs/2601.13217) of what had been right.
 - **A cheap draft's content holds a strong model back.** In code writing, an empty template [did better than the cheap model's draft](https://arxiv.org/abs/2604.01029). A second pass over either one still beat answering once, by 23 to 35 points.
-
-## What this means for the plan
-
-| Idea | Does it hold up? | Verdict | Why |
-|---|---|---|---|
-| **M1** Panels, votes, debate | Rarely | `keep` set aside | With the same thinking budget, one agent [matched or beat five kinds of team](https://arxiv.org/abs/2604.02460) on questions that join several facts. Exceptions are below. |
-| **M2** Cheap draft, strong rewrite | Mostly not | `keep` skipping it | In code, the draft's content [cost the strong model 3 to 8 points](https://arxiv.org/abs/2604.01029) against an empty template. Keep the second pass, not the draft. |
-| **M3** Routing and cascades | Simple rules hold their own | `keep` fixed rules | A trained router scored [no better than random mixing](https://arxiv.org/abs/2611.15911) at the same cost. |
-| **M4** Step up on a failed check | Yes, and wider than planned | `change` | Use an outside check where there is one. A model's own confidence may be used too, but only after measuring it on that kind of task. |
-| **M5** One review pass | Some gain, many false alarms | `test` | One round only. The reviewer lists problems; the author checks each one before changing anything. |
-| **M6** Second model by disagreement | Partly | `change` | Pick a strong model from another family. A weak one from another family didn't help. |
-| **M7** Fixed roles | Not looked up here | `keep` | See [report 08](../08-strong-brain-cheap-workers/report.md). |
-| **D6** Several decision models that agree | No | `drop` | Same reason as M1. |
-
-## Which one to use
-
-- **Code can check the result:** cheap model first, and step up when the check fails.
-- **One right answer and no check:** one strong model, once.
-- **Sorting or marking in bulk:** cheap model first, and step up when it is unsure. First test that signal on cases with known answers.
-- **The work splits into separate parts:** several agents can pay.
-- **Open writing or research:** one strong model, then one review by a fresh session or a strong model from another family.
 
 ## The evidence
 

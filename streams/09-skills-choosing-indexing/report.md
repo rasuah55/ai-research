@@ -1,23 +1,12 @@
 # Skills: choosing, loading, indexing, ordering
 
+> **Evidence only.** What this report used to recommend was judged against a narrower aim, so it has been [withdrawn](../../withdrawn/09.md). The findings and their sources stand.
+
 ## In short
 
 - **The usual failure is loading nothing.** With 1,000 unrelated skills added, three open models went from loading the right skill [74% of the time to 27%](https://arxiv.org/abs/2610.18522), and loaded none at all in half their runs.
-- **With a big library, make choosing its own first step.** Asked only to choose, the same models still brought up [74% of the right skills](https://arxiv.org/abs/2610.18522) out of 1,000. With only 10 extra skills, a separate step brought nothing.
-- **Keep the library small and the entries distinct.** Look-alike entries cause errors [even at 20 skills](https://arxiv.org/abs/2601.04748). Every doubling costs [about 3 points](https://arxiv.org/abs/2605.16508) of picking accuracy.
-- **Show the chooser a short card:** what it does, when to use it, when not to, one example. Not the full text.
-- **One good chooser, not a vote.** Up to about 1,000 procedures, it can read the whole list. Beyond that, a search picks 20 and one careful look picks up to three.
-
-## What this means for the plan
-
-| Idea | Does it hold up? | Verdict | Why |
-|---|---|---|---|
-| **P1** Small index, skills on demand | Yes | `keep` | All 192 skills loaded in full did [no better than none](https://arxiv.org/abs/2609.38822), for 59% more tokens. The right one to three helped. |
-| **P3** What the chooser sees | Settled | `change` to a short card | A description plus a structured card [beat the description alone and the full text](https://arxiv.org/abs/2604.24026) (0.73, 0.59 and 0.65 on a ranking score). |
-| **P4** Several scorers that agree | No | `drop` as a way to choose | Extra judges [repeat each other's mistakes](https://arxiv.org/abs/2605.29800). Agreement is only useful as a warning light. |
-| **P5** Order of steps | Yes | `change` the formula | Sort by cost ÷ chance of failing. Worked example below. |
-| **P7** Indexed rulesets | Only as one flat list | `drop` | One level of index helps when a collection is too big to read. A second level [never helped on a single book](https://arxiv.org/abs/2607.17598), and won only in some tests with many books and a weaker set-up. |
-| **D2** Decision model as chooser | As good as a large model, and faster | `drop` for now | It only matters with thousands of skills. See below. |
+- **Choosing as a separate step helped with a big library.** Asked only to choose, the same models still brought up [74% of the right skills](https://arxiv.org/abs/2610.18522) out of 1,000. With only 10 extra skills, a separate step brought nothing.
+- **Size and look-alikes both cost accuracy.** Look-alike entries cause errors [even at 20 skills](https://arxiv.org/abs/2601.04748). Every doubling costs [about 3 points](https://arxiv.org/abs/2605.16508) of picking accuracy.
 
 ## Do skills help at all?
 
@@ -91,31 +80,6 @@ With 82 tasks, gaps under about 5 points can be chance (our estimate). So at 10 
 
 **So:** the more alike the choosers, the less a vote adds. The plan's z-rule mostly gives no answer, and with alike choosers it is wrong a quarter of the time when it does. If two lists must be merged, add their scaled scores with a tuned weight. That beat rank fusion in [four skill pools](https://arxiv.org/abs/2610.32336) and [nine search sets](https://arxiv.org/abs/2210.11934), and lost in [one set of filings](https://arxiv.org/abs/2608.00183). *Wrong if* a test shows your scorers' mistakes are mostly unrelated.
 
-## The design
-
-### 12 to 60 procedures
-
-1. **One flat list.** Each entry has one line for what it does, one for when to use it, one for when not to, and one example. *Evidence.*
-2. **Merge look-alikes first.** If you can't say in one line how two differ, they are one. *Evidence.*
-3. **Choosing is the first line of every real job:** "Name up to three procedures that fit, or say none, and why." *Thin evidence at this size: one 26-skill test, below. The solid evidence starts at about 100 skills. But it costs one line.*
-4. **Load only those, in full.** *Evidence.*
-5. **"None" is a normal answer.** Strong models [reach for skills they don't need](https://arxiv.org/abs/2608.04828). *Evidence.*
-6. **Write down what was chosen.** When a job fails, this shows whether the choice or the procedure was at fault. *Inference.*
-
-### More than that
-
-- **Up to about 1,000:** one separate first step reads the whole list, outside the working session. Load only what it picks.
-- **Beyond that:** search the full texts by meaning and by keyword together, keep 20, then one careful pick of up to three.
-- Better: don't get there. Remove what hasn't been used.
-
-### In Claude Code
-
-- Descriptions are [always in the context](https://code.claude.com/docs/en/skills), cut at 1,536 characters each. Once the list passes 1% of the context window, the descriptions of the least-used skills are dropped, and only their names stay.
-- In a 200,000-token window that is room for about 20 entries of 100 tokens (our sum). Skills beyond that become names only.
-- With 26 skills, Claude loaded the right one first in [15% of reworded requests, and 62%](https://towardsdatascience.com/a-session-start-hook-raised-claude-code-skill-firing-from-15-to-62/) once a hook told it at session start to use skills. One author, one set-up.
-- A blogger's hook that forces a yes or no per skill got [84%](https://scottspence.com/posts/how-to-make-claude-code-skills-activate-reliably). Take it as a hint only: these were test calls, not Claude Code itself, and the post's own figures for a plain reminder disagree (20% and about 40%).
-- **So:** switch off what you don't use, and add a session-start line that makes choosing the first step.
-
 ## What the index costs
 
 Own sums at list prices ([code](analysis/choose_skills.py)), 100 tokens an entry, a 40-call session on Opus 5.6:
@@ -129,29 +93,6 @@ Own sums at list prices ([code](analysis/choose_skills.py)), 100 tokens an entry
 **So:** below 60, cost doesn't matter. At 200, carrying the list costs a third of a dollar a session, and the model also picks worse. Reading it once, in a separate first step, costs a fraction of a cent. *Wrong if* sessions are much shorter than 40 calls.
 
 **Letting it learn from use** (a "bandit") doesn't suit one person. Trying each of 60 procedures 90 times takes 5,400 jobs, nine months at 20 a day. A trained chooser of working methods gained [only 2.8 points over the best fixed one](https://arxiv.org/abs/2604.06753).
-
-## The order of checks
-
-**The rule:** run the check with the lowest cost ÷ chance of failing first. It is the best order when the checks are independent and one failure ends the job. With overlapping checks it stayed [within 1% of the best](../03-repetition-maths-cs/analysis/4_order_checks.py) in our simulation.
-
-**The plan's formula is worded wrongly, but its example is right.** Expected cost is A's cost plus A's *pass* rate times B's cost.
-
-| Check | Cost | Fails | Cost ÷ fails | Place |
-|---|---|---|---|---|
-| Is the format complete? (code) | 0.1 min | 10% | 1 | 1st |
-| Do the numbers add up? | 2 min | 30% | 6.7 | 2nd |
-| Does the source say so? | 10 min | 40% | 25 | 3rd |
-
-In this order the expected cost is 0.1 + 0.9 × 2 + 0.63 × 10 = **8.2 minutes**. In reverse it is 11.2.
-
-## Don't build
-
-- A skill router. Claude Code's list plus a first-step rule covers up to 60.
-- A voting panel of small models for choosing.
-- A z-score agreement rule.
-- Nested indexes.
-- A chooser that trains itself.
-- Your own tool search. [Claude Code has one](https://code.claude.com/docs/en/agent-sdk/tool-search.md), on by default.
 
 ## Open and unverified
 

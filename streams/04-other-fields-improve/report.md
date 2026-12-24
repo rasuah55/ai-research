@@ -1,5 +1,7 @@
 # How other fields improve themselves
 
+> **Evidence only.** What this report used to recommend was judged against a narrower aim, so it has been [withdrawn](../../withdrawn/04.md). The findings and their sources stand.
+
 Factories, hospitals, armies, schools and scientists have tried to improve step by step for a century, and some of them measured whether it worked. This report collects what several fields found independently of each other. Then it turns that into rules for a small library of written procedures that an AI follows.
 
 ## In short
@@ -12,16 +14,6 @@ Factories, hospitals, armies, schools and scientists have tried to improve step 
 - **Writing lessons down is easy; using them is the hard part.** Of 28 NASA project managers, 16 had used the agency's lessons database, and [only 6 called it useful](https://oig.nasa.gov/wp-content/uploads/2024/02/IG-12-012.pdf).
 - **Rules pile up unless they expire by themselves.** Dutch education law gained [1,815 rules and lost 383](https://pure.rug.nl/ws/files/117135858/mup004.pdf) between 1960 and 2004. When Idaho let its whole rulebook lapse and approved a slimmer one, [about 20% of the pages disappeared](https://link.springer.com/content/pdf/10.1007/s11149-025-09498-5.pdf).
 - **The big advantage here is cheap testing.** A hospital can't treat the same patient twice from the same start. An AI can redo the same task as often as you like.
-
-## What this means for the plan
-
-| Idea | Already done elsewhere? | Does it hold up? | Verdict | Why |
-|---|---|---|---|---|
-| **R1** Recursive improvement | Yes, everywhere | As "try many, keep few", yes | `change` | Steady polishing isn't what works. Testing ideas, dropping most and re-testing the rest is. |
-| **P6** When a card is promoted | Yes | Too weak as written | `change` | For a general change: screen on 8 cases, confirm on 20 new ones with three runs each. That needs [about a fifth fewer runs](analysis/what_a_win_means.txt) per good rule, and lets fewer duds in, than testing every idea fully. A repair of one confirmed failure gets its own test, with 14 chosen cases: see [report 02](../02-self-improving-ai/report.md). |
-| **P8** How the library improves | Yes | Yes, with expiry | `change` | Small edits, one at a time, only after repeated failures. Every rule carries a date and has to win its place again. |
-| **E1** Comparing with few cases | Yes | Only for big effects | `change` | Same tasks, old against new, several runs, judged blind. Halve the gain you see. |
-| **E3** Trace a failure to its earliest step | Yes, "root cause analysis" | Finding causes is shaky | `test` | Two analysts given the same material agreed fully on the cause in [54% of cases and not at all in 29%](https://pure.rug.nl/ws/files/2645620/2009-SmitsM-Analysis.pdf). Confirm a cause by changing that step and running again. |
 
 ## Laws that several fields found on their own
 
@@ -75,23 +67,6 @@ So "the steps were followed" and "the result got better" are two different tests
 | "Experience cuts costs by a fixed share" | Simply assuming steady yearly falls [often predicts about as well](https://ora.ox.ac.uk/objects/uuid:998827e5-c5c9-460c-97de-c663a641b6eb/files/mcc67d11670d2b193fff9876c30d91bf0) |
 | "Root cause analysis prevents repeats" | In a review of 21 studies, [2 could show it to some extent](https://pmc.ncbi.nlm.nih.gov/articles/PMC7768139) |
 
-## Rules for the library
-
-Each rule says whether it rests on evidence from other fields or on our inference.
-
-1. **One failure changes nothing.** Run the same task twice more. Act only if it fails both times. A task that fails 3 times in 10 by chance does that 9% of the time. *(Evidence)*
-2. **Fix the tool before writing a rule.** If code can prevent the failure, use code. A rule that says "remember to" is the weak kind. *(Evidence for the pattern, inference for the effect)*
-3. **One small change at a time, marked as a draft.** *(Inference)*
-4. **General change: screen, then confirm.** Eight cases once. If the change comes out ahead, 20 new cases with three runs each, old against new. Keep it if it passes at least 4 more of those 60 runs than the old version. For a repair, use the 14 chosen cases in [report 02](../02-self-improving-ai/report.md) instead. *(Evidence for the odds, our sums for the numbers)*
-5. **Judge blind.** The judge shouldn't know which version is new, nor how the story ended. *(Evidence)*
-6. **A tie means leave it out.** In [our simulation](analysis/library_sim.out), keeping only wins gave the same quality as keeping every non-loss, or better, with about a third of the rules. *(Our sums)*
-7. **Write down the gain, then halve it.** *(Evidence)*
-8. **Every rule carries its reason, its evidence and an expiry date.** Weak evidence: re-test within a month. Strong evidence: at every model change. *(Evidence for the order, inference for the dates)*
-9. **Let expiry remove rules, not willpower.** Swap rules such as "one in, one out" leak: in the UK [over half of the relevant new rules fell outside](https://uhra.herts.ac.uk/id/eprint/10431/2/gsad013.pdf). *(Evidence)*
-10. **Attach the lesson to the kind of task**, so that it loads or runs by itself. Don't file it in an archive to be searched. *(Evidence)*
-11. **Keep 10 to 20 cases the library never sees**, and use them a few times a year. *(Evidence)*
-12. **At every review ask: what can we take away?** Reminding people that removal is allowed [raised such ideas](https://psyarxiv.com/4jkvn/download). *(Evidence)*
-
 ## Where the comparison breaks
 
 - **Testing is far cheaper here.** Other fields live with untested rules because tests cost years or lives. That excuse is gone.
@@ -118,21 +93,6 @@ The price of screening is that it misses more: it finds 44% of the good ideas in
 **3. A fifth to two fifths of an untested library is probably dead weight.** Idaho's rulebook lost about 20% of its pages when all of it had to be approved again. In medicine, 40% of the tests of an established practice went against it. *Wrong if* nearly every card was written after a confirmed failure.
 
 **4. Halving is not pessimism.** Repeats in psychology and social science kept about half of the effect, and so did [tuned AI systems on new tasks](../02-self-improving-ai/report.md). Cancer biology and government nudges kept far less, about 15%. The cause is the same everywhere. We notice an idea because it did well, and part of that was luck. *Wrong if* the gain was measured on cases nobody had looked at before.
-
-## Tests worth running later
-
-1. **Fault or noise?** Take the last 10 failures and run each task twice more. If fewer than half fail again, stop writing rules from single failures.
-2. **Prune by removal.** Run 20 typical tasks with each card and without it. Expect 20 to 40% of the cards to make no difference. Drop those.
-3. **Our own base rate.** Put the next 20 proposed edits through screen and confirm. If fewer than 3 survive, edit less often.
-4. **Where should a lesson live?** The same 10 lessons as an archive with search, as cards loaded by task type, and as code checks. Count how often each failure returns over 20 tasks.
-5. **Blind or not?** The same 30 outputs, judged with and without knowing which version made them. If the scores move by more than 5 points, always judge blind.
-
-## Corrections to the plan
-
-- The promotion rule "catches a real error without breaking a contrasting case" has the right parts but is too small. In our simulation in [report 02](../02-self-improving-ai/report.md), 30% of the rules it keeps break something else.
-- "Trace the failure to its earliest step" sounds easier than it is. In people's work trained analysts often disagree, and the best AI method in one study named the right step [14% of the time](https://arxiv.org/abs/2505.00212). Newer methods claim more; stream 13 covers them.
-- "Early fixes are cheaper" isn't a reason to look for the earliest step. The better reason is that one early fix can remove several later failures. Nobody has measured that for AI.
-- The often-quoted "a third of feedback makes performance worse" comes from a 1996 review. We reached it [only second-hand](https://explore.psychsafety.com/n/kluger-denisi-1996/) (it says "over a third").
 
 ## Open and unverified
 

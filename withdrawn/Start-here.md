@@ -80,7 +80,7 @@ None of these needs a test.
 
 **Settled:** D1. All eight named decision models exist. You don't need one yet.
 
-Common tips from outside, held against all this: [Common advice, checked](../analysis/Common-advice-checked.md).
+Common tips from outside, held against all this: [Common advice, checked](Common-advice-checked.md).
 
 ## What the reports agree on
 

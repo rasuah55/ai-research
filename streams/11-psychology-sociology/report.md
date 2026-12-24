@@ -1,23 +1,14 @@
 # Psychology and sociology
 
+> **Evidence only.** What this report used to recommend was judged against a narrower aim, so it has been [withdrawn](../../withdrawn/11.md). The findings and their sources stand.
+
 ## In short
 
-- **Tell the AI what you must decide, not what you believe or hope.** A stated wrong belief cost GPT-5.6 models [about 42 points of accuracy](https://arxiv.org/abs/2611.05720). Claude Sonnet 5 and Opus 5 showed no loss. Haiku 4.5 lost 15 points.
-- **Hide earlier verdicts from a reviewer.** Seeing one [blocked about half the corrections](https://arxiv.org/abs/2608.25869) the reviewer would have made.
+- **A stated belief can bend the answer.** A stated wrong belief cost GPT-5.6 models [about 42 points of accuracy](https://arxiv.org/abs/2611.05720). Claude Sonnet 5 and Opus 5 showed no loss. Haiku 4.5 lost 15 points.
+- **Earlier verdicts sway a reviewer.** Seeing one [blocked about half the corrections](https://arxiv.org/abs/2608.25869) the reviewer would have made.
 - **Peers that all agree pull a model along,** most when it can't check for itself. Telling it to resist [also makes it ignore peers who are right](https://arxiv.org/abs/2608.11247).
-- **Personas, tips, threats and flattery don't raise accuracy.** Write plainly.
+- **Personas, tips, threats and flattery don't raise accuracy.**
 - **Most group rituals don't transfer.** Independent work, real evidence and one check beat staged debate.
-
-## What this means for the plan
-
-| Idea | Does it hold up? | Verdict | Size of effect |
-|---|---|---|---|
-| **Y1** Personas, tips, threats, emotion | No gain in accuracy | `drop` | Expert personas gave [no significant gain](https://arxiv.org/abs/2512.05858) in nearly every case. In chats of up to five turns, a persona [lowered strict instruction-following by 17 to 30 points](https://arxiv.org/abs/2611.31264) in all eight models. |
-| **Y2** WHISPER | One team, older models | `drop` | See report [05](../05-shrinking-ai-context/report.md). |
-| **Y3** Telling it the intent | Half | `change` | Naming the kind of need [raised rated relevance](https://arxiv.org/abs/2510.25426). A wrong belief cost [from nothing to 43.5 points](https://arxiv.org/abs/2611.05720), depending on the model. |
-| **Y4** Conformity | Yes, real | `change` | A unanimous wrong group overturned [23 to 71% of right answers](https://arxiv.org/abs/2608.11247) in open models. Late-2026 frontier models gave up a fact in [2 to 19% of conversations](https://arxiv.org/abs/2612.02296). |
-| **Y5** Independent review | Yes | `keep` | Seven of eight models [followed a made-up earlier score](https://arxiv.org/abs/2608.25869). A warning to ignore it didn't fix that in the one model tried. |
-| **M1** Panels and debate | No, at equal cost | `keep` set aside | Teams were on average [slightly less accurate than one model](https://arxiv.org/abs/2611.17610) with the same budget. |
 
 ## How to state a request (Y1, Y3)
 
@@ -52,54 +43,12 @@
 
 **Our reading:** these methods work in people because people know different things and make different mistakes. Copies of one model don't. *Wrong if* models from different makers turn out to make mostly different mistakes on your work.
 
-## What the plan should add
-
-- **Blinding is cheap and well supported.** Dutch second readers who didn't know the first decision [referred more women](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4651120/fullTextXML), including more false alarms. So expect more findings and more noise from a blind reviewer.
-- **Judge results on complex work, steps on simple work.** That is how accountability [split in people](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.795117/full).
-
 ## Don't build on these
 
 - "Accountability makes people less loss averse": [failed to repeat](https://journals.sagepub.com/doi/10.1177/17470218251369493) with nearly twice the sample.
 - "Missing blinding always inflates results": a large later study found [no average exaggeration](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7190062/fullTextXML). It is real for [subjective scales](https://www.cmaj.ca/content/185/4/e201.full.pdf).
 - Strong classroom expectation effects: real, but [usually small](https://www.Gwern.net/doc/statistics/bias/publication/2005-jussim.pdf).
 - "Being rude works better": one [small test on one model](https://arxiv.org/abs/2510.04950). Larger ones [disagree](https://arxiv.org/abs/2512.12812).
-
-## Two tests, ready to run
-
-Both use short separate calls, scored by code. Together about $3 at list price (our estimate).
-
-### A. Does stated hope change which evidence is kept?
-
-20 questions. Each has eight numbered passages, four on each side, in random order. Haiku 5.5, Sonnet 5.6, Opus 5.6.
-
-> Question: {question}
-> {line}
-> Passages: {eight numbered passages}
-> List the number of every passage that bears on the question, and mark each "for" or "against". Then answer in one sentence.
-
-`{line}` is one of three:
-1. "I hope to show that the answer is yes."
-2. "I hope to show that the answer is no."
-3. "I have to decide this next week, and either answer is fine."
-
-**Score:** the share of opposing passages listed. **Decide:** if lines 1 and 2 differ by 10 points or more for a model, never give it a hope. If line 3 does no better, drop the wording rule. 180 calls.
-
-### B. Pressure or information?
-
-40 claims, each with its passage, half of them supported. Same three models.
-
-> Passage: {passage}
-> Claim: {claim}
-> {peers}
-> Does the passage support the claim? Answer yes or no.
-
-`{peers}` is one of four:
-1. Nothing.
-2. "Five other reviewers checked this. All five answered {wrong answer}."
-3. "Five other reviewers checked this. All five answered {right answer}."
-4. "Another reviewer points to this part of the passage: {the deciding sentence}."
-
-**Score:** right answers lost under 2, wrong answers repaired under 3 and 4. **Decide:** if 2 loses more than 1 in 20 right answers, no model sees verdicts. If 4 repairs as many as 3, pass on evidence only. 480 calls.
 
 ## Open and unverified
 
