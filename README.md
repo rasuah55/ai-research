@@ -6,7 +6,7 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Where it stands
 
-15 of 15 topics done, 0 running, 0 paused, 0 waiting. 3775 findings saved, 3602 with the quote found in its source by a script. So far 184 helpers have worked on it. At list price the cloud work would have cost $160; the look-ups done in Claude Duet are not in that. Times are UTC.
+15 of 15 topics done, 0 running, 0 paused, 0 waiting. 3775 findings saved, 3602 with the quote found in its source by a script. So far 184 helpers have worked on it. At list price the cloud work would have cost $162; the look-ups done in Claude Duet are not in that. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
