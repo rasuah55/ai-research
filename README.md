@@ -6,13 +6,13 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Next**
 
-- Step 2, compare: S7 still working.
+- Step 3, teams work on the gaps: S8, S9, S10, S11, S12, S13 still working.
 
 **For the person**
 
 - Think of three real tasks, as different from each other as possible. Don't say what they are; say only when there are three. Needed before step 6.
 
-**Sessions used:** 7 of 20 for building, 0 of 10 for the trial.
+**Sessions used:** 13 of 20 for building, 0 of 10 for the trial.
 
 ## Map
 
@@ -26,8 +26,8 @@ flowchart TD
   sA4["A4. Make sure the run can start and restart"]:::done
   sA5["A5. Pick three real tasks"]:::todo
   s1["1. Two whole drafts"]:::done
-  s2["2. Compare"]:::now
-  s3["3. Teams work on the gaps"]:::todo
+  s2["2. Compare"]:::done
+  s3["3. Teams work on the gaps"]:::now
   s4["4. Put it together"]:::todo
   s5["5. Check the whole"]:::todo
   s6["6. Try it"]:::todo
@@ -57,11 +57,19 @@ flowchart TD
 | A4. Make sure the run can start and restart | Coordinator | A coordinator working from this repo has started a session and received its answer, and a scheduled check has woken it once. The repo's settings block both today | Done: The coordinator started S2 and read its answer, and a scheduled wake-up reached it on 23 December. Still open: this repo's settings would block a replacement coordinator, so restarts go to the same session |
 | A5. Pick three real tasks | The person | The person says they have three. Nobody else learns what they are before step 6 | Waiting for the person |
 | 1. Two whole drafts | Two sessions, apart | Both drafts are in, each about one page and covering the whole | Done: Two drafts, about a page each, both cover the whole. The blind one's log shows only public pages opened |
-| 2. Compare | Analyst, then gatekeeper | The better draft is picked, up to three gaps are named, and the gatekeeper has checked both | **Working** |
-| 3. Teams work on the gaps | Up to three teams | Every gap has its answers on the board | Not started |
+| 2. Compare | Analyst, then gatekeeper | The better draft is picked, up to three gaps are named, and the gatekeeper has checked both | Done: Draft picked, best parts of the other taken over. The gatekeeper opened the sources, ran the script and sent it back once; the three faults are fixed and tested. Three gaps named |
+| 3. Teams work on the gaps | Up to three teams | Every gap has its answers on the board | **Working** |
 | 4. Put it together | Analyst | The answers are compared and attacked, conflicts are marked, and the whole is updated | Not started |
 | 5. Check the whole | Gatekeeper | The whole is checked against the intent, the key sources are opened, and every gap is settled or parked | Not started |
 | 6. Try it | Nine trial sessions, the gatekeeper, the person | The person has said which results are what they meant, and has seen what each cost | Not started |
+
+## Gaps
+
+| Gap | Question | Status | Answer |
+|---|---|---|---|
+| G1 | When a request concerns files in another repository or folder, which setups make the instructions, lessons, helper and script available, on a computer and in the cloud, and what does each cost to set up and keep? | Open |  |
+| G2 | For a judgment that nothing outside can test, how do one pass, more effort, a second look in the same session, a review by a fresh reader and a separate second answer compare, in the quality of the final answer and in cost? | Open |  |
+| G3 | How accurately do current models judge, before or during work, how much a request needs, and what changes that accuracy? | Open |  |
 
 ## Sessions
 
@@ -73,7 +81,13 @@ flowchart TD
 | S4 | 1 | ideas draft | Opus | In |
 | S5 | 2 | analyst | Opus | In |
 | S6 | 2 | gatekeeper | Opus | In |
-| S7 | 2 | analyst | Opus | Running |
+| S7 | 2 | analyst | Opus | In |
+| S8 | 3 | blind team G1 | Sonnet | Running |
+| S9 | 3 | ideas team G1 | Sonnet | Running |
+| S10 | 3 | blind team G2 | Sonnet | Running |
+| S11 | 3 | ideas team G2 | Sonnet | Running |
+| S12 | 3 | blind team G3 | Sonnet | Running |
+| S13 | 3 | ideas team G3 | Sonnet | Running |
 
 ## What keeps it on course
 
@@ -86,14 +100,14 @@ flowchart TD
 
 ## Latest changes
 
-- 2026-12-24 19:34 UTC: S7 opened: analyst, opus
-- 2026-12-24 19:34 UTC: S6 handed in
-- 2026-12-24 19:32 UTC: S6 opened: gatekeeper, opus
-- 2026-12-24 19:32 UTC: S5 handed in
-- 2026-12-24 19:29 UTC: S5 opened: analyst, opus
-- 2026-12-24 19:29 UTC: Step 2 started: Compare
-- 2026-12-24 19:29 UTC: Step 1 done: Two drafts, about a page each, both cover the whole. The blind one's log shows only public pages opened
-- 2026-12-24 19:29 UTC: S4 handed in
+- 2026-12-24 19:37 UTC: S13 opened: ideas team, sonnet, G3
+- 2026-12-24 19:37 UTC: S12 opened: blind team, sonnet, G3
+- 2026-12-24 19:37 UTC: S11 opened: ideas team, sonnet, G2
+- 2026-12-24 19:37 UTC: S10 opened: blind team, sonnet, G2
+- 2026-12-24 19:37 UTC: S9 opened: ideas team, sonnet, G1
+- 2026-12-24 19:37 UTC: S8 opened: blind team, sonnet, G1
+- 2026-12-24 19:37 UTC: Step 3 started: Teams work on the gaps
+- 2026-12-24 19:37 UTC: Step 2 done: Draft picked, best parts of the other taken over. The gatekeeper opened the sources, ran the script and sent it back once; the three faults are fixed and tested. Three gaps named
 
 ## The research so far
 
