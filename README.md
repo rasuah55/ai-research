@@ -6,13 +6,13 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Where it stands
 
-15 of 15 topics done, 0 running, 0 paused, 0 waiting. 3775 findings saved, 3602 with the quote found in its source by a script. So far 184 helpers have worked on it. At list price the cloud work would have cost $169; the look-ups done in Claude Duet are not in that. Times are UTC.
+15 of 15 topics done, 0 running, 0 paused, 0 waiting. 3775 findings saved, 3602 with the quote found in its source by a script. So far 184 helpers have worked on it. At list price the cloud work would have cost $171; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
 | 01 | [Harnesses people have built](streams/01-harnesses/) | Done | report corrected after a second reading | 763 of 802 | [report](streams/01-harnesses/report.md) | 2026-12-24 03:52 |
 | 02 | [AI that improves itself](streams/02-self-improving-ai/) | Done | second reading done, faulty lines fixed | 533 of 533 | [report](streams/02-self-improving-ai/report.md) | 2026-12-24 05:53 |
-| 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | Done | second reading done, faulty lines fixed | 436 of 439 | [report](streams/03-repetition-maths-cs/report.md) | 2026-12-24 05:53 |
+| 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | Done | second reading done, faulty lines fixed | 436 of 439 | [report](streams/03-repetition-maths-cs/report.md) | 2026-12-24 11:48 |
 | 04 | [How every other field improves itself](streams/04-other-fields-improve/) | Done | second reading done, faulty lines fixed | 388 of 404 | [report](streams/04-other-fields-improve/report.md) | 2026-12-24 05:53 |
 | 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | Done | report corrected after a second reading | 503 of 505 | [report](streams/05-shrinking-ai-context/report.md) | 2026-12-24 03:52 |
 | 06 | [Compression everywhere else](streams/06-compression-elsewhere/) | Done | second reading done, faulty lines fixed | 56 of 85 | [report](streams/06-compression-elsewhere/report.md) | 2026-12-24 10:36 |
@@ -24,13 +24,13 @@ What the world already knows about getting top-tier judgment from AI at low cost
 | 12 | [Finding what normal search misses](streams/12-finding-what-search-misses/) | Done | second reading done, faulty lines fixed | 63 of 79 | [report](streams/12-finding-what-search-misses/report.md) | 2026-12-24 10:36 |
 | 13 | [Knowing whether it works, and when to stop](streams/13-does-it-work-when-to-stop/) | Done | second reading done, faulty lines fixed | 44 of 45 | [report](streams/13-does-it-work-when-to-stop/report.md) | 2026-12-24 10:36 |
 | 14 | [Choosing the proof before the work](streams/14-proof-before-work/) | Done | second reading done, faulty lines fixed | 40 of 60 | [report](streams/14-proof-before-work/report.md) | 2026-12-24 10:36 |
-| 15 | [Checking our own findings](streams/15-checking/) | Done | all 14 reports read a second time |  |  | 2026-12-24 10:36 |
+| 15 | [Checking our own findings](streams/15-checking/) | Done | all 14 reports read a second time |  |  | 2026-12-24 11:48 |
 
 ## Latest finding per topic
 
 - **Harnesses people have built:** Reuse a finished harness; cheap workers under a strong brain look promising for search but are unproven once workers are paid for
 - **AI that improves itself:** About half of a tuned gain survives on new tasks. Test a repair on 14 chosen cases, three times each; one contrasting case is too few.
-- **Improvement by repetition in maths and computer science:** A loop gets as good as its outside check. If the check lets through 5% of wrong answers, try a cheap model two or three times at most; at 15%, once.
+- **Improvement by repetition in maths and computer science:** A loop gets as good as its outside check. When the check fails the work, step up: asking the same model again repeats the mistake about half the time.
 - **How every other field improves itself:** Most ideas for improvement fail when tested, and experts can hardly pick the winners. A win on 8 cases run once is truly good 28 to 58% of the time.
 - **Shrinking what AI models carry:** Our sums: cut documents before the strong model first reads them (about 9x cheaper on Fable), not after they are cached (almost nothing saved)
 - **Compression everywhere else:** A rewrite can only lose, and the first one loses most. Keep the full record, add notes, and copy caveats word for word.
@@ -42,12 +42,13 @@ What the world already knows about getting top-tier judgment from AI at low cost
 - **Finding what normal search misses:** AI search mostly fails after finding things. Open the source, use it, and check that nothing was left out.
 - **Knowing whether it works, and when to stop:** Seven cases can't show which way is better; use 15 to 30, three runs each
 - **Choosing the proof before the work:** No study shows that AI work mostly fails at choosing the proof. Ten cards, not twelve, and test them against one plain sentence.
-- **Checking our own findings:** All 14 reports read a second time: 542 lines, 80% right as first written, 16% overstated, 4% wrong, all fixed. The readers caught 43 of 44 planted mistakes.
+- **Checking our own findings:** All 14 reports read a second time: 542 lines, 80% right as first written, 16% overstated, 4% wrong, all fixed. The readers caught 43 of 44 planted mistakes. Test 1 later led to nine more corrections.
 
 ## Results across topics
 
 - [Start here](results/Start-here.md)
 - [Test plan](results/Test-plan.md)
+- [Tests 1 and 2](results/Tests-1-and-2.md)
 
 ## Own analysis
 
