@@ -17,7 +17,7 @@
 | **Y3** Telling it the intent | Half | `change` | Naming the kind of need [raised rated relevance](https://arxiv.org/abs/2510.25426). A wrong belief cost from nothing to 43.5 points, depending on the model. |
 | **Y4** Conformity | Yes, real | `change` | A unanimous wrong group overturned [23 to 71% of right answers](https://arxiv.org/abs/2608.11247) in open models. Late-2026 frontier models gave up a fact in [2 to 19% of conversations](https://arxiv.org/abs/2612.02296). |
 | **Y5** Independent review | Yes | `keep` | Seven of eight models [followed a made-up earlier score](https://arxiv.org/abs/2608.25869). A warning to ignore it didn't fix that. |
-| **M1** Panels and debate | No, at equal cost | `drop` | Teams were on average [slightly less accurate than one model](https://arxiv.org/abs/2611.17610) with the same budget. |
+| **M1** Panels and debate | No, at equal cost | `keep` set aside | Teams were on average [slightly less accurate than one model](https://arxiv.org/abs/2611.17610) with the same budget. |
 
 ## How to state a request (Y1, Y3)
 
