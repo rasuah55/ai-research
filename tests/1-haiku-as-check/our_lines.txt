@@ -1,0 +1,14 @@
+
+haiku-high: 67 faulty lines, 133 right ones, 3 runs
+   one answer             caught  91% (86 to 96): said too much  91%, plainly wrong  92%   |   right lines rejected  63% (56 to 69)
+   any of three says no   caught  97% (94 to 100): said too much  98%, plainly wrong  92%   |   right lines rejected  74% (68 to 80)
+   two of three say no    caught  91% (85 to 96): said too much  91%, plainly wrong  92%   |   right lines rejected  65% (58 to 71)
+   all three say no       caught  85% (78 to 93): said too much  83%, plainly wrong  92%   |   right lines rejected  50% (42 to 57)
+
+haiku-short: 67 faulty lines, 133 right ones, 1 run
+   one answer             caught  90% (84 to 96): said too much  87%, plainly wrong 100%   |   right lines rejected  78% (72 to 84)
+
+opus-short: 67 faulty lines, 55 right ones, 1 run
+   one answer             caught  90% (84 to 96): said too much  87%, plainly wrong 100%   |   right lines rejected  40% (29 to 51)
+
+Haiku first (whole text), Opus decides what it rejects: caught 85%, right lines rejected 32% (67 faulty, 55 right; 69% of the right ones go up)
