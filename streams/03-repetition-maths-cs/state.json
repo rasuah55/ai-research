@@ -2,9 +2,9 @@
  "id": "03",
  "title": "Improvement by repetition in maths and computer science",
  "status": "running",
- "step": "7 scouts and 1 digger back; 12 scouts and 2 diggers running",
- "next": "Take stock, 2 to 5 readers (2611.18624 and 2605.23899 first), draft report.md, skeptic, second reading",
+ "step": "findings collected; report being written",
+ "next": "report.md",
  "headline": "Rules written by a strong model and handed unchanged to a cheap one did nothing in one test (26.6 without, 25.7 with); repaired against test cases they recovered part of the gap (44.4 against 59.0).",
- "updated": "2026-12-23 22:58",
+ "updated": "2026-12-24 03:52",
  "started": "2026-12-23 22:44"
 }

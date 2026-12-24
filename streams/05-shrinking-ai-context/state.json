@@ -1,10 +1,11 @@
 {
  "id": "05",
  "title": "Shrinking what AI models carry",
- "status": "running",
- "step": "skeptics done, second reading of the report",
- "next": "fix lines, claim check, closing message",
+ "status": "done",
+ "step": "report corrected after a second reading",
+ "next": "used in the synthesis",
  "headline": "Our sums: cut documents before the strong model first reads them (about 9x cheaper on Fable), not after they are cached (almost nothing saved)",
- "updated": "2026-12-23 22:57",
- "started": "2026-12-23 18:03"
+ "updated": "2026-12-24 03:52",
+ "started": "2026-12-23 18:03",
+ "finished": "2026-12-24 03:52"
 }

@@ -1,0 +1,45 @@
+{
+ "parts": {
+  "333b64": {
+   "lead": {
+    "turns": 167,
+    "start_tokens": 80635,
+    "largest": 366964,
+    "fresh": 352,
+    "written": 2035355,
+    "reread": 38675969,
+    "out": 471436,
+    "searches": 13,
+    "tool_calls": 380,
+    "usd": 33.5782,
+    "model": "opus",
+    "minutes": 906.8
+   },
+   "helpers": [
+    {
+     "job": "Where transcripts are stored",
+     "kind": "general-purpose",
+     "turns": 4,
+     "start_tokens": 67127,
+     "largest": 71423,
+     "fresh": 10,
+     "written": 71419,
+     "reread": 208985,
+     "out": 1011,
+     "searches": 0,
+     "tool_calls": 3,
+     "usd": 0.0115,
+     "model": "haiku",
+     "minutes": 0.2
+    }
+   ]
+  }
+ },
+ "usd_total": 33.59,
+ "helpers_total": 1,
+ "usd_by_model": {
+  "opus": 33.58,
+  "haiku": 0.01
+ },
+ "usd_lead": 33.58
+}

@@ -1,10 +1,10 @@
 {
  "id": "08",
  "title": "A strong brain directing cheap workers",
- "status": "running",
- "step": "doubting",
- "next": "skeptic on report.md, fix, closing message",
+ "status": "paused",
+ "step": "draft report written; second reading handed out",
+ "next": "own hard look, then fix the lines the second reading finds",
  "headline": "No test found shows the split beating one good mid-priced model at equal money; it pays when material is too big for one session (Opus + Sonnet workers 0.831 for $139 v Opus alone 0.827 for $200).",
- "updated": "2026-12-23 22:56",
+ "updated": "2026-12-24 03:52",
  "started": "2026-12-23 18:03"
 }
