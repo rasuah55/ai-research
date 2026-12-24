@@ -4,24 +4,24 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Where it stands
 
-1 of 15 topics done, 6 running, 0 paused, 8 waiting. 3167 findings saved, 3102 with the quote found in its source by a script. So far 181 helpers have worked on it; at list price all of it would have cost $75. Times are UTC.
+3 of 15 topics done, 2 running, 2 paused, 8 waiting. 3239 findings saved, 3174 with the quote found in its source by a script. So far 184 helpers have worked on it; at list price all of it would have cost $113. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
-| 01 | [Harnesses people have built](streams/01-harnesses/) | **Running** | second reading of the report | 762 of 801 | [report](streams/01-harnesses/report.md) | 2026-12-23 22:56 |
-| 02 | [AI that improves itself](streams/02-self-improving-ai/) | **Running** | draft report written | 528 of 528 | [report](streams/02-self-improving-ai/report.md) | 2026-12-23 22:52 |
-| 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | **Running** | 7 scouts and 1 digger back; 12 scouts and 2 diggers running | 389 of 392 |  | 2026-12-23 22:58 |
-| 04 | [How every other field improves itself](streams/04-other-fields-improve/) | **Running** | second wave: readers and diggers | 363 of 379 |  | 2026-12-23 22:57 |
-| 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | **Running** | skeptics done, second reading of the report | 501 of 503 | [report](streams/05-shrinking-ai-context/report.md) | 2026-12-23 22:57 |
-| 06 | [Compression everywhere else](streams/06-compression-elsewhere/) | Waiting |  |  |  |  |
-| 07 | [Several models on one job](streams/07-several-models/) | Waiting |  |  |  |  |
-| 08 | [A strong brain directing cheap workers](streams/08-strong-brain-cheap-workers/) | **Running** | doubting | 559 of 564 | [report](streams/08-strong-brain-cheap-workers/report.md) | 2026-12-23 22:56 |
-| 09 | [Skills: choosing, loading, indexing, ordering](streams/09-skills-choosing-indexing/) | Waiting |  |  |  |  |
-| 10 | [Decision models and cheap scoring](streams/10-decision-models/) | Waiting |  |  |  |  |
-| 11 | [Psychology and sociology](streams/11-psychology-sociology/) | Waiting |  |  |  |  |
-| 12 | [Finding what normal search misses](streams/12-finding-what-search-misses/) | Waiting |  |  |  |  |
-| 13 | [Knowing whether it works, and when to stop](streams/13-does-it-work-when-to-stop/) | Waiting |  |  |  |  |
-| 14 | [Choosing the proof before the work](streams/14-proof-before-work/) | Waiting |  |  |  |  |
+| 01 | [Harnesses people have built](streams/01-harnesses/) | Done | report corrected after a second reading | 762 of 801 | [report](streams/01-harnesses/report.md) | 2026-12-24 03:52 |
+| 02 | [AI that improves itself](streams/02-self-improving-ai/) | Paused | draft report written; second reading handed out | 528 of 528 | [report](streams/02-self-improving-ai/report.md) | 2026-12-24 03:52 |
+| 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | **Running** | findings collected; report being written | 436 of 439 |  | 2026-12-24 03:52 |
+| 04 | [How every other field improves itself](streams/04-other-fields-improve/) | **Running** | findings collected; report being written | 388 of 404 |  | 2026-12-24 03:52 |
+| 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | Done | report corrected after a second reading | 501 of 503 | [report](streams/05-shrinking-ai-context/report.md) | 2026-12-24 03:52 |
+| 06 | [Compression everywhere else](streams/06-compression-elsewhere/) | Waiting | look-up job written (duet/06.md) |  |  | 2026-12-24 03:52 |
+| 07 | [Several models on one job](streams/07-several-models/) | Waiting | look-up job written (duet/07.md) |  |  | 2026-12-24 03:52 |
+| 08 | [A strong brain directing cheap workers](streams/08-strong-brain-cheap-workers/) | Paused | draft report written; second reading handed out | 559 of 564 | [report](streams/08-strong-brain-cheap-workers/report.md) | 2026-12-24 03:52 |
+| 09 | [Skills: choosing, loading, indexing, ordering](streams/09-skills-choosing-indexing/) | Waiting | look-up job written (duet/09.md) |  |  | 2026-12-24 03:52 |
+| 10 | [Decision models and cheap scoring](streams/10-decision-models/) | Waiting | look-up job written (duet/10.md) |  |  | 2026-12-24 03:52 |
+| 11 | [Psychology and sociology](streams/11-psychology-sociology/) | Waiting | look-up job written (duet/11.md) |  |  | 2026-12-24 03:52 |
+| 12 | [Finding what normal search misses](streams/12-finding-what-search-misses/) | Waiting | look-up job written (duet/12.md) |  |  | 2026-12-24 03:52 |
+| 13 | [Knowing whether it works, and when to stop](streams/13-does-it-work-when-to-stop/) | Waiting | look-up job written (duet/13.md) |  |  | 2026-12-24 03:52 |
+| 14 | [Choosing the proof before the work](streams/14-proof-before-work/) | Waiting | look-up job written (duet/14.md) |  |  | 2026-12-24 03:52 |
 | 15 | [Checking our own findings](streams/15-checking/) | Done | r1 scored and disputed findings re-checked |  |  | 2026-12-23 22:54 |
 
 ## Latest finding per topic
