@@ -6,13 +6,13 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Next**
 
-- Start step 1: two whole drafts.
+- Step 1, two whole drafts: S3, S4 still working.
 
 **For the person**
 
 - Think of three real tasks, as different from each other as possible. Don't say what they are; say only when there are three. Needed before step 6.
 
-**Sessions used:** 2 of 20 for building, 0 of 10 for the trial.
+**Sessions used:** 4 of 20 for building, 0 of 10 for the trial.
 
 ## Map
 
@@ -25,7 +25,7 @@ flowchart TD
   sA3["A3. Prepare what each session gets"]:::done
   sA4["A4. Make sure the run can start and restart"]:::done
   sA5["A5. Pick three real tasks"]:::todo
-  s1["1. Two whole drafts"]:::todo
+  s1["1. Two whole drafts"]:::now
   s2["2. Compare"]:::todo
   s3["3. Teams work on the gaps"]:::todo
   s4["4. Put it together"]:::todo
@@ -56,7 +56,7 @@ flowchart TD
 | A3. Prepare what each session gets | Coordinator | Two sets are saved in run/packets: one with only the intent and the problems, one that adds the findings and the ideas without saying whose they are | Done: Both sets are in run/packets. The blind one names no finding, idea or repository; the other says nothing about whose ideas they are |
 | A4. Make sure the run can start and restart | Coordinator | A coordinator working from this repo has started a session and received its answer, and a scheduled check has woken it once. The repo's settings block both today | Done: The coordinator started S2 and read its answer, and a scheduled wake-up reached it on 23 December. Still open: this repo's settings would block a replacement coordinator, so restarts go to the same session |
 | A5. Pick three real tasks | The person | The person says they have three. Nobody else learns what they are before step 6 | Waiting for the person |
-| 1. Two whole drafts | Two sessions, apart | Both drafts are in, each about one page and covering the whole | Not started |
+| 1. Two whole drafts | Two sessions, apart | Both drafts are in, each about one page and covering the whole | **Working** |
 | 2. Compare | Analyst, then gatekeeper | The better draft is picked, up to three gaps are named, and the gatekeeper has checked both | Not started |
 | 3. Teams work on the gaps | Up to three teams | Every gap has its answers on the board | Not started |
 | 4. Put it together | Analyst | The answers are compared and attacked, conflicts are marked, and the whole is updated | Not started |
@@ -69,6 +69,8 @@ flowchart TD
 |---|---|---|---|---|
 | S1 | A1 | coordinator | Opus | Running |
 | S2 | A2 | blind check | Haiku | In |
+| S3 | 1 | blind draft | Opus | Running |
+| S4 | 1 | ideas draft | Opus | Running |
 
 ## What keeps it on course
 
@@ -81,14 +83,14 @@ flowchart TD
 
 ## Latest changes
 
+- 2026-12-24 19:26 UTC: S4 opened: ideas draft, opus
+- 2026-12-24 19:26 UTC: S3 opened: blind draft, opus
+- 2026-12-24 19:26 UTC: Step 1 started: Two whole drafts
 - 2026-12-24 19:26 UTC: Step A4 done: The coordinator started S2 and read its answer, and a scheduled wake-up reached it on 23 December. Still open: this repo's settings would block a replacement coordinator, so restarts go to the same session
 - 2026-12-24 19:26 UTC: Step A4 started: Make sure the run can start and restart
 - 2026-12-24 19:26 UTC: Step A3 done: Both sets are in run/packets. The blind one names no finding, idea or repository; the other says nothing about whose ideas they are
 - 2026-12-24 19:26 UTC: Step A3 started: Prepare what each session gets
 - 2026-12-24 19:26 UTC: Step A1 done: 21 pages of verdicts moved to withdrawn/, summaries reworded to what was found. Two fresh readers went through all reports; lines that judged the old plan were reworded, advice that follows from a study stays
-- 2026-12-24 19:24 UTC: Step A2 done: A separate session received nothing about this project. It could look things up with its tools, so it is told not to and its log is checked
-- 2026-12-24 19:24 UTC: S2 handed in
-- 2026-12-24 19:23 UTC: S2 opened: blind check, haiku
 
 ## The research so far
 
