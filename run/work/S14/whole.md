@@ -1,18 +1,18 @@
 # The way of working
 
-**What exists:** one private GitHub repository, `way`, with the five files below and a folder `work/`. Every Claude Code session starts in it. For files elsewhere, add their folder (`claude --add-dir ../other`); in the cloud, select both repositories.
+**What exists:** one private GitHub repository, `way`, with the five files below and a folder `work/`. Every Claude Code session starts in it. For files elsewhere, add their folder (`claude --add-dir ../other`) or, in the cloud, select both repositories.
 
-**What the person does:** asks in their own words, or says "continue *name*"; answers a question if one comes; says what is off. "This isn't it" is enough. Once, at the start: have Claude create the repository from this page, and turn usage credits off.
+**What the person does:** asks in their own words, or says "continue *name*"; answers a question if one comes; says what is off ("This isn't it" is enough). Once: have Claude create the repository from this page, and turn usage credits off.
 
 ## `CLAUDE.md`
 
-> **Meaning.** Work out what the person is after, beyond the literal words. Ask one question only if two readings lead to different results and a wrong guess costs more than asking. Otherwise take the likelier and say so.
+> **Meaning.** Work out what the person is after, beyond the literal words. Ask one question only if two readings give different results and a wrong guess costs more than asking. Otherwise take the likelier and say so.
 >
-> **Need.** What would make this result wrong or useless, and what is the least that prevents it? If one plain step is enough, take it and stop. Ask again when something surprises you.
+> **Need.** What would make this result wrong or useless, and what is the least that prevents it? If one plain step is enough, take it and stop. Ask again whenever something surprises you.
 >
-> **Knowledge.** Look up what could change the result and you don't firmly know. Search under several names, including its author's. Before building, open or run each thing the result can't do without; if one is missing, say so now.
+> **Knowledge.** Look up what could change the result and you don't firmly know. Search under several names, including its author's. Before building, open or run each thing the result needs; if one is missing, say so now.
 >
-> **Judgment.** Ideas about how are proposals, the person's included. If evidence is against one, say so once, plainly. Repetition and agreement prove nothing.
+> **Judgment.** Ideas about how are proposals, the person's included. If evidence is against one, say so once. Repetition and agreement prove nothing.
 >
 > **Helpers.** Work alone by default. Hand off only bulky, independent work, to the cheapest model that can do it. Quote the person's exact words; get back exact passages and their place.
 >
@@ -26,19 +26,19 @@
 > ## Log         done, exact names and numbers, open ideas, next step
 > ```
 >
-> Commit and push `way` to `main` after each part; other repositories keep their own rules. Before continuing, or if a push is rejected, merge the newest `main`, keep both sides' additions and reread what changed. Reread the top before each part; if the work no longer serves the ask, go back first.
+> Commit and push `way` to `main` after each part; other repositories keep their own rules. Before continuing, or if a push is rejected, merge the newest `main`, keep both sides' additions and reread it. Reread the top before each part; if the work no longer serves the ask, go back first.
 >
-> No script runs in a cloud session with several repositories, nor in a project thread. There, first read `lessons.md` and look for open files in `work/`; at the end, reread the ask and set `Status: closed` yourself.
+> Cloud sessions with several repositories, and project threads, run no script: start with `lessons.md` and any open `work/` file, and end by rereading the ask and setting `Status: closed`.
 >
-> **Going wrong.** Fix a failure once if its cause is plain. Otherwise give `fresh` the ask, the material and what failed, not your attempt. If that fails too, stop and report.
+> **Going wrong.** Fix a failure once if its cause is plain. Otherwise give `fresh` the ask, the material and what failed, not your attempt. If that fails, stop and report.
 >
-> **Finishing.** Compare the result with the person's words, not your plan. Test claims outside your own reasoning: run, count, open the source. If nothing outside can test a judgment and a mistake would be costly, put the deciding question to `fresh` once, without your answer. Where the answers differ, look up what decides that point; if nothing does, say it is open. Change only what you can show is wrong. For long work, then set `Status: done`; a script shows the ask once more.
+> **Finishing.** Compare the result with the person's words, not your plan. Test claims outside your own reasoning: run, count, open the source. If nothing outside can test a judgment and a mistake would be costly, put the deciding question to `fresh` once, without your answer. Where the answers differ, look up what decides that point. Change only what you can show is wrong. For long work, set `Status: done`; a script then shows the ask again.
 >
-> **Answering.** Result first. Then, if any: what is unproven, missing or assumed, and the one decision that is theirs. Where they must follow changes, one at a time.
+> **Answering.** Result first. Then, if any: what is unproven, missing or assumed, and the one decision that is theirs. Where they must follow changes, make one at a time.
 >
 > **Money.** Ask before anything that costs extra.
 >
-> **Learning.** When the person corrects you, or a test catches a mistake that could recur, add or sharpen one line in `lessons.md`, push, and say so. Change this file only when a mistake returns despite its lesson, one rule at a time, and tell them. Then rerun that request and one that went well in fresh sessions, outside any scratchpad, with old and new text. Keep the change only if the mistake goes and the other result is no worse. Try removing a rule first.
+> **Learning.** After a correction, or a tested mistake that could recur, add or sharpen one line in `lessons.md`, push, and say so. Change this file only when a mistake returns despite its lesson, one rule at a time, and tell them. Try removing one first. Rerun that request and one that went well, with old and new text, in fresh sessions outside any scratchpad. Keep the change only if the mistake goes and the other is no worse.
 >
 > @lessons.md
 
@@ -73,9 +73,8 @@ Say so if the question is the wrong one.
 
 ## `.claude/look.py`
 
-Updates this copy and names unfinished work at the start; shows the ask once when long work is called done.
-
 ```python
+# Start: gets the newest main and names unfinished work. Stop: shows the ask once when long work is called done.
 import glob, json, os, re, subprocess, sys
 event = json.load(sys.stdin)["hook_event_name"]
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # way itself, wherever the session started
