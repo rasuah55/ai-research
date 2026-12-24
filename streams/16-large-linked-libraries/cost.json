@@ -2,18 +2,18 @@
  "parts": {
   "333b64": {
    "lead": {
-    "turns": 643,
+    "turns": 649,
     "start_tokens": 80635,
     "largest": 367008,
-    "fresh": 1360,
-    "written": 8127768,
-    "reread": 153630423,
-    "out": 1689473,
+    "fresh": 1376,
+    "written": 8157458,
+    "reread": 154780405,
+    "out": 1692832,
     "searches": 27,
-    "tool_calls": 1330,
-    "usd": 129.8131,
+    "tool_calls": 1339,
+    "usd": 130.3479,
     "model": "opus",
-    "minutes": 1852.2
+    "minutes": 1855.9
    },
    "helpers": [
     {
@@ -47,6 +47,22 @@
      "usd": 0.0153,
      "model": "haiku",
      "minutes": 4.0
+    },
+    {
+     "job": "Check three blind sessions' logs",
+     "kind": "general-purpose",
+     "turns": 1,
+     "start_tokens": 62291,
+     "largest": 62291,
+     "fresh": 2,
+     "written": 62289,
+     "reread": 0,
+     "out": 544,
+     "searches": 0,
+     "tool_calls": 3,
+     "usd": 0.0081,
+     "model": "haiku",
+     "minutes": 1.9
     },
     {
      "job": "Break the workflow",
@@ -275,12 +291,12 @@
    ]
   }
  },
- "usd_total": 142.18,
- "helpers_total": 16,
+ "usd_total": 142.73,
+ "helpers_total": 17,
  "usd_by_model": {
-  "opus": 140.89,
-  "haiku": 0.36,
+  "opus": 141.43,
+  "haiku": 0.37,
   "sonnet": 0.93
  },
- "usd_lead": 129.81
+ "usd_lead": 130.35
 }
