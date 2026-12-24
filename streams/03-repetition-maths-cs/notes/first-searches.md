@@ -1,0 +1,257 @@
+# Leftover sources from the first search round
+
+The first session on this topic (23 December 2026) was cut off after a few minutes. Its helpers had searched, but had not written anything down. These are the sources they found that the project had not used.
+
+**220 sources. Unchecked: only titles, nobody has read them for this project.** `*` means a helper had opened it.
+
+## What they searched for
+
+- AlphaDev sorting algorithm limitations critique "correct" tests exhaustive verification; other methods find same shorter
+- 2026 self-generated agent skills "add" "merge" "delete" utility-based library maintenance ablation "library size" no pru
+- Massalin 1987 "Superoptimizer: a look at the smallest program" pdf probabilistic test execution
+- arXiv 2026 prompt optimization overfits small validation set holdout reuse LLM agents self-improvement adaptive overfitt
+- Arnold Fink Grove Hind Sweeney "Adaptive optimization in the Jalapeño JVM" cost-benefit model recompilation PDF
+- Goldwasser Kalai Rothblum "Delegating computation: interactive proofs for muggles" JACM 2015 abstract "prover running ti
+- Kocsis Szepesvari "Bandit based Monte-Carlo Planning" ECML 2006 pdf
+- Knight Leveson 1986 experimental evaluation assumption of independence multiversion programming pdf 27 versions one mill
+- property-based testing empirical study 2025 mutation "property-based test" finds mutations unit test comparison Python H
+- SAT competition 2024 2025 proof checking time limit certificate checker timeout factor versus solving time LRAT cake_lpr
+- Qi Long Achour Rinard ISSTA 2015 patch plausibility "of 414" GenProg patches "only two" correct Kali people.csail.mit.ed
+- Wu "convergence properties of the EM algorithm" Theorem 1 "limit points" "stationary points" "Q(φ' φ) is continuous in b
+- Dempster Laird Rubin 1977 "Maximum likelihood from incomplete data via the EM algorithm" pdf Theorem 1 "nondecreasing on
+- METR 2026 many SWE-bench-passing PRs would not be merged into main maintainer review; OpenAI why we no longer evaluate S
+- noisy binary search information-theoretic lower bound log n / (1-H(p)) Karp Kleinberg 2007 "Noisy binary search and its
+- Kephart Chess "The vision of autonomic computing" MAPE-K monitor analyze plan execute knowledge; IBM architectural bluep
+- Newton's method fails to converge cycles example z^3-2z+2 basin of attraction arXiv Hubbard Schleicher Sutherland how to
+- Neri "Shorter and faster than Sort3AlphaDev" arXiv 2307.14503
+- Massalin superoptimizer pdf web.stanford.edu cs343 "probabilistic test" signum
+- 2025 2026 arXiv LLM counterexample feedback vs pass/fail feedback experiment verifier loop synthesis "counterexample" he
+
+## Studies (117)
+
+- *[2402.09723](https://arxiv.org/abs/2402.09723) Efficient Prompt Optimization Through the Lens of Best Arm Identification
+- *[2410.20274](https://arxiv.org/abs/2410.20274) Library Learning Doesn't: The Curious Case of the Single-Use "Library"
+- *[2412.18134](https://arxiv.org/abs/2412.18134) Learning Randomized Reductions
+- *[2504.03048](https://arxiv.org/abs/2504.03048) LLM Library Learning Fails: A LEGO-Prover Case Study
+- *[2507.22069](https://arxiv.org/abs/2507.22069) A Compute-Matched Re-Evaluation of TroVE on MATH
+- *[2508.10030](https://arxiv.org/abs/2508.10030) Inference-Aware Prompt Optimization for Aligning Black-Box Large Language Models
+- *[2601.04748](https://arxiv.org/abs/2601.04748) When Single-Agent with Skills Replace Multi-Agent Systems and When They Fail
+- *[2605.10405](https://arxiv.org/abs/2605.10405) Valid Best-Model Identification for LLM Evaluation via Low-Rank Factorization
+- *[2605.13171](https://arxiv.org/abs/2605.13171) Formal Conjectures: An Open and Evolving Benchmark for Verified Discovery in Mathematics
+- *[2605.14553](https://arxiv.org/abs/2605.14553) Efficient Multi-objective Prompt Optimization via Pure-exploration Bandits
+- *[2605.24050](https://arxiv.org/abs/2605.24050) More Skills, Worse Agents? Skill Shadowing Degrades Performance When Expanding Skill Libraries
+- *[2606.11045](https://arxiv.org/abs/2606.11045) What Fits (Into Few Tokens) Doesn't Overfit: Compression and Generalization in ML Research Agents
+- *[2610.18301](https://arxiv.org/abs/2610.18301) A dataset of formalised theorem statements from the Annals of Mathematics
+- *[2610.32322](https://arxiv.org/abs/2610.32322) Beyond Gain: Measuring Skill Internalization for Agent Skill Retirement
+- *[2612.12743](https://arxiv.org/abs/2612.12743) Succinct Certificates for Boolean Unsatisfiability: Tiny LRAT Proofs using STARKs
+- *[courses.cs.washington.edu/courses/cse501/15sp/papers/massalin.pdf](https://courses.cs.washington.edu/courses/cse501/15sp/papers/massalin.pdf)
+- *[Dempster Laird Rubin 1977](https://cs.brown.edu/courses/csci1820/spring-2022/resources/Dempster_Laird_Rubin_1977.pdf)
+- *[cs.brown.edu/people/eupfal/papers/sicomp23frpu.pdf](https://cs.brown.edu/people/eupfal/papers/SICOMP23FRPU.pdf)
+- *[cs.nyu.edu/~shasha/papers/uct.pdf](https://cs.nyu.edu/~shasha/papers/uct.pdf)
+- *[cs.toronto.edu/~fanl/papers/kali-issta2015.pdf](https://www.cs.toronto.edu/~fanl/papers/kali-issta2015.pdf)
+- *[cs.unm.edu/~eschulte/dissertation/refs/kephart2003vision](https://www.cs.unm.edu/~eschulte/dissertation/refs/kephart2003vision)
+- *[dspace.mit.edu/server/api/core/bitstreams/1331578f-65c1-4665-a0be-1bc3cdc001d5/content](https://dspace.mit.edu/server/api/core/bitstreams/1331578f-65c1-4665-a0be-1bc3cdc001d5/content)
+- *[s41586 023 06004 9](https://www.nature.com/articles/s41586-023-06004-9)
+- *[people.cs.umass.edu/~emery/classes/cmpsci691s-fall2004/papers/arnold00adaptive.pdf](https://people.cs.umass.edu/~emery/classes/cmpsci691s-fall2004/papers/arnold00adaptive.pdf)
+- *[people.csail.mit.edu/ronitt/course/s06/l2.pdf](https://people.csail.mit.edu/ronitt/COURSE/S06/l2.pdf)
+- *[people.csail.mit.edu/ronitt/course/s12/handouts/lec9.pdf](https://people.csail.mit.edu/ronitt/COURSE/S12/handouts/lec9.pdf)
+- [1806.08182](https://arxiv.org/abs/1806.08182) Instance-Optimality in the Noisy Value-and Comparison-Model --- Accept, Accept, Strong Accept: Which Papers get in?
+- [1901.06852](https://arxiv.org/abs/1901.06852) Maximum Likelihood with Bias-Corrected Calibration is Hard-To-Beat at Label Shift Adaptation
+- [2101.10058](https://arxiv.org/abs/2101.10058) The EM Perspective of Directional Mean Shift Algorithm
+- [2302.12440](https://arxiv.org/abs/2302.12440) Optimal Bounds for Noisy Sorting
+- [2306.11951](https://arxiv.org/abs/2306.11951) On the Optimal Bounds for Noisy Computing
+- [2311.00840](https://arxiv.org/abs/2311.00840) Sharp Noisy Binary Search with Monotonic Probabilities
+- [2403.07227](https://arxiv.org/abs/2403.07227) Noisy Computing of the Threshold Function
+- [2510.00322](https://arxiv.org/abs/2510.00322) Privately Estimating Black-Box Statistics
+- [2602.12430](https://arxiv.org/abs/2602.12430) Agent Skills for Large Language Models: Architecture, Acquisition, Security, and the Path Forward
+- [2603.00829](https://arxiv.org/abs/2603.00829) Constitutional Black-Box Monitoring for Scheming in LLM Agents
+- [2604.01518](https://arxiv.org/abs/2604.01518) Probe to Generate: Program Variant-Guided Test Augmentation for Repository-Level Repair Benchmarks
+- [2604.17338](https://arxiv.org/abs/2604.17338) Precise Debugging Benchmark: Is Your Model Debugging or Regenerating?
+- [2605.15229](https://arxiv.org/abs/2605.15229) PBT-Bench: Benchmarking AI Agents on Property-Based Testing
+- [2605.21318](https://arxiv.org/abs/2605.21318) TextReg: Mitigating Prompt Distributional Overfitting via Regularized Text-Space Optimization
+- [2606.14000](https://arxiv.org/abs/2606.14000) Formalizing Numerical Analysis: An Agent Pipeline and Quality Audit Beyond Kernel Acceptance
+- [2606.20158](https://arxiv.org/abs/2606.20158) N-Version Programming with Coding Agents
+- [2607.10113](https://arxiv.org/abs/2607.10113) Dynamic Agent Skills: A Lifecycle Survey and Taxonomy of Evolving Skill Libraries
+- [2608.09168](https://arxiv.org/abs/2608.09168) From Relevance to Execution Utility: Reward-Aware Dynamic Execution Gating for Skill-Based LLM Agents
+- [2608.10471](https://arxiv.org/abs/2608.10471) RLMOpt: Adaptive Prompt Optimization via Recursive Language Models
+- [2609.19814](https://arxiv.org/abs/2609.19814) Long-horizon autoformalization of a core theorem underlying MIP* = RE
+- [2609.25011](https://arxiv.org/abs/2609.25011) A Kernel-Certified Verification of the Erdős-Mollin-Walsh Conjecture below $10^{14}$
+- [2611.30207](https://arxiv.org/abs/2611.30207) What Makes Good Data for Training Coding Agents? A Systematic Study on SWE-Gym
+- [2612.10780](https://arxiv.org/abs/2612.10780) Course chapter on the EM algorithm and variance components for graduate students in biostatistics
+- [(PDF) Designing programs that check their work](https://www.academia.edu/100191575/Designing_programs_that_check_their_work?uc-sb-sw=6714793)
+- [Faster sorting algorithms discovered using deep reinforcement learning](https://www.academia.edu/103981315/Faster_sorting_algorithms_discovered_using_deep_reinforcement_learning)
+- [arxiv.org/abs/quant-ph/0703231](https://www.arxiv.org/abs/quant-ph/0703231)
+- [Missing values: sparse inverse covariance estimation and an extension to sparse regression](https://arxiv.org/pdf/0903.5463)
+- [arxiv.org/pdf/1202.3704](https://www.arxiv.org/pdf/1202.3704)
+- [On Convergence Properties of the Monte Carlo EM Algorithm](https://arxiv.org/pdf/1206.4768)
+- [Imitation Learning with a Value-Based Prior](https://arxiv.org/pdf/1206.5290)
+- [Noise Benefits in Expectation-Maximization Algorithms](https://arxiv.org/pdf/1411.6622)
+- [Probabilistic Constraint Logic Programming. Formal Foundations of Quantitative and Statistical Inference in Constraint-Based Natural Languag](https://arxiv.org/pdf/cs/0008036)
+- [a7 huebscher autonomicSysSurvey](https://cs.colostate.edu/~france/CS614/Readings/Readings2008/AdaptiveSoftware/a7-huebscher-autonomicSysSurvey.pdf)
+- [cs.cornell.edu/courses/cs6120/2020fa/blog/super-optimization](https://www.cs.cornell.edu/courses/cs6120/2020fa/blog/super-optimization)
+- [The CS 6120 Course Blog](https://www.cs.cornell.edu/courses/cs6120/2022sp/blog/superoptimizer)
+- [cs.unm.edu/~eschulte/dissertation/refs/knight1986experimental](https://www.cs.unm.edu/~eschulte/dissertation/refs/knight1986experimental)
+- [Bandit Based Monte-Carlo Planning](https://cs.utexas.edu/~shivaram/readings/b2hd-KocsisSzepesvari2006.html)
+- [cs.washington.edu/homes/leveson/critics.pdf](https://www.cs.washington.edu/homes/leveson/critics.pdf)
+- [An Empirical Evaluation of Property-Based Testing in Python](https://cseweb.ucsd.edu/~mcoblenz/assets/pdf/OOPSLA_2025_PBT.pdf)
+- [73120378 8486 6bd4 e053 0100007fdf3b](https://dash.harvard.edu/entities/publication/73120378-8486-6bd4-e053-0100007fdf3b)
+- [Designing programs that check their work](https://dl.acm.org/doi/10.1145/200836.200880)
+- [An Empirical Evaluation of Property-Based Testing in Python](https://dl.acm.org/doi/10.1145/3764068)
+- [An Empirical Evaluation of Property-Based Testing in Python](https://dl.acm.org/doi/pdf/10.1145/3764068)
+- [dspace.mit.edu/bitstream/handle/1721.1/101586/940974634-mit.pdf](https://dspace.mit.edu/bitstream/handle/1721.1/101586/940974634-MIT.pdf?sequence=1)
+- [dspace.mit.edu/entities/publication/01253c8e-08df-4204-bcf0-78d3e8e698c3](https://dspace.mit.edu/entities/publication/01253c8e-08df-4204-bcf0-78d3e8e698c3)
+- [An analysis of patch plausibility and correctness for generate-and-validate patch generation systems](https://dspace.mit.edu/entities/publication/12f1693d-a038-4179-bbe8-5821447e81f4)
+- [Delegating computation reliably : paradigms and constructions](https://dspace.mit.edu/entities/publication/8f09c31a-5600-4c0a-bfe2-b157cbe6d1f5)
+- [MIT Libraries logoDSpace@MIT](https://dspace.mit.edu/handle/1721.1/101586)
+- [MIT Libraries logoDSpace@MIT](https://dspace.mit.edu/handle/1721.1/54637)
+- [MIT Libraries logoDSpace@MIT](https://dspace.mit.edu/handle/1721.1/93255)
+- [Show simple item record](https://dspace.mit.edu/handle/1721.1/97089?show=full)
+- [MIT Libraries logoDSpace@MIT](https://dspace.mit.edu/handle/1721.1/97130)
+- [dx.doi.org/10.1007/11871842_29](https://dx.doi.org/10.1007/11871842_29)
+- [A (de)constructive approach to program checking](https://dx.doi.org/10.1145/1374376.1374399)
+- [Qi issta15 patch](https://issta2015.cs.uoregon.edu/slides/Qi-issta15-patch.pdf)
+- [An Experimental Evaluation of the Assumption of Independence in Multi-Version Programming](https://libraopen.lib.virginia.edu/public_view/jd472w463)
+- [s10009 022 00690 y](https://link.springer.com/10.1007/s10009-022-00690-y)
+- [Checking the correctness of memories](https://link.springer.com/article/10.1007/BF01185212)
+- [Property-based testing in Python: empirical insights](https://link.springer.com/article/10.1007/s10664-026-10953-w)
+- [link.springer.com/chapter/10.1007/3-540-54967-6_57](https://link.springer.com/chapter/10.1007/3-540-54967-6_57)
+- [Program result checking: A new approach to making programs more reliable](https://link.springer.com/chapter/10.1007/3-540-56939-1_57)
+- [link.springer.com/chapter/10.1007/978-3-031-63498-7_26](https://link.springer.com/chapter/10.1007/978-3-031-63498-7_26)
+- [s10817 019 09525 z](https://link.springer.com/doi/10.1007/s10817-019-09525-z)
+- [math.mit.edu/~rmd/46512/em.pdf](https://math.mit.edu/~rmd/46512/em.pdf)
+- [41586 2023 6004 MOESM1 ESM](https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41586-023-06004-9/MediaObjects/41586_2023_6004_MOESM1_ESM.pdf)
+- [Faults in our Formal Benchmarks](https://neurips.cc/virtual/2025/131088)
+- [openreview.net/pdf/523956e18fe485d6850e9d34580b52f75dc052b0.pdf](https://openreview.net/pdf/523956e18fe485d6850e9d34580b52f75dc052b0.pdf)
+- [pdf.arxiv.org/pdf/1104.1923](https://pdf.arxiv.org/pdf/1104.1923)
+- [Petar Maymounkov – 6.895 Randomness and Computation with Prof. Ronitt Rubinfeld, Spring 2006](https://pdos.csail.mit.edu/~petar/courses/rubinfeld06randomness)
+- [Algorithms and Complexity Seminar](https://people.csail.mit.edu/ningxie/algcomp/guy-abs.html)
+- [people.csail.mit.edu/ronitt/course/f24/handouts/lec20sp24lintest.pdf](https://people.csail.mit.edu/ronitt/COURSE/F24/Handouts/lec20sp24lintest.pdf)
+- [6.895 Randomness and Computation](https://people.csail.mit.edu/ronitt/COURSE/S06/)
+- [6.842 Randomness and Computation](https://people.csail.mit.edu/ronitt/COURSE/S12/index.html)
+- [6.842 Randomness and Computation (Spring 2020)](https://people.csail.mit.edu/ronitt/COURSE/S20/)
+- [6.842 Randomness and Computation (Spring 2020)](https://people.csail.mit.edu/ronitt/COURSE/S20/index.html)
+- [6.842 Randomness and Computation (Spring 2022)](https://people.csail.mit.edu/ronitt/COURSE/S22/index.html)
+- [preview.aclanthology.org/ingest-eacl/2026.eacl-long.163.pdf](https://preview.aclanthology.org/ingest-eacl/2026.eacl-long.163.pdf)
+- [projecteuclid.org/ebooks/institute-of-mathematical-statistics-collections/advances-in-mode](https://projecteuclid.org/ebooks/institute-of-mathematical-statistics-collections/Advances-in-Modern-Statistical-Theory-and-Applications--A-Festschrift/chapter/On-Convergence-Properties-of-the-Monte-Carlo-EM-Algorithm/10.1214/12-IMSCOLL1003.pdf)
+- [projecteuclid.org/journals/statistical-science/volume-25/issue-4/the-em-algorithm-in-genet](https://projecteuclid.org/journals/statistical-science/volume-25/issue-4/The-EM-Algorithm-in-Genetics-Genomics-and-Public-Health/10.1214/08-STS270.pdf)
+- [publikationen.bibliothek.kit.edu/1000174641/154897329](https://publikationen.bibliothek.kit.edu/1000174641/154897329)
+- [rd.springer.com/chapter/10.1007/978-3-319-63046-5_15](https://rd.springer.com/chapter/10.1007/978-3-319-63046-5_15)
+- [Designing Programs that Check Their Work.](https://www.researchgate.net/publication/220432498_Designing_Programs_that_Check_Their_Work)
+- [satres.kikit.kit.edu/papers/2024-mallob.pdf](https://satres.kikit.kit.edu/papers/2024-mallob.pdf)
+- [scholarship.libraries.rutgers.edu/esploro/outputs/technicaldocumentation/an-empirical-stud](https://scholarship.libraries.rutgers.edu/esploro/outputs/technicalDocumentation/An-Empirical-Study-of-Selective-Optimization/991031549965804646)
+- [PDF  Designing programs that check their work](https://www.semanticscholar.org/paper/Designing-programs-that-check-their-work-Blum-Kannan/d36d9fb353c3a48b7cfd258e1485936fbb511389)
+- [PDF  Property-Based Testing in Practice](https://www.semanticscholar.org/paper/Property-Based-Testing-in-Practice-Goldstein-Cutler/0daf18098ef645f77b8db3d68e9b4e07fa797d58)
+- [sites.cs.ucsb.edu/~ckrintz/papers/spe-bglazy.pdf](https://sites.cs.ucsb.edu/~ckrintz/papers/spe-bglazy.pdf)
+- [springerprofessional.de/doi/10.1145/353171.353175](https://www.springerprofessional.de/doi/10.1145/353171.353175)
+- [statistics.fas.harvard.edu/file_url/1122](https://statistics.fas.harvard.edu/file_url/1122)
+- [www2.cs.arizona.edu/~collberg/teaching/553/2011/resources/jay-handout.pdf](https://www2.cs.arizona.edu/~collberg/Teaching/553/2011/Resources/jay-handout.pdf)
+- [www2.cs.arizona.edu/~collberg/teaching/553/2011/resources/jay-slides.pdf](https://www2.cs.arizona.edu/~collberg/Teaching/553/2011/Resources/jay-slides.pdf)
+
+## Pages by makers and official bodies (15)
+
+- [June 7, 2023 Science](https://deepmind.google/blog/alphadev-discovers-faster-sorting-algorithms/)
+- [GitHub - aarcee17/misformal-bench · GitHub](https://github.com/aarcee17/misformal-bench)
+- [Ongoing AI Audit Tracker · Issue #8013 · google-deepmind/formal-conjectures · GitHub](https://github.com/google-deepmind/formal-conjectures/issues/8013)
+- [GitHub - Harsh23Kashyap/pbt-within-mutation-reanalysis: Interactive research study with supplied evidence and explicit limitations · GitHub](https://github.com/Harsh23Kashyap/pbt-within-mutation-reanalysis)
+- [github.com/satcompetition/2024](https://github.com/satcompetition/2024)
+- [2603/2603.00520.md · huggingchat/papers-content](https://huggingface.co/buckets/huggingchat/papers-content/tree/2603/2603.00520.md)
+- [Delegating computation: interactive proofs for muggles](https://www.microsoft.com/en-us/research/?p=161892)
+- [Delegating Computation: Interactive Proofs for Muggles](https://www.microsoft.com/en-us/research/publication/delegating-computation-interactive-proofs-muggles)
+- [ntrs.nasa.gov/api/citations/19870002808/downloads/19870002808.pdf](https://ntrs.nasa.gov/api/citations/19870002808/downloads/19870002808.pdf)
+- [ntrs.nasa.gov/api/citations/19870017765/downloads/19870017765.pdf](https://ntrs.nasa.gov/api/citations/19870017765/downloads/19870017765.pdf)
+- [par.nsf.gov//servlets/purl/10612697](https://par.nsf.gov//servlets/purl/10612697)
+- [par.nsf.gov//servlets/purl/10620554](https://par.nsf.gov//servlets/purl/10620554)
+- [par.nsf.gov/servlets/purl/10548538](https://par.nsf.gov/servlets/purl/10548538)
+- [patents.google.com/patent/us6971091](https://patents.google.com/patent/US6971091)
+- [MIT Technology Review Subscribe](https://www.technologyreview.com/2023/06/07/1074184/google-deepmind-game-ai-alphadev-algorithm-code-faster/amp/)
+
+## Other pages (88)
+
+- *[computer-go.info/resources/bandit.html](https://computer-go.info/resources/bandit.html)
+- *[dominoweb.draco.res.ibm.com/reports/rc23143.pdf](https://dominoweb.draco.res.ibm.com/reports/rc23143.pdf)
+- *[dominoweb.draco.res.ibm.com/reports/rc23692.pdf](https://dominoweb.draco.res.ibm.com/reports/rc23692.pdf)
+- *[Electronic Colloquium on Computational Complexity, Report No. 108 (2017)](https://eccc.weizmann.ac.il/report/2017/108/download)
+- *[On the Convergence Properties of the EM Algorithm Author(s): C. F. Jeff Wu](http://www.haowulab.org/teaching/statcomp/papers/EM_converge.pdf)
+- *[kth.se/social/files/564df871f2765419e306178d/knightleveson.pdf](https://www.kth.se/social/files/564df871f2765419e306178d/KnightLeveson.pdf)
+- *[m-fleury.github.io/ox-hugo/polittfleurybiere-sat2023.pdf](https://m-fleury.github.io/ox-hugo/PolittFleuryBiere-SAT2023.pdf)
+- *[math.pku.edu.cn/teachers/xirb/courses/qr2013/readingforfinal/mcmc/dempsterlairdandrubin197](https://www.math.pku.edu.cn/teachers/xirb/Courses/QR2013/ReadingForFinal/MCMC/dempsterlairdandrubin1977.pdf)
+- *[The GRAT Tool Chain](https://www21.in.tum.de/~lammich/pub/sat2017.pdf)
+- [mankowitz et al nature2023](https://ai.dmi.unibas.ch/research/reading_group/mankowitz-et-al-nature2023.pdf)
+- [AI Coding Patches That Pass SWE-bench but Remain Wrong: How to Investigate Test Coverage - AI Tech Model](https://aitechmodel.com/ai-coding-patches-that-pass-swe-bench-but-remain-wrong-how-to-investigate-test-coverage/)
+- [Lean Expert: 38 of OpenAI's ~290 Lean Theorem Files Don't State the Main Theorem](https://aiweekly.co/editors-blog/found-first-lean-expert-38-of-openai-s-290-lean-theorem-files-don-t-state-the)
+- [alignmentforum.org/w/tiling-agents](https://www.alignmentforum.org/w/tiling-agents)
+- [Are \"Solved Issues\" in SWE-bench Really Solved Correctly? An Empirical Study](https://www.alphaxiv.org/abs/2503.15223)
+- [On the Limits of Self-Improving in Large Language Models: The Singularity Is Not Near Without Symbolic Model Synthesis](https://www.alphaxiv.org/abs/2601.05280v2)
+- [What Fits (Into Few Tokens) Doesn't Overfit: Compression and Generalization in ML Research Agents](https://www.alphaxiv.org/abs/2606.11045)
+- [Single-Agent LLMs Outperform Multi-Agent Systems on Multi-Hop Reasoning Under Equal Thinking Token Budgets](https://www.alphaxiv.org/audio/2604.02460v1)
+- [analyticsindiamag.com/alphadev-isnt-as-big-as-it-seems](https://analyticsindiamag.com/alphadev-isnt-as-big-as-it-seems/)
+- [Jeffrey O. Kephart, David M. Chess](https://apice.unibo.it/xwiki/bin/view/Publication/AutonomiccomputingComputer36)
+- [apps.dtic.mil/sti/pdfs/ada295618.pdf](https://apps.dtic.mil/sti/pdfs/ADA295618.pdf)
+- [Computing with noisy information](https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_journals_919629703)
+- [Adaptive optimization in the Jalapeño JVM](https://cir.nii.ac.jp/crid/1361137045643073664?lang=en)
+- [research article review](https://core.ac.uk/display/48288907)
+- [computing with noisy information](https://cris.biu.ac.il/en/publications/computing-with-noisy-information/)
+- [computing with unreliable information](https://cris.biu.ac.il/en/publications/computing-with-unreliable-information/)
+- [cris.biu.ac.il/en/publications/computing-with-unreliable-information/fingerprints](https://cris.biu.ac.il/en/publications/computing-with-unreliable-information/fingerprints/)
+- [cse.iitm.ac.in/~krishna/courses/2022/odd-cs6013/massalincanews87.pdf](https://www.cse.iitm.ac.in/~krishna/courses/2022/odd-cs6013/MassalinCANews87.pdf)
+- [dblp.org/rec/conf/ecml/kocsiss06](https://dblp.org/rec/conf/ecml/KocsisS06)
+- [dblp: Manuel Blum 0001](https://dblp.uni-trier.de/pers/b/Blum_0001:Manuel.html)
+- [dblp1.uni-trier.de/rec/conf/stoc/feigepru90.html](https://dblp1.uni-trier.de/rec/conf/stoc/FeigePRU90.html)
+- [Shorter and faster than Sort3AlphaDev](https://deepai.org/publication/shorter-and-faster-than-sort3alphadev)
+- [AI Builds Better Sorting Algorithms AlphaDev, a new system for high-speed sorting of lists and numbers](https://www.deeplearning.ai/the-batch/alphadev-a-new-system-for-high-speed-algorithmic-sorting-of-lists-and-numbers)
+- [dominoweb.draco.res.ibm.com/reports/rc23767.pdf](https://dominoweb.draco.res.ibm.com/reports/rc23767.pdf)
+- [# Sharp Noisy Binary Search with Monotonic Probabilities](https://drops.dagstuhl.de/storage/00lipics/lipics-vol297-icalp2024/LIPIcs.ICALP.2024.75/LIPIcs.ICALP.2024.75.pdf)
+- [drops.dagstuhl.de/storage/00lipics/lipics-vol377-sat2026/lipics.sat.2026.40/lipics.sat.202](https://drops.dagstuhl.de/storage/00lipics/lipics-vol377-sat2026/LIPIcs.SAT.2026.40/LIPIcs.SAT.2026.40.pdf)
+- [eccc.weizmann.ac.il/report/2017/108](https://eccc.weizmann.ac.il/report/2017/108/)
+- [en.wikipedia.org/wiki/adaptive_optimization](https://en.wikipedia.org/wiki/Adaptive_optimization)
+- [en.wikipedia.org/wiki/alexia_massalin](https://en.wikipedia.org/wiki/Alexia_Massalin)
+- [en.wikipedia.org/wiki/alphadev](https://en.wikipedia.org/wiki/AlphaDev)
+- [en.wikipedia.org/wiki/autonomic_computing](https://en.wikipedia.org/wiki/Autonomic_computing)
+- [en.wikipedia.org/wiki/superoptimization](https://en.wikipedia.org/wiki/Superoptimization)
+- [Bandit based Monte-Carlo planning](https://eprints.sztaki.hu/4634/)
+- [gwern.net/doc/statistics/order/comparison/2007-karp.pdf](https://www.Gwern.net/doc/statistics/order/comparison/2007-karp.pdf)
+- [Empirical Software Engineering (2027) 32:30](https://homepages.dcc.ufmg.br/~mtov/pub/2027-esem-pbt-python.pdf)
+- [intelligence.org:443/files/vingeanreflection.pdf](https://intelligence.org:443/files/VingeanReflection.pdf)
+- [jiajunma.github.io/ai4math-hub/papers/kevin-buzzard-xena](https://jiajunma.github.io/ai4math-hub/papers/kevin-buzzard-xena/)
+- [Handout Interactive Proofs for Muggles](https://kam.mff.cuni.cz/~dsemweb/2425/Handout___Interactive_Proofs_for_Muggles.pdf)
+- [Zulip Chat Archive](https://leanprover-community.github.io/archive/stream/113488-general/topic/XenaProject.20blog.20posts.html)
+- [Zulip Chat Archive](https://leanprover-community.github.io/archive/stream/113489-new-members/topic/Budden's.20claims.20about.20Navier.20Stokes.html)
+- [walkthrough of the tiling agents for](https://www.lesswrong.com/lw/jca/walkthrough_of_the_tiling_agents_for)
+- [vingean reflection reliable reasoning for self improving](https://www.lesswrong.com/posts/iWwaJ5wPGLZJWjPAL/vingean-reflection-reliable-reasoning-for-self-improving)
+- [lesswrong.com/posts/qgrx3qk3qxqyk9d4c](https://lesswrong.com/posts/QGrX3qK3qxQYK9D4C)
+- [walkthrough of the tiling agents for self modifying ai paper](https://www.lesswrong.com/posts/QGrX3qK3qxQYK9D4C/walkthrough-of-the-tiling-agents-for-self-modifying-ai-paper)
+- [lesswrong.com/tag/tiling-agents](https://www.lesswrong.com/tag/tiling-agents)
+- [lesswrong.com/w/tiling-agents](https://www.lesswrong.com/w/tiling-agents?lens=main)
+- [ai math audit lean proofs translation gap](https://magica.com/news/ai-math-audit-lean-proofs-translation-gap)
+- [manuscript.isc.ac/inventory/49/1298039.htm](https://manuscript.isc.ac/Inventory/49/1298039.htm)
+- [Bandit Based Monte-Carlo Planning](https://mlanthology.org/ecmlpkdd/2006/kocsis2006ecml-bandit)
+- [nLab Xena project](https://ncatlab.org/nlab/show/Xena)
+- [netlab.tkk.fi/opetus/s384030/k06/papers/anarchitectureapproachtoautonomiccomputing.pdf](https://www.netlab.tkk.fi/opetus/s384030/k06/papers/AnArchitectureApproachToAutonomicComputing.pdf)
+- [Faults in our Formal Benchmarks](https://nips.cc/virtual/2025/131088)
+- [🥇Top AI Papers of the Week - AI Newsletter](https://nlp.elvissaravia.com/p/top-ai-papers-of-the-week-831)
+- [Bandit Based Monte-Carlo Planning](https://papersdb.cs.ualberta.ca/~papersdb/view_publication.php?pub_id=633)
+- [Single-Agent LLMs Outperform Multi-Agent Systems on Multi-Hop Reasoning Under Equal Thinking Token Budgets · Pith](https://pith.science/paper/2604.02460)
+- [preprints.org/frontend/manuscript/ccd36f0838ac6915231258a96005f2cf/download_pub](https://www.preprints.org/frontend/manuscript/ccd36f0838ac6915231258a96005f2cf/download_pub)
+- [Limits of Self-Correction in LLMs: Prompting Moves the Threshold, Information Moves Discrimination v6](https://www.preprints.org/manuscript/202601.0892)
+- [Property-Based Testing in Practice using Hypothesis](https://repository.tudelft.nl/file/File_84416076-5f45-4d7d-bbb3-8a216cc878c7?preview=1)
+- [research.chalmers.se/publication/531575/file/531575_fulltext.pdf](https://research.chalmers.se/publication/531575/file/531575_Fulltext.pdf)
+- [an architectural approach to autonomic computing](https://research.ibm.com/publications/an-architectural-approach-to-autonomic-computing)
+- [Fast and Verified UNSAT Certificate Checking](https://research.utwente.nl/en/publications/fast-andverified-unsat-certificate-checking/)
+- [researchr.org/publication/kocsiss06](https://researchr.org/publication/KocsisS06)
+- [On the Limits of Self-Improving in LLMs and](https://s-rsa.com/index.php/agi/article/download/17159/11913/73435)
+- [sardes.inrialpes.fr/_bouchena/teaching/acs/lectures/3-autonomiccomputing.pdf](https://sardes.inrialpes.fr/_bouchena/teaching/ACS/lectures/3-AutonomicComputing.pdf)
+- [satcompetition.github.io/2023/downloads/proposals/drat_dpr.pdf](https://satcompetition.github.io/2023/downloads/proposals/drat_dpr.pdf)
+- [satcompetition.github.io/2024/downloads/checkers/cakelpr.pdf](https://satcompetition.github.io/2024/downloads/checkers/cakelpr.pdf)
+- [satcompetition.github.io/2024/downloads/checkers/grat.pdf](https://satcompetition.github.io/2024/downloads/checkers/grat.pdf)
+- [Formal Conjectures: An Open and Evolving Benchmark For Verified Discovery in Mathematics](https://www.scribd.com/document/1039327938/2605-13171v1)
+- [search.isc.ac/inventory/49/1298039.htm](https://search.isc.ac/inventory/49/1298039.htm)
+- [Are “Solved Issues” in SWE-bench Really Solved Correctly? An Empirical Study](https://software-lab.org/publications/icse2026_SWE-bench-correctness.pdf)
+- [stats.birs.ca/workshops/2024/24w5280/files/nadim%20ghaddar/ghaddar_noisycomputing.pdf](https://stats.birs.ca/workshops/2024/24w5280/files/Nadim%20Ghaddar/Ghaddar_NoisyComputing.pdf)
+- [The Sequence Radar #559 : Two Remarkable Papers This Week: Self-Improving Agents and the Limits of LLM Memorization](https://thesequence.substack.com/p/the-sequence-radar-559-two-remarkable)
+- [scispace - formally typeset](https://typeset.io/papers/superoptimizer-a-look-at-the-smallest-program-zctqmggrd3)
+- [10.1007%2F978 3 319 66263 3 29](https://unpaywall.org/10.1007%2F978-3-319-66263-3_29)
+- [wikipedia.org/wiki/autonomic_computing](https://Www.wikipedia.org/wiki/Autonomic_computing)
+- [wikipedia.org/wiki/superoptimizer](https://www.wikipedia.org/wiki/Superoptimizer)
+- [www21.in.tum.de/%7elammich/grat/document.pdf](https://www21.in.tum.de/%7elammich/grat/document.pdf)
+- [www21.in.tum.de/~lammich/grat](https://www21.in.tum.de/~lammich/grat)
+- [www21.in.tum.de/~lammich/isabelle_llvm_par/ijcar2024.pdf](https://www21.in.tum.de/~lammich/isabelle_llvm_par/IJCAR2024.pdf)

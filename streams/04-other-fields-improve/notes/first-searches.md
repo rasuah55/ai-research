@@ -1,0 +1,198 @@
+# Leftover sources from the first search round
+
+The first session on this topic (23 December 2026) was cut off after a few minutes. Its helpers had searched, but had not written anything down. These are the sources they found that the project had not used.
+
+**159 sources. Unchecked: only titles, nobody has read them for this project.** `*` means a helper had opened it.
+
+## What they searched for
+
+- GAO-02-195 NASA better mechanisms needed for sharing lessons learned survey LLIS percent of program managers
+- NASA OIG IG-12-012 Review of NASA's Lessons Learned Information System 2012 usage cost
+- Weber Aha Becerra-Fernandez "Intelligent lessons learned systems" active delivery experiment evacuation planning results
+- SCORE program 2026 Nature replicability social and behavioural sciences results
+- GAO FEMA after-action reports corrective actions not tracked 2020 percent completed
+- Pollock 2013 "so-called lessons learned from public inquiries" review of 32 inquiries same lessons repeated JESIP
+- Whitworth 1840 paper "plane metallic surfaces" three plates method full text "two surfaces" concave convex
+- Top Gun Navy Fighter Weapons School kill ratio 2.4 to 12.5 analysis myth confounders Ault report air combat training eff
+- Sterman 1989 misperceptions of feedback beer game average cost ten times optimal supply line pdf
+- Bristow Tharayil Alleyne survey of iterative learning control pdf monotonic convergence Q-filter
+- Desborough Miller 2002 increasing customer value of industrial control performance monitoring only one third of controll
+- Kluger DeNisi 1996 feedback interventions meta-analysis pdf "607 effect sizes" "23,663 observations" one third decreased
+- Dutton and Thomas 1984 progress ratios 108 firms distribution "progress functions" mode 81-82% range 55% to 108% Argote
+- Peter Thompson "How Much Did the Liberty Shipbuilders Learn? New Evidence for an Old Case Study" capital investment qual
+- Sinclair Klepper Cohen 2000 "What's experience got to do with it" sources of cost reduction specialty chemicals R&D not
+- Bachant McDermott "R1 revisited: four years in the trenches" XCON rules changed each year
+- Soloway Bachant Jensen 1987 "Assessing the maintainability of XCON-in-RIME" coping with problems of a very large rule-ba
+- Evans Hocken Estler 1996 self-calibration reversal redundancy error separation absolute testing CIRP Annals pdf NIST
+- NTSB safety recommendations acceptance rate percent "acceptable response" since 1967 Most Wanted List closed
+- CAST Commercial Aviation Safety Team 83 percent reduction fatality risk 1998-2008 evaluation independent GAO
+- GAO Center for Army Lessons Learned report 1995 lessons not applied repeated mistakes National Training Center NSIAD-95-
+- percentage of public inquiry recommendations implemented study Grenfell "recommendations" not implemented share audit in
+
+## Studies (54)
+
+- *[brookings.edu/wp-content/uploads/1995/01/1995_bpeamicro_jovanovic.pdf](https://www.brookings.edu/wp-content/uploads/1995/01/1995_bpeamicro_jovanovic.pdf)
+- *[SWP 1933 18213539](https://dspace.mit.edu/bitstream/handle/1721.1/2184/SWP-1933-18213539.pdf?sequence=1)
+- *[pmc.ncbi.nlm.nih.gov/articles/pmc2867500](https://pmc.ncbi.nlm.nih.gov/articles/PMC2867500)
+- *[skoge.folk.ntnu.no/prost/proceedings/cpc6-jan2002/desborough.pdf](https://skoge.folk.ntnu.no/prost/proceedings/cpc6-jan2002/desborough.pdf)
+- [1902.00611](https://arxiv.org/abs/1902.00611) Path Tracking of Highly Dynamic Autonomous Vehicle Trajectories via Iterative Learning Control
+- [2002.00662](https://arxiv.org/abs/2002.00662) Overcoming Output Constraints in Iterative Learning Control Systems by Reference Adaptation
+- [Control System Performance Monitoring](https://www.academia.edu/109810438/Control_System_Performance_Monitoring)
+- [An Intelligent Lessons Learned Process](https://www.academia.edu/111441052/An_Intelligent_Lessons_Learned_Process)
+- [An Intelligent Lessons Learned Process](https://www.academia.edu/27185532/An_Intelligent_Lessons_Learned_Process)
+- [Control system performance monitoring new developments and practical issues](https://www.academia.edu/64648531/Control_system_performance_monitoring_new_developments_and_practical_issues)
+- [Categorizing Intelligent Lessons Learned Systems 1](https://www.academia.edu/70847569/Categorizing_Intelligent_Lessons_Learned_Systems_1)
+- [An Intelligent Lessons Learned Process](https://www.academia.edu/74099231/An_Intelligent_Lessons_Learned_Process)
+- [archives.albany.edu/concern/daos/vd66wh16m](https://archives.albany.edu/concern/daos/vd66wh16m?locale=fr)
+- [Sterman, John D., \"Misperceptions of Feedback in Dynamic Decision Making\", 1989](https://archives.albany.edu/description/catalog/ua435aspace_97c6c371d898d8ae73f9335a37b14058)
+- [archives.albany.edu/downloads/8k71p1484](https://archives.albany.edu/downloads/8k71p1484?locale=de)
+- [archives.albany.edu/downloads/rv043b72v](https://archives.albany.edu/downloads/rv043b72v?locale=it)
+- [1995 bpeamicro jovanovic](https://www.brookings.edu/~/media/projects/bpea/1995-micro/1995_bpeamicro_jovanovic.pdf)
+- [cambridge.org/core/journals/business-history-review/article/history-of-progress-functions-](https://www.cambridge.org/core/journals/business-history-review/article/history-of-progress-functions-as-a-managerial-technology/9EA70F0D79F564CA459E8A0605BB76D8)
+- [cmu.edu/dietrich/sds/ddmlab/papers/fuandgonzalezcogsci2006.pdf](https://www.cmu.edu/dietrich/sds/ddmlab/papers/FuandGonzalezCogSci2006.pdf)
+- [cmu.edu/dietrich/sds/ddmlab/papers/martingonzalezlebiere2004.pdf](https://www.cmu.edu/dietrich/sds/ddmlab/papers/MartinGonzalezLebiere2004.pdf)
+- [NASA: Better Mechanisms Needed for Sharing Lessons Learned](https://digital.library.unt.edu/ark:/67531/metadc292876/)
+- [survey of iterative learning control a learning based method for](https://experts.illinois.edu/en/publications/survey-of-iterative-learning-control-a-learning-based-method-for-/)
+- [Economics Faculty Database](https://fds.duke.edu/db/aas/Economics/faculty/wesley.cohen/publications/266228)
+- [folk.ntnu.no/skoge/prost/proceedings/ifac2002/data/content/02346/2346.pdf](https://folk.ntnu.no/skoge/prost/proceedings/ifac2002/data/content/02346/2346.pdf)
+- [IoCT2 SS Shah 1](https://www.ieeecss.org/sites/ieeecss/files/2019-06/IoCT2-SS-Shah-1.pdf)
+- [libcat.library.tamu.edu/record/in00001785422](https://libcat.library.tamu.edu/Record/in00001785422)
+- [libcat.library.tamu.edu/record/in00001785422/description](https://libcat.library.tamu.edu/Record/in00001785422/Description)
+- [link.springer.com/10.1007/978-3-030-44184-5_246](https://link.springer.com/10.1007/978-3-030-44184-5_246)
+- [s41293 023 00238 x](https://link.springer.com/10.1057/s41293-023-00238-x)
+- [s11077 019 09348 0](https://link.springer.com/article/10.1007/s11077-019-09348-0)
+- [Does Control Quality Matter?](https://link.springer.com/chapter/10.1007/978-3-030-23593-2_1)
+- [Misperceptions of Feedback in Dynamic Decision Making](https://link.springer.com/chapter/10.1007/978-3-642-74946-9_3)
+- [s11077 019 09348 0](https://link.springer.com/content/pdf/10.1007/s11077-019-09348-0.pdf)
+- [News   Feb. 10, 2020](https://ndupress.ndu.edu/Media/News/News-Article-View/Article/2076617/adapting-to-disruption-aerial-combat-over-north-vietnam/)
+- [pmc.ncbi.nlm.nih.gov/articles/pmc1124388](https://pmc.ncbi.nlm.nih.gov/articles/PMC1124388/?)
+- [What's Experience Got to Do With It? Sources of Cost Reduction in a Large Specialty Chemicals Producer](https://pubsonline.informs.org/doi/fpi/10.1287/mnsc.46.1.28.15133)
+- [What's Experience Got to Do With It? Sources of Cost Reduction in a Large Specialty Chemicals Producer](https://pubsonline.informs.org/doi/references/10.1287/mnsc.46.1.28.15133)
+- [researchdiscovery.drexel.edu/esploro/outputs/bookchapter/active-delivery-for-lessons-learn](https://researchdiscovery.drexel.edu/esploro/outputs/bookChapter/Active-Delivery-for-Lessons-Learned-Systems/991019238533004721)
+- [researchdiscovery.drexel.edu/esploro/outputs/bookchapter/an-intelligent-lessons-learned-pr](https://researchdiscovery.drexel.edu/esploro/outputs/bookChapter/An-Intelligent-Lessons-Learned-Process/991019238636504721)
+- [resolve.cambridge.org/core/journals/business-history-review/article/abs/history-of-progres](https://resolve.cambridge.org/core/journals/business-history-review/article/abs/history-of-progress-functions-as-a-managerial-technology/9EA70F0D79F564CA459E8A0605BB76D8)
+- [scholars.duke.edu/publication/765894](https://scholars.duke.edu/publication/765894)
+- [Monotonic Convergence of Iterative Learning Control for Uncertain Systems using a Time-Varying Filter](https://scholarsmine.mst.edu/faculty_work/1939)
+- [A Survey of Iterative Learning Control: A Learning-Based Method for High-Performance Tracking Control](https://scholarsmine.mst.edu/mec_aereng_facwork/1328)
+- [Monotonic Convergence of Iterative Learning Control for Uncertain Systems using a Time-Varying Q-Filter](https://scholarsmine.mst.edu/mec_aereng_facwork/2607)
+- [scholarsmine.mst.edu/mec_aereng_facwork/3375](https://scholarsmine.mst.edu/mec_aereng_facwork/3375)
+- [skoge.folk.ntnu.no/prost/proceedings/adchem03/contents/paperpdf/oral/521.pdf](https://skoge.folk.ntnu.no/prost/proceedings/adchem03/contents/paperpdf/oral/521.pdf)
+- [skoge.folk.ntnu.no/prost/proceedings/cpc6-jan2002/harris.pdf](https://skoge.folk.ntnu.no/prost/proceedings/cpc6-jan2002/harris.pdf)
+- [skoge.folk.ntnu.no/prost/proceedings/ifac2002/data/content/00717/717.pdf](https://skoge.folk.ntnu.no/prost/proceedings/ifac2002/data/content/00717/717.pdf)
+- [skoge.folk.ntnu.no/prost/proceedings/ifac2002/data/content/01700/1700.pdf](https://skoge.folk.ntnu.no/prost/proceedings/ifac2002/data/content/01700/1700.pdf)
+- [skoge.folk.ntnu.no/prost/proceedings/ifac2005/fullpapers/02634.pdf](https://skoge.folk.ntnu.no/prost/proceedings/ifac2005/Fullpapers/02634.pdf)
+- [uh.edu/~odonnell/econ2370/ships.html](https://uh.edu/~odonnell/econ2370/ships.html)
+- [topgun getting it right](https://www.usni.org/magazines/proceedings/1986/october/topgun-getting-it-right)
+- [usni.org/magazines/proceedings/topgun-50](https://www.usni.org/magazines/proceedings/topgun-50)
+- [5 Lessons Learned](https://webarchive.library.unt.edu/eot2008/20081105175105/http:/ops.fhwa.dot.gov/publications/fhwahop08015/lit5_0.htm)
+
+## Pages by makers and official bodies (20)
+
+- *[gao.gov/assets/d20297.pdf](https://www.gao.gov/assets/d20297.pdf)
+- *[GAO 20 297](https://gao.gov/products/GAO-20-297)
+- *[IG 12 012](https://www.oversight.gov/sites/default/files/oig-reports/IG-12-012.pdf)
+- [HHRG 116 HM09 Wstate CurrieC 20200714](https://docs.house.gov/meetings/HM/HM09/20200714/110887/HHRG-116-HM09-Wstate-CurrieC-20200714.pdf)
+- [gao.gov/assets/650/647785.txt](https://www.gao.gov/assets/650/647785.txt)
+- [gao.gov/assets/700/699640.pdf](https://gao.gov/assets/700/699640.pdf)
+- [gao 20 183t](https://www.gao.gov/assets/gao-20-183t.pdf)
+- [gao 20 297 highlights](https://gao.gov/assets/gao-20-297-highlights.pdf)
+- [GAO 02 195](https://www.gao.gov/products/GAO-02-195)
+- [gao 16 87](https://www.gao.gov/products/gao-16-87)
+- [GAO 20 360](https://gao.gov/products/GAO-20-360)
+- [gao 20 604](https://gao.gov/products/gao-20-604)
+- [gao 26 107774](https://www.gao.gov/products/gao-26-107774)
+- [GAOREPORTS GAO 02 195](https://www.govinfo.gov/app/details/GAOREPORTS-GAO-02-195)
+- [Survey of NASA's Lessons Learned Process (05-SEP-01,](https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-01-1015R/html/GAOREPORTS-GAO-01-1015R.htm)
+- [oig.nasa.gov/fiscal-year/fy2012/page/3](https://oig.nasa.gov/fiscal-year/fy2012/page/3)
+- [ig 12 012 2](https://oig.nasa.gov/office-of-inspector-general-oig/ig-12-012-2/)
+- [oig.nasa.gov/topics/science-and-aeronautics/page/10](https://oig.nasa.gov/topics/science-and-aeronautics/page/10)
+- [review nasas lessons learned information system](https://www.oversight.gov/reports/audit/review-nasas-lessons-learned-information-system)
+- [OIG 21 25 Mar21](https://www.oversight.gov/sites/default/files/oig-reports/DHS/OIG-21-25-Mar21.pdf)
+
+## Other pages (85)
+
+- *[apps.dtic.mil/sti/pdfs/ada175218.pdf](https://apps.dtic.mil/sti/pdfs/ADA175218.pdf)
+- *[Large-Scale Collaboration Releases New Findings on Research Credibility](https://www.cos.io/about/news/large-scale-collaboration-releases-new-findings-on-research-credibility)
+- *[econwpa.ub.uni-muenchen.de/econ-wp/dev/papers/9712/9712001.pdf](https://econwpa.ub.uni-muenchen.de/econ-wp/dev/papers/9712/9712001.pdf)
+- *[en.wikipedia.org/wiki/flatness_(manufacturing](https://en.wikipedia.org/wiki/Flatness_(manufacturing))
+- *[en.wikipedia.org/wiki/surface_plate](https://en.wikipedia.org/wiki/Surface_plate)
+- *[eurekalert.org/news-releases/1121267](https://www.eurekalert.org/news-releases/1121267)
+- *[Grace's Guide To British Industrial History](https://www.gracesguide.co.uk/Joseph_Whitworth)
+- *[slunik.slu.se/kursfiler/te0010/10095.1213/reg2_ilcreview.pdf](https://slunik.slu.se/kursfiler/TE0010/10095.1213/REG2_ILCReview.pdf)
+- [apps.dtic.mil/sti/pdfs/ad1123119.pdf](https://apps.dtic.mil/sti/pdfs/AD1123119.pdf)
+- [IG Audit – Review of NASA's Lessons Learned Information System](https://www.bespacific.com/?p=29811)
+- [fifty years of inquiries in the nhs](https://www.birmingham.ac.uk/documents/college-social-sciences/social-policy/hsmc/publications/2019/fifty-years-of-inquiries-in-the-nhs.pdf)
+- [cdn.aaai.org/flairs/2000/flairs00-033.pdf](https://cdn.aaai.org/FLAIRS/2000/FLAIRS00-033.pdf)
+- [Two Whitworth surface plates 6\" x 4\" in box](https://collection.sciencemuseumgroup.org.uk/objects/co59390/two-whitworth-surface-plates-6-x-4-in-box)
+- [core.ac.uk/download/190322794.pdf](https://core.ac.uk/download/190322794.pdf)
+- [core.ac.uk/download/357361186.pdf](https://core.ac.uk/download/357361186.pdf)
+- [core.ac.uk/works/4229019](https://core.ac.uk/works/4229019)
+- [corpora.tika.apache.org/base/docs/govdocs1/688/688049.pdf](https://corpora.tika.apache.org/base/docs/govdocs1/688/688049.pdf)
+- [cos.io/score](https://www.cos.io/score)
+- [Using public inquiries to evolve](https://crisis-response.com/Publisher/Article.aspx?ID=616374)
+- [What’s Experience Got to Do With It? Sources of Cost Reduction in a Large Specialty Chemicals Producer](https://crosswordlabs.com/view/whats-experience-got-to-do-with-it-sources-of-cost-reduction-in-a-large-specialty-chemicals-producer)
+- [dblp.dagstuhl.de/rec/journals/eswa/weberab01.html](https://dblp.dagstuhl.de/rec/journals/eswa/WeberAB01.html)
+- [Performance assessment...refinery control loops](https://discovery-pp.ucl.ac.uk/537/1/Performance_assessment...refinery_control_loops.pdf)
+- [Study on the Replicability of Social Science Research](https://www.diw.de/en/diw_01.c.1013809.en/nachrichten/study_on_the_replicability_of_social_science_research.html)
+- [How Much Did the Liberty Shipbuilders Learn? New Evidence for an Old Case Study](https://www.econbiz.de/Record/how-much-did-the-liberty-shipbuilders-learn-new-evidence-for-an-old-case-study/10014036373)
+- [econpapers.repec.org/repec:inm:ormnsc:v:35:y:1989:i:3:p:321-339](https://econpapers.repec.org/RePEc:inm:ormnsc:v:35:y:1989:i:3:p:321-339)
+- [econpapers.repec.org/repec:inm:ormnsc:v:46:y:2000:i:1:p:28-45](https://econpapers.repec.org/RePEc:inm:ormnsc:v:46:y:2000:i:1:p:28-45)
+- [econpapers.repec.org/repec:inm:ormnsc:v:53:y:2007:i:6:p:908-918](https://econpapers.repec.org/RePEc:inm:ormnsc:v:53:y:2007:i:6:p:908-918)
+- [econpapers.repec.org/repec:ucp:jpolec:v:109:y:2001:i:1:p:103-137](https://econpapers.repec.org/RePEc:ucp:jpolec:v:109:y:2001:i:1:p:103-137)
+- [econpapers.repec.org/repec:wpa:wuwpdc:9712001](https://econpapers.repec.org/RePEc:wpa:wuwpdc:9712001)
+- [The Use of Learning Curves](https://www.emerald.com/insight/content/doi/10.1108/eb002184/full/html)
+- [en.wikipedia.com/wiki/learning_curve](https://en.Wikipedia.com/wiki/Learning_curve)
+- [en.wikipedia.org/wiki/dan_pedersen](https://en.wikipedia.org/wiki/Dan_Pedersen)
+- [en.wikipedia.org/wiki/frank_ault](https://en.wikipedia.org/wiki/Frank_Ault)
+- [What we do and do not know about public inquiries : a narrative review](https://eprints.lancs.ac.uk/id/eprint/233276)
+- [Investigating the replicability of the social and behavioural sciences](https://eprints.lancs.ac.uk/id/eprint/236468/)
+- [eprints.whiterose.ac.uk/id/eprint/233133](https://eprints.whiterose.ac.uk/id/eprint/233133)
+- [eprints.whiterose.ac.uk/id/eprint/233133/3/what%20we%20do%20and%20do%20not%20know%20about%](https://eprints.whiterose.ac.uk/id/eprint/233133/3/What%20we%20do%20and%20do%20not%20know%20about%20public%20inquiries%20%20a%20narrative%20review.pdf)
+- [eprints.whiterose.ac.uk/id/eprint/239745/1/reproducibility.fullmanuscript.pdf](https://eprints.whiterose.ac.uk/id/eprint/239745/1/reproducibility.fullmanuscript.pdf)
+- [Scientific claims under scrutiny](https://www.eur.nl/en/news/scientific-claims-under-scrutiny)
+- [eurekalert.org/news-releases/674638](https://www.eurekalert.org/news-releases/674638)
+- [nasa gao 02 195](https://gao.justia.com/national-aeronautics-and-space-administration/2002/1/nasa-gao-02-195)
+- [when nearly flat isnt really flat](https://hackaday.com/2023/12/06/when-nearly-flat-isnt-really-flat)
+- [handwiki.org/wiki/surface_plate](https://handwiki.org/wiki/Surface_plate)
+- [Topgun: The Real Life Story of the US Navy’s Elite Pilot Training School   History Hit](https://www.historyhit.com/a-fast-history-of-topgun/)
+- [Share This Article](https://www.historynet.com/?p=13735945)
+- [Share This Article](https://historynet.com/origins-of-topgun/)
+- [Share This Article](https://www.historynet.com/origins-of-topgun.htm)
+- [Share This Article](https://www.historynet.com/topgun-turns-50.htm)
+- [hstoday.us](https://www.hstoday.us/?p=108553)
+- [gao fema needs to close gaps in national emergency management](https://www.hstoday.us/federal-pages/dhs/gao-fema-needs-to-close-gaps-in-national-emergency-management/)
+- [idc-online.com/technical_references/pdfs/instrumentation/a%20practical%20approach%20for%20](https://www.idc-online.com/technical_references/pdfs/instrumentation/A%20practical%20approach%20for%20large-scale%20controller%20performance.pdf)
+- [IDEAS home Printed from https://ideas.repec.org/a/cup/buhirw/v58y1984i02p204-233_05.html](https://ideas.repec.org/a/cup/buhirw/v58y1984i02p204-233_05.html)
+- [IDEAS home Printed from https://ideas.repec.org/a/inm/ormnsc/v46y2000i1p28-45.html](https://ideas.repec.org/a/inm/ormnsc/v46y2000i1p28-45.html)
+- [IDEAS home Printed from https://ideas.repec.org/a/ucp/jpolec/v109y2001i1p103-137.html](https://ideas.repec.org/a/ucp/jpolec/v109y2001i1p103-137.html)
+- [IDEAS home Printed from https://ideas.repec.org/p/wpa/wuwpdc/9712001.html](https://ideas.repec.org/p/wpa/wuwpdc/9712001.html)
+- [inet researcher seminar speaker tbc](https://www.inet.ox.ac.uk/events/inet-researcher-seminar-speaker-tbc)
+- [role public inquiries](https://instituteforgovernment.org.uk/blog/role-public-inquiries)
+- [how government inquiries succeed](https://www.instituteforgovernment.org.uk/sites/default/files/2025-12/how-government-inquiries-succeed.pdf)
+- [1752169 a2519 Ireton](https://irep.ntu.ac.uk/id/eprint/48792/7/1752169_a2519_Ireton.pdf)
+- [The Pollock Report](https://jesip.org.uk/?p=1170)
+- [jyx.jyu.fi/bitstreams/30fc78b8-837d-463e-8ecb-9e0c9fa9bc6b/download](https://jyx.jyu.fi/bitstreams/30fc78b8-837d-463e-8ecb-9e0c9fa9bc6b/download)
+- [A Review of Performance Assessment and Process Monitoring Techniques for Univariate and Multivariate Control Systems](https://katalog.lib.cas.cz/KNAV/EdsRecord/edsair,edsair.doi...........257a92c4bc5dfdd60c4a4020a1d5800d)
+- [The real Top Gun: History of the US Navy pilot school](https://www.livescience.com/real-top-gun)
+- [lup.lub.lu.se/search/files/4658982/8571804.pdf](https://lup.lub.lu.se/search/files/4658982/8571804.pdf)
+- [macsphere.mcmaster.ca/bitstream/11375/8448/1/fulltext.pdf](https://macsphere.mcmaster.ca/bitstream/11375/8448/1/fulltext.pdf)
+- [TOPGUN: Nine Men, a Trailer, and a Revolution in Air Combat](https://migflug.com/afterburner/?p=233492)
+- [MPRA paper 100823](https://mpra.ub.uni-muenchen.de/100823/1/MPRA_paper_100823.pdf)
+- [Background to the report](https://www.nao.org.uk/reports/investigation-into-government-funded-inquiries/)
+- [oig.nasa.gov](https://oig.nasa.gov/?p=561784)
+- [investigating the replicability of the social and behavioural sci](https://researchportal.bath.ac.uk/en/publications/investigating-the-replicability-of-the-social-and-behavioural-sci/)
+- [The History of Progress Functions as a Managerial Technology](https://scilit.com/publications/1c3e414f2392ca88b89530f9a050236c)
+- [What's Experience Got to Do With It? Sources of Cost Reduction in a Large Specialty Chemicals Producer](https://scilit.com/publications/5979f83be2fb92d0eade2ec8e526882b)
+- [scribd.com/document/401208339/surface-plate-wikipedia-pdf](https://www.scribd.com/document/401208339/Surface-plate-Wikipedia-pdf)
+- [Security Magazine logo](https://www.securitymagazine.com/articles/92831-gao-fema-to-face-5-challenges-in-responding-to-covid-19-and-future-biological-incidents)
+- [Science and Exploration](https://spaceref.com/?p=768)
+- [lessons learned information system](https://spaceref.com/tag/lessons-learned-information-system)
+- [new article nax repicability](https://www.suz.uzh.ch/de/forschung/soziale_normen_und_kooperation/news-snk/new-article-nax-repicability.html)
+- [Topgun in the Mid-1980s: Building on the Legacy](https://topgunbio.squarespace.com/building-the-topgun-legacy-in)
+- [how much did the liberty shipbuilders learn new evidence for 3mx41gtjox](https://typeset.io/pdf/how-much-did-the-liberty-shipbuilders-learn-new-evidence-for-3mx41gtjox.pdf)
+- [When the world's at stake,](https://warontherocks.com/?p=21289)
+- [When the world's at stake,](https://warontherocks.com/improve-super-hornet-training-and-readiness-with-more-missiles-and-fewer-missions/)
+- [Whitworth's three plates method](https://wiki.riteme.site/wiki/Whitworth%27s_three_plates_method)
+- [wikipedia.com/wiki/straightness](https://www.wikipedia.com/wiki/Straightness)
+- [wikipedia.com/wiki/surface_plate](https://wikipedia.com/wiki/Surface_plate)
+- [wikipedia.org/wiki/ault_report](https://www.Wikipedia.org/wiki/Ault_Report)
