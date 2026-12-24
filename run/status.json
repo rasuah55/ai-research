@@ -23,10 +23,11 @@
    "is": "no"
   },
   "1": {
-   "is": "on"
+   "is": "done",
+   "proof": "Two drafts, about a page each, both cover the whole. The blind one's log shows only public pages opened"
   },
   "2": {
-   "is": "no"
+   "is": "on"
   },
   "3": {
    "is": "no"
@@ -71,7 +72,7 @@
    "model": "opus",
    "gap": null,
    "pass": 1,
-   "is": "running",
+   "is": "in",
    "stops": 0,
    "saved": ""
   },
@@ -79,6 +80,17 @@
    "id": "S4",
    "step": "1",
    "role": "ideas draft",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
+   "is": "in",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S5",
+   "step": "2",
+   "role": "analyst",
    "model": "opus",
    "gap": null,
    "pass": 1,
@@ -150,6 +162,26 @@
   [
    "2026-12-24 19:26",
    "S4 opened: ideas draft, opus"
+  ],
+  [
+   "2026-12-24 19:29",
+   "S3 handed in"
+  ],
+  [
+   "2026-12-24 19:29",
+   "S4 handed in"
+  ],
+  [
+   "2026-12-24 19:29",
+   "Step 1 done: Two drafts, about a page each, both cover the whole. The blind one's log shows only public pages opened"
+  ],
+  [
+   "2026-12-24 19:29",
+   "Step 2 started: Compare"
+  ],
+  [
+   "2026-12-24 19:29",
+   "S5 opened: analyst, opus"
   ]
  ]
 }
