@@ -6,23 +6,23 @@ What the world already knows about getting top-tier judgment from AI at low cost
 
 ## Where it stands
 
-3 of 15 topics done, 0 running, 4 paused, 8 waiting. 3239 findings saved, 3174 with the quote found in its source by a script. So far 186 helpers have worked on it; at list price all of it would have cost $200. Times are UTC.
+3 of 15 topics done, 0 running, 4 paused, 8 waiting. 3262 findings saved, 3197 with the quote found in its source by a script. So far 186 helpers have worked on it; at list price all of it would have cost $201. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
-| 01 | [Harnesses people have built](streams/01-harnesses/) | Done | report corrected after a second reading | 762 of 801 | [report](streams/01-harnesses/report.md) | 2026-12-24 03:52 |
-| 02 | [AI that improves itself](streams/02-self-improving-ai/) | Paused | Corrected after opening its deciding sources. Second reading next. | 528 of 528 | [report](streams/02-self-improving-ai/report.md) | 2026-12-24 04:24 |
-| 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | Paused | Report written. Second reading by Duet next. | 436 of 439 | [report](streams/03-repetition-maths-cs/report.md) | 2026-12-24 04:24 |
+| 01 | [Harnesses people have built](streams/01-harnesses/) | Done | report corrected after a second reading | 763 of 802 | [report](streams/01-harnesses/report.md) | 2026-12-24 03:52 |
+| 02 | [AI that improves itself](streams/02-self-improving-ai/) | Paused | Corrected after opening its deciding sources. Second reading next. | 533 of 533 | [report](streams/02-self-improving-ai/report.md) | 2026-12-24 04:42 |
+| 03 | [Improvement by repetition in maths and computer science](streams/03-repetition-maths-cs/) | Paused | Report written. Second reading by Duet next. | 436 of 439 | [report](streams/03-repetition-maths-cs/report.md) | 2026-12-24 04:42 |
 | 04 | [How every other field improves itself](streams/04-other-fields-improve/) | Paused | Report written. Second reading next. | 388 of 404 | [report](streams/04-other-fields-improve/report.md) | 2026-12-24 04:24 |
-| 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | Done | report corrected after a second reading | 501 of 503 | [report](streams/05-shrinking-ai-context/report.md) | 2026-12-24 03:52 |
-| 06 | [Compression everywhere else](streams/06-compression-elsewhere/) | Waiting | look-up job ready, trimmed to the open questions (duet/06.md) |  |  | 2026-12-24 04:23 |
-| 07 | [Several models on one job](streams/07-several-models/) | Waiting | look-up job ready, trimmed to the open questions (duet/07.md) |  |  | 2026-12-24 04:23 |
-| 08 | [A strong brain directing cheap workers](streams/08-strong-brain-cheap-workers/) | Paused | Corrected after opening its deciding sources. Second reading next. | 559 of 564 | [report](streams/08-strong-brain-cheap-workers/report.md) | 2026-12-24 04:24 |
-| 09 | [Skills: choosing, loading, indexing, ordering](streams/09-skills-choosing-indexing/) | Waiting | look-up job ready, trimmed to the open questions (duet/09.md) |  |  | 2026-12-24 04:23 |
+| 05 | [Shrinking what AI models carry](streams/05-shrinking-ai-context/) | Done | report corrected after a second reading | 503 of 505 | [report](streams/05-shrinking-ai-context/report.md) | 2026-12-24 03:52 |
+| 06 | [Compression everywhere else](streams/06-compression-elsewhere/) | Waiting | look-up job ready, trimmed to the open questions (duet/06.md) | 1 of 1 |  | 2026-12-24 04:42 |
+| 07 | [Several models on one job](streams/07-several-models/) | Waiting | look-up job ready, trimmed to the open questions (duet/07.md) | 6 of 6 |  | 2026-12-24 04:42 |
+| 08 | [A strong brain directing cheap workers](streams/08-strong-brain-cheap-workers/) | Paused | Corrected after opening its deciding sources. Second reading next. | 563 of 568 | [report](streams/08-strong-brain-cheap-workers/report.md) | 2026-12-24 04:42 |
+| 09 | [Skills: choosing, loading, indexing, ordering](streams/09-skills-choosing-indexing/) | Waiting | look-up job ready, trimmed to the open questions (duet/09.md) | 2 of 2 |  | 2026-12-24 04:42 |
 | 10 | [Decision models and cheap scoring](streams/10-decision-models/) | Waiting | look-up job ready, trimmed to the open questions (duet/10.md) |  |  | 2026-12-24 04:23 |
 | 11 | [Psychology and sociology](streams/11-psychology-sociology/) | Waiting | look-up job ready, trimmed to the open questions (duet/11.md) |  |  | 2026-12-24 04:23 |
 | 12 | [Finding what normal search misses](streams/12-finding-what-search-misses/) | Waiting | look-up job ready, trimmed to the open questions (duet/12.md) |  |  | 2026-12-24 04:23 |
-| 13 | [Knowing whether it works, and when to stop](streams/13-does-it-work-when-to-stop/) | Waiting | look-up job ready, trimmed to the open questions (duet/13.md) |  |  | 2026-12-24 04:23 |
+| 13 | [Knowing whether it works, and when to stop](streams/13-does-it-work-when-to-stop/) | Waiting | look-up job ready, trimmed to the open questions (duet/13.md) | 2 of 2 |  | 2026-12-24 04:42 |
 | 14 | [Choosing the proof before the work](streams/14-proof-before-work/) | Waiting | look-up job ready, trimmed to the open questions (duet/14.md) |  |  | 2026-12-24 04:23 |
 | 15 | [Checking our own findings](streams/15-checking/) | Done | r1 scored and disputed findings re-checked |  |  | 2026-12-23 22:54 |
 
