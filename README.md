@@ -6,8 +6,7 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Next**
 
-- Step A1, withdraw the wrong verdicts: finish it. Done when: No page in the repo still judges a narrower version of an idea, and a fresh look-up finds none left. The findings themselves stay.
-- Start A4: make sure the run can start and restart.
+- Start step 1: two whole drafts.
 
 **For the person**
 
@@ -21,10 +20,10 @@ Green is done, orange is being worked on, grey is still to come.
 
 ```mermaid
 flowchart TD
-  sA1["A1. Withdraw the wrong verdicts"]:::now
+  sA1["A1. Withdraw the wrong verdicts"]:::done
   sA2["A2. Check that blind is blind"]:::done
-  sA3["A3. Prepare what each session gets"]:::todo
-  sA4["A4. Make sure the run can start and restart"]:::todo
+  sA3["A3. Prepare what each session gets"]:::done
+  sA4["A4. Make sure the run can start and restart"]:::done
   sA5["A5. Pick three real tasks"]:::todo
   s1["1. Two whole drafts"]:::todo
   s2["2. Compare"]:::todo
@@ -52,10 +51,10 @@ flowchart TD
 
 | Step | Who | Done when | Status |
 |---|---|---|---|
-| A1. Withdraw the wrong verdicts | Coordinator | No page in the repo still judges a narrower version of an idea, and a fresh look-up finds none left. The findings themselves stay | **Working** |
+| A1. Withdraw the wrong verdicts | Coordinator | No page in the repo still judges a narrower version of an idea, and a fresh look-up finds none left. The findings themselves stay | Done: 21 pages of verdicts moved to withdrawn/, summaries reworded to what was found. Two fresh readers went through all reports; lines that judged the old plan were reworded, advice that follows from a study stays |
 | A2. Check that blind is blind | One test session | A separate session lists everything it received, and nothing of ours is in it beyond what we sent | Done: A separate session received nothing about this project. It could look things up with its tools, so it is told not to and its log is checked |
-| A3. Prepare what each session gets | Coordinator | Two sets are saved in run/packets: one with only the intent and the problems, one that adds the findings and the ideas without saying whose they are | Not started |
-| A4. Make sure the run can start and restart | Coordinator | A coordinator working from this repo has started a session and received its answer, and a scheduled check has woken it once. The repo's settings block both today | Not started |
+| A3. Prepare what each session gets | Coordinator | Two sets are saved in run/packets: one with only the intent and the problems, one that adds the findings and the ideas without saying whose they are | Done: Both sets are in run/packets. The blind one names no finding, idea or repository; the other says nothing about whose ideas they are |
+| A4. Make sure the run can start and restart | Coordinator | A coordinator working from this repo has started a session and received its answer, and a scheduled check has woken it once. The repo's settings block both today | Done: The coordinator started S2 and read its answer, and a scheduled wake-up reached it on 23 December. Still open: this repo's settings would block a replacement coordinator, so restarts go to the same session |
 | A5. Pick three real tasks | The person | The person says they have three. Nobody else learns what they are before step 6 | Waiting for the person |
 | 1. Two whole drafts | Two sessions, apart | Both drafts are in, each about one page and covering the whole | Not started |
 | 2. Compare | Analyst, then gatekeeper | The better draft is picked, up to three gaps are named, and the gatekeeper has checked both | Not started |
@@ -82,22 +81,21 @@ flowchart TD
 
 ## Latest changes
 
+- 2026-12-24 19:26 UTC: Step A4 done: The coordinator started S2 and read its answer, and a scheduled wake-up reached it on 23 December. Still open: this repo's settings would block a replacement coordinator, so restarts go to the same session
+- 2026-12-24 19:26 UTC: Step A4 started: Make sure the run can start and restart
+- 2026-12-24 19:26 UTC: Step A3 done: Both sets are in run/packets. The blind one names no finding, idea or repository; the other says nothing about whose ideas they are
+- 2026-12-24 19:26 UTC: Step A3 started: Prepare what each session gets
+- 2026-12-24 19:26 UTC: Step A1 done: 21 pages of verdicts moved to withdrawn/, summaries reworded to what was found. Two fresh readers went through all reports; lines that judged the old plan were reworded, advice that follows from a study stays
 - 2026-12-24 19:24 UTC: Step A2 done: A separate session received nothing about this project. It could look things up with its tools, so it is told not to and its log is checked
 - 2026-12-24 19:24 UTC: S2 handed in
 - 2026-12-24 19:23 UTC: S2 opened: blind check, haiku
-- 2026-12-24 19:23 UTC: Step A2 started: Check that blind is blind
-- 2026-12-24 19:22 UTC: Step A1 started: Withdraw the wrong verdicts
-- 2026-12-24 19:22 UTC: S1 opened: coordinator, opus
-- 2026-12-24 19:19 UTC: Tracker set up from the agreed plan
 
 ## The research so far
-
-**Don't build on the verdicts below yet.** Some judged a narrower version of the idea. Withdrawing them is the first step of the plan.
 
 <details>
 <summary>Topics, findings and reports</summary>
 
-15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 199 helpers have worked on it. At list price the cloud work would have cost $218; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
+15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 199 helpers have worked on it. At list price the cloud work would have cost $219; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
