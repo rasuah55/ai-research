@@ -68,6 +68,7 @@ def build():
     spent = f" So far {sum(c['helpers_total'] for c in cost)} helpers have worked on it; at list price all of it would have cost ${sum(c['usd_total'] for c in cost):.0f}." if cost else ""
     out = ["# AI research", "",
            "What the world already knows about getting top-tier judgment from AI at low cost. Research comes first, so that nothing gets built or tested that others have already settled.", "",
+           *(["**[Start here: what we know so far](results/Start-here.md)**", ""] if os.path.exists(os.path.join(ROOT, "results", "Start-here.md")) else []),
            "## Where it stands", "",
            f"{n['done']} of {len(st)} topics done, {n['running']} running, {n['paused']} paused, {n['waiting']} waiting. {tt} findings saved, {tv} with the quote found in its source by a script.{spent} Times are UTC.", "",
            "| # | Topic | Status | Step | Verified findings | Report | Last change |", "|---|---|---|---|---|---|---|", *rows, ""]

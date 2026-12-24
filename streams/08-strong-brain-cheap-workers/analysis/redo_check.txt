@@ -1,0 +1,22 @@
+redoing a failed task: right 76% of the time, $0.48; redoing a right one: still right 98%, $0.26
+
+check                                                solved   cost   against high effort throughout (95.3%, $0.29)
+perfect (the task's own tests)                        97.0%  $0.170   +1.7 points,  -41% cost
+misses 1 failure in 10                                96.0%  $0.164   +0.7 points,  -43% cost
+misses 1 in 5                                         95.1%  $0.158   -0.2 points,  -46% cost
+misses 1 in 3                                         93.8%  $0.150   -1.5 points,  -48% cost
+misses half                                           92.2%  $0.140   -3.1 points,  -52% cost
+an AI judge: catches 85%, wrongly rejects 30%         95.0%  $0.230   -0.2 points,  -21% cost
+an AI judge: catches 60%, wrongly rejects 10%         93.0%  $0.169   -2.3 points,  -42% cost
+no check, low effort only                             87.4%  $0.110   -7.9 points,  -62% cost
+
+To match high effort throughout, the check must catch at least 82% of the failures (miss at most 18%).
+
+The same saving in different ways, coding only (points and cost against the stronger setting on the same tasks)
+   Opus 5.5 low instead of high (vendor)                                 -7.9 points for  38% of the cost
+   Opus 5.5 medium instead of high (vendor)                              -2.5 points for  72% of the cost
+   Opus 5.5 low, failures redone at high (vendor)                        +1.7 points for  59% of the cost
+   Opus 5.5 low instead of medium, 134 tasks (vendor)                    -9.1 points for  38% of the cost
+   Opus 5.5 + Haiku 5.5 workers, 134 tasks (vendor)                      -4.2 points for  68% of the cost
+   Opus 5.5 + small workers, 50 tasks (Waterloo, workers not priced)     +8.0 points for  69% of the cost
+   GPT-6.1-Sol + Qwen workers, 175 tasks (Waterloo)                      +0.0 points for  41% of the cost

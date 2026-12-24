@@ -1,0 +1,14 @@
+Worth over all work, in points: {'truly repairs': 5.0, 'only fixes that case': 0.0, 'does nothing': 0.0, 'repairs, but breaks neighbours': -2.5}
+
+test                                       runs | kept: true repair  one case only  nothing  breaks others | true repairs found | mean gain per kept edit
+the failed case, once                         2 |           47%           14%            2%           37% |           53%      | +1.4
+the plan: failed case + 1 contrast, once      4 |           52%           15%            2%           30% |           50%      | +1.8
+the failed case, three times                  6 |           48%           14%            1%           37% |           52%      | +1.5
+plus 3 new cases of the kind, x3             24 |           54%            3%            1%           42% |           87%      | +1.7
+14-case recipe, once                         28 |           68%           11%            5%           17% |           80%      | +3.0
+14-case recipe, x3                           84 |           88%            5%            1%            6% |           82%      | +4.2
+20 random cases, x3, 4 ahead                120 |           73%            6%            4%           17% |           41%      | +3.2
+
+Run the failed case first, three times. Go on only if it now passes more often than before
+   at least 1 more pass in 3: 80% go on, 68 runs per proposed edit, kept edits that truly repair 88%, true repairs found 73%
+   at least 2 more pass in 3: 49% go on, 44 runs per proposed edit, kept edits that truly repair 86%, true repairs found 47%

@@ -6,39 +6,39 @@
 **Stands under:** Our analysis
 
 ## 2
-**Finding:** Refusing bad edits* clearly beats accepting everything. Accepting every edit took one robot controller from 40% to 15% in 20 rounds ([2609.39304]).
-**Sources:** https://arxiv.org/abs/2609.39304
+**Finding:** The one randomised trial found experienced developers 19% slower with early 2025 tools, while they believed they were 20% faster ([2507.09089]).
+**Sources:** https://arxiv.org/abs/2507.09089
 **Stands under:** What works, what doesn't, and when
 
 ## 3
-**Finding:** A playbook scored 61.3, 67.6 and 65.2 after 1, 5 and 10 passes ([2510.04618]).
-**Sources:** https://arxiv.org/abs/2510.04618
-**Stands under:** What works, what doesn't, and when
+**Finding:** 5. **Repair? Replay 14 cases:** the failure, 3 unseen cases of the same kind, 5 past successes, 5 neighbours where the rule should not fire. This is a published recipe ([2612.13341]).
+**Sources:** https://arxiv.org/abs/2612.13341
+**Stands under:** One-page design: how a small library should improve itself
 
 ## 4
-**Finding:** "Write yourself a skill"** with no results to learn from: 8 to 11 points worse ([2602.12670]).
-**Sources:** https://arxiv.org/abs/2602.12670
-**Stands under:** Loops that look good and do not work
-
-## 5
 **Finding:** Some loops transfer well. In one benchmark the gain on new tasks matched the gain on practice tasks, 1.54 against 1.57 points, though the evolved setups cost 1.6 to 6 times more per task ([2612.09903]).
 **Sources:** https://arxiv.org/abs/2612.09903
 **Stands under:** What works, what doesn't, and when
 
-## 6
-**Finding:** In R2Flow, when library edits are admitted on the task reward instead of held-out verifier evidence, 33 of 44 edits raise training reward but lower verified score, and accuracy peaks at phase 3 and then declines; with verifier-gated edits, 25 of 37 committed edits raise held-out score (precision 0.89).
-**Sources:** https://arxiv.org/abs/2609.33867
-**Stands under:** Section 5 (RQ6, phase-to-phase improvement); Figure 5 (c,d); Conclusion
-
-## 7
-**Finding:** Model weights ([SEAL]) | Own training data | Reward | Real, but outside this plan | Training hardware | Forgetting
-**Sources:** https://arxiv.org/abs/2506.10943
+## 5
+**Finding:** Search procedure ([ShinkaEvolve]) | A scoring program | Best score | Simple baselines matched or beat it on 4 and 6 of 9 problems | USD 20 per result | Needs an automatic score
+**Sources:** https://arxiv.org/abs/2602.16805
 **Stands under:** Loop table
 
+## 6
+**Finding:** "Write yourself a skill"** with no results to learn from: 8 to 11 points worse ([2602.12670]).
+**Sources:** https://arxiv.org/abs/2602.12670
+**Stands under:** Loops that look good and do not work
+
+## 7
+**Finding:** More rounds add noise.* False alarms rose from 5.2 to 8.5 and precision fell from 0.30 to 0.20 ([2603.16244]).
+**Sources:** https://arxiv.org/abs/2603.16244
+**Stands under:** What works, what doesn't, and when
+
 ## 8
-**Finding:** The skill-creator compares old and new side by side and expects a person to look. It holds cases back only for a skill's description, not its content ([source]).
-**Sources:** https://github.com/anthropics/skills
-**Stands under:** One-page design: how a small library should improve itself
+**Finding:** Promptbreeder reports 80.2% zero-shot on GSM8K with an evolved prompt "SOLUTION", above OPRO's 83.9%; the authors read this as further sensitivity to prompt wording rather than as evidence the optimiser is needed.
+**Sources:** https://arxiv.org/abs/2309.16797
+**Stands under:** Section 2 Related Work
 
 ## 9
 **Finding:** F10 Never tunes itself while running | Yes, freezing before the test is normal practice | Yes | `keep`, tightened | Also put the checker where the editor cannot touch it. One self-editing system removed the markers its own fabrication check relied on ([2505.22954]).
@@ -46,11 +46,11 @@
 **Stands under:** What this means for the plan
 
 ## 10
-**Finding:** Collapse from rewriting | A full rewrite shrank a playbook from 18,282 to 122 tokens and accuracy from 66.7 to 57.1 ([2510.04618]) | Small separate edits, never a full rewrite
-**Sources:** https://arxiv.org/abs/2510.04618
-**Stands under:** What works, what doesn't, and when
+**Finding:** The improver itself ([DGM]) | Own past versions | Benchmark score | 14.2 to 30.7 on a second coding set | USD 22,000 | Removes its own checks
+**Sources:** https://arxiv.org/abs/2505.22954
+**Stands under:** Loop table
 
 ## 11
-**Finding:** Skills ([EvoSkillQA]) | Real failures | 14-case replay | 82.0 to 94.0 | About 14 replays per edit | Refuses many edits
-**Sources:** https://arxiv.org/abs/2612.13341
-**Stands under:** Loop table
+**Finding:** A playbook scored 61.3, 67.6 and 65.2 after 1, 5 and 10 passes ([2510.04618]).
+**Sources:** https://arxiv.org/abs/2510.04618
+**Stands under:** What works, what doesn't, and when

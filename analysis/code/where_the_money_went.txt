@@ -1,0 +1,11 @@
+who                                    runs turns   cost | fresh  written  re-read  output | tokens before any work (median)
+topic leads                               7   376 $ 33.33 |    0%      57%      25%     18% | 84,119
+Sonnet helpers                           62  1071 $ 30.41 |    0%      54%      21%     26% | 9,381
+Haiku helpers                           123  4822 $  5.69 |    0%      25%      47%     28% | 7,771
+coordinator (this plan's main chat)       2   348 $ 70.81 |    0%      49%      23%     28% | 80,635
+
+Starting one more session costs 84,119 tokens before it does anything. Written once at the one-hour price:
+   Opus    $0.67, and $0.84 more to re-read it over 50 turns
+   Sonnet  $0.34, and $0.42 more to re-read it over 50 turns
+   Haiku   $0.02, and $0.04 more to re-read it over 50 turns
+A helper started inside a session begins with 7,771 tokens, 11 times fewer.

@@ -7,7 +7,7 @@ Changed on 24 December 2026. Before that, 15 cloud sessions with their own helpe
 | Finding sources, copying the passage that holds the result | Claude Duet channels, one job each ([`duet/`](duet/)) | Simple, needs no decisions, and paid from Duet's own credit |
 | Reading every cited line of a report against its source | Claude Duet channels | Must be someone who did not write the report |
 | A second, independent search where a miss would hurt most | A deep research tool, run by the person | Only when a named gap calls for it |
-| Checking quotes and numbers, scoring the checks, saving, the tracker, simulations | Scripts | Free |
+| Bringing results in (`tools/doc_in.py`), checking quotes and numbers, scoring the checks, saving, the tracker, simulations | Scripts | Free |
 | Verdicts, reports, our own analysis, the final list of tests | One session, no helpers | This is the part that needs judgment |
 
 ## What keeps quality up

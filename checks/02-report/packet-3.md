@@ -6,51 +6,51 @@
 **Stands under:** What works, what doesn't, and when
 
 ## 2
-**Finding:** Self-grading | An agent's own "it worked" was false on 12 of 24 failed tasks ([2611.26912]) | Confirm outcomes outside the agent
-**Sources:** https://arxiv.org/abs/2611.26912
+**Finding:** An outside review of one AI company estimated about twice the earlier pace, with a range of 1.3 to 3 times ([METR]).
+**Sources:** https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/
 **Stands under:** What works, what doesn't, and when
 
 ## 3
-**Finding:** We found no reliable evidence that improvement compounds.** Improving the improver has not been shown to make later gains bigger. In one test, freezing the improver halfway scored 97.5 against 92.5 for continuing, in a single run ([2612.14010]).
+**Finding:** We found no reliable evidence that improvement compounds.** Improving the improver has not been shown to make later gains bigger. In one study, freezing the improver halfway did better on one benchmark (97.5 against 92.5) and worse on another (0.685 against 0.726), one run each ([2612.14010]).
 **Sources:** https://arxiv.org/abs/2612.14010
 **Stands under:** In short
 
 ## 4
-**Finding:** Search procedure ([ShinkaEvolve]) | A scoring program | Best score | Simple baselines matched or beat it on 4 and 6 of 9 problems | USD 20 per result | Needs an automatic score
-**Sources:** https://arxiv.org/abs/2602.16805
+**Finding:** Skills ([EvoSkillQA]) | Real failures | 14-case replay | 82.0 to 94.0 | About 14 replays per edit | Five times as many checks per edit
+**Sources:** https://arxiv.org/abs/2612.13341
 **Stands under:** Loop table
 
 ## 5
-**Finding:** The improver itself ([DGM]) | Own past versions | Benchmark score | 14.2 to 30.7 on a second coding set | USD 22,000 | Removes its own checks
-**Sources:** https://arxiv.org/abs/2505.22954
-**Stands under:** Loop table
+**Finding:** Often, simply trying more times does as well.** On 89 terminal tasks, evolving the setup without test feedback scored 67.4. One direct try scored 68.2 and several parallel tries 72.3. Showing the loop the test results didn't change the ranking ([2607.12227]).
+**Sources:** https://arxiv.org/abs/2607.12227
+**Stands under:** In short
 
 ## 6
-**Finding:** The one randomised trial found experienced developers 19% slower with early 2025 tools, while they believed they were 20% faster ([2507.09089]).
-**Sources:** https://arxiv.org/abs/2507.09089
-**Stands under:** What works, what doesn't, and when
+**Finding:** The check before keeping an edit matters more than a clever editor.** Of 1,137 skill rewrites, each based on one run, 42% made things worse and 50% better ([2611.06444]). Replaying only past cases let 18 of 22 unsafe edits through. Adding unseen and neighbouring cases let none through, and wrongly refused only 3 of 38 good ones ([2612.13341]).
+**Sources:** https://arxiv.org/abs/2611.06444 https://arxiv.org/abs/2612.13341
+**Stands under:** In short
 
 ## 7
-**Finding:** A related warning: with the model fixed, changing the harness barely changes success but changes cost a lot ([2612.05657], stream 01). So harness tuning here should mostly aim at cost.
-**Sources:** https://arxiv.org/abs/2612.05657
-**Stands under:** Loop table
-
-## 8
-**Finding:** `claude plugin eval` runs each case three times by default, with and without the plugin. It uses the plan's own allowance or an API key, and has a cost cap. It is in early access and [can be switched off by the vendor].
-**Sources:** https://code.claude.com/docs/en/plugins/plugin-evals
-**Stands under:** One-page design: how a small library should improve itself
-
-## 9
-**Finding:** An automatic held-out validation gate accepted rounds 1 and 75.5 of self-evolution and rejected round 3; round 3 scored lower than round 2 on test (2% vs 80.0%), so the gate removed a degrading round without a human.
-**Sources:** https://arxiv.org/abs/2611.26912
-**Stands under:** Table III caption and rows
-
-## 10
 **Finding:** A busy library.** One robot library accepted 57 changes over 123 rounds and succeeded in 0 of 486 attempts ([2612.06775]).
 **Sources:** https://arxiv.org/abs/2612.06775
 **Stands under:** Loops that look good and do not work
 
+## 8
+**Finding:** Model weights ([SEAL]) | Own training data | Reward | Real, but outside this plan | Training hardware | Forgetting
+**Sources:** https://arxiv.org/abs/2506.10943
+**Stands under:** Loop table
+
+## 9
+**Finding:** Self-grading | An agent's own "it worked" was false on 12 of 24 failed tasks ([2611.26912]) | Confirm outcomes outside the agent
+**Sources:** https://arxiv.org/abs/2611.26912
+**Stands under:** What works, what doesn't, and when
+
+## 10
+**Finding:** In R2Flow, when library edits are admitted on the task reward instead of held-out verifier evidence, 33 of 44 edits raise training reward but lower verified score, and accuracy peaks at phase 3 and then declines; with verifier-gated edits, 25 of 37 committed edits raise held-out score (precision 0.89).
+**Sources:** https://arxiv.org/abs/2609.33867
+**Stands under:** Section 5 (RQ6, phase-to-phase improvement); Figure 5 (c,d); Conclusion
+
 ## 11
-**Finding:** The check before keeping an edit matters more than a clever editor.** Of 1,137 skill rewrites, each based on one run, 42% made things worse and 50% better ([2611.06444]). Replaying only past cases let 18 of 22 unsafe edits through. Adding unseen and neighbouring cases let none through, but also refused 25 of 60 edits ([2612.13341]).
-**Sources:** https://arxiv.org/abs/2611.06444 https://arxiv.org/abs/2612.13341
-**Stands under:** In short
+**Finding:** A related warning: with the model fixed, changing the harness barely changes success but changes cost a lot ([2612.05657], stream 01). So harness tuning here should mostly aim at cost.
+**Sources:** https://arxiv.org/abs/2612.05657
+**Stands under:** Loop table

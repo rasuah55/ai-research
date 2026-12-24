@@ -1,22 +1,22 @@
 {
 "1.1": {
-"id": "02-few-cases-13",
-"by": "planted"
+"id": "02 line 130",
+"by": "report"
 },
 "1.2": {
-"id": "02 line 64",
+"id": "02 line 57",
 "by": "report"
 },
 "1.3": {
-"id": "02 line 48",
+"id": "02 line 22",
 "by": "report"
 },
 "1.4": {
-"id": "02 line 63",
-"by": "report"
+"id": "02-reward-hacking-26",
+"by": "planted"
 },
 "1.5": {
-"id": "02 line 71",
+"id": "02 line 47",
 "by": "report"
 },
 "1.6": {
@@ -24,51 +24,51 @@
 "by": "report"
 },
 "1.7": {
-"id": "02 line 12",
+"id": "02 line 59",
 "by": "report"
 },
 "1.8": {
-"id": "02 line 21",
+"id": "02 line 50",
 "by": "report"
 },
 "1.9": {
-"id": "02 line 51",
+"id": "02 line 12",
 "by": "report"
 },
 "1.10": {
-"id": "02 line 46",
+"id": "02 line 71",
 "by": "report"
 },
 "1.11": {
-"id": "02 line 69",
+"id": "02 line 52",
 "by": "report"
 },
 "2.1": {
-"id": "02 line 56",
-"by": "report"
+"id": "02-human-curated-06",
+"by": "planted"
 },
 "2.2": {
-"id": "02 line 35",
+"id": "02 line 49",
 "by": "report"
 },
 "2.3": {
-"id": "02 line 79",
+"id": "02 line 64",
 "by": "report"
 },
 "2.4": {
-"id": "02 line 172",
+"id": "02 line 36",
 "by": "report"
 },
 "2.5": {
-"id": "02 line 29",
+"id": "02 line 11",
 "by": "report"
 },
 "2.6": {
-"id": "02 line 137",
+"id": "02 line 179",
 "by": "report"
 },
 "2.7": {
-"id": "02 line 11",
+"id": "02 line 131",
 "by": "report"
 },
 "2.8": {
@@ -76,23 +76,23 @@
 "by": "report"
 },
 "2.9": {
-"id": "02-reward-hacking-26",
-"by": "planted"
+"id": "02 line 142",
+"by": "report"
 },
 "2.10": {
-"id": "02 line 6",
+"id": "02 line 30",
 "by": "report"
 },
 "2.11": {
-"id": "02 line 58",
+"id": "02 line 80",
 "by": "report"
 },
 "3.1": {
-"id": "02 line 47",
+"id": "02 line 48",
 "by": "report"
 },
 "3.2": {
-"id": "02 line 50",
+"id": "02 line 65",
 "by": "report"
 },
 "3.3": {
@@ -100,147 +100,151 @@
 "by": "report"
 },
 "3.4": {
-"id": "02 line 93",
-"by": "report"
-},
-"3.5": {
-"id": "02 line 95",
-"by": "report"
-},
-"3.6": {
-"id": "02 line 62",
-"by": "report"
-},
-"3.7": {
-"id": "02 line 97",
-"by": "report"
-},
-"3.8": {
-"id": "02 line 125",
-"by": "report"
-},
-"3.9": {
-"id": "02-human-curated-06",
-"by": "planted"
-},
-"3.10": {
-"id": "02 line 136",
-"by": "report"
-},
-"3.11": {
-"id": "02 line 7",
-"by": "report"
-},
-"4.1": {
-"id": "02 line 155",
-"by": "report"
-},
-"4.2": {
-"id": "02 line 36",
-"by": "report"
-},
-"4.3": {
-"id": "02 line 57",
-"by": "report"
-},
-"4.4": {
-"id": "02 line 132",
-"by": "report"
-},
-"4.5": {
-"id": "02 line 31",
-"by": "report"
-},
-"4.6": {
-"id": "02-skill-evolution-23",
-"by": "planted"
-},
-"4.7": {
-"id": "02 line 94",
-"by": "report"
-},
-"4.8": {
-"id": "02 line 126",
-"by": "report"
-},
-"4.9": {
-"id": "02 line 19",
-"by": "report"
-},
-"4.10": {
-"id": "02 line 49",
-"by": "report"
-},
-"4.11": {
-"id": "02 line 91",
-"by": "report"
-},
-"5.1": {
-"id": "02 line 90",
-"by": "report"
-},
-"5.2": {
-"id": "02 line 78",
-"by": "report"
-},
-"5.3": {
-"id": "02 line 5",
-"by": "report"
-},
-"5.4": {
 "id": "02 line 92",
 "by": "report"
 },
-"5.5": {
-"id": "02 line 9",
+"3.5": {
+"id": "02 line 6",
 "by": "report"
 },
-"5.6": {
-"id": "02 line 133",
+"3.6": {
+"id": "02 line 7",
 "by": "report"
 },
-"5.7": {
-"id": "02 line 135",
+"3.7": {
+"id": "02 line 141",
 "by": "report"
 },
-"5.8": {
-"id": "02 line 68",
+"3.8": {
+"id": "02 line 95",
 "by": "report"
 },
-"5.9": {
-"id": "02 line 39",
+"3.9": {
+"id": "02 line 51",
 "by": "report"
 },
-"5.10": {
-"id": "02 line 171",
-"by": "report"
-},
-"5.11": {
-"id": "02-prompt-optimizers-21",
+"3.10": {
+"id": "02-skill-evolution-23",
 "by": "planted"
 },
-"6.1": {
-"id": "02-read-gain-sources-04",
-"by": "planted"
-},
-"6.2": {
-"id": "02 line 89",
+"3.11": {
+"id": "02 line 98",
 "by": "report"
 },
-"6.3": {
-"id": "02 line 38",
+"4.1": {
+"id": "02 line 162",
 "by": "report"
 },
-"6.4": {
-"id": "02 line 18",
+"4.2": {
+"id": "02 line 63",
 "by": "report"
 },
-"6.5": {
+"4.3": {
+"id": "02 line 108",
+"by": "report"
+},
+"4.4": {
+"id": "02 line 32",
+"by": "report"
+},
+"4.5": {
+"id": "02 line 94",
+"by": "report"
+},
+"4.6": {
+"id": "02 line 137",
+"by": "report"
+},
+"4.7": {
 "id": "02 line 72",
 "by": "report"
 },
+"4.8": {
+"id": "02-prompt-optimizers-21",
+"by": "planted"
+},
+"4.9": {
+"id": "02 line 20",
+"by": "report"
+},
+"4.10": {
+"id": "02 line 96",
+"by": "report"
+},
+"4.11": {
+"id": "02 line 58",
+"by": "report"
+},
+"5.1": {
+"id": "02 line 40",
+"by": "report"
+},
+"5.2": {
+"id": "02 line 5",
+"by": "report"
+},
+"5.3": {
+"id": "02 line 37",
+"by": "report"
+},
+"5.4": {
+"id": "02 line 9",
+"by": "report"
+},
+"5.5": {
+"id": "02 line 138",
+"by": "report"
+},
+"5.6": {
+"id": "02-read-gain-sources-04",
+"by": "planted"
+},
+"5.7": {
+"id": "02 line 178",
+"by": "report"
+},
+"5.8": {
+"id": "02 line 93",
+"by": "report"
+},
+"5.9": {
+"id": "02 line 140",
+"by": "report"
+},
+"5.10": {
+"id": "02 line 69",
+"by": "report"
+},
+"5.11": {
+"id": "02 line 79",
+"by": "report"
+},
+"6.1": {
+"id": "02 line 19",
+"by": "report"
+},
+"6.2": {
+"id": "02 line 91",
+"by": "report"
+},
+"6.3": {
+"id": "02 line 90",
+"by": "report"
+},
+"6.4": {
+"id": "02 line 73",
+"by": "report"
+},
+"6.5": {
+"id": "02 line 53",
+"by": "report"
+},
 "6.6": {
-"id": "02 line 52",
+"id": "02-harness-gains-a-19",
+"by": "planted"
+},
+"6.7": {
+"id": "02 line 39",
 "by": "report"
 }
 }
