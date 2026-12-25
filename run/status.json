@@ -209,7 +209,7 @@
    "model": "opus",
    "gap": null,
    "pass": 1,
-   "is": "running",
+   "is": "in",
    "stops": 0,
    "saved": ""
   },
@@ -220,7 +220,7 @@
    "model": "opus",
    "gap": null,
    "pass": 1,
-   "is": "running",
+   "is": "in",
    "stops": 0,
    "saved": ""
   },
@@ -231,7 +231,7 @@
    "model": "opus",
    "gap": null,
    "pass": 1,
-   "is": "running",
+   "is": "in",
    "stops": 0,
    "saved": ""
   },
@@ -242,7 +242,29 @@
    "model": "opus",
    "gap": null,
    "pass": 1,
-   "is": "running",
+   "is": "in",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S47",
+   "step": "6",
+   "role": "trial",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
+   "is": "in",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S48",
+   "step": "6",
+   "role": "trial",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
+   "is": "in",
    "stops": 0,
    "saved": ""
   }
@@ -270,7 +292,14 @@
    "answer": "Don't divide by default. Exceptions: long reading, many separate pieces, and a clean start after repeated failure."
   }
  ],
- "questions": [],
+ "questions": [
+  {
+   "id": "Q1",
+   "q": "Which of the trial results is closest to what you meant?",
+   "step": "6",
+   "answer": ""
+  }
+ ],
  "changes": 0,
  "log": [
   [
@@ -816,6 +845,42 @@
   [
    "2026-12-25 06:16",
    "S46 opened: trial, opus"
+  ],
+  [
+   "2026-12-25 10:20",
+   "S47 opened: trial, opus"
+  ],
+  [
+   "2026-12-25 10:20",
+   "S48 opened: trial, opus"
+  ],
+  [
+   "2026-12-25 10:29",
+   "S43 handed in"
+  ],
+  [
+   "2026-12-25 10:29",
+   "S44 handed in"
+  ],
+  [
+   "2026-12-25 10:29",
+   "S45 handed in"
+  ],
+  [
+   "2026-12-25 10:29",
+   "S46 handed in"
+  ],
+  [
+   "2026-12-25 10:29",
+   "S47 handed in"
+  ],
+  [
+   "2026-12-25 10:29",
+   "S48 handed in"
+  ],
+  [
+   "2026-12-25 10:29",
+   "Q1 asked"
   ]
  ],
  "before": {

@@ -2,18 +2,18 @@
  "parts": {
   "333b64": {
    "lead": {
-    "turns": 805,
+    "turns": 837,
     "start_tokens": 80635,
     "largest": 367008,
-    "fresh": 1718,
-    "written": 9219910,
-    "reread": 193946006,
-    "out": 1841552,
-    "searches": 27,
-    "tool_calls": 1590,
-    "usd": 149.6564,
+    "fresh": 1792,
+    "written": 9457602,
+    "reread": 200974209,
+    "out": 1867649,
+    "searches": 30,
+    "tool_calls": 1642,
+    "usd": 153.5158,
     "model": "opus",
-    "minutes": 2490.7
+    "minutes": 2743.0
    },
    "helpers": [
     {
@@ -257,6 +257,22 @@
      "minutes": 460.7
     },
     {
+     "job": "Check Upwork's own figures",
+     "kind": "web-fetch",
+     "turns": 3,
+     "start_tokens": 4451,
+     "largest": 26084,
+     "fresh": 6,
+     "written": 23195,
+     "reread": 14825,
+     "out": 1357,
+     "searches": 0,
+     "tool_calls": 3,
+     "usd": 0.0037,
+     "model": "haiku",
+     "minutes": 0.2
+    },
+    {
      "job": "Look for leftover verdicts, reports 1-7",
      "kind": "general-purpose",
      "turns": 4,
@@ -271,6 +287,22 @@
      "usd": 0.1523,
      "model": "haiku",
      "minutes": 13.6
+    },
+    {
+     "job": "Find recent Upwork changes",
+     "kind": "web-fetch",
+     "turns": 2,
+     "start_tokens": 4562,
+     "largest": 34020,
+     "fresh": 4,
+     "written": 34018,
+     "reread": 4560,
+     "out": 9324,
+     "searches": 0,
+     "tool_calls": 4,
+     "usd": 0.009,
+     "model": "haiku",
+     "minutes": 0.7
     },
     {
      "job": "Page back through chat one",
@@ -323,12 +355,12 @@
    ]
   }
  },
- "usd_total": 163.2,
- "helpers_total": 19,
+ "usd_total": 167.07,
+ "helpers_total": 21,
  "usd_by_model": {
-  "opus": 160.74,
-  "haiku": 0.39,
+  "opus": 164.6,
+  "haiku": 0.4,
   "sonnet": 2.07
  },
- "usd_lead": 149.66
+ "usd_lead": 153.52
 }
