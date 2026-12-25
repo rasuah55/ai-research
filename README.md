@@ -6,13 +6,13 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Next**
 
-- Nothing. It waits for the person.
+- Step 6, try it: S16 still working.
 
 **For the person**
 
-- Think of three real tasks, as different from each other as possible. Don't say what they are; say only when there are three. Needed before step 6.
+- Nothing.
 
-**Sessions used:** 15 of 20 for building, 0 of 10 for the trial.
+**Sessions used:** 15 of 20 for building, 1 of 14 for the trial.
 
 **The result so far:** [the way of working](run/board/whole.md). Checked, but not yet tried on real tasks.
 
@@ -26,13 +26,13 @@ flowchart TD
   sA2["A2. Check that blind is blind"]:::done
   sA3["A3. Prepare what each session gets"]:::done
   sA4["A4. Make sure the run can start and restart"]:::done
-  sA5["A5. Pick three real tasks"]:::todo
+  sA5["A5. Pick three real tasks"]:::done
   s1["1. Two whole drafts"]:::done
   s2["2. Compare"]:::done
   s3["3. Teams work on the gaps"]:::done
   s4["4. Put it together"]:::done
   s5["5. Check the whole"]:::done
-  s6["6. Try it"]:::todo
+  s6["6. Try it"]:::now
   sA1 --> sA3
   sA2 --> s1
   sA3 --> s1
@@ -57,13 +57,13 @@ flowchart TD
 | A2. Check that blind is blind | One test session | A separate session lists everything it received, and nothing of ours is in it beyond what we sent | Done: A separate session received nothing about this project. It could look things up with its tools, so it is told not to and its log is checked |
 | A3. Prepare what each session gets | Coordinator | Two sets are saved in run/packets: one with only the intent and the problems, one that adds the findings and the ideas without saying whose they are | Done: Both sets are in run/packets. The blind one names no finding, idea or repository; the other says nothing about whose ideas they are |
 | A4. Make sure the run can start and restart | Coordinator | A coordinator working from this repo has started a session and received its answer, and a scheduled check has woken it once. The repo's settings block both today | Done: The coordinator started S2 and read its answer, and a scheduled wake-up reached it on 23 December. Still open: this repo's settings would block a replacement coordinator, so restarts go to the same session |
-| A5. Pick three real tasks | The person | The person says they have three. Nobody else learns what they are before step 6 | Waiting for the person |
+| A5. Pick three real tasks | The person | The person has three, or has left the choice to a session that hasn't seen the way of working. Nobody who builds learns what they are before step 6 | Done: The person left the trial to us. A session that hasn't seen the way of working picks real requests from the public web |
 | 1. Two whole drafts | Two sessions, apart | Both drafts are in, each about one page and covering the whole | Done: Two drafts, about a page each, both cover the whole. The blind one's log shows only public pages opened |
 | 2. Compare | Analyst, then gatekeeper | The better draft is picked, up to three gaps are named, and the gatekeeper has checked both | Done: Draft picked, best parts of the other taken over. The gatekeeper opened the sources, ran the script and sent it back once; the three faults are fixed and tested. Three gaps named |
 | 3. Teams work on the gaps | Up to three teams | Every gap has its answers on the board | Done: Three questions, two answers each, made apart. All six are filed word for word |
 | 4. Put it together | Analyst | The answers are compared and attacked, conflicts are marked, and the whole is updated | Done: Each pair compared and attacked, three cards written, conflicts named, the whole updated and its script run in Claude Code |
 | 5. Check the whole | Gatekeeper | The whole is checked against the intent, the key sources are opened, and every gap is settled or parked | Done: PASS. The gatekeeper read the whole against the intent, opened the sources, ran the script and small tasks with Opus, and settled all three gaps in the first pass |
-| 6. Try it | Nine trial sessions, the gatekeeper, the person | The person has said which results are what they meant, and has seen what each cost | Not started |
+| 6. Try it | A task picker, twelve trial runs, the gatekeeper, the person | The gatekeeper has judged the results without knowing which is which, the person has seen them side by side, and what each cost is known | **Working** |
 
 ## Gaps
 
@@ -92,33 +92,34 @@ flowchart TD
 | S13 | 3 | ideas team G3 | Sonnet | In |
 | S14 | 4 | analyst | Opus | In |
 | S15 | 5 | gatekeeper | Opus | In |
+| S16 | 6 | task picker | Opus | Running |
 
 ## What keeps it on course
 
 - Everything is measured against [the intent](run/intent.md). If its text changes, the tracker stops until the person confirms it.
 - A step starts only when the ones before it are done, and it is done only when the tracker says what shows it.
-- At most 3 gaps, 2 passes, 30 sessions, one restart without new work, and one change after the trial. The script refuses anything beyond that.
+- At most 3 gaps, 2 passes, 34 sessions, one restart without new work, and one change after the trial. The script refuses anything beyond that.
 - The plan itself can change, but only between steps, and only with a note of what was learned.
 - The script can't tell whether work is good. The gatekeeper judges that.
 - It sees only sessions that were logged. The coordinator logs each one before starting it.
 
 ## Latest changes
 
+- 2026-12-25 03:20 UTC: S16 opened: task picker, opus
+- 2026-12-25 03:20 UTC: Step 6 started: Try it
+- 2026-12-25 03:20 UTC: Step A5 done: The person left the trial to us. A session that hasn't seen the way of working picks real requests from the public web
+- 2026-12-25 03:20 UTC: Plan revised: the trial is six pairs: three tasks, the ordinary way and the final version, each run twice. The first draft is left out, and a session that hasn't seen the way of working picks the tasks. Because we learned: the first draft barely differs from the final version, a single run can be luck, and the person left the running of the trial to us
 - 2026-12-24 19:50 UTC: Step 5 done: PASS. The gatekeeper read the whole against the intent, opened the sources, ran the script and small tasks with Opus, and settled all three gaps in the first pass
 - 2026-12-24 19:50 UTC: G3 settled
 - 2026-12-24 19:50 UTC: G2 settled
 - 2026-12-24 19:50 UTC: G1 settled
-- 2026-12-24 19:50 UTC: S15 handed in
-- 2026-12-24 19:46 UTC: S15 opened: gatekeeper, opus
-- 2026-12-24 19:46 UTC: Step 5 started: Check the whole
-- 2026-12-24 19:46 UTC: Step 4 done: Each pair compared and attacked, three cards written, conflicts named, the whole updated and its script run in Claude Code
 
 ## The research so far
 
 <details>
 <summary>Topics, findings and reports</summary>
 
-15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 201 helpers have worked on it. At list price the cloud work would have cost $225; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
+15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 201 helpers have worked on it. At list price the cloud work would have cost $226; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
