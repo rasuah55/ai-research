@@ -118,7 +118,7 @@
    "model": "opus",
    "gap": "G4",
    "pass": 1,
-   "is": "running",
+   "is": "in",
    "stops": 0,
    "saved": ""
   },
@@ -129,7 +129,7 @@
    "model": "opus",
    "gap": "G4",
    "pass": 1,
-   "is": "running",
+   "is": "in",
    "stops": 0,
    "saved": ""
   },
@@ -173,7 +173,7 @@
    "model": "opus",
    "gap": "G6",
    "pass": 1,
-   "is": "running",
+   "is": "in",
    "stops": 0,
    "saved": ""
   }
@@ -655,6 +655,18 @@
   [
    "2026-12-25 05:02",
    "S40 opened: ideas team, opus, G6"
+  ],
+  [
+   "2026-12-25 05:13",
+   "S35 handed in"
+  ],
+  [
+   "2026-12-25 05:13",
+   "S36 handed in"
+  ],
+  [
+   "2026-12-25 05:13",
+   "S40 handed in"
   ]
  ],
  "before": {

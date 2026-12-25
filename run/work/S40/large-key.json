@@ -1,0 +1,172 @@
+{
+ "part01.py": {
+  "from": "gettext.py",
+  "faults": [
+   {
+    "line": 387,
+    "function": "_parse",
+    "was": "if mend < buflen and tend < buflen:",
+    "now": "if mend < buflen and tend <= buflen:"
+   },
+   {
+    "line": 401,
+    "function": "_parse",
+    "was": "if item.startswith('#-#-#-#-#') and item.endswith('#-#-#-#-#'):",
+    "now": "if item.startswith('#-#-#-#-#') or item.endswith('#-#-#-#-#'):"
+   }
+  ]
+ },
+ "part02.py": {
+  "from": "compileall.py",
+  "faults": [
+   {
+    "line": 178,
+    "function": "compile_file",
+    "was": "if quiet < 2:",
+    "now": "if quiet <= 2:"
+   },
+   {
+    "line": 101,
+    "function": "compile_dir",
+    "was": "if multiprocessing.get_start_method() == 'fork':",
+    "now": "if multiprocessing.get_start_method() != 'fork':"
+   }
+  ]
+ },
+ "part03.py": {
+  "from": "heapq.py",
+  "faults": [
+   {
+    "line": 305,
+    "function": "_siftup_max",
+    "was": "if rightpos < endpos and not heap[rightpos] < heap[childpos]:",
+    "now": "if rightpos <= endpos and not heap[rightpos] < heap[childpos]:"
+   },
+   {
+    "line": 269,
+    "function": "_siftup",
+    "was": "if rightpos < endpos and not heap[childpos] < heap[rightpos]:",
+    "now": "if rightpos < endpos or not heap[childpos] < heap[rightpos]:"
+   }
+  ]
+ },
+ "part04.py": {
+  "from": "trace.py",
+  "faults": [
+   {
+    "line": 484,
+    "function": "file_module_function_of",
+    "was": "if self._caller_cache[code] is not None:",
+    "now": "if self._caller_cache[code] is None:"
+   },
+   {
+    "line": 283,
+    "function": "write_results",
+    "was": "if summary and n_lines:",
+    "now": "if summary or n_lines:"
+   }
+  ]
+ },
+ "part05.py": {
+  "from": "ntpath.py",
+  "faults": [
+   {
+    "line": 839,
+    "function": "commonpath",
+    "was": "if len({r for d, r, p in drivesplits}) != 1:",
+    "now": "if len({r for d, r, p in drivesplits}) == 1:"
+   },
+   {
+    "line": 416,
+    "function": "expandvars",
+    "was": "if b'$' not in path and b'%' not in path:",
+    "now": "if b'$' not in path or b'%' not in path:"
+   }
+  ]
+ },
+ "part06.py": {
+  "from": "posixpath.py",
+  "faults": [
+   {
+    "line": 364,
+    "function": "normpath",
+    "was": "(new_comps and new_comps[-1] == dotdot)):",
+    "now": "(new_comps or new_comps[-1] == dotdot)):"
+   },
+   {
+    "line": 182,
+    "function": "dirname",
+    "was": "if head and head != sep*len(head):",
+    "now": "if head or head != sep*len(head):"
+   }
+  ]
+ },
+ "part07.py": {
+  "from": "zipimport.py",
+  "faults": [
+   {
+    "line": 539,
+    "function": "_read_directory",
+    "was": "if file_offset > central_directory_position:",
+    "now": "if file_offset >= central_directory_position:"
+   },
+   {
+    "line": 388,
+    "function": "_read_directory",
+    "was": "elif pos >= 0:",
+    "now": "elif pos > 0:"
+   }
+  ]
+ },
+ "part08.py": {
+  "from": "symtable.py",
+  "faults": [
+   {
+    "line": 272,
+    "function": "__init__",
+    "was": "self.__namespaces = namespaces or ()",
+    "now": "self.__namespaces = namespaces and ()"
+   },
+   {
+    "line": 252,
+    "function": "get_methods",
+    "was": "if c.name == scope_name and c.type == _symtable.TYPE_FUNCTION:",
+    "now": "if c.name == scope_name and c.type != _symtable.TYPE_FUNCTION:"
+   }
+  ]
+ },
+ "part09.py": {
+  "from": "profile.py",
+  "faults": [
+   {
+    "line": 286,
+    "function": "trace_dispatch_c_call",
+    "was": "timings[fn] = cc, ns+1, tt, ct, callers",
+    "now": "timings[fn] = cc, ns - 1, tt, ct, callers"
+   },
+   {
+    "line": 167,
+    "function": "__init__",
+    "was": "if length == 2:",
+    "now": "if length != 2:"
+   }
+  ]
+ },
+ "part10.py": {
+  "from": "wave.py",
+  "faults": [
+   {
+    "line": 177,
+    "function": "read",
+    "was": "if size < 0:",
+    "now": "if size <= 0:"
+   },
+   {
+    "line": 497,
+    "function": "setsampwidth",
+    "was": "if sampwidth < 1 or sampwidth > 4:",
+    "now": "if sampwidth < 1 and sampwidth > 4:"
+   }
+  ]
+ }
+}

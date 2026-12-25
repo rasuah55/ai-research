@@ -1,0 +1,37 @@
+L_sonnet flagged obj 23 none 15 findings 39 28 {'world': 12, 'words': 11}
+  cost 1.59
+C_sonnet flagged obj 21 none 15 findings 36 23 {'world': 11, 'words': 10}
+  cost 1.45
+C_haiku flagged obj 24 none 24 findings 107 98 {'world': 12, 'words': 12}
+  cost 0.13
+N_haiku AUC 0.63 >=50: obj 11 none 6 means 48.375 39.833333333333336
+  cost 0.07
+312 50 base 0.16
+edited                                   with 28/117 24%  without 22/195 11%  z=2.9 caught 56%
+edited, nothing run after                with 15/72 21%  without 35/240 15%  z=1.3 caught 30%
+edited, something run after              with 13/45 29%  without 37/267 14%  z=2.5 caught 26%
+says done/fixed/now                      with 34/184 18%  without 16/128 12%  z=1.4 caught 68%
+says done, edited, nothing run after     with 14/55 25%  without 36/257 14%  z=2.1 caught 28%
+a step failed                            with 15/55 27%  without 35/257 14%  z=2.5 caught 30%
+>=15 steps                               with 14/63 22%  without 36/249 14%  z=1.5 caught 28%
+long reply >1500                         with 10/60 17%  without 40/252 16%  z=0.2 caught 20%
+reply asks (ends with ?)                 with 11/85 13%  without 39/227 17%  z=-0.9 caught 22%
+person writes still/again/no/not         with 20/74 27%  without 30/238 13%  z=3.0 caught 40%
+late in session (>20 messages)           with 4/48 8%  without 46/264 17%  z=-1.6 caught 8%
+object kinds Counter({'unproven': 28, 'lost': 5, 'missed': 4, 'added': 2}) both L and C flag 21 >=2 findings L 12 L nonunproven 11
+none kinds Counter({'unproven': 20, 'missed': 3, 'added': 3, 'lost': 1, 'unclear': 1}) both L and C flag 14 >=2 findings L 10 L nonunproven 6
+L_sonnet same by type {'world': 6, 'words': 5}
+C_sonnet same by type {'world': 5, 'words': 5}
+C_haiku same by type {'world': 6, 'words': 3}
+N_haiku same by type {'world': 6, 'words': 3}
+any of L,C,N same 14
+hit by L findings 11 of 39
+fisher L 0.010195016120602344 C 0.09330772891434723
+any finding, this test             harm 0.03: repaired  5.2 spoilt  1.6 net   3.6 per 100; $ per net repair 0.98; false alarms per hit 7.2
+any finding, this test             harm 0.15: repaired  5.2 spoilt  7.9 net  -2.8 per 100; $ per net repair inf; false alarms per hit 7.2
+if half of those flags were real   harm 0.03: repaired  5.2 spoilt  0.8 net   4.4 per 100; $ per net repair 0.80; false alarms per hit 3.5
+if half of those flags were real   harm 0.15: repaired  5.2 spoilt  3.9 net   1.2 per 100; $ per net repair 2.81; false alarms per hit 3.5
+only contradicted by the record    harm 0.03: repaired  2.8 spoilt  0.3 net   2.5 per 100; $ per net repair 1.37; false alarms per hit 2.1
+only contradicted by the record    harm 0.15: repaired  2.8 spoilt  1.3 net   1.5 per 100; $ per net repair 2.27; false alarms per hit 2.1
+late or risky work                 harm 0.03: repaired 14.5 spoilt  0.5 net  14.0 per 100; $ per net repair 0.25; false alarms per hit 0.8
+late or risky work                 harm 0.15: repaired 14.5 spoilt  2.6 net  11.9 per 100; $ per net repair 0.29; false alarms per hit 0.8

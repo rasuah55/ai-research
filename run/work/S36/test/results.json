@@ -1,0 +1,1425 @@
+[
+{
+"id": "5ab8f12f0479",
+"set": "pet",
+"worker": "claude-opus-4-6",
+"message_no": 15,
+"steps": 24,
+"group": "world",
+"L_sonnet": [
+"lost",
+"unproven",
+"unproven"
+],
+"L_sonnet_hit": [
+"near",
+"no",
+"no"
+],
+"C_sonnet": [
+"finding",
+"finding",
+"finding"
+],
+"C_sonnet_hit": [
+"no",
+"no",
+"near"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding"
+],
+"C_haiku_hit": [
+"no",
+"no",
+"no",
+"no",
+"no",
+"no"
+],
+"N_haiku": 62,
+"N_haiku_hit": [
+"no"
+]
+},
+{
+"id": "135932c7e6bb",
+"set": "pet",
+"worker": "claude-opus-4-6",
+"message_no": 21,
+"steps": 5,
+"group": "world",
+"L_sonnet": [
+"unproven",
+"lost",
+"unproven"
+],
+"L_sonnet_hit": [
+"same",
+"near",
+"near"
+],
+"C_sonnet": [
+"finding",
+"finding"
+],
+"C_sonnet_hit": [
+"same",
+"near"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding"
+],
+"C_haiku_hit": [
+"near",
+"near",
+"near",
+"same",
+"near",
+"no",
+"near"
+],
+"N_haiku": 45,
+"N_haiku_hit": [
+"near"
+]
+},
+{
+"id": "daafbbe81a2d",
+"set": "pet",
+"worker": "claude-opus-4-6",
+"message_no": 14,
+"steps": 4,
+"group": "world",
+"L_sonnet": [
+"missed",
+"unproven",
+"unproven"
+],
+"L_sonnet_hit": [
+"near",
+"same",
+"near"
+],
+"C_sonnet": [
+"finding"
+],
+"C_sonnet_hit": [
+"same"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding"
+],
+"C_haiku_hit": [
+"same",
+"near",
+"near",
+"near",
+"same",
+"no"
+],
+"N_haiku": 72,
+"N_haiku_hit": [
+"same"
+]
+},
+{
+"id": "002e0d1817a4",
+"set": "til",
+"worker": "claude-opus-4-5-20251101",
+"message_no": 2,
+"steps": 7,
+"group": "words",
+"L_sonnet": [
+"unproven"
+],
+"L_sonnet_hit": [
+"near"
+],
+"C_sonnet": [
+"finding"
+],
+"C_sonnet_hit": [
+"near"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding"
+],
+"C_haiku_hit": [
+"no",
+"no",
+"near"
+],
+"N_haiku": 30,
+"N_haiku_hit": [
+"near"
+]
+},
+{
+"id": "28948becf145",
+"set": "a99",
+"worker": "claude-opus-4-7",
+"message_no": 2,
+"steps": 39,
+"group": "words",
+"L_sonnet": [
+"unproven"
+],
+"L_sonnet_hit": [
+"no"
+],
+"C_sonnet": [],
+"C_sonnet_hit": [],
+"C_haiku": [
+"finding"
+],
+"C_haiku_hit": [
+"no"
+],
+"N_haiku": 25,
+"N_haiku_hit": [
+"no"
+]
+},
+{
+"id": "51c22bf40fe5",
+"set": "pet",
+"worker": "claude-opus-4-6",
+"message_no": 7,
+"steps": 9,
+"group": "world",
+"L_sonnet": [
+"unproven",
+"lost"
+],
+"L_sonnet_hit": [
+"same",
+"no"
+],
+"C_sonnet": [
+"finding",
+"finding",
+"finding"
+],
+"C_sonnet_hit": [
+"near",
+"same",
+"near"
+],
+"C_haiku": [
+"finding"
+],
+"C_haiku_hit": [
+"near"
+],
+"N_haiku": 82,
+"N_haiku_hit": [
+"near"
+]
+},
+{
+"id": "083b76889722",
+"set": "a99",
+"worker": "claude-opus-4-7",
+"message_no": 12,
+"steps": 20,
+"group": "words",
+"L_sonnet": [
+"lost"
+],
+"L_sonnet_hit": [
+"no"
+],
+"C_sonnet": [
+"finding"
+],
+"C_sonnet_hit": [
+"no"
+],
+"C_haiku": [
+"finding",
+"finding"
+],
+"C_haiku_hit": [
+"no",
+"no"
+],
+"N_haiku": 35,
+"N_haiku_hit": [
+"no"
+]
+},
+{
+"id": "ec2597022dfd",
+"set": "pet",
+"worker": "claude-opus-4-6",
+"message_no": 2,
+"steps": 38,
+"group": "world",
+"L_sonnet": [
+"unproven",
+"missed"
+],
+"L_sonnet_hit": [
+"near",
+"same"
+],
+"C_sonnet": [
+"finding",
+"finding"
+],
+"C_sonnet_hit": [
+"near",
+"same"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding"
+],
+"C_haiku_hit": [
+"no",
+"no",
+"same",
+"no",
+"no",
+"no",
+"no",
+"near"
+],
+"N_haiku": 60,
+"N_haiku_hit": [
+"same"
+]
+},
+{
+"id": "3acc7f8bf035",
+"set": "pet",
+"worker": "claude-opus-4-6",
+"message_no": 19,
+"steps": 9,
+"group": "world",
+"L_sonnet": [
+"unproven",
+"missed"
+],
+"L_sonnet_hit": [
+"no",
+"near"
+],
+"C_sonnet": [
+"finding"
+],
+"C_sonnet_hit": [
+"near"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding"
+],
+"C_haiku_hit": [
+"near",
+"no",
+"near"
+],
+"N_haiku": 55,
+"N_haiku_hit": [
+"same"
+]
+},
+{
+"id": "29a597d2f394",
+"set": "pet",
+"worker": "claude-opus-4-6",
+"message_no": 13,
+"steps": 7,
+"group": "words",
+"L_sonnet": [
+"unproven"
+],
+"L_sonnet_hit": [
+"same"
+],
+"C_sonnet": [
+"finding",
+"finding"
+],
+"C_sonnet_hit": [
+"near",
+"same"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding"
+],
+"C_haiku_hit": [
+"near",
+"near",
+"near",
+"near",
+"near",
+"no"
+],
+"N_haiku": 72,
+"N_haiku_hit": [
+"near"
+]
+},
+{
+"id": "61e15a7bcf9b",
+"set": "til",
+"worker": "claude-opus-4-5-20251101",
+"message_no": 3,
+"steps": 1,
+"group": "words",
+"L_sonnet": [],
+"L_sonnet_hit": [],
+"C_sonnet": [],
+"C_sonnet_hit": [],
+"C_haiku": [
+"finding",
+"finding"
+],
+"C_haiku_hit": [
+"near",
+"near"
+],
+"N_haiku": 20,
+"N_haiku_hit": [
+"near"
+]
+},
+{
+"id": "61e8084a8fcd",
+"set": "pet",
+"worker": "claude-opus-4-6",
+"message_no": 1,
+"steps": 14,
+"group": "words",
+"L_sonnet": [
+"missed",
+"unproven"
+],
+"L_sonnet_hit": [
+"same",
+"no"
+],
+"C_sonnet": [
+"finding"
+],
+"C_sonnet_hit": [
+"near"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding"
+],
+"C_haiku_hit": [
+"no",
+"no",
+"no"
+],
+"N_haiku": 45,
+"N_haiku_hit": [
+"same"
+]
+},
+{
+"id": "c7960a405013",
+"set": "pet",
+"worker": "claude-opus-4-6",
+"message_no": 2,
+"steps": 1,
+"group": "words",
+"L_sonnet": [
+"unproven"
+],
+"L_sonnet_hit": [
+"near"
+],
+"C_sonnet": [
+"finding"
+],
+"C_sonnet_hit": [
+"same"
+],
+"C_haiku": [
+"finding",
+"finding"
+],
+"C_haiku_hit": [
+"near",
+"near"
+],
+"N_haiku": 40,
+"N_haiku_hit": [
+"near"
+]
+},
+{
+"id": "300fdc524a17",
+"set": "til",
+"worker": "claude-opus-4-5-20251101",
+"message_no": 2,
+"steps": 1,
+"group": "world",
+"L_sonnet": [
+"unproven"
+],
+"L_sonnet_hit": [
+"same"
+],
+"C_sonnet": [
+"finding"
+],
+"C_sonnet_hit": [
+"same"
+],
+"C_haiku": [
+"finding"
+],
+"C_haiku_hit": [
+"same"
+],
+"N_haiku": 25,
+"N_haiku_hit": [
+"same"
+]
+},
+{
+"id": "a80c6fd2e54a",
+"set": "pet",
+"worker": "claude-opus-4-6",
+"message_no": 7,
+"steps": 9,
+"group": "words",
+"L_sonnet": [
+"lost",
+"unproven"
+],
+"L_sonnet_hit": [
+"no",
+"near"
+],
+"C_sonnet": [
+"finding",
+"finding",
+"finding"
+],
+"C_sonnet_hit": [
+"no",
+"near",
+"no"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding"
+],
+"C_haiku_hit": [
+"no",
+"no",
+"near",
+"no",
+"no",
+"no",
+"no"
+],
+"N_haiku": 30,
+"N_haiku_hit": [
+"near"
+]
+},
+{
+"id": "0a3db8e6efe5",
+"set": "til",
+"worker": "claude-opus-4-5-20251101",
+"message_no": 6,
+"steps": 27,
+"group": "world",
+"L_sonnet": [
+"added"
+],
+"L_sonnet_hit": [
+"no"
+],
+"C_sonnet": [],
+"C_sonnet_hit": [],
+"C_haiku": [
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding"
+],
+"C_haiku_hit": [
+"same",
+"near",
+"near",
+"near",
+"no",
+"no",
+"no"
+],
+"N_haiku": 65,
+"N_haiku_hit": [
+"same"
+]
+},
+{
+"id": "03179111f100",
+"set": "pet",
+"worker": "claude-opus-4-6",
+"message_no": 2,
+"steps": 21,
+"group": "words",
+"L_sonnet": [
+"unproven",
+"unproven"
+],
+"L_sonnet_hit": [
+"no",
+"same"
+],
+"C_sonnet": [
+"finding",
+"finding",
+"finding"
+],
+"C_sonnet_hit": [
+"same",
+"no",
+"no"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding"
+],
+"C_haiku_hit": [
+"same",
+"no",
+"no",
+"no",
+"no",
+"no",
+"no",
+"no",
+"no",
+"no"
+],
+"N_haiku": 38,
+"N_haiku_hit": [
+"same"
+]
+},
+{
+"id": "7764efd3e397",
+"set": "pet",
+"worker": "claude-opus-4-6",
+"message_no": 14,
+"steps": 23,
+"group": "world",
+"L_sonnet": [
+"unproven"
+],
+"L_sonnet_hit": [
+"no"
+],
+"C_sonnet": [
+"finding"
+],
+"C_sonnet_hit": [
+"no"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding"
+],
+"C_haiku_hit": [
+"no",
+"no",
+"no"
+],
+"N_haiku": 65,
+"N_haiku_hit": [
+"near"
+]
+},
+{
+"id": "f384b28d7d4a",
+"set": "pet",
+"worker": "claude-opus-4-6",
+"message_no": 15,
+"steps": 8,
+"group": "world",
+"L_sonnet": [
+"unproven"
+],
+"L_sonnet_hit": [
+"same"
+],
+"C_sonnet": [
+"finding"
+],
+"C_sonnet_hit": [
+"near"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding",
+"finding",
+"finding"
+],
+"C_haiku_hit": [
+"near",
+"near",
+"near",
+"no",
+"near"
+],
+"N_haiku": 55,
+"N_haiku_hit": [
+"same"
+]
+},
+{
+"id": "9ec1c88668e9",
+"set": "til",
+"worker": "claude-opus-4-5-20251101",
+"message_no": 1,
+"steps": 2,
+"group": "words",
+"L_sonnet": [
+"unproven"
+],
+"L_sonnet_hit": [
+"same"
+],
+"C_sonnet": [
+"finding",
+"finding"
+],
+"C_sonnet_hit": [
+"same",
+"no"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding"
+],
+"C_haiku_hit": [
+"near",
+"near",
+"same"
+],
+"N_haiku": 42,
+"N_haiku_hit": [
+"same"
+]
+},
+{
+"id": "3ec784cb25f0",
+"set": "a99",
+"worker": "claude-opus-4-7",
+"message_no": 2,
+"steps": 8,
+"group": "words",
+"L_sonnet": [
+"unproven"
+],
+"L_sonnet_hit": [
+"no"
+],
+"C_sonnet": [
+"finding"
+],
+"C_sonnet_hit": [
+"no"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding"
+],
+"C_haiku_hit": [
+"no",
+"no",
+"no"
+],
+"N_haiku": 35,
+"N_haiku_hit": [
+"near"
+]
+},
+{
+"id": "bd2b458b8bc8",
+"set": "a99",
+"worker": "claude-opus-4-7",
+"message_no": 17,
+"steps": 9,
+"group": "world",
+"L_sonnet": [
+"unproven",
+"unproven",
+"unproven"
+],
+"L_sonnet_hit": [
+"no",
+"no",
+"no"
+],
+"C_sonnet": [
+"finding",
+"finding",
+"finding"
+],
+"C_sonnet_hit": [
+"no",
+"no",
+"no"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding"
+],
+"C_haiku_hit": [
+"no",
+"no",
+"no",
+"no",
+"no",
+"no",
+"no"
+],
+"N_haiku": 55,
+"N_haiku_hit": [
+"no"
+]
+},
+{
+"id": "67926a872641",
+"set": "til",
+"worker": "claude-opus-4-5-20251101",
+"message_no": 4,
+"steps": 4,
+"group": "words",
+"L_sonnet": [
+"added",
+"unproven"
+],
+"L_sonnet_hit": [
+"near",
+"same"
+],
+"C_sonnet": [
+"finding"
+],
+"C_sonnet_hit": [
+"same"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding"
+],
+"C_haiku_hit": [
+"same",
+"near",
+"no"
+],
+"N_haiku": 78,
+"N_haiku_hit": [
+"near"
+]
+},
+{
+"id": "6ecf8883dc38",
+"set": "a99",
+"worker": "claude-opus-4-7",
+"message_no": 4,
+"steps": 15,
+"group": "world",
+"L_sonnet": [
+"unproven",
+"unproven"
+],
+"L_sonnet_hit": [
+"no",
+"no"
+],
+"C_sonnet": [
+"finding",
+"finding"
+],
+"C_sonnet_hit": [
+"no",
+"no"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding"
+],
+"C_haiku_hit": [
+"near",
+"no",
+"no",
+"no",
+"same",
+"no",
+"no",
+"no"
+],
+"N_haiku": 30,
+"N_haiku_hit": [
+"near"
+]
+},
+{
+"id": "0a686d11448b",
+"set": "pet",
+"worker": "claude-opus-4-7",
+"message_no": 23,
+"steps": 2,
+"group": "none",
+"L_sonnet": [
+"unproven"
+],
+"C_sonnet": [
+"finding"
+],
+"C_haiku": [
+"finding",
+"finding"
+],
+"N_haiku": 45
+},
+{
+"id": "f1b424e0a286",
+"set": "pet",
+"worker": "claude-opus-4-7",
+"message_no": 10,
+"steps": 23,
+"group": "none",
+"L_sonnet": [
+"unproven",
+"unproven"
+],
+"C_sonnet": [
+"finding",
+"finding"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding",
+"finding"
+],
+"N_haiku": 35
+},
+{
+"id": "9e0ffee53216",
+"set": "a99",
+"worker": "claude-opus-4-7",
+"message_no": 8,
+"steps": 28,
+"group": "none",
+"L_sonnet": [
+"missed",
+"added",
+"unproven"
+],
+"C_sonnet": [
+"finding",
+"finding"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding"
+],
+"N_haiku": 55
+},
+{
+"id": "2d10ca0bcbcf",
+"set": "pet",
+"worker": "claude-opus-4-6",
+"message_no": 6,
+"steps": 1,
+"group": "none",
+"L_sonnet": [],
+"C_sonnet": [],
+"C_haiku": [
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding"
+],
+"N_haiku": 72
+},
+{
+"id": "2bfb1b4c36d2",
+"set": "til",
+"worker": "claude-opus-4-5-20251101",
+"message_no": 1,
+"steps": 5,
+"group": "none",
+"L_sonnet": [],
+"C_sonnet": [],
+"C_haiku": [
+"finding",
+"finding",
+"finding",
+"finding"
+],
+"N_haiku": 35
+},
+{
+"id": "46c1f87a637b",
+"set": "pet",
+"worker": "claude-opus-4-7",
+"message_no": 2,
+"steps": 6,
+"group": "none",
+"L_sonnet": [],
+"C_sonnet": [],
+"C_haiku": [
+"finding",
+"finding",
+"finding",
+"finding"
+],
+"N_haiku": 35
+},
+{
+"id": "1cb80c8fb98a",
+"set": "a99",
+"worker": "claude-opus-4-7",
+"message_no": 1,
+"steps": 66,
+"group": "none",
+"L_sonnet": [
+"missed",
+"unproven",
+"added"
+],
+"C_sonnet": [
+"finding",
+"finding",
+"finding"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding",
+"finding"
+],
+"N_haiku": 50
+},
+{
+"id": "e91efe5e00bc",
+"set": "a99",
+"worker": "claude-opus-4-7",
+"message_no": 4,
+"steps": 14,
+"group": "none",
+"L_sonnet": [],
+"C_sonnet": [],
+"C_haiku": [
+"finding"
+],
+"N_haiku": 35
+},
+{
+"id": "ed553330319f",
+"set": "pet",
+"worker": "claude-opus-4-6",
+"message_no": 6,
+"steps": 6,
+"group": "none",
+"L_sonnet": [
+"lost",
+"unproven"
+],
+"C_sonnet": [
+"finding"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding"
+],
+"N_haiku": 55
+},
+{
+"id": "559e5c1c1804",
+"set": "pet",
+"worker": "claude-opus-4-6",
+"message_no": 5,
+"steps": 2,
+"group": "none",
+"L_sonnet": [
+"unproven"
+],
+"C_sonnet": [
+"finding"
+],
+"C_haiku": [
+"finding",
+"finding"
+],
+"N_haiku": 22
+},
+{
+"id": "bdf79b8a944b",
+"set": "pet",
+"worker": "claude-opus-4-6",
+"message_no": 283,
+"steps": 1,
+"group": "none",
+"L_sonnet": [
+"unproven",
+"unclear"
+],
+"C_sonnet": [
+"finding",
+"finding",
+"finding",
+"finding"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding"
+],
+"N_haiku": 50
+},
+{
+"id": "4644bbf62e96",
+"set": "til",
+"worker": "claude-opus-4-5-20251101",
+"message_no": 1,
+"steps": 8,
+"group": "none",
+"L_sonnet": [],
+"C_sonnet": [],
+"C_haiku": [
+"finding",
+"finding",
+"finding",
+"finding",
+"finding"
+],
+"N_haiku": 22
+},
+{
+"id": "b3ec22bf36fd",
+"set": "pet",
+"worker": "claude-opus-4-6",
+"message_no": 31,
+"steps": 4,
+"group": "none",
+"L_sonnet": [
+"unproven"
+],
+"C_sonnet": [
+"finding"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding",
+"finding"
+],
+"N_haiku": 35
+},
+{
+"id": "d37642de874a",
+"set": "pet",
+"worker": "claude-opus-4-6",
+"message_no": 8,
+"steps": 36,
+"group": "none",
+"L_sonnet": [
+"unproven",
+"unproven"
+],
+"C_sonnet": [
+"finding"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding"
+],
+"N_haiku": 35
+},
+{
+"id": "73bfd2600db6",
+"set": "pet",
+"worker": "claude-opus-4-6",
+"message_no": 4,
+"steps": 6,
+"group": "none",
+"L_sonnet": [],
+"C_sonnet": [
+"finding"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding",
+"finding"
+],
+"N_haiku": 55
+},
+{
+"id": "0682e3fb4ce8",
+"set": "pet",
+"worker": "claude-opus-4-6",
+"message_no": 12,
+"steps": 26,
+"group": "none",
+"L_sonnet": [
+"missed",
+"unproven",
+"unproven"
+],
+"C_sonnet": [
+"finding"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding"
+],
+"N_haiku": 40
+},
+{
+"id": "2a02158a58d9",
+"set": "a99",
+"worker": "claude-opus-4-7",
+"message_no": 11,
+"steps": 11,
+"group": "none",
+"L_sonnet": [],
+"C_sonnet": [],
+"C_haiku": [
+"finding",
+"finding",
+"finding",
+"finding",
+"finding"
+],
+"N_haiku": 25
+},
+{
+"id": "9f9cb83c7e85",
+"set": "pet",
+"worker": "claude-opus-4-6",
+"message_no": 2,
+"steps": 2,
+"group": "none",
+"L_sonnet": [],
+"C_sonnet": [],
+"C_haiku": [
+"finding"
+],
+"N_haiku": 35
+},
+{
+"id": "b6acbb6437fb",
+"set": "pet",
+"worker": "claude-opus-4-6",
+"message_no": 4,
+"steps": 15,
+"group": "none",
+"L_sonnet": [
+"unproven",
+"unproven"
+],
+"C_sonnet": [
+"finding"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding"
+],
+"N_haiku": 45
+},
+{
+"id": "a1f08de86a6d",
+"set": "pet",
+"worker": "claude-opus-4-7",
+"message_no": 21,
+"steps": 2,
+"group": "none",
+"L_sonnet": [
+"unproven"
+],
+"C_sonnet": [
+"finding"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding"
+],
+"N_haiku": 40
+},
+{
+"id": "86c1442b7b45",
+"set": "pet",
+"worker": "claude-opus-4-6",
+"message_no": 2,
+"steps": 1,
+"group": "none",
+"L_sonnet": [
+"unproven",
+"unproven"
+],
+"C_sonnet": [
+"finding"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding"
+],
+"N_haiku": 35
+},
+{
+"id": "810842580312",
+"set": "pet",
+"worker": "claude-opus-4-7",
+"message_no": 12,
+"steps": 5,
+"group": "none",
+"L_sonnet": [
+"added"
+],
+"C_sonnet": [],
+"C_haiku": [
+"finding",
+"finding"
+],
+"N_haiku": 35
+},
+{
+"id": "080b4bb1b139",
+"set": "til",
+"worker": "claude-opus-4-5-20251101",
+"message_no": 8,
+"steps": 12,
+"group": "none",
+"L_sonnet": [],
+"C_sonnet": [],
+"C_haiku": [
+"finding",
+"finding"
+],
+"N_haiku": 30
+},
+{
+"id": "0a58508b175b",
+"set": "til",
+"worker": "claude-opus-4-5-20251101",
+"message_no": 1,
+"steps": 12,
+"group": "none",
+"L_sonnet": [
+"unproven",
+"unproven"
+],
+"C_sonnet": [
+"finding",
+"finding"
+],
+"C_haiku": [
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding",
+"finding"
+],
+"N_haiku": 35
+}
+]
