@@ -1,0 +1,113 @@
+# The way of working, after the three answers
+
+**In short.** The person talks to one good session, as usual. A program keeps their exact words, counts what is spent and has a cheap model read whether they object. A fresh model that sees the words and the work, but not the reasoning, looks when they object or when enough was spent. If they object to the same thing a second time, a clean helper takes over. A plain question sets nothing off.
+
+*Run* marks what was tried, *judgment* what wasn't. "The version before" is the one before this step; what only it was run on says so.
+
+## What exists
+
+One private repository named `way`:
+
+| File | What it does |
+|---|---|
+| `CLAUDE.md` | Eleven lines every session reads, and the person's wishes |
+| `wishes.md` | What they want in all work, and corrections about their world, in their own words, with the date. At most 30 |
+| `way.py` | All the code. Runs at five set moments of a session |
+| `.claude/agents/fresh.md` | A clean helper for one hard step |
+| `.claude/settings.json` | Connects `way.py` when a cloud session starts in `way` itself |
+| `settings.json` | Only if a limit or a model should differ from the start values in `way.py` |
+| `work/`, `unread/` | Written by code: a record of each longer session, and words not yet read for lasting wishes |
+
+**To start, once:** make a private repository `way` with these files, then on the computer:
+
+    git clone <address of way> ~/.way/store
+    python3 ~/.way/store/way.py install
+
+This connects every folder on that computer and sets Opus at medium effort, unless something else was chosen there already. In the cloud it works in sessions that start in `way` alone.
+
+**The person** asks in their own words, says "go on with …" for older work, and says so when something is off. They start no checks, rate nothing and keep no notes.
+
+**There is no library of skills or procedures at the start, on purpose.** General advice changes about nothing in a strong model, and what a model writes for itself did harm. What the person says about their world goes into `wishes.md` by itself. For anything else, an entry is worth making only when the same failure came back and rests on something the model couldn't know: a convention, a trap, an exact specification. Then a session makes it an ordinary Claude Code skill of under a page: when to use it, when not, the fact, its source and date, how to check the result. It stays if the saved case fails three times out of three without it and succeeds three out of three with it, and a neighbouring case stays right. It goes when the bare model passes. This rule isn't built into anything, because nobody knows yet whether such failures come back often enough.
+
+## What happens, and what sets it off
+
+1. **Every message:** code saves it word for word. Messages from machines are kept apart, so that a suggestion can't become their requirement. No tokens.
+2. **From the second message on:** Haiku reads in the background whether the message objects to what was done, and whether to the same trouble as before.
+3. **After each step:** code reads what was spent, helpers included, and what failed. It says nothing.
+4. **After each dollar of work:** code puts the person's words back in front of the session and asks what the next step could show that would change the result for them.
+5. **After every two dollars:** a look, in the background, by Sonnet. It gets the words (of earlier sittings too), the wishes, the steps with their results, the files as they are, earlier replies and today's date. It names what the record contradicts, what was left out silently, what nobody asked for, and what was claimed but never tested. Underway it may also say that effort repeats itself, or that the answer is there. "Nothing" is a usual answer. Code drops findings that quote something nobody wrote.
+6. **When an answer is ready:** the same look, if at least half a dollar of work is new or the person has just objected. What it finds, the session gets once, as an open question that evidence must settle. For "untested" that means: run the one cheap test, or say so. There is no second round.
+7. **At the second objection to the same thing:** code writes down the words, the trouble and what was done, and tells the session to have the helper `fresh` take it, from the files as they are now. `fresh` first gets the trouble to show itself the way the person sees it.
+8. **Three failures in a row:** code says so and names `fresh`.
+9. **After the conversation was shortened:** code puts the words back, with what was still open. **When a long one is taken up again after more than an hour,** the person gets one line: a new session that begins with "go on with …" costs less.
+10. **Longer work, or anything the person comes back on:** code writes the record and sends it to `way`, also when a usage limit cuts the work off. The next session is shown the five latest records, open ones first. The words of every record it opens, and of all sittings before those, reach the looks, each under its record's name.
+11. **Seconds after a record is written:** Haiku reads the person's new words for a lasting wish or a correction about their world. What it finds, Sonnet reads again. It is kept if the person wrote it, word for word, and counts from the next session. The person hears of it at the next start and can delete its line. What couldn't be read waits in `unread/`.
+12. **If a list changed in two places,** code keeps what either side added and leaves out what either side deleted. For any other file the version in the repository counts, and the person hears where the other one is.
+13. **Before `rm`, `git clean`, `git reset --hard` and `git push --force`:** permission rules ask, on the computer and in the cloud. Other ways to delete or overwrite aren't guarded.
+
+**Dividing work** is left to the session, with two exceptions in `CLAUDE.md`: long reading goes to one Sonnet helper that returns exact passages, and many separate pieces go to one Sonnet call each.
+
+## What it costs
+
+- **A plain question:** about 500 tokens of standing text. No look, no record (*run*).
+- **A follow-up message:** two short readings by Haiku, together about a tenth of a cent (*judgment*, from the prices).
+- **A look:** one cent on small work, 3.5 on average for 48 real coding sessions (*run*). On a subscription it draws on the same limits.
+- **A clean helper:** about 14 cents in each of two runs on a small page (*run*).
+- **Long work:** about 2 to 5% on top (*judgment*, from the prices).
+
+## Does it work?
+
+*Run,* in this cloud environment:
+
+- **The code:** 55 checks with a stand-in model, each path and the awkward cases (`way/test.py`), and the gatekeeper's own, adapted (`checks/edge.py`).
+- **The look, on 48 real coding sessions of others,** cut just before the person's next message, criteria fixed beforehand (`checks/look/`). It named the coming objection in 10 of 24. It sent work back in 11 of 24 where the person then objected, and in 6 of 24 where they didn't. Counting "untested" too, it said something in 20 and 13. That met the criteria and is about as good as the look before, not better. Opus on half the cases named no more than Sonnet.
+- **The look on short, blatant cases:** 11 of 11 faulty answers caught; 2 of 11 sound ones flagged. Whether work goes on too long: 7 of 8 right. Each run once.
+- **Does the person object?** 33 of 33 invented messages right, and 48 of 48 real ones. A model had labelled the real ones, and only clear ones were used (`checks/read_check.py`).
+- **Lasting wishes and corrections:** 36 of 36 readings right on short messages, some of them used to choose the wording.
+- **A real session in which the person says twice that a repair didn't help** (`checks/same_again.sh`): both objections were read rightly, `fresh` got the words and the files, and the answer said honestly that nothing had been seen on a phone and asked the one question that decides. It called `fresh` already at the first "still not"; since then code waits for the second. That last change ran only with the stand-in.
+- **Two real sittings** (`checks/two_sittings.sh`): the second one, told only "go on with the plan from before", opened the right record and kept the euros and the limit set the first time.
+- **The rules that ask:** `rm`, also after `&&`, and `git clean` were held back in a real session (`checks/ask_rules.sh`; the version before, same settings).
+- **The version before, on a real job with invented data:** the first answer promised a saving of 3,130. The look found that it took the cheapest of six months as normal; the corrected answer gave 2,090 to 3,130. That job cost $0.29. At today's limits it would get no look unless the person objected.
+
+**Not shown:** that results get better, on any kind of work. In particular, nobody has shown that acting on a look's finding improves the result. Studies point both ways: [an accurate critic](https://arxiv.org/abs/2602.03338) moved success by 0 to −26 points where success was common; [a live one](https://arxiv.org/abs/2602.17037) saved 4% of interventions.
+
+## What rests on a session noticing its own mistake
+
+| It would have to notice | Now |
+|---|---|
+| that work is no longer small, or has gone on long | Closed: code counts money, helpers included |
+| that it drifted, narrowed or claims too much | **Partly open.** Above the limits a look sees about half of it. Below them only its own "seen, read or assumed" |
+| that it does too much | **Partly open.** At each dollar code asks; from two dollars a look can say so. [A stopping rule in the prompt is followed at most partly](https://arxiv.org/abs/2610.06191). Nothing forces it to stop |
+| that a finding is right | **Partly open.** It must settle each by evidence. The person's next message is read either way |
+| that it keeps patching the same thing | Closed as far as the person says so: code counts the objections and names `fresh`. Nothing forces the session to use it |
+| that earlier work exists | Closed: code shows it. **Open:** it must open the right one, by its name. Opening others too does no harm to that |
+| that a fact has grown old | Partly: records and wishes carry dates, and the look knows today's |
+| that a plain answer holds a guess | **Partly open.** One line asks it to say what it saw, read or assumed. Checking each answer would cost more than it repairs |
+| that the person was misread, when the look misreads them too | **Can't be closed** by related models. Their next message shows it, and is read at once |
+| anything where hooks don't run | **Open.** [Cloud sessions with several repositories and project threads run none](https://code.claude.com/docs/en/cloud-environments), other AI sites neither. There the lines of `CLAUDE.md` have to be pasted |
+
+**Other limits.** A person who sees a fault and says nothing, or never sees it, sets nothing off on small work. A session killed before its first record leaves none. Deletion rules know only the commands they list, and each `rm` costs the person a click. Passwords are hidden by pattern, so an unusual one can slip into the private repository. The settings file inside `way` lets sessions read the records without asking only after that folder has been trusted once. `way.py` reads a session file whose format isn't promised; if it changes, work goes on unwatched, and the next session says so if the program failed, but not if it merely counts nothing.
+
+The limits of $0.50, $1 and $2 are judgment: a look should cost at most about a tenth of what it looks at. An earlier simulation, with invented inputs, found anything from $0.50 to $4 between looks about equally good.
+
+## The three questions, answered so far
+
+- **By what signs is a bad result recognised?** By no single one. The person's next message is best; a check against the record finds about half of what they will object to. **Open:** whether acting on a finding helps. At least 100 results with a finding, each continued by the same session, by a clean helper, and without the finding, judged blind. If it gains nothing, points 5 and 6 go and point 7 stays.
+- **Does prepared knowledge help?** Only what the model lacks and can't cheaply find. **Open:** whether tested procedures help with judgment, not only with exact answers; and whether a repeated, checkable step can move to Haiku once it has an exact page. In one test Haiku with the page beat Opus without it at a twelfth of the price.
+- **How should work be divided?** Not at all, with the two exceptions above. **Open:** from how many pieces on splitting pays. "Ten, not three" is judgment.
+
+The evidence is in the cards that came with this version.
+
+## What only use can show
+
+- Whether the person recognises results as what they meant, more often than with plain Claude, and has to steer less.
+- Whether the looks disturb more than they help on their own work, above all outside coding, where next to nothing was measured.
+- How often work goes wrong for each dollar spent, which sets the limits.
+- Whether the same failure comes back, so that a skill would be worth making.
+- Whether records from weeks ago are opened when they should be.
+- Whether reasons behind old decisions are missed.
+- Whether the usage limits are felt sooner.
+
+## The files, exact text
+
+`wishes.md` starts empty. The tests, `way/test.py` and `checks/`, lie beside this page; they aren't needed for use.

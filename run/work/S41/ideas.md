@@ -139,7 +139,7 @@ One line each. **In**: part of the way of working now. **No**: evidence speaks a
 
 ## Decision models
 
-- **93** Many small questions, code adds up. **No** where I or A tried it: no better than one look. **Open:** with a trained scorer.
+- **93** Many small questions, code adds up. **No** where A tried a fixed list: no better than one look. **Open:** with a trained scorer.
 - **94** Three bands. **In** by kind of evidence, not by score.
 - **95** Trust a score only after known answers. **In**: it is why the wide checkers aren't trusted.
 - **96** Disagreement decides. **No** for models of one maker: they flag the same. Else **open**, with 97.
@@ -228,7 +228,7 @@ One line each. **In**: part of the way of working now. **No**: evidence speaks a
 - **161** All conditions together. **Open:** as 118.
 - **162** References first. **Method**; it finds more. **Open** as a stored habit.
 - **163** Every finding changes something or goes. **In** for the look.
-- **164** Our findings on ourselves. **Method**; `whole.md` got shorter rules by it, not longer.
+- **164** Our findings on ourselves. **Method**; here it took parts out.
 - **165** Person and AI aren't better by themselves. **In**: the person rates and checks nothing.
 
 ## Keeping track
