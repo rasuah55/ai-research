@@ -6,7 +6,7 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Next**
 
-- Step 5, check the whole: finish it. Done when: The whole is checked against the intent, the key sources are opened, and every gap is settled or parked.
+- Start step 6: try it.
 
 **For the person**
 
@@ -16,7 +16,7 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Sessions used:** 14 of 20 for building, 0 of 14 for the trial.
 
-**The result so far:** [the way of working](run/board/whole.md)
+**The result so far:** [the way of working](run/board/whole.md). Checked, but not yet tried on real tasks.
 
 ## Map
 
@@ -33,7 +33,7 @@ flowchart TD
   s2["2. Compare"]:::done
   s3["3. Teams work on the gaps"]:::done
   s4["4. Put it together"]:::done
-  s5["5. Check the whole"]:::now
+  s5["5. Check the whole"]:::done
   s6["6. Try it"]:::todo
   sA1 --> sA3
   sA2 --> s1
@@ -64,7 +64,7 @@ flowchart TD
 | 2. Compare | Analyst, then gatekeeper | The better draft is picked, up to three gaps are named, and the gatekeeper has checked both | Done: The merged version is picked and checked. The gatekeeper sent it back once; all eight repairs are in, and the coordinator ran its 48 tests and the ten awkward cases again |
 | 3. Teams work on the gaps | Up to three teams | Every gap has its answers on the board | Done: Each of the three questions has two answers made apart, both with a small test on real models |
 | 4. Put it together | Analyst | The answers are compared and attacked, conflicts are marked, and the whole is updated | Done: Three answer cards, the conflicts, a new version of the whole with its code and tests, and every idea brought up to date, all in run/work/S41 |
-| 5. Check the whole | Gatekeeper | The whole is checked against the intent, the key sources are opened, and every gap is settled or parked | **Working** |
+| 5. Check the whole | Gatekeeper | The whole is checked against the intent, the key sources are opened, and every gap is settled or parked | Done: The gatekeeper's four corrections and two later ones are made; 65 of 65 checks and all eight awkward cases pass; G5 and G6 settled, G4 parked |
 | 6. Try it | Up to twelve trial runs, the gatekeeper, the person | The gatekeeper has judged the results without knowing which is which, the person has seen them side by side, and what each cost is known | Not started |
 
 ## Gaps
@@ -107,6 +107,7 @@ Parked means the simplest answer is used for now. It isn't settled.
 
 ## Latest changes
 
+- 2026-12-25 06:14 UTC: Step 5 done: The gatekeeper's four corrections and two later ones are made; 65 of 65 checks and all eight awkward cases pass; G5 and G6 settled, G4 parked
 - 2026-12-25 06:14 UTC: G4 parked
 - 2026-12-25 06:14 UTC: G6 settled
 - 2026-12-25 06:14 UTC: G5 settled
@@ -114,7 +115,6 @@ Parked means the simplest answer is used for now. It isn't settled.
 - 2026-12-25 05:55 UTC: S42 opened: gatekeeper, opus
 - 2026-12-25 05:55 UTC: Step 5 started: Check the whole
 - 2026-12-25 05:55 UTC: Step 4 done: Three answer cards, the conflicts, a new version of the whole with its code and tests, and every idea brought up to date, all in run/work/S41
-- 2026-12-25 05:55 UTC: S41 handed in
 
 ## The research so far
 
