@@ -31,7 +31,7 @@ Papers opened; "abstract" means only that was read.
 - 37% of 435 real coding reports held an untrue claim, mostly overstated success. Checking claims against the record with concrete questions: precision 91%, recall 87%; simply asking for untrue claims: 79%, 60% (GPT-6 Astra, Nov 2026) [1].
 - 20,574 real sessions: 91% of visible repairs needed the person's pushback; trouble in one session made it likelier in the next (52% against 34%) (Aug 2026) [2].
 - 12 agents, including Sonnet 5 and Opus 5: files not all read in 68% of runs; 80% of those reports misled. The tool log shows it (Sep 2026) [3].
-- A watcher that speaks up, live at Meta: 5% fewer tokens, 4% fewer human interventions (Feb 2026) [4].
+- A watcher that speaks up, live at Meta: 5% fewer tokens, 4% fewer interventions (Feb 2026) [4].
 - An accurate critic (AUROC 0.94) changed success by 0 to −26 points where success was common, +2.8 where it was rare (other makers' models, Feb 2026) [5].
 - Planted errors: a fresh reviewer was not significantly better than the same session (F1 29%, 27%). Adding another maker's found more than the same model twice (57%, 43%); a light one brought nothing (Oct 2026) [6].
 - Developers rejected 56% of 31,073 automatic review comments [7].
@@ -51,7 +51,7 @@ Open, real Claude Code logs of others, worker Opus 4.5–4.7 [10]; 48 cases cut 
 - **All fail:** the first three flag too much, the last names too little. But flags without an objection aren't all false. Of seven I compared with the record, five held. In four cases the next message asked about the very point flagged ("Will this definitely solve it?").
 - 28 of the look's 39 findings before objections were "unproven": it mostly notices *untested*, not *wrong*.
 - Usually missed: rules the person hadn't spelled out.
-- Free signs (312 cases, 16% objections): 27% after a message with words like "still", "not" or "why", else 13%; 24% after a change, else 11%; 27% after a failed step, else 14%. Good for choosing where to look, not as verdicts.
+- Free signs (312 cases, 16% objections): 27% after a message with words like "still", "not" or "why", else 13%; 24% after a change, else 11%; 27% after a failed step, else 14%. Good for choosing where to look.
 - Sum: at 16% faults, 100 looks repair about 5 answers and spoil 2–8, assuming 3–15% of flags on sound answers do harm. At 45% faults, looking pays.
 
 **Can't show:** whether acting on findings helps; non-coding work; other people (one wrote most of the logs). A model proposed labels and judged matches; I read them, not blind. The shortened record adds "unproven" flags.
