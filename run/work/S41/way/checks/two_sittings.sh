@@ -1,8 +1,8 @@
-# bash two_sittings.sh /full/path/to/way   Real models (about 30 cents): two jobs side by side, headings in the words, a lasting wish, then a second sitting. Low limits, throwaway home.
+# bash two_sittings.sh /full/path/to/way   Real models (about 30 cents): two jobs side by side, headings in the words, a lasting wish, then a second sitting. Low limits. Set H to an empty folder; HOME must be that folder too.
 SRC=$1
 export GIT_AUTHOR_NAME=t GIT_AUTHOR_EMAIL=t@t GIT_COMMITTER_NAME=t GIT_COMMITTER_EMAIL=t@t
 cd $H; git init -q --bare -b main way.git; mkdir -p .way; git clone -q way.git .way/store 2>/dev/null; cd .way/store; git checkout -q -b main
-cp -r $SRC/way.py $SRC/CLAUDE.md $SRC/.claude $SRC/lessons.md $SRC/wishes.md .; echo '{"answer":0.004,"first":0.2}' > settings.json; git add -A; git commit -qm s; git push -q origin main
+cp -r $SRC/way.py $SRC/CLAUDE.md $SRC/.claude $SRC/wishes.md .; echo '{"answer":0.004,"every":0.2}' > settings.json; git add -A; git commit -qm s; git push -q origin main
 python3 way.py install; mkdir -p $H/choir $H/gate; cd $H/choir
 printf 'item,amount,paid_by\nhall,400,choir\nmusic sheets,120,choir\ntravel,300,club\nposters,80,club\n' > costs.csv
 run() { timeout 110 claude -p --model sonnet --permission-mode acceptEdits "$@" </dev/null; echo; echo ---; }

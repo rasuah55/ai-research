@@ -27,7 +27,7 @@ def one(j):
         real,spent=way.ask,[]
         def counted(*a): o,c=real(*a); spent.append(c); return o,c
         mine=importlib.util.module_from_spec(sp); sp.loader.exec_module(mine); mine.ask=counted; o=mine.lasting(n,cfg); return g,n,o,sum(spent),WISH[n]
-    o,c=way.look((ENOUGH if g=="enough" else TWO)[n],cfg,""); return g,n,(o and [f["kind"]+": "+f["why"][:230] for f in o["findings"]]),c,"BAD" in n
+    o,c=way.look((ENOUGH if g=="enough" else TWO)[n],cfg); return g,n,(o and [f["kind"]+": "+f["why"][:230] for f in o["findings"]]),c,"BAD" in n
 jobs=[(g,n) for g,d in(("enough",ENOUGH),("two",TWO),("wish",WISH)) if g.startswith(only) for n in d for _ in range(runs)]
 with ThreadPoolExecutor(8) as ex: res=list(ex.map(one,jobs))
 for g in("enough","two","wish"):

@@ -1,4 +1,4 @@
-"""python3 read_check.py WAY.PY RUNS   Real calls, under a cent in all: does the reading of a message tell an objection, and the same one again?
+"""python3 read_check.py WAY.PY RUNS   Real calls, a few cents: does the reading of a message tell an objection, and the same one again?
 Does the reading for later work copy what still counts then, and nothing else? Messages invented; 'theirs' go in through a file argument."""
 import importlib.util, json, os, sys, tempfile
 from concurrent.futures import ThreadPoolExecutor
