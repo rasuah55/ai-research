@@ -6,7 +6,7 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Next**
 
-- Step 5, check the whole: S42 still working.
+- Step 5, check the whole: finish it. Done when: The whole is checked against the intent, the key sources are opened, and every gap is settled or parked.
 
 **For the person**
 
@@ -71,9 +71,11 @@ flowchart TD
 
 | Gap | Question | Status | Answer |
 |---|---|---|---|
-| G4 | By what signs, if any, can it be recognised that a result falls short of what the person was after, claims more than was found, or takes more work than changes it? Who or what can recognise it, when, and what should follow? | Open |  |
-| G5 | Does knowledge prepared beforehand change the results of a capable model, and if so, when, in what form and amount, and at what moment? | Open |  |
-| G6 | How should work be divided over models, effort levels, sessions and subscriptions, so that the result is best for what is spent? Not dividing counts as an answer. | Open |  |
+| G4 | By what signs, if any, can it be recognised that a result falls short of what the person was after, claims more than was found, or takes more work than changes it? Who or what can recognise it, when, and what should follow? | Parked | No single sign is enough. Read the person's next message, hold the claims against the record when they object or when much was spent, and say what was seen, read or assumed. |
+| G5 | Does knowledge prepared beforehand change the results of a capable model, and if so, when, in what form and amount, and at what moment? | Settled | Start with none except the person's own words and world. Add only after a repeated failure and a repeated test, look up what changes, and drop what the bare model no longer needs. |
+| G6 | How should work be divided over models, effort levels, sessions and subscriptions, so that the result is best for what is spent? Not dividing counts as an answer. | Settled | Don't divide by default. Exceptions: long reading, many separate pieces, and a clean start after repeated failure. |
+
+Parked means the simplest answer is used for now. It isn't settled.
 
 ## Sessions
 
@@ -92,7 +94,7 @@ flowchart TD
 | S39 | 3 | blind team G6 | Opus | In |
 | S40 | 3 | ideas team G6 | Opus | In |
 | S41 | 4 | analyst | Opus | In |
-| S42 | 5 | gatekeeper | Opus | Running |
+| S42 | 5 | gatekeeper | Opus | In |
 
 ## What keeps it on course
 
@@ -105,21 +107,21 @@ flowchart TD
 
 ## Latest changes
 
+- 2026-12-25 06:14 UTC: G4 parked
+- 2026-12-25 06:14 UTC: G6 settled
+- 2026-12-25 06:14 UTC: G5 settled
+- 2026-12-25 06:14 UTC: S42 handed in
 - 2026-12-25 05:55 UTC: S42 opened: gatekeeper, opus
 - 2026-12-25 05:55 UTC: Step 5 started: Check the whole
 - 2026-12-25 05:55 UTC: Step 4 done: Three answer cards, the conflicts, a new version of the whole with its code and tests, and every idea brought up to date, all in run/work/S41
 - 2026-12-25 05:55 UTC: S41 handed in
-- 2026-12-25 05:33 UTC: S41 opened: analyst, opus
-- 2026-12-25 05:33 UTC: Step 4 started: Put it together
-- 2026-12-25 05:33 UTC: Step 3 done: Each of the three questions has two answers made apart, both with a small test on real models
-- 2026-12-25 05:33 UTC: S39 handed in
 
 ## The research so far
 
 <details>
 <summary>Topics, findings and reports</summary>
 
-15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 202 helpers have worked on it. At list price the cloud work would have cost $241; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
+15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 202 helpers have worked on it. At list price the cloud work would have cost $242; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
