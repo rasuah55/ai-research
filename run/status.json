@@ -231,7 +231,7 @@
    "model": "opus",
    "gap": null,
    "pass": 1,
-   "is": "running",
+   "is": "in",
    "stops": 0,
    "saved": ""
   },
@@ -242,7 +242,7 @@
    "model": "opus",
    "gap": null,
    "pass": 1,
-   "is": "running",
+   "is": "in",
    "stops": 0,
    "saved": ""
   },
@@ -253,7 +253,7 @@
    "model": "opus",
    "gap": null,
    "pass": 1,
-   "is": "running",
+   "is": "in",
    "stops": 0,
    "saved": ""
   },
@@ -264,7 +264,7 @@
    "model": "opus",
    "gap": null,
    "pass": 1,
-   "is": "running",
+   "is": "in",
    "stops": 0,
    "saved": ""
   },
@@ -275,7 +275,7 @@
    "model": "opus",
    "gap": null,
    "pass": 1,
-   "is": "running",
+   "is": "in",
    "stops": 0,
    "saved": ""
   },
@@ -286,7 +286,7 @@
    "model": "opus",
    "gap": null,
    "pass": 1,
-   "is": "running",
+   "is": "in",
    "stops": 0,
    "saved": ""
   },
@@ -297,7 +297,7 @@
    "model": "opus",
    "gap": null,
    "pass": 1,
-   "is": "running",
+   "is": "in",
    "stops": 0,
    "saved": ""
   },
@@ -308,7 +308,7 @@
    "model": "opus",
    "gap": null,
    "pass": 1,
-   "is": "running",
+   "is": "in",
    "stops": 0,
    "saved": ""
   },
@@ -319,7 +319,7 @@
    "model": "opus",
    "gap": null,
    "pass": 1,
-   "is": "running",
+   "is": "in",
    "stops": 0,
    "saved": ""
   },
@@ -330,7 +330,7 @@
    "model": "opus",
    "gap": null,
    "pass": 1,
-   "is": "running",
+   "is": "in",
    "stops": 0,
    "saved": ""
   },
@@ -341,7 +341,7 @@
    "model": "opus",
    "gap": null,
    "pass": 1,
-   "is": "running",
+   "is": "in",
    "stops": 0,
    "saved": ""
   },
@@ -352,7 +352,7 @@
    "model": "opus",
    "gap": null,
    "pass": 1,
-   "is": "running",
+   "is": "in",
    "stops": 0,
    "saved": ""
   },
@@ -363,7 +363,7 @@
    "model": "opus",
    "gap": null,
    "pass": 1,
-   "is": "running",
+   "is": "in",
    "stops": 0,
    "saved": ""
   }
@@ -681,6 +681,58 @@
   [
    "2026-12-25 03:30",
    "S29 opened: gatekeeper, opus"
+  ],
+  [
+   "2026-12-25 03:33",
+   "S17 handed in"
+  ],
+  [
+   "2026-12-25 03:34",
+   "S18 handed in"
+  ],
+  [
+   "2026-12-25 03:34",
+   "S19 handed in"
+  ],
+  [
+   "2026-12-25 03:34",
+   "S20 handed in"
+  ],
+  [
+   "2026-12-25 03:34",
+   "S21 handed in"
+  ],
+  [
+   "2026-12-25 03:34",
+   "S22 handed in"
+  ],
+  [
+   "2026-12-25 03:34",
+   "S23 handed in"
+  ],
+  [
+   "2026-12-25 03:34",
+   "S24 handed in"
+  ],
+  [
+   "2026-12-25 03:34",
+   "S25 handed in"
+  ],
+  [
+   "2026-12-25 03:34",
+   "S26 handed in"
+  ],
+  [
+   "2026-12-25 03:34",
+   "S27 handed in"
+  ],
+  [
+   "2026-12-25 03:34",
+   "S28 handed in"
+  ],
+  [
+   "2026-12-25 03:34",
+   "S29 handed in"
   ]
  ]
 }
