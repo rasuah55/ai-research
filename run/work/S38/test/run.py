@@ -1,8 +1,8 @@
-"""run.py DATA OUT [from:to]: runs the arms of plan.md through `claude -p`. DATA holds one.csv and test.csv of MedCalc-Bench Verified."""
+"""run.py DATA OUT [from:to | id,id,...]: runs the arms of plan.md through `claude -p`. DATA holds one.csv and test.csv of MedCalc-Bench Verified."""
 import csv, json, os, random, re, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 csv.field_size_limit(10**9)
-data, out = sys.argv[1], sys.argv[2]; a, b = map(int, (sys.argv[3] if len(sys.argv) > 3 else "0:55").split(":"))
+data, out = sys.argv[1], sys.argv[2]; pick = sys.argv[3] if len(sys.argv) > 3 else "0:55"
 MODEL = os.environ.get("ARM_MODEL", "sonnet"); ARMS = os.environ.get("ARMS", "none,generic,fit,misfit,late_fit,late_check").split(",")
 one = {r["Calculator ID"]: r for r in csv.DictReader(open(f"{data}/one.csv"))}
 rnd = random.Random(38); by = {}
@@ -56,6 +56,7 @@ def one_item(i):
     if s and "late_check" in ARMS: keep("late_check", call("Go over your answer once more and correct it if needed. End with the ANSWER line.", s))
     return res
 os.makedirs(os.path.join(out, "empty"), exist_ok=True)
-with ThreadPoolExecutor(6) as ex, open(f"{out}/results-{MODEL}-{a:02d}.jsonl", "w") as f:
-    for res in ex.map(one_item, ids[a:b]):
+todo = ids[slice(*map(int, pick.split(":")))] if ":" in pick else pick.split(",")
+with ThreadPoolExecutor(6) as ex, open(f"{out}/results-{MODEL}-{pick.replace(':', '_').replace(',', '_')}.jsonl", "w") as f:
+    for res in ex.map(one_item, todo):
         f.write(json.dumps(res) + "\n"); f.flush()
