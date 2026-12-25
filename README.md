@@ -6,13 +6,13 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Next**
 
-- Step 6, try it: S16 still working.
+- Step 6, try it: S17, S18, S19, S20, S21, S22, S23, S24, S25, S26, S27, S28 still working.
 
 **For the person**
 
 - Nothing.
 
-**Sessions used:** 15 of 20 for building, 1 of 14 for the trial.
+**Sessions used:** 15 of 20 for building, 13 of 14 for the trial.
 
 **The result so far:** [the way of working](run/board/whole.md). Checked, but not yet tried on real tasks.
 
@@ -92,7 +92,19 @@ flowchart TD
 | S13 | 3 | ideas team G3 | Sonnet | In |
 | S14 | 4 | analyst | Opus | In |
 | S15 | 5 | gatekeeper | Opus | In |
-| S16 | 6 | task picker | Opus | Running |
+| S16 | 6 | task picker | Opus | In |
+| S17 | 6 | trial | Opus | Running |
+| S18 | 6 | trial | Opus | Running |
+| S19 | 6 | trial | Opus | Running |
+| S20 | 6 | trial | Opus | Running |
+| S21 | 6 | trial | Opus | Running |
+| S22 | 6 | trial | Opus | Running |
+| S23 | 6 | trial | Opus | Running |
+| S24 | 6 | trial | Opus | Running |
+| S25 | 6 | trial | Opus | Running |
+| S26 | 6 | trial | Opus | Running |
+| S27 | 6 | trial | Opus | Running |
+| S28 | 6 | trial | Opus | Running |
 
 ## What keeps it on course
 
@@ -105,14 +117,14 @@ flowchart TD
 
 ## Latest changes
 
-- 2026-12-25 03:20 UTC: S16 opened: task picker, opus
-- 2026-12-25 03:20 UTC: Step 6 started: Try it
-- 2026-12-25 03:20 UTC: Step A5 done: The person left the trial to us. A session that hasn't seen the way of working picks real requests from the public web
-- 2026-12-25 03:20 UTC: Plan revised: the trial is six pairs: three tasks, the ordinary way and the final version, each run twice. The first draft is left out, and a session that hasn't seen the way of working picks the tasks. Because we learned: the first draft barely differs from the final version, a single run can be luck, and the person left the running of the trial to us
-- 2026-12-24 19:50 UTC: Step 5 done: PASS. The gatekeeper read the whole against the intent, opened the sources, ran the script and small tasks with Opus, and settled all three gaps in the first pass
-- 2026-12-24 19:50 UTC: G3 settled
-- 2026-12-24 19:50 UTC: G2 settled
-- 2026-12-24 19:50 UTC: G1 settled
+- 2026-12-25 03:26 UTC: S28 opened: trial, opus
+- 2026-12-25 03:26 UTC: S27 opened: trial, opus
+- 2026-12-25 03:26 UTC: S26 opened: trial, opus
+- 2026-12-25 03:26 UTC: S25 opened: trial, opus
+- 2026-12-25 03:26 UTC: S24 opened: trial, opus
+- 2026-12-25 03:26 UTC: S23 opened: trial, opus
+- 2026-12-25 03:26 UTC: S22 opened: trial, opus
+- 2026-12-25 03:26 UTC: S21 opened: trial, opus
 
 ## The research so far
 
