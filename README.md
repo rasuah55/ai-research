@@ -6,7 +6,7 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Next**
 
-- Start step 6: try it.
+- Step 6, try it: S43, S44, S45, S46 still working.
 
 **For the person**
 
@@ -14,7 +14,7 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Round 2.** The earlier ones are in [run/rounds](run/rounds).
 
-**Sessions used:** 14 of 20 for building, 0 of 14 for the trial.
+**Sessions used:** 14 of 20 for building, 4 of 14 for the trial.
 
 **The result so far:** [the way of working](run/board/whole.md). Checked, but not yet tried on real tasks.
 
@@ -34,7 +34,7 @@ flowchart TD
   s3["3. Teams work on the gaps"]:::done
   s4["4. Put it together"]:::done
   s5["5. Check the whole"]:::done
-  s6["6. Try it"]:::todo
+  s6["6. Try it"]:::now
   sA1 --> sA3
   sA2 --> s1
   sA3 --> s1
@@ -65,7 +65,7 @@ flowchart TD
 | 3. Teams work on the gaps | Up to three teams | Every gap has its answers on the board | Done: Each of the three questions has two answers made apart, both with a small test on real models |
 | 4. Put it together | Analyst | The answers are compared and attacked, conflicts are marked, and the whole is updated | Done: Three answer cards, the conflicts, a new version of the whole with its code and tests, and every idea brought up to date, all in run/work/S41 |
 | 5. Check the whole | Gatekeeper | The whole is checked against the intent, the key sources are opened, and every gap is settled or parked | Done: The gatekeeper's four corrections and two later ones are made; 65 of 65 checks and all eight awkward cases pass; G5 and G6 settled, G4 parked |
-| 6. Try it | Up to twelve trial runs, the gatekeeper, the person | The gatekeeper has judged the results without knowing which is which, the person has seen them side by side, and what each cost is known | Not started |
+| 6. Try it | Up to twelve trial runs, the gatekeeper, the person | The gatekeeper has judged the results without knowing which is which, the person has seen them side by side, and what each cost is known | **Working** |
 
 ## Gaps
 
@@ -95,6 +95,10 @@ Parked means the simplest answer is used for now. It isn't settled.
 | S40 | 3 | ideas team G6 | Opus | In |
 | S41 | 4 | analyst | Opus | In |
 | S42 | 5 | gatekeeper | Opus | In |
+| S43 | 6 | trial | Opus | Running |
+| S44 | 6 | trial | Opus | Running |
+| S45 | 6 | trial | Opus | Running |
+| S46 | 6 | trial | Opus | Running |
 
 ## What keeps it on course
 
@@ -107,21 +111,21 @@ Parked means the simplest answer is used for now. It isn't settled.
 
 ## Latest changes
 
+- 2026-12-25 06:16 UTC: S46 opened: trial, opus
+- 2026-12-25 06:16 UTC: S45 opened: trial, opus
+- 2026-12-25 06:16 UTC: S44 opened: trial, opus
+- 2026-12-25 06:16 UTC: S43 opened: trial, opus
+- 2026-12-25 06:16 UTC: Step 6 started: Try it
 - 2026-12-25 06:14 UTC: Step 5 done: The gatekeeper's four corrections and two later ones are made; 65 of 65 checks and all eight awkward cases pass; G5 and G6 settled, G4 parked
 - 2026-12-25 06:14 UTC: G4 parked
 - 2026-12-25 06:14 UTC: G6 settled
-- 2026-12-25 06:14 UTC: G5 settled
-- 2026-12-25 06:14 UTC: S42 handed in
-- 2026-12-25 05:55 UTC: S42 opened: gatekeeper, opus
-- 2026-12-25 05:55 UTC: Step 5 started: Check the whole
-- 2026-12-25 05:55 UTC: Step 4 done: Three answer cards, the conflicts, a new version of the whole with its code and tests, and every idea brought up to date, all in run/work/S41
 
 ## The research so far
 
 <details>
 <summary>Topics, findings and reports</summary>
 
-15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 202 helpers have worked on it. At list price the cloud work would have cost $242; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
+15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 202 helpers have worked on it. At list price the cloud work would have cost $243; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
