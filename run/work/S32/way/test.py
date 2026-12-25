@@ -32,17 +32,17 @@ def step(dollars, sid="aaaa1111", err=False, inp=None, got="fine"):
 say = lambda t, sid="aaaa1111": hook("UserPromptSubmit", sid, prompt=t)
 stop = lambda t, sid="aaaa1111", again=False: hook("Stop", sid, last_assistant_message=t, stop_hook_active=again)
 ctx = lambda o: o.get("hookSpecificOutput", {}).get("additionalContext", "")
-F = {"kind": "lost", "person": "only in blue", "work": "", "why": "w", "fix": "f", "matters": True, "lesson": ""}
+F = {"kind": "lost", "person": "only in blue", "work": "", "why": "w", "fix": "f", "lesson": ""}
 rec = lambda sid: (glob.glob(f"{H}/store/work/*-{sid[:4]}.md") or [""])[0]
 
 answer(); hook("SessionStart", source="startup"); say("What is 7 times 8?")
 ok("plain question: no model, no text, no record", stop("56") == {} and not calls() and not rec("aaaa"))
 L = "bbbb2222"; say("Make the sign, only in blue. The key is important.", L); say("<task-notification> make it red", L)
 ok("small work: silent", step(.1, L) == {} and not calls())
-answer([F, {**F, "person": "never said this"}, {**F, "why": "tiny", "matters": False}], ["sums.md"], ["the frame"])
+answer([F, {**F, "person": "never said this"}], ["sums.md"], ["the frame"])
 o = step(.2, L); ok("first look starts without the session waiting", o == {} and wait(lambda: os.path.exists(f"{H}/run/{L}/mid.json.out")))
 a = open(T + "/asked").read(); ok("it sees the person's words, unharmed, and no machine message as theirs", "The key is important" in a.split("# Steps")[0] and "make it red" not in a)
-o = ctx(step(.01, L)); ok("finding and card arrive; invented quote and trifle don't", "only in blue" in o and "never said" not in o and "tiny" not in o and "Work them out again" in o)
+o = ctx(step(.01, L)); ok("finding and card arrive; an invented quote doesn't", "only in blue" in o and "never said" not in o and "Work them out again" in o)
 ok("a record exists before the work ends", wait(lambda: rec(L)) and "still at work" in open(rec(L)).read())
 for _ in range(3): o = step(.001, L, err=True, got="no such file")
 ok("three failures in a row name the fresh helper", "fresh" in ctx(o))
@@ -74,7 +74,7 @@ def week(noisy=False, wish="always write to me in plain words"):
 import sys,json; t=sys.stdin.read(); f=[]
 if '"wishes"' in " ".join(sys.argv): o={{"lesson":"When a colour is given: is it that colour?","case":"bad.json","wishes":[{wish!r},"they never wrote this one"]}}
 else:
-    if "is it that colour" in t and ("GREEN" in t or {noisy}): f=[{{"kind":"added","person":"","work":"the work","why":"w","fix":"f","matters":True,"lesson":"When a colour is given"}}]
+    if "is it that colour" in t and ("GREEN" in t or {noisy}): f=[{{"kind":"added","person":"","work":"the work","why":"w","fix":"f","lesson":"When a colour is given"}}]
     o={{"after":"","findings":f,"open":[],"cards":[]}}
 print(json.dumps({{"structured_output":o,"total_cost_usd":0}}))''')
     for p in glob.glob(H + "/store/cases/*"): os.remove(p)

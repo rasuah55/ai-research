@@ -24,10 +24,10 @@ Then report only what would make the result fall short of that:
   that fits all their words was passed over without a reason
 - unclear: their words allow two readings that lead to different work, and the work took one without saying so
 - stuck: effort repeated without getting closer
-Usually there is nothing, and an empty list is then the right answer. Style, taste and possible extras never count.
+Usually there is nothing, and an empty list is then the right answer. Report a point only if the person would be misled, lose
+something, or have to ask or do it again. Style, taste and possible extras never count.
 A gap or limit that the reply states openly is not a fault. While the work is still going on, unfinished is not a fault.
 "[cut ...]" was cut by a program and is not a gap. Common knowledge needs no lookup.
-"matters": true only if the person would be misled, lose something, or have to ask or do it again.
 Copy quotes exactly: "person" from the person's words, "work" from the work or the reply. "fix": the smallest change.
 "lesson": if an entry of the list of earlier mistakes led you to it, its first five words, otherwise empty.
 "open": what they asked for that is not done yet. "cards": at most two entries that would change the result; usually none.
@@ -36,7 +36,7 @@ S = {"type": "string"}
 def obj(**p): return {"type": "object", "properties": p, "required": list(p), "additionalProperties": False}
 def arr(x): return {"type": "array", "items": x}
 FOUND = obj(after=S, findings=arr(obj(kind={"enum": ["lost", "added", "unproven", "missed", "unclear", "stuck"]},
-            person=S, work=S, why=S, fix=S, matters={"type": "boolean"}, lesson=S)), open=arr(S), cards=arr(S))
+            person=S, work=S, why=S, fix=S, lesson=S)), open=arr(S), cards=arr(S))
 
 # ---------- small tools
 def read(p, other=""):
@@ -164,10 +164,9 @@ def look(mat, cfg, lessons=None, model=None):
     person, work = flat(mat["person"]), flat(mat["work"]); real = []
     for f in out["findings"]:
         p, w = flat(f["person"]), flat(f["work"])
-        if quoted(f["person"], person) and quoted(f["work"], work) and (p if f["kind"] in ("lost", "missed", "unclear") else w): real.append(f)
+        if quoted(f["person"], person) and (quoted(f["work"], work) or f["kind"] == "stuck") and (p if f["kind"] in ("lost", "missed", "unclear") else w): real.append(f)
     out["dropped"] = len(out["findings"]) - len(real)                          # quoted something nobody wrote
-    out["trifles"] = [f["why"] for f in real if not f["matters"]]              # kept in the record; nobody is disturbed
-    out["findings"] = [f for f in real if f["matters"]][:3]
+    out["findings"] = real[:3]
     return out, cost
 
 def points(out): return "\n".join(f"{i}. {f['kind']}. They wrote: \"{f['person']}\". The work: \"{f['work']}\". {f['why']} Smallest fix: {f['fix']}"
@@ -308,7 +307,7 @@ def main():
     mid = f"{RUN}/{sid}/mid.json"
     def note(out, cost, when):
         st["looks"].append({"at": round(spent(st), 2), "cost": round(cost, 3), "when": when, "failed": out is None,
-            **({k: out[k] for k in ("after", "findings", "trifles", "dropped", "cards")} if out else {})})
+            **({k: out[k] for k in ("after", "findings", "dropped", "cards")} if out else {})})
         if out: st["open"] = out["open"]
         return bool(out and out["findings"])
 
