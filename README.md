@@ -6,7 +6,7 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Next**
 
-- Step 1, two whole drafts: S30, S31 still working.
+- Step 1, two whole drafts: S30 still working.
 
 **For the person**
 
@@ -73,7 +73,7 @@ flowchart TD
 |---|---|---|---|---|
 | S1 | A1 | coordinator | Opus | Running |
 | S30 | 1 | fresh draft | Opus | Running |
-| S31 | 1 | building draft | Opus | Running |
+| S31 | 1 | building draft | Opus | In |
 
 ## What keeps it on course
 
@@ -86,6 +86,7 @@ flowchart TD
 
 ## Latest changes
 
+- 2026-12-25 04:11 UTC: S31 handed in
 - 2026-12-25 03:56 UTC: S31 opened: building draft, opus
 - 2026-12-25 03:56 UTC: S30 opened: fresh draft, opus
 - 2026-12-25 03:56 UTC: Step 1 started: Two whole drafts
@@ -93,14 +94,13 @@ flowchart TD
 - 2026-12-25 03:56 UTC: Round 2 started: The ideas themselves were hardly worked on in round 1. Its trial is judged; the person has read the outcome but hasn't said whether they looked at the results side by side
 - 2026-12-25 03:56 UTC: Plan revised: Step 1 has one draft from scratch and one that builds on the last version, and both account for every idea. The trial uses work long enough to drift. Because we learned: Round 1 fitted everything on one page, so most ideas were never worked on, and its trial was too short to show drift
 - 2026-12-25 03:34 UTC: S29 handed in
-- 2026-12-25 03:34 UTC: S28 handed in
 
 ## The research so far
 
 <details>
 <summary>Topics, findings and reports</summary>
 
-15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 202 helpers have worked on it. At list price the cloud work would have cost $233; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
+15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 202 helpers have worked on it. At list price the cloud work would have cost $234; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
