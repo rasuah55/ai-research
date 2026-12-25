@@ -1,6 +1,6 @@
 {
  "intent": "dccca994240dc3aa",
- "steps_file": "df2b0d7da392b67d",
+ "steps_file": "a53a46a4be8f3c55",
  "pass": 1,
  "steps": {
   "A1": {
@@ -20,7 +20,8 @@
    "proof": "The coordinator started S2 and read its answer, and a scheduled wake-up reached it on 23 December. Still open: this repo's settings would block a replacement coordinator, so restarts go to the same session"
   },
   "A5": {
-   "is": "no"
+   "is": "done",
+   "proof": "The person left the trial to us. A session that hasn't seen the way of working picks real requests from the public web"
   },
   "1": {
    "is": "done",
@@ -43,7 +44,7 @@
    "proof": "PASS. The gatekeeper read the whole against the intent, opened the sources, ran the script and small tasks with Opus, and settled all three gaps in the first pass"
   },
   "6": {
-   "is": "no"
+   "is": "on"
   }
  },
  "sessions": [
@@ -209,6 +210,17 @@
    "gap": null,
    "pass": 1,
    "is": "in",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S16",
+   "step": "6",
+   "role": "task picker",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
+   "is": "running",
    "stops": 0,
    "saved": ""
   }
@@ -454,6 +466,22 @@
   [
    "2026-12-24 19:50",
    "Step 5 done: PASS. The gatekeeper read the whole against the intent, opened the sources, ran the script and small tasks with Opus, and settled all three gaps in the first pass"
+  ],
+  [
+   "2026-12-25 03:20",
+   "Plan revised: the trial is six pairs: three tasks, the ordinary way and the final version, each run twice. The first draft is left out, and a session that hasn't seen the way of working picks the tasks. Because we learned: the first draft barely differs from the final version, a single run can be luck, and the person left the running of the trial to us"
+  ],
+  [
+   "2026-12-25 03:20",
+   "Step A5 done: The person left the trial to us. A session that hasn't seen the way of working picks real requests from the public web"
+  ],
+  [
+   "2026-12-25 03:20",
+   "Step 6 started: Try it"
+  ],
+  [
+   "2026-12-25 03:20",
+   "S16 opened: task picker, opus"
   ]
  ]
 }

@@ -40,16 +40,16 @@ def first_pass(n):
     for i in range(1, n + 1): sess("3", "blind team", "sonnet", f"G{i}"); sess("3", "ideas team", "sonnet", f"G{i}")
     ok("done", "3", "x"); ok("start", "4"); sess("4", "analyst", "opus"); ok("done", "4", "x"); ok("start", "5")
 def trial():
-    ok("done", "A5", "three picked"); ok("start", "6"); [sess("6", "trial", "opus") for _ in range(9)]; sess("6", "gatekeeper", "opus"); ok("done", "6", "said")
+    ok("done", "A5", "three picked"); ok("start", "6"); sess("6", "task picker", "opus"); [sess("6", "trial", "opus") for _ in range(12)]; sess("6", "gatekeeper", "opus"); ok("done", "6", "said")
 count = lambda: len(P.load()["sessions"])
 
 # 1. the usual run, the longest run, and the run without gaps
 first_pass(3); refuse("gatekeeper has handed in", "settle", "G1", "a"); sess("5", "gatekeeper", "opus"); refuse("settled or parked", "done", "5", "x")
-[ok("settle", f"G{i}", "a") for i in (1, 2, 3)]; ok("done", "5", "x"); refuse("comes after A5", "start", "6"); trial(); assert count() == 24, count()
+[ok("settle", f"G{i}", "a") for i in (1, 2, 3)]; ok("done", "5", "x"); refuse("comes after A5", "start", "6"); trial(); assert count() == 28, count()
 assert "finished" in ok("next"); ok("change", "x"); refuse("once already", "change", "y"); sess("after", "change", "opus")
 first_pass(3); sess("5", "gatekeeper", "opus"); ok("again", "G1", "G2", "G3", "new evidence"); ok("start", "3"); refuse("pass 1", "open", "3", "blind team", "sonnet", "G1")
 [sess("3", "second look", "opus", f"G{i}") for i in (1, 2, 3)]; ok("done", "3", "x"); ok("start", "4"); sess("4", "analyst", "opus"); ok("done", "4", "x"); ok("start", "5"); sess("5", "gatekeeper", "opus")
-refuse("last", "again", "G1", "more"); [ok("park", f"G{i}", "a") for i in (1, 2, 3)]; ok("done", "5", "x"); trial(); assert count() == 29, count()
+refuse("last", "again", "G1", "more"); [ok("park", f"G{i}", "a") for i in (1, 2, 3)]; ok("done", "5", "x"); trial(); assert count() == 33, count()
 to_gaps(0); trial(); assert P.load()["steps"]["4"]["is"] == "skip"; zero = count()
 
 # 2. what it must refuse
@@ -93,7 +93,7 @@ def act(st, p):
                     [ok("park", g["id"], "x") for g in st["gaps"] if g["is"] == "open"]
                     if st["steps"]["2"]["is"] == "done": ok("cut", "x"); return True
                     return "early"
-        if on == "6" and len(st["sessions"]) >= 30 and P.missing(st, p, "6"): ok("cut", "x")
+        if on == "6" and len(st["sessions"]) >= 34 and P.missing(st, p, "6"): ok("cut", "x")
         if on == "2" and not st["gaps"]: [ok("gap", "q", "c") for _ in range(R.randint(1, 3))]
         if on == "5":
             o = [g["id"] for g in P.load()["gaps"] if g["is"] == "open"]
@@ -108,9 +108,9 @@ for k in range(RUNS):
     fresh(); ok("open", "A1", "coordinator", "opus"); n = 0; p = P.plan()
     while True:
         r = act(P.load(), p); st = P.load(); n += 1; b, t = P.used(st)
-        assert len(st["sessions"]) <= 30 and b <= 20 and st["pass"] <= 2 and len(st["gaps"]) <= 3, (b, t)
+        assert len(st["sessions"]) <= 34 and b <= 20 and st["pass"] <= 2 and len(st["gaps"]) <= 3, (b, t)
         assert n < 2000, "never ends"
         if r is False or r == "early": break
     e = "early" if r == "early" else "finished"; ends[e] = ends.get(e, 0) + 1; most = max(most, len(st["sessions"])); longest = max(longest, n)
-print(f"All checks passed. Usual run 24 sessions, longest planned 29, without gaps {zero}. {RUNS} random runs, seed {SEED}: {ends}, at most {most} sessions, at most {longest} moves.")
+print(f"All checks passed. Usual run 28 sessions, longest planned 33, without gaps {zero}. {RUNS} random runs, seed {SEED}: {ends}, at most {most} sessions, at most {longest} moves.")
 shutil.rmtree(T)

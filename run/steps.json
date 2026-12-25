@@ -9,7 +9,7 @@
   {"id": "A4", "title": "Make sure the run can start and restart", "who": "Coordinator", "needs": [],
    "done_when": "A coordinator working from this repo has started a session and received its answer, and a scheduled check has woken it once. The repo's settings block both today"},
   {"id": "A5", "title": "Pick three real tasks", "who": "The person", "needs": [], "person": true,
-   "done_when": "The person says they have three. Nobody else learns what they are before step 6"},
+   "done_when": "The person has three, or has left the choice to a session that hasn't seen the way of working. Nobody who builds learns what they are before step 6"},
   {"id": "1", "title": "Two whole drafts", "who": "Two sessions, apart", "needs": ["A1", "A2", "A3", "A4"],
    "done_when": "Both drafts are in, each about one page and covering the whole"},
   {"id": "2", "title": "Compare", "who": "Analyst, then gatekeeper", "needs": ["1"],
@@ -20,10 +20,10 @@
    "done_when": "The answers are compared and attacked, conflicts are marked, and the whole is updated"},
   {"id": "5", "title": "Check the whole", "who": "Gatekeeper", "needs": ["4"],
    "done_when": "The whole is checked against the intent, the key sources are opened, and every gap is settled or parked"},
-  {"id": "6", "title": "Try it", "who": "Nine trial sessions, the gatekeeper, the person", "needs": ["5", "A5"],
-   "done_when": "The person has said which results are what they meant, and has seen what each cost"}
+  {"id": "6", "title": "Try it", "who": "A task picker, twelve trial runs, the gatekeeper, the person", "needs": ["5", "A5"],
+   "done_when": "The gatekeeper has judged the results without knowing which is which, the person has seen them side by side, and what each cost is known"}
  ],
- "limits": {"sessions": 30, "kept_for_trial": 10, "gaps": 3, "passes": 2, "changes_after_trial": 1},
+ "limits": {"sessions": 34, "kept_for_trial": 14, "gaps": 3, "passes": 2, "changes_after_trial": 1},
  "roles": {
   "A2": {"blind check": {"max": 1, "models": ["haiku", "sonnet", "opus"]}},
   "1": {"blind draft": {"max": 1, "models": ["opus"], "must": 1}, "ideas draft": {"max": 1, "models": ["opus"], "must": 1}},
@@ -32,7 +32,7 @@
         "second look": {"max": 1, "models": ["opus"], "must": 1, "per_gap": true, "pass": 2}},
   "4": {"analyst": {"max": 1, "models": ["opus"], "must": 1}},
   "5": {"gatekeeper": {"max": 1, "models": ["opus"], "must": 1}},
-  "6": {"trial": {"max": 9, "models": ["haiku", "sonnet", "opus"], "must": 9, "same_model": true}, "gatekeeper": {"max": 1, "models": ["opus"], "must": 1}},
+  "6": {"task picker": {"max": 1, "models": ["opus"], "must": 1}, "trial": {"max": 12, "models": ["haiku", "sonnet", "opus"], "must": 12, "same_model": true}, "gatekeeper": {"max": 1, "models": ["opus"], "must": 1}},
   "after": {"change": {"max": 1, "models": ["opus"]}}
  }
 }
