@@ -6,15 +6,17 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Next**
 
-- Step 6, try it: finish it. Done when: The gatekeeper has judged the results without knowing which is which, the person has seen them side by side, and what each cost is known.
+- Step 1, two whole drafts: S30, S31 still working.
 
 **For the person**
 
-- Compare the unlabelled results of the three tasks, and say which are what was meant.
+- Nothing.
 
-**Sessions used:** 15 of 20 for building, 14 of 14 for the trial.
+**Round 2.** The earlier ones are in [run/rounds](run/rounds).
 
-**The result so far:** [the way of working](run/board/whole.md). Checked, but not yet tried on real tasks.
+**Sessions used:** 3 of 20 for building, 0 of 14 for the trial.
+
+**The result so far:** [the way of working](run/board/whole.md)
 
 ## Map
 
@@ -26,13 +28,13 @@ flowchart TD
   sA2["A2. Check that blind is blind"]:::done
   sA3["A3. Prepare what each session gets"]:::done
   sA4["A4. Make sure the run can start and restart"]:::done
-  sA5["A5. Pick three real tasks"]:::done
-  s1["1. Two whole drafts"]:::done
-  s2["2. Compare"]:::done
-  s3["3. Teams work on the gaps"]:::done
-  s4["4. Put it together"]:::done
-  s5["5. Check the whole"]:::done
-  s6["6. Try it"]:::now
+  sA5["A5. Pick real tasks"]:::done
+  s1["1. Two whole drafts"]:::now
+  s2["2. Compare"]:::todo
+  s3["3. Teams work on the gaps"]:::todo
+  s4["4. Put it together"]:::todo
+  s5["5. Check the whole"]:::todo
+  s6["6. Try it"]:::todo
   sA1 --> sA3
   sA2 --> s1
   sA3 --> s1
@@ -57,55 +59,21 @@ flowchart TD
 | A2. Check that blind is blind | One test session | A separate session lists everything it received, and nothing of ours is in it beyond what we sent | Done: A separate session received nothing about this project. It could look things up with its tools, so it is told not to and its log is checked |
 | A3. Prepare what each session gets | Coordinator | Two sets are saved in run/packets: one with only the intent and the problems, one that adds the findings and the ideas without saying whose they are | Done: Both sets are in run/packets. The blind one names no finding, idea or repository; the other says nothing about whose ideas they are |
 | A4. Make sure the run can start and restart | Coordinator | A coordinator working from this repo has started a session and received its answer, and a scheduled check has woken it once. The repo's settings block both today | Done: The coordinator started S2 and read its answer, and a scheduled wake-up reached it on 23 December. Still open: this repo's settings would block a replacement coordinator, so restarts go to the same session |
-| A5. Pick three real tasks | The person | The person has three, or has left the choice to a session that hasn't seen the way of working. Nobody who builds learns what they are before step 6 | Done: The person left the trial to us. A session that hasn't seen the way of working picks real requests from the public web |
-| 1. Two whole drafts | Two sessions, apart | Both drafts are in, each about one page and covering the whole | Done: Two drafts, about a page each, both cover the whole. The blind one's log shows only public pages opened |
-| 2. Compare | Analyst, then gatekeeper | The better draft is picked, up to three gaps are named, and the gatekeeper has checked both | Done: Draft picked, best parts of the other taken over. The gatekeeper opened the sources, ran the script and sent it back once; the three faults are fixed and tested. Three gaps named |
-| 3. Teams work on the gaps | Up to three teams | Every gap has its answers on the board | Done: Three questions, two answers each, made apart. All six are filed word for word |
-| 4. Put it together | Analyst | The answers are compared and attacked, conflicts are marked, and the whole is updated | Done: Each pair compared and attacked, three cards written, conflicts named, the whole updated and its script run in Claude Code |
-| 5. Check the whole | Gatekeeper | The whole is checked against the intent, the key sources are opened, and every gap is settled or parked | Done: PASS. The gatekeeper read the whole against the intent, opened the sources, ran the script and small tasks with Opus, and settled all three gaps in the first pass |
-| 6. Try it | A task picker, twelve trial runs, the gatekeeper, the person | The gatekeeper has judged the results without knowing which is which, the person has seen them side by side, and what each cost is known | **Working** |
-
-## Gaps
-
-| Gap | Question | Status | Answer |
-|---|---|---|---|
-| G1 | When a request concerns files in another repository or folder, which setups make the instructions, lessons, helper and script available, on a computer and in the cloud, and what does each cost to set up and keep? | Settled | Start in the private repository and add the other folder; in the cloud select both, where no script runs and CLAUDE.md does its jobs. Unproven until first real use: that a real two-repository cloud session loads it |
-| G2 | For a judgment that nothing outside can test, how do one pass, more effort, a second look in the same session, a review by a fresh reader and a separate second answer compare, in the quality of the final answer and in cost? | Settled | One pass at default effort. If a mistake would be costly, one separate answer without showing the first, then look up what decides the difference |
-| G3 | How accurately do current models judge, before or during work, how much a request needs, and what changes that accuracy? | Settled | It can be judged only roughly, so no rating step: start at the default and let failures and surprises raise the effort |
+| A5. Pick real tasks | The person | The person has at least one that is long enough to drift, or has left the choice to a session that hasn't seen the way of working. Nobody who builds learns what it is before step 6 | Done: The person gave a real one. It stays out of this repository, and nobody who builds sees it |
+| 1. Two whole drafts | Two sessions, apart | Both drafts are in, one from scratch and one that builds on the last version. Each covers the whole and accounts for every idea | **Working** |
+| 2. Compare | Analyst, then gatekeeper | The better draft is picked, up to three gaps are named, and the gatekeeper has checked both | Not started |
+| 3. Teams work on the gaps | Up to three teams | Every gap has its answers on the board | Not started |
+| 4. Put it together | Analyst | The answers are compared and attacked, conflicts are marked, and the whole is updated | Not started |
+| 5. Check the whole | Gatekeeper | The whole is checked against the intent, the key sources are opened, and every gap is settled or parked | Not started |
+| 6. Try it | Up to twelve trial runs, the gatekeeper, the person | The gatekeeper has judged the results without knowing which is which, the person has seen them side by side, and what each cost is known | Not started |
 
 ## Sessions
 
 | Session | Step | Job | Model | Status |
 |---|---|---|---|---|
 | S1 | A1 | coordinator | Opus | Running |
-| S2 | A2 | blind check | Haiku | In |
-| S3 | 1 | blind draft | Opus | In |
-| S4 | 1 | ideas draft | Opus | In |
-| S5 | 2 | analyst | Opus | In |
-| S6 | 2 | gatekeeper | Opus | In |
-| S7 | 2 | analyst | Opus | In |
-| S8 | 3 | blind team G1 | Sonnet | In |
-| S9 | 3 | ideas team G1 | Sonnet | In |
-| S10 | 3 | blind team G2 | Sonnet | In |
-| S11 | 3 | ideas team G2 | Sonnet | In |
-| S12 | 3 | blind team G3 | Sonnet | In |
-| S13 | 3 | ideas team G3 | Sonnet | In |
-| S14 | 4 | analyst | Opus | In |
-| S15 | 5 | gatekeeper | Opus | In |
-| S16 | 6 | task picker | Opus | In |
-| S17 | 6 | trial | Opus | In |
-| S18 | 6 | trial | Opus | In |
-| S19 | 6 | trial | Opus | In |
-| S20 | 6 | trial | Opus | In |
-| S21 | 6 | trial | Opus | In |
-| S22 | 6 | trial | Opus | In |
-| S23 | 6 | trial | Opus | In |
-| S24 | 6 | trial | Opus | In |
-| S25 | 6 | trial | Opus | In |
-| S26 | 6 | trial | Opus | In |
-| S27 | 6 | trial | Opus | In |
-| S28 | 6 | trial | Opus | In |
-| S29 | 6 | gatekeeper | Opus | In |
+| S30 | 1 | fresh draft | Opus | Running |
+| S31 | 1 | building draft | Opus | Running |
 
 ## What keeps it on course
 
@@ -118,21 +86,21 @@ flowchart TD
 
 ## Latest changes
 
+- 2026-12-25 03:56 UTC: S31 opened: building draft, opus
+- 2026-12-25 03:56 UTC: S30 opened: fresh draft, opus
+- 2026-12-25 03:56 UTC: Step 1 started: Two whole drafts
+- 2026-12-25 03:56 UTC: Step A5 done: The person gave a real one. It stays out of this repository, and nobody who builds sees it
+- 2026-12-25 03:56 UTC: Round 2 started: The ideas themselves were hardly worked on in round 1. Its trial is judged; the person has read the outcome but hasn't said whether they looked at the results side by side
+- 2026-12-25 03:56 UTC: Plan revised: Step 1 has one draft from scratch and one that builds on the last version, and both account for every idea. The trial uses work long enough to drift. Because we learned: Round 1 fitted everything on one page, so most ideas were never worked on, and its trial was too short to show drift
 - 2026-12-25 03:34 UTC: S29 handed in
 - 2026-12-25 03:34 UTC: S28 handed in
-- 2026-12-25 03:34 UTC: S27 handed in
-- 2026-12-25 03:34 UTC: S26 handed in
-- 2026-12-25 03:34 UTC: S25 handed in
-- 2026-12-25 03:34 UTC: S24 handed in
-- 2026-12-25 03:34 UTC: S23 handed in
-- 2026-12-25 03:34 UTC: S22 handed in
 
 ## The research so far
 
 <details>
 <summary>Topics, findings and reports</summary>
 
-15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 202 helpers have worked on it. At list price the cloud work would have cost $232; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
+15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 202 helpers have worked on it. At list price the cloud work would have cost $233; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
