@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """python3 learn.py          once a week: finds, in the person's own messages, where work fell short, and has a stronger reader look at one unflagged job in ten.
 python3 learn.py try CARD   does a card help? Replays every saved case with and without it. Nothing joins the shelf any other way."""
-import hashlib,json,re,sys
+import hashlib,json,re,sys,time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import way
@@ -9,6 +9,10 @@ BASE=way.HERE.parent; LAPSES=BASE/'lapses.jsonl'; CASES=BASE/'cases'; READ=BASE/
 def ask(model,text,system):
     f=way.HERE/f'.{hashlib.md5(system.encode()).hexdigest()[:8]}.tmp'; f.write_text(system); return way.model(model,f.name,text)
 def week():
+    for c in (BASE/'cards').glob('*.md'):                                                                      # a card has to earn its place again
+        if time.time()-c.stat().st_mtime>90*86400:
+            if try_card(c): c.touch()
+            else: (BASE/'cards'/'out').mkdir(exist_ok=True); c.rename(BASE/'cards'/'out'/c.name)
     seen=way.load(READ,{}); text=[]; new=[]
     for d in sorted(p for p in way.ROOT.glob('*') if (p/'words.jsonl').exists()):
         w=[r for r in way.rows(d/'words.jsonl') if r['by']=='person']
@@ -31,5 +35,6 @@ def try_card(path,runs=3,worker='sonnet'):
         (n,c),w=j; a,x=ask(worker,c['text'],'Answer the person.\n'+(card if w else '')); v,y=ask(way.SET['reader'],f"MUST\n{c['must']}\n\nANSWER\n{a}",'Does the answer meet what it must? Reply YES or NO only.'); return n,w,v.strip().upper().startswith('YES'),x+y
     jobs=[(c,w) for c in cases for w in(0,1) for _ in range(runs)]; res=list(ThreadPoolExecutor(8).map(one,jobs)); good={(n,w):sum(k for a,b,k,_ in res if (a,b)==(n,w)) for n,_ in cases for w in(0,1)}
     up=[n for n,_ in cases if good[n,1]>=good[n,0]+2]; down=[n for n,_ in cases if good[n,1]<good[n,0]]
-    print(f"helped: {up}\nharmed: {down}\n{'ADD, and try again in three months' if up and not down and len(cases)>=14 else 'LEAVE OUT'} ({len(cases)} cases, 14 needed; ${sum(r[3] for r in res):.2f})")
+    ok=bool(up) and not down and len(cases)>=14
+    print(f"helped: {up}\nharmed: {down}\n{'ADD, and try again in three months' if ok else 'LEAVE OUT'} ({len(cases)} cases, 14 needed; ${sum(r[3] for r in res):.2f})"); return ok
 if __name__=='__main__': try_card(sys.argv[2]) if sys.argv[1:2]==['try'] else week()
