@@ -1,25 +1,18 @@
 # Handover: where this stands and what comes next
 
-Written on 25 December 2026 for a new main chat that starts with a fresh mind.
+Updated on 25 December 2026. This page is also the tracker: now, next, parked.
 
-## In one picture
+## Now, next, parked
 
-```mermaid
-flowchart LR
-  A["The intent<br/>settled"] --> B["Research<br/>16 topics, mostly done"]
-  B --> C["Two rounds that forced<br/>everything into one design<br/>not accepted"]
-  C --> D["NOW<br/>explain what lies ahead,<br/>then wait for the person"]
-  D --> E["Go over the research<br/>and all ideas"]
-  E --> F["Find which ideas<br/>conflict"]
-  F --> G["What remains: distinct<br/>options, or a process"]
-  G --> H["Much later:<br/>tests and a case study"]
-```
+| | What |
+|---|---|
+| **Done** | What lies ahead has been explained. The person gave a hypothesis: a kitchen, with a strong leader, cheap helpers and recipe books. It is written down in [hypothesis.md](hypothesis.md), with a mark for who said what |
+| **Now** | The person looks at that page. Lines marked 🟣 are not confirmed yet |
+| **Next** | 1. Sort the 199 ideas: the part each one serves, "speaks against it", or "parked". 2. Find the strongest case against each part, with "one strong AI, little else" heard fairly. 3. Stop and show the conflicts |
+| **After that** | Fill the gaps, one at a time: what goes in the library, then finding and picking, then effort. This includes a proper look at what others have built, and at the fields listed on that page. Then see what is left |
+| **Parked** | The case study, until the first recipes exist. Tests, until the person asks. A system that improves itself, until there is something to improve |
 
-## First step
-
-Explain to the person, in simple words, what lies ahead. Simple doesn't mean shortened: leave nothing important out, and explain every term. Pictures help most. Then stop. Nothing else starts until they have answered.
-
-This project's settings block the tools for private pages and documents. So draw pictures as image files in this folder, for example `run/explained/`, with nothing private in them, and give their paths. Tables and simple drawings can go straight into the reply.
+Write to the person in normal replies, laid out like the pictures in `run/explained/`: short blocks, tables, plain words. New pictures are not needed.
 
 ## What the person has decided
 
@@ -29,15 +22,6 @@ This project's settings block the tools for private pages and documents. So draw
 - **The last trial is over.** The project moves on from it.
 
 So the earlier plan rests: `tools/plan.py` still names a next step of that trial, and it no longer applies. Its limits, such as three questions in a round, were set by the coordinator for that plan, not by the person.
-
-## What is only a suggestion
-
-The person hasn't agreed to these. They are a way to begin, and can be changed or dropped.
-
-1. **Lay out all the ideas,** with harnesses, recursive improvement and compression as ideas of their own.
-2. **Say how they relate.** Do two ideas mean the same, need each other, help each other, or pull in opposite directions? An example: one idea wants one long session, others want fresh sessions from a saved record.
-3. **Look closer at each conflict.** Often both sides are right, in different situations. Say which situations, from the research. Where the research is missing, look it up.
-4. **Keep what remains apart.** Describe each option fully: what it is, when it fits, when it doesn't, what it costs, and what nobody knows yet. Don't blend them into one.
 
 ## Three lessons, which are also things the system has to solve
 
@@ -62,6 +46,7 @@ All three went wrong in the last trial. The coordinator wrote follow-up messages
 | What | Where | How to treat it |
 |---|---|---|
 | The intent | [intent.md](intent.md) | The measure for everything. Only the person changes it |
+| The working hypothesis | [hypothesis.md](hypothesis.md) | A draft to attack and improve. Not the aim |
 | The problems | [problems.md](problems.md) | What the system has to solve |
 | All 199 ideas, with what supports them | [ideas/list.md](ideas/list.md) | The starting point. No verdicts in it |
 | Research on 16 topics | [streams](../streams/), each with a `report.md` where one is finished | The findings stand. Topic 15 and 16 have no full report |

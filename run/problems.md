@@ -23,6 +23,7 @@ These stand between ordinary AI use and the intent. The list stays open. The num
 9. A gap goes unnoticed, and one missing piece sinks the whole
 10. Checking its own work can make it worse
 22. Results are ranked against each other, and nobody asks whether any of them is what was meant
+23. A good result is among several tries, and a worse one gets picked
 
 **Misjudging the need**
 
