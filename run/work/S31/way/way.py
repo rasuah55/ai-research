@@ -42,6 +42,8 @@ def git(*a, t=30):
 def cut(s, n):
     s = re.sub(r"(?i)((?:key|token|secret|passw\w*)[\"']?\s*[=:]\s*[\"']?)[^\s\"']{6,}", r"\1[hidden]", s)   # these records leave the machine
     return s if len(s) <= n else f"{s[:n*2//3]} [cut {len(s)-n} characters] {s[-n//3:]}"
+def trouble(x):
+    os.makedirs(HOME, exist_ok=True); open(HOME + "/errors.log", "a").write(f"{time.ctime()} {type(x).__name__}: {str(x)[:200]}\n")
 def flat(s): return re.sub(r"\W+", " ", s).strip().lower()
 def config(): return {**SET, **json.loads(read(STORE + "/settings.json", "{}"))}
 
@@ -53,7 +55,7 @@ def ask(system, text, schema, model, effort):
             input=text, capture_output=True, text=True, timeout=280, cwd=HOME, env={**os.environ, "WAY_OFF": "1"})
         d = json.loads(out.stdout)
         return d.get("structured_output"), d.get("total_cost_usd", 0)
-    except (OSError, ValueError, subprocess.SubprocessError): return None, 0
+    except (OSError, ValueError, subprocess.SubprocessError) as x: trouble(x); return None, 0
 
 def text_of(c): return c if isinstance(c, str) else "\n".join(b.get("text", "") for b in c or [] if isinstance(b, dict))
 
@@ -237,6 +239,9 @@ def main():
             st["due"] = True
         elif os.path.isdir(STORE + "/.git"):
             if not git("pull", "--rebase", "origin", "main", t=20): tell = "The store of earlier work and lessons could not be updated, so it may be behind.\n"
+            if os.path.exists(HOME + "/errors.log"):
+                os.replace(HOME + "/errors.log", HOME + "/errors.told")
+                tell += "The outside look has failed since last time, so some work went unwatched. The person should hear this once: " + read(HOME + "/errors.told")[-300:] + "\n"
             for p in sorted(glob.glob(STORE + "/work/*.md"))[-60:]:
                 r = read(p)
                 if r.startswith("Status: open"): tell += f"Unfinished earlier work: {p}: {section(r, 'Their words')[:120]!r}\n"
@@ -278,4 +283,4 @@ def main():
 if __name__ == "__main__":
     try: main()
     except Exception as x:                                   # never stand in the way of the work, but leave a trace
-        os.makedirs(HOME, exist_ok=True); open(HOME + "/errors.log", "a").write(f"{time.ctime()} {type(x).__name__}: {x}\n")
+        trouble(x)
