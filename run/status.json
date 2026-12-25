@@ -151,7 +151,7 @@
    "model": "opus",
    "gap": "G5",
    "pass": 1,
-   "is": "running",
+   "is": "in",
    "stops": 0,
    "saved": ""
   },
@@ -667,6 +667,10 @@
   [
    "2026-12-25 05:13",
    "S40 handed in"
+  ],
+  [
+   "2026-12-25 05:14",
+   "S38 handed in"
   ]
  ],
  "before": {
