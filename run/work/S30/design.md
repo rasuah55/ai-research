@@ -10,7 +10,7 @@ The scripts are in `kit/`. They ran in small live tests; whether they improve re
 
 | | |
 |---|---|
-| `standing.md` | Seven lines every session reads. The only text a plain question carries. |
+| `standing.md` | Seven lines every session reads. All that a plain question carries. |
 | `way.py` | Runs at set moments of a session (as [hooks](https://code.claude.com/docs/en/hooks.md)). Keeps the record, counts, calls the outside reader. |
 | `reader.txt`, `points.txt`, `proof.txt`, `learn.txt` | Instructions for fresh sessions with one small job each. |
 | `run.py` | Carries on work that lasts longer than one session. |
@@ -86,14 +86,14 @@ Talks. Answers at most one question at a time, with a recommendation attached, w
 | | Question | What settles it | What would change |
 |---|---|---|---|
 | A | Does the whole thing beat plain Claude on long work with corrections and stops? | Test: about ten long jobs, each done both ways, judged blind by the person or against conditions written first | If not, keep only the record and step 7 |
-| B | How often does the reader catch real, unplanted faults? | Test: old sessions in which the person had to correct something. Run it on the answer before the correction | Below about half, use a stronger or different reader |
+| B | How often does the reader catch real, unplanted faults? | Test: old sessions the person had to correct. Run it on the answer before the correction | Below about half, use a stronger or different reader |
 | C | Does a note repair, or does only a fresh start? | Test: the cases from B, each both ways | Drop one rung |
 | D | Is three rounds the right sign, and ten the right gap? | Count in B's sessions where the trouble began | Two settings |
 | E | Do cards help on the person's work at all? | Use: do lapses come back? | Drop cards, keep the words |
 | F | Can a cheap sign show that a plain answer contains a guess? | Research first, then a test on questions with known answers | Closes the largest hole |
 | G | Can the worker run inside a program, so that no hand-over depends on it? | A day of building, then A again | Closes "the worker ignores the note" |
 
-**At the same time:** B, F and G don't depend on each other. C and D use B's sessions. A comes after them. E runs by itself during use. B is the cheapest and could overturn the most, so start there.
+**At the same time:** B, F and G don't depend on each other. C and D use B's sessions. A comes after them. E runs by itself during use. Start with B: cheapest, and could overturn the most.
 
 ## My three weakest points
 
