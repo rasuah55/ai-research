@@ -1,0 +1,42 @@
+# The ideas, one line each
+
+- **1** Strong decides, cheap does: pays for large separable material, not for one linked chain. Open: Opus 5.6 on linked work.
+- **2** Cheap condenses for strong: only exact passages with their place; what the reader misses is lost (9 of 20). Open: how to notice misses.
+- **3** Orchestrator that only queues: code can do this. Open: whether any queue needs judgment.
+- **4** One long strong session: good while its cache is warm and it is short; past about 100,000 tokens it costs more than starting afresh. Open: loss of quality with length on 5.6.
+- **5** Diary and batched calls: notes make fresh starts possible, and batches halve list prices through the API. Open: whether scenarios planned ahead get used.
+- **6** Decision steps for an orchestrator: put them in code where they can be counted. Open: which can't be.
+- **7** No model sees everything: narrow views helped coverage in my test; no evidence here on bias. Open: a test with a planted wrong belief.
+- **8** Cheap workers only read and extract: Sonnet was good enough, Haiku missed 4 of 12 and 11 of 20. Open: Haiku on plain look-ups with a code check.
+- **9** Limit by effort, not a hard cap: supported, effort is the best first dial. Open: whether a system picks effort better than a fixed medium.
+- **10** Panels, roles, cascades: a cascade after a real check works; panels mostly lose at equal cost. Open: a panel of different providers on judgment questions.
+- **36** Simulations on free machines: sums settled the cache questions cheaply. Open: anything about quality needs real runs.
+- **38** Fresh session from saved status with limits agreed: supported on cost and early progress. Open: what the notes must hold.
+- **40** One writer, one checker, stop: one outside check in a fresh session is the part worth keeping. Open: its yield per dollar on ordinary work.
+- **42** Limit the strong model without harm: less context first, then effort, never a tight cap. Open: the safe floor on research.
+- **43** Own notes and steps for the brain: helps weaker models more; costs strong ones a little quality. Open: Opus 5.6.
+- **49** First analysis chooses thinking or searching: sensible inside the one session. Open: no direct test found.
+- **53** Strong can be cheaper: yes against Sonnet at high effort; no against Sonnet by piece. Open: long jobs.
+- **54** Plan with one model, carry out with another: switching re-reads everything uncached; no gain shown for strong models. Open: a plan handed to a fresh Sonnet session.
+- **55** Use whichever subscription has room: works only between providers, for independent pieces. Open: real weights, handover loss.
+- **62** Strong model at the edges: rescue after a real check is supported; rules set in advance less so. Open: which edge gives most.
+- **63** Short advice calls: advisers were rarely asked and gave +1.7 points for 2.1 times the cost at best. Open: calls forced by code at fixed points.
+- **64** Judgment turned into rules once: pays on repeated tasks only, after some 31–50 runs in one study [R]. Open: how often tasks here repeat.
+- **65** Planner, reviewer or rescuer, all else same: the right test; directing beat reviewing by 11 to 2 points in one abstract [I]. Open: today's models.
+- **66** Strong repairs only the narrow failure: cheap if the fault is located. Open: against a clean restart.
+- **67** Better condenser before bigger decider: supported by my test (Sonnet readers 20, Haiku readers 9 even with Opus judging). Open: tasks where deciding is the hard part.
+- **68** Small steps side by side: supported for independent pieces, not for linked ones. Open: the best piece size.
+- **69** Simple goal for weak workers: not tested. Open: goal against steps with Haiku.
+- **70** Cheap with fixed roles, strong organise themselves: scaffolds helped the weakest most, so plausible. Open: Sonnet 5.6's side of the line.
+- **72** Split only what is independent: the best supported idea of all. Open: telling beforehand what is independent.
+- **73** Plain code for anything mechanical: supported; code did the splitting here at no model cost. Open: nothing important.
+- **74** Restart from a clean page: fits the fresh-session results. Open: where "tiny error" ends.
+- **75** Reuse plans: saves only on real repeats. Open: how often a reused plan is wrong.
+- **76** Effort per step: changing effort keeps the cache on recent models, so it is cheap to do. Open: whether it beats steady medium.
+- **77** Code checks the plan first: cheap where a plan has checkable parts. Open: how many bad plans it catches.
+- **101** Orchestrator is code: supported; it was the best way in my test. Open: vague work without a list of pieces.
+- **143** Save where cheap failed, replay stronger: like "low, then redo", if the failure is noticed. Open: replaying from the middle against from the start.
+- **144** Total spend per good answer: necessary; it overturns several published wins. Open: weighing answers that are wrong and unnoticed.
+- **156** Prompt endings against overthinking: a time prompt cut cost 60% but lost 4.1 points on research [A], so use effort first. Open: effect on 5.6 at medium.
+
+**Together:** 73 + 101 + 72 + 67 (code splits what is independent, a good reader takes each piece, the main session judges), with 9 + 143 + 74 for failures, 38 for long work and 144 as the measure.

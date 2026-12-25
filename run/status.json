@@ -32,10 +32,11 @@
    "proof": "The merged version is picked and checked. The gatekeeper sent it back once; all eight repairs are in, and the coordinator ran its 48 tests and the ten awkward cases again"
   },
   "3": {
-   "is": "on"
+   "is": "done",
+   "proof": "Each of the three questions has two answers made apart, both with a small test on real models"
   },
   "4": {
-   "is": "no"
+   "is": "on"
   },
   "5": {
    "is": "no"
@@ -162,7 +163,7 @@
    "model": "opus",
    "gap": "G6",
    "pass": 1,
-   "is": "running",
+   "is": "in",
    "stops": 0,
    "saved": ""
   },
@@ -174,6 +175,17 @@
    "gap": "G6",
    "pass": 1,
    "is": "in",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S41",
+   "step": "4",
+   "role": "analyst",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
+   "is": "running",
    "stops": 0,
    "saved": ""
   }
@@ -675,6 +687,22 @@
   [
    "2026-12-25 05:19",
    "S37 handed in"
+  ],
+  [
+   "2026-12-25 05:33",
+   "S39 handed in"
+  ],
+  [
+   "2026-12-25 05:33",
+   "Step 3 done: Each of the three questions has two answers made apart, both with a small test on real models"
+  ],
+  [
+   "2026-12-25 05:33",
+   "Step 4 started: Put it together"
+  ],
+  [
+   "2026-12-25 05:33",
+   "S41 opened: analyst, opus"
   ]
  ],
  "before": {
