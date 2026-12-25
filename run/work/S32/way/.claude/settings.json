@@ -1,7 +1,7 @@
 {
  "model": "opus",
  "effortLevel": "medium",
- "permissions": {"ask": ["Bash(git push *--force*)"]},
+ "permissions": {"ask": ["Bash(git push *--force*)"], "additionalDirectories": ["~/.way/store"]},
  "hooks": {
   "SessionStart": [{"hooks": [{"type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/way.py\"", "timeout": 60}]}],
   "UserPromptSubmit": [{"hooks": [{"type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/way.py\"", "timeout": 10}]}],

@@ -56,7 +56,7 @@ answer(); step(.2, L); stop("Blue.", L); say("Where is it?", L); step(.2, L); an
 ok("record reaches the private repository", wait(lambda: "work/" in sh(f"git -C {T}/r.git ls-tree -r --name-only main")))
 # three sittings
 answer(left=["the frame"]); step(.3, L); time.sleep(1); step(.2, L); stop("To be continued.", L); r1 = rec(L)
-M = "cccc3333"; o = ctx(hook("SessionStart", M, source="startup")); ok("a new session hears what is open", r1 in o)
+M = "cccc3333"; o = ctx(hook("SessionStart", M, source="startup")); ok("a new session hears of earlier work, the open one marked", r1 + " (open)" in o)
 say("continue the sign, bigger", M); step(.2, M, inp={"command": "cat " + r1}); stop("ok", M)
 N = "dddd4444"; o = ctx(hook("SessionStart", N, source="startup")); ok("only the latest sitting is listed", rec(M) in o and r1 not in o)
 say("go on", N); step(.2, N, inp={"command": "cat " + rec(M)}); stop("ok", N)

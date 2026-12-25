@@ -279,6 +279,8 @@ def install():
         if "store/way.py" not in json.dumps(mine): mine.append({"hooks": [{"type": "command", "command": cmd, "timeout": t}]})
     asks = s.setdefault("permissions", {}).setdefault("ask", [])
     asks += [r for r in ("Bash(rm -r*)", "Bash(rm -f*)", "Bash(git push *--force*)", "Bash(git reset --hard*)", "Bash(git clean*)") if r not in asks]
+    dirs = s["permissions"].setdefault("additionalDirectories", [])                  # else each record needs an approval to be read
+    if STORE not in dirs: dirs.append(STORE)
     s.setdefault("model", "opus"); s.setdefault("effortLevel", "medium")
     write(p, json.dumps(s, indent=1)); write(os.path.expanduser("~/.claude/agents/fresh.md"), read(STORE + "/.claude/agents/fresh.md"))
     q = os.path.expanduser("~/.claude/CLAUDE.md")
@@ -324,9 +326,10 @@ def main():
             if not sync(False, 12): person += "Earlier work and lessons could not be updated, so they may be behind. "
             for f, lead in (("/errors.log", "Something in the way of working failed since last time, so some work went unwatched: "), ("/news", "")):
                 if os.path.exists(HOME + f): person += lead + read(HOME + f).strip()[-400:] + " "; os.replace(HOME + f, HOME + f + ".told")
-            left = [p for p in sorted(glob.glob(STORE + "/work/*.md")) if read(p).startswith("Status: open")]
-            left = [p for p in left if not any(os.path.basename(p) in section(read(q), "Continues") for q in glob.glob(STORE + "/work/*.md"))][-5:]
-            if left: tell = "Earlier work that is still open, in case they go on with it:\n" + "\n".join(f"{p}: {section(read(p), 'Their words')[:100]!r}" for p in left)
+            all_ = {p: read(p) for p in sorted(glob.glob(STORE + "/work/*.md"))}; gone_on = "\n".join(section(t, "Continues") for t in all_.values())
+            left = sorted((p for p in all_ if os.path.basename(p) not in gone_on), key=lambda p: (all_[p].startswith("Status: open"), p))[-5:]
+            if left: tell = "Records of earlier work. If they go on with one, open it first:\n" + "\n".join(
+                f"{p} ({all_[p].splitlines()[0][8:]}): {section(all_[p], 'Their words')[:100]!r}" for p in left)
             if read(STORE + "/learned", "0").strip() < str(datetime.date.today() - datetime.timedelta(7)) and len(glob.glob(STORE + "/work/*.md")) >= 5: later("learn")
     else:
         catch_up(st, e.get("transcript_path"), cfg)
@@ -360,6 +363,7 @@ def main():
                 out, cost = look(mat, cfg); block = note(out, cost, "answer"); st["last"] = st["answered"] = now
                 if out is None: person = "The outside check did not run, so nobody has checked this answer."
                 if block: tell = say(out, True); st["second"] = [f["kind"] for f in out["findings"]]
+            if out is None and st["looks"] and st["looks"][-1]["when"] == "underway": st["open"] = []       # that list was made before the end
             mat["quiet"] = bool(out and not out["findings"])
             write(f"{RUN}/{sid}/turn-{st['turn']}{'-again' if e.get('stop_hook_active') else ''}.json", json.dumps(mat, ensure_ascii=False))
             if not block: st["replies"].append(reply)
