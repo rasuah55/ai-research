@@ -50,7 +50,7 @@ def git(*a, t=30):
     try: return subprocess.run(["git", "-C", STORE, *a], timeout=t, capture_output=True, stdin=subprocess.DEVNULL).returncode == 0
     except (OSError, subprocess.SubprocessError): return False
 def hide(s):                                             # these records leave the machine
-    return re.sub(r"(?i)((?:key|token|secret|passw\w*)[\"']?\s*(?:[=:]|\bis\b)\s*[\"']?)[^\s\"']{6,}", r"\1[hidden]", s)
+    return re.sub(r"(?i)((?:key|token|secret|passw\w*)[\"']?\s*[=:]\s*[\"']?)(?=\S*\d)[^\s\"']{6,}", r"\1[hidden]", s)
 def cut(s, n):
     s = hide(s)
     return s if len(s) <= n else f"{s[:n*2//3]} [cut {len(s)-n} characters] {s[-(n//3):]}"
