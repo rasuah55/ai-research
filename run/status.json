@@ -44,7 +44,7 @@
    "proof": "The gatekeeper's four corrections and two later ones are made; 65 of 65 checks and all eight awkward cases pass; G5 and G6 settled, G4 parked"
   },
   "6": {
-   "is": "no"
+   "is": "on"
   }
  },
  "sessions": [
@@ -199,6 +199,50 @@
    "gap": null,
    "pass": 1,
    "is": "in",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S43",
+   "step": "6",
+   "role": "trial",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
+   "is": "running",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S44",
+   "step": "6",
+   "role": "trial",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
+   "is": "running",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S45",
+   "step": "6",
+   "role": "trial",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
+   "is": "running",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S46",
+   "step": "6",
+   "role": "trial",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
+   "is": "running",
    "stops": 0,
    "saved": ""
   }
@@ -752,6 +796,26 @@
   [
    "2026-12-25 06:14",
    "Step 5 done: The gatekeeper's four corrections and two later ones are made; 65 of 65 checks and all eight awkward cases pass; G5 and G6 settled, G4 parked"
+  ],
+  [
+   "2026-12-25 06:16",
+   "Step 6 started: Try it"
+  ],
+  [
+   "2026-12-25 06:16",
+   "S43 opened: trial, opus"
+  ],
+  [
+   "2026-12-25 06:16",
+   "S44 opened: trial, opus"
+  ],
+  [
+   "2026-12-25 06:16",
+   "S45 opened: trial, opus"
+  ],
+  [
+   "2026-12-25 06:16",
+   "S46 opened: trial, opus"
   ]
  ],
  "before": {
