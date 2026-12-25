@@ -4,25 +4,25 @@
 
 **By default, don't divide.** One good session does the job, and effort is the first dial. Divide by the shape of the *material*, not by "thinking" and "doing". Four exceptions earn their place.
 
-1. **Default: Opus 5.6, medium effort, one session, planning included.** Use low where code can check the result (tests, sums, format) and redo only failures at high. Don't use low for research or fault-finding without such a check [A].
-2. **Many separate pieces, each needing full attention:** let code make one call per piece, on Sonnet 5.6 at medium, with the piece in the prompt; the main session judges the results. This holds only if a piece can be judged without the others. Below about three pieces, don't bother [T].
-3. **Long legwork (from about ten calls) whose output isn't needed later:** one Sonnet helper, which returns exact passages with their place. The main session keeps its own tools. Use Haiku 5.5 only if code can check its output or misses don't matter.
-4. **Start afresh from saved notes** when the task changes, the session passes about 100,000 tokens with 20 or more calls to go, or it has sat idle past its cache time (one hour within a subscription's included use, five minutes otherwise [G]). For a short, unfinished chain, go on.
+1. **Default: Opus 5.6, medium effort, one session that also plans.** Use low where code can check the result (tests, sums, format) and redo only failures at high. Don't use low for research or fault-finding without such a check [A].
+2. **Many separate pieces, each needing full attention:** let code make one call per piece, on Sonnet 5.6 at medium, with the piece in the prompt; the main session judges the results. This holds only if a piece can be judged without the others. With three pieces or fewer, don't bother [T].
+3. **Long legwork (from about ten calls) whose output isn't needed later:** one Sonnet helper, which returns exact passages with their place. Use Haiku 5.5 only if code can check its output or misses don't matter.
+4. **Start afresh from saved notes** when the task changes, the session passes about 100,000 tokens with 20 or more calls to go, or it has sat idle past its cache time (one hour within a subscription's included use, five minutes otherwise [G]).
 5. **After a noticed failure:** a clean session with a stronger setting, given the failure itself, not the whole failed attempt.
 
-**Leave out:** a strong model that only directs; a separate planner model; a standing adviser; panels; a model as orchestrator (code can count, start and stop). Several sessions at once buy time, not quality. Use them for independent pieces or one outside check.
+**Leave out:** a strong model that only directs, a separate planner model, a standing adviser, panels, and a model as orchestrator (code can do that). Several sessions at once buy time, not quality.
 
-**Subscriptions:** all Claude products count towards the same limits [H], so moving work between sessions or devices frees nothing; a cheaper model or less context does. Another provider's spare room suits independent pieces only.
+**Subscriptions:** all Claude products count towards the same limits [H], so moving work between sessions or devices frees nothing; a cheaper model or less context does. Another provider's spare room suits independent pieces.
 
 ## 2. Evidence
 
-- **Effort first [A]** (vendor's own, "directional", Sept–Nov 2026, mostly Opus 5.5). 478 coding tasks: low 87.4% at $0.11, medium 92.8% at $0.21, high 95.3% at $0.29. Low with failures redone at high: about 97% at $0.17. Low instead of medium lost 13.3 points on a research benchmark.
+- **Effort first [A]** (vendor's own, "directional", Sept–Nov 2026, mostly Opus 5.5). 478 coding tasks: low 87.4% at $0.11, medium 92.8% at $0.21, high 95.3% at $0.29. Low with failures redone at high: about 97% at $0.17. On research, low lost 13.3 points against medium.
 - **Helpers follow the same curve [A].** 134 coding tasks: Opus 5.5 medium alone 72.1% at $4.78; with Haiku helpers 67.9% at $3.27; low alone 63.0% at $1.84.
 - **Dividing pays when the job is larger than one context [A].** 22 million tokens: Opus with Sonnet 0.831 at $139; Opus alone 0.827 at $200; Opus with Haiku 0.677 at $47.
-- **Independent, coding [B]** (Nov 2026, GPT-5.6 to 6.1; part repeated on Opus 5.5): helpers gained 1 to 5 points at 2.6–3.8 times the cost. At equal cost one agent did as well or better. Chains of fresh sessions led in the first hour in all six comparisons, but ended clearly ahead in only one.
-- **Legwork helper [C]** (Nov 2026, GPT-6.1 with a 27B helper): total cost fell to 38% on long tasks without losing tasks; with Opus 5.5 it fell to 69%, helper not counted. Of the shortest tasks, 11% cost more. No low-effort rival was tested.
-- **Planning scaffold, same model [D]** (Sept 2026, open models): +11.6 points for the weakest; about 30% cheaper but 0.4–2.0 points worse for stronger ones.
-- **Many published wins fade at equal cost [E]:** 53 of 123 multi-agent wins disappeared (abstract only).
+- **Independent, coding [B]** (Nov 2026, GPT-5.6 to 6.1; part repeated on Opus 5.5): helpers gained 1 to 5 points at 2.6–3.8 times the cost. At equal cost one agent did as well or better. Chains of fresh sessions led early in all six comparisons, but ended clearly ahead in one.
+- **Legwork helper [C]** (Nov 2026, GPT-6.1 with a 27B helper): total cost fell to 38% on long tasks without losing tasks; with Opus 5.5 it fell to 69%, helper not counted. No low-effort rival was tested.
+- **Planning scaffold, same model [D]** (Sept 2026, open models): +11.6 points for the weakest; stronger ones got about 30% cheaper but 0.4–2.0 points worse.
+- **Published wins fade [E]** (abstract only): 53 of 123 multi-agent wins vanished against a fair baseline.
 - **Newest models [F]** (Dec 2026, read through a summarising tool): Opus 5.6 low scored 59 at $1.42 a task; Sonnet 5.6 high 54 at $1.40.
 
 ## 3. What I tested
@@ -42,26 +42,25 @@ Small faults planted by a script in files of Python's own library; criteria fixe
 
 With 3 files and 12 faults, Sonnet found all 12 whole ($0.14) and by file ($0.15); Haiku found 8 ($0.01).
 
-- By file with Sonnet met my criterion against the best whole-job run: two more faults for 60% of the money.
+- By file with Sonnet met my criterion: two more faults than the best whole-job run, for 60% of its cost.
 - Haiku helpers saved nothing: Opus spent $0.82 itself over 25 turns.
-- A strong judge couldn't recover what Haiku never reported.
 
-**It can't show** small differences (two or three faults may be luck), linked work, or writing. The models may know these files by heart. By-file runs had the text in the prompt; whole-job runs opened it with tools. Whole-job Opus medium wasn't run, to stay near $5. It couldn't have found more than 20, and very likely costs more than low.
+**It can't show** small differences (two or three faults may be luck), linked work, or writing. The models may know these files by heart. By-file runs had the text in the prompt; whole-job runs used tools. I skipped whole-job Opus medium to stay near $5: it couldn't find more than 20, and very likely costs more than low.
 
-**Sums** (`sums.py`, assumed sizes, list prices): 20 more calls in a 200,000-token session cost $1.31, or $2.87 with an expired cache; fresh, $0.68. At 50,000 tokens it's even. Ten calls of legwork cost $0.60 kept in the main session, $0.19 with a Sonnet helper.
+**Sums** (`sums.py`, assumed sizes, list prices): 20 more calls in a 200,000-token session cost $1.31, or $2.87 with an expired cache; fresh, $0.68. At 50,000 tokens it's even. Ten calls of legwork, followed by 100 others, cost $0.60 in the main session, $0.19 with a Sonnet helper.
 
 ## 4. Against it
 
-- My test favours dividing, at a size that still fits one context. The vendor's rule would have said not to.
+- My test favours dividing at a size that still fits one context, where the vendor's rule says not to.
 - Weak workers under a strong manager reached 62% against 60% for the strong model alone (abstract only [I]).
-- On hard coding tasks, Opus 5.5 with helpers gained 12.6–18.6 points, at 2.6–5.2 times the cost [B].
+- On three hard coding tasks, Opus 5.5 with helpers gained 12.6–18.6 points, at 2.6–5.2 times the cost [B].
 
 ## 5. Doubts
 
 - Nothing found compares divisions on Opus 5.6 over days or weeks.
 - How much each model takes from a subscription isn't published, as far as I found; I used list prices.
 - My own judgment: the thresholds of three pieces, ten calls and 100,000 tokens, and carrying results from Opus 5.5 to 5.6.
-- "Low, then redo" depends on noticing failures. An agent's own word isn't enough.
+- "Low, then redo" depends on noticing failures.
 - **What would settle it:** ten real jobs of three lengths, each done whole, by piece and with a helper, three times, judged blind.
 
 ## 6. Elsewhere
@@ -69,7 +68,7 @@ With 3 files and 12 faults, Sonnet found all 12 whole ($0.14) and by file ($0.15
 - Coverage fades in long reading: check a list of pieces, not one "read everything".
 - Count helpers' spending; a budget that sees only the main session misleads.
 - A cheap filter before a strong judge sets the ceiling on what is found.
-- Telling a model to delegate doesn't mean it stops doing the work itself.
+- A model told to delegate may still do the work itself.
 
 ## Sources
 
@@ -97,7 +96,7 @@ Opened, unless marked as abstract only.
 - **5** Diary and batched calls: notes make fresh starts possible, and batches halve list prices through the API. Open: whether scenarios planned ahead get used.
 - **6** Decision steps for an orchestrator: put them in code where they can be counted. Open: which can't be.
 - **7** No model sees everything: narrow views helped coverage in my test; no evidence here on bias. Open: a test with a planted wrong belief.
-- **8** Cheap workers only read and extract: Sonnet was good enough, Haiku missed a third to a half. Open: Haiku on plain look-ups with a code check.
+- **8** Cheap workers only read and extract: Sonnet was good enough, Haiku missed 4 of 12 and 11 of 20. Open: Haiku on plain look-ups with a code check.
 - **9** Limit by effort, not a hard cap: supported, effort is the best first dial. Open: whether a system picks effort better than a fixed medium.
 - **10** Panels, roles, cascades: a cascade after a real check works; panels mostly lose at equal cost. Open: a panel of different providers on judgment questions.
 - **36** Simulations on free machines: sums settled the cache questions cheaply. Open: anything about quality needs real runs.
