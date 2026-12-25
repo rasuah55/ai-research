@@ -6,7 +6,7 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Next**
 
-- Step 3, teams work on the gaps: S37, S39 still working.
+- Step 3, teams work on the gaps: S39 still working.
 
 **For the person**
 
@@ -87,7 +87,7 @@ flowchart TD
 | S34 | 2 | analyst | Opus | In |
 | S35 | 3 | blind team G4 | Opus | In |
 | S36 | 3 | ideas team G4 | Opus | In |
-| S37 | 3 | blind team G5 | Opus | Running |
+| S37 | 3 | blind team G5 | Opus | In |
 | S38 | 3 | ideas team G5 | Opus | In |
 | S39 | 3 | blind team G6 | Opus | Running |
 | S40 | 3 | ideas team G6 | Opus | In |
@@ -103,6 +103,7 @@ flowchart TD
 
 ## Latest changes
 
+- 2026-12-25 05:19 UTC: S37 handed in
 - 2026-12-25 05:14 UTC: S38 handed in
 - 2026-12-25 05:13 UTC: S40 handed in
 - 2026-12-25 05:13 UTC: S36 handed in
@@ -110,14 +111,13 @@ flowchart TD
 - 2026-12-25 05:02 UTC: S40 opened: ideas team, opus, G6
 - 2026-12-25 05:02 UTC: S39 opened: blind team, opus, G6
 - 2026-12-25 05:02 UTC: S38 opened: ideas team, opus, G5
-- 2026-12-25 05:02 UTC: S37 opened: blind team, opus, G5
 
 ## The research so far
 
 <details>
 <summary>Topics, findings and reports</summary>
 
-15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 202 helpers have worked on it. At list price the cloud work would have cost $238; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
+15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 202 helpers have worked on it. At list price the cloud work would have cost $239; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
