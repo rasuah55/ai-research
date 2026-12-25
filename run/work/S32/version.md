@@ -10,7 +10,7 @@ One private repository named `way`:
 
 | File | What it does |
 |---|---|
-| `CLAUDE.md` | Nine lines every session reads, and the person's wishes |
+| `CLAUDE.md` | Ten lines every session reads, and the person's wishes |
 | `wishes.md` | What they want in all work, in their own words. At most 20 |
 | `lessons.md` | Questions the outside look asks, each from a real mistake. At most 20. Working sessions don't read it |
 | `cards/` | Procedures for particular situations, one file each; the first line says when. Doesn't exist until there is a card |
