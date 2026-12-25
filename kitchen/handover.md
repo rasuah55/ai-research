@@ -50,6 +50,7 @@ All three went wrong in the last trial. The coordinator wrote follow-up messages
 |---|---|---|
 | The intent | [intent.md](intent.md) | The measure for everything. Only the person changes it |
 | The working hypothesis | [hypothesis.md](hypothesis.md) | A draft to attack and improve. Not the aim |
+| Lines waiting for the protocol | [for-the-protocol.md](for-the-protocol.md) | Taken out of the intent. Not agreed yet |
 | The problems | [problems.md](problems.md) | What the system has to solve |
 | All 199 ideas, with what supports them | [ideas/list.md](ideas.md) | The starting point. No verdicts in it |
 | Research on 16 topics | [streams](../streams/), each with a `report.md` where one is finished | The findings stand. Topic 15 and 16 have no full report |
@@ -64,5 +65,4 @@ All three went wrong in the last trial. The coordinator wrote follow-up messages
 - Plain words, short sentences, one thing at a time. A picture where it explains better. Say the conclusion first.
 - They shouldn't have to steer, check or manage the work. They do want to be asked when what they mean is unclear.
 - Ideas, models and numbers they mention are ideas, not requirements. Disagree when the evidence does.
-- What to save, in order: money, the Claude limits, their attention, the limits of other AI tools. For simple reading use a few simple helpers, or none.
 - This repository is public. The person's own tasks, and anything that could identify them, never go in here. In a new container, first put their name, email, username, places and other project names into `.git/private_words.txt`, one per line; `tools/save.sh` then holds back any file that contains them. That file is never saved.
