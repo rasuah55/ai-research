@@ -48,8 +48,8 @@ One session, Opus at medium effort; words copied by code; the look that doesn't 
 ## Corrected after the gatekeeper's check
 
 1. **"Untested" alone no longer holds an answer back.** The person gets one line, the session gets the finding with the next message. The page now gives both rates.
-2. **An objection that opens a new sitting is read,** against the last reply of the record the session opens, and objections of earlier sittings count.
+2. **An objection that opens a new sitting is read,** against the last replies of the records the session opens, and objections of earlier sittings count. One message counts once, however many records are opened, and a record opened by a shortened name is recognised.
 3. **Separate pieces go through `way.py each <folder>`,** which runs one Sonnet call for each file and counts the cost.
 4. **The old wording for lasting wishes is back.**
 
-Eight new checks in `way/test.py` cover the first three.
+Ten new checks in `way/test.py` cover the first three.

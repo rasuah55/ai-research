@@ -197,7 +197,7 @@
    "model": "opus",
    "gap": null,
    "pass": 1,
-   "is": "running",
+   "is": "in",
    "stops": 0,
    "saved": ""
   }
@@ -207,22 +207,22 @@
    "id": "G4",
    "q": "By what signs, if any, can it be recognised that a result falls short of what the person was after, claims more than was found, or takes more work than changes it? Who or what can recognise it, when, and what should follow?",
    "changes": "Whether there are outside looks at all, who looks, when, at what, and what happens with a finding",
-   "is": "open",
-   "answer": ""
+   "is": "parked",
+   "answer": "No single sign is enough. Read the person's next message, hold the claims against the record when they object or when much was spent, and say what was seen, read or assumed."
   },
   {
    "id": "G5",
    "q": "Does knowledge prepared beforehand change the results of a capable model, and if so, when, in what form and amount, and at what moment?",
    "changes": "Whether cards and lessons stay, grow into a library or go, how entries are chosen, and what is in there on the first day",
-   "is": "open",
-   "answer": ""
+   "is": "settled",
+   "answer": "Start with none except the person's own words and world. Add only after a repeated failure and a repeated test, look up what changes, and drop what the bare model no longer needs."
   },
   {
    "id": "G6",
    "q": "How should work be divided over models, effort levels, sessions and subscriptions, so that the result is best for what is spent? Not dividing counts as an answer.",
    "changes": "The one-session default, the model and effort, when helpers come in, when to start afresh, whether planning is a separate step",
-   "is": "open",
-   "answer": ""
+   "is": "settled",
+   "answer": "Don't divide by default. Exceptions: long reading, many separate pieces, and a clean start after repeated failure."
   }
  ],
  "questions": [],
@@ -731,6 +731,22 @@
   [
    "2026-12-25 05:55",
    "S42 opened: gatekeeper, opus"
+  ],
+  [
+   "2026-12-25 06:14",
+   "S42 handed in"
+  ],
+  [
+   "2026-12-25 06:14",
+   "G5 settled"
+  ],
+  [
+   "2026-12-25 06:14",
+   "G6 settled"
+  ],
+  [
+   "2026-12-25 06:14",
+   "G4 parked"
   ]
  ],
  "before": {

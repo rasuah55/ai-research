@@ -32,7 +32,7 @@ This connects every folder on that computer and sets Opus at medium effort, unle
 ## What happens, and what sets it off
 
 1. **Every message:** code saves it word for word. Messages from machines are kept apart, so that a suggestion can't become their requirement. No tokens.
-2. **From the second message on:** Haiku reads in the background whether the message objects to what was done, and whether to the same trouble as before. The first message of a new sitting is read too, against the last reply of the record that the session opens. Objections from the sittings before count.
+2. **From the second message on:** Haiku reads in the background whether the message objects to what was done, and whether to the same trouble as before. The first message of a new sitting is read too, against the last replies of the records that the session opens; however many it opens, the message counts once. Objections from the sittings before count.
 3. **After each step:** code reads what was spent, helpers and separate pieces included, and what failed. It says nothing.
 4. **After each dollar of work:** code puts the person's words back in front of the session and asks what the next step could show that would change the result for them.
 5. **After every two dollars:** a look, in the background, by Sonnet. It gets the words (of earlier sittings too), the wishes, the steps with their results, the files as they are, earlier replies and today's date. It names what the record contradicts, what was left out silently, what nobody asked for, and what was claimed but never tested. Underway it may also say that effort repeats itself, or that the answer is there. "Nothing" is a usual answer. Code drops findings that quote something nobody wrote.
@@ -59,7 +59,7 @@ This connects every folder on that computer and sets Opus at medium effort, unle
 
 *Run,* in this cloud environment:
 
-- **The code:** 63 checks with a stand-in model, each path and the awkward cases (`way/test.py`), and the gatekeeper's own, adapted (`checks/edge.py`).
+- **The code:** 65 checks with a stand-in model, each path and the awkward cases (`way/test.py`), and the gatekeeper's own, adapted (`checks/edge.py`).
 - **The look, on 48 real coding sessions of others,** cut just before the person's next message, criteria fixed beforehand (`checks/look/`). It named the coming objection in 10 of 24. It said something in 20 of 24 where the person then objected, and in 13 of 24 where they didn't. Without the findings that are only "untested", which don't hold an answer back, it sent work back in 11 and 6. That meets the criterion for false alarms (at most 6). But only 5 of the 24 objections are named by a finding that holds the answer back; the other 5 are in the line the person gets. It is about as good as the look before, not better. Opus on half the cases named no more than Sonnet.
 - **The look on short, blatant cases:** 11 of 11 faulty answers caught; 2 of 11 sound ones flagged. Whether work goes on too long: 7 of 8 right. Each run once.
 - **Does the person object?** 33 of 33 invented messages right, and 48 of 48 real ones. A model had labelled the real ones, and only clear ones were used (`checks/read_check.py`).
@@ -347,6 +347,7 @@ def material(st, reply, cfg):
 
 def each(folder, cfg):
     """Many separate pieces: one model call for each file in the folder, side by side. The answers land beside them; the cost counts."""
+    if not os.path.isdir(folder): return print(f"There is no folder {folder}")
     todo = [p for p in sorted(glob.glob(glob.escape(folder) + "/*")) if os.path.isfile(p) and not p.endswith(".out") and not os.path.exists(p + ".out")]
     count = f"{RUN}/{re.sub(chr(92) + 'W', '', os.environ.get('CLAUDE_CODE_SESSION_ID', 'unknown'))}/pieces"; os.makedirs(os.path.dirname(count), exist_ok=True)
     def one(p):
@@ -395,15 +396,17 @@ def objects(q, cfg):
                obj(objects={"type": "boolean"}, again={"type": "boolean"}, about=S), cfg["read_model"], "low")[0]
 def read_message(st, sid, text, reply):
     """Has the cheap model read it, without anyone waiting."""
-    p = f"{RUN}/{sid}/said-{st['turn']}.json"; earlier = [*before(st), *(o["about"] for o in st["objections"])][-5:]
+    p = f"{RUN}/{sid}/said-{st['turn']}-{len(st['earlier'])}.json"; earlier = [*before(st), *(o["about"] for o in st["objections"] if o["turn"] < st["turn"])][-5:]
     write(p, json.dumps({"text": text, "reply": reply, "earlier": "\n".join("- " + x for x in earlier)})); later("objects", p)
 def objected(st, sid, wait=0):
     """What that reading said about the latest message, once it is there: nothing, an objection, or the same one again."""
-    p = f"{RUN}/{sid}/said-{st['turn']}.json"
+    p = f"{RUN}/{sid}/said-{st['turn']}-{len(st['earlier'])}.json"          # of several readings of one message only the latest counts
     while wait > 0 and os.path.exists(p) and not os.path.exists(p + ".out"): time.sleep(.25); wait -= .25
     if os.path.exists(p + ".out"):
         o = json.loads(read(p + ".out")); os.remove(p + ".out"); os.remove(p)
-        if o and o["objects"]: st["objections"].append({"turn": st["turn"], "about": o["about"], "again": o["again"] and bool(st["objections"] or before(st)), "told": False})
+        if o:
+            was = [x for x in st["objections"] if x["turn"] == st["turn"]]; st["objections"] = [x for x in st["objections"] if x["turn"] < st["turn"]]
+            if o["objects"]: st["objections"].append({"turn": st["turn"], "about": o["about"], "again": o["again"] and bool(st["objections"] or before(st)), "told": any(x["told"] for x in was)})
     last = (st["objections"] or [{}])[-1]
     return last if last.get("turn") == st["turn"] else None
 def start_afresh(st, sid, o, cfg):
@@ -571,10 +574,10 @@ def main():
         now = spent(st)
         if kind == "PostToolBatch":
             asked = json.dumps([c.get("tool_input") for c in e.get("tool_calls", [])], ensure_ascii=False)
-            opened = [n for n in map(os.path.basename, sorted(glob.glob(STORE + "/work/*.md"))) if n[:-3] in asked and n not in (*st["earlier"], st["name"])]
+            opened = [n for n in map(os.path.basename, sorted(glob.glob(STORE + "/work/*.md"))) if n[:17] in asked and n not in (*st["earlier"], st["name"])]
             st["earlier"] += opened
             if opened and not st["replies"]:                   # a new sitting may begin with an objection to what the last one left
-                read_message(st, sid, "\n\n".join(w["text"] for w in words(st)), read(f"{STORE}/work/{opened[-1]}").partition("\n## Last reply\n")[2])
+                read_message(st, sid, "\n\n".join(w["text"] for w in words(st)), "\n\n".join(cut(read(f"{STORE}/work/{n}").partition("\n## Last reply\n")[2], 3000 // len(st["earlier"])) for n in st["earlier"]))
             if st["fails"] and st["fails"] % 3 == 0 and st["fails"] != st["told"]:
                 tell = f"{st['fails']} tool calls in a row have failed. The agent `fresh` can take this one step: with the person's words, the material and what failed, not the attempts."
             st["told"] = st["fails"]

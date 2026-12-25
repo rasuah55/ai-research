@@ -179,6 +179,7 @@ def material(st, reply, cfg):
 
 def each(folder, cfg):
     """Many separate pieces: one model call for each file in the folder, side by side. The answers land beside them; the cost counts."""
+    if not os.path.isdir(folder): return print(f"There is no folder {folder}")
     todo = [p for p in sorted(glob.glob(glob.escape(folder) + "/*")) if os.path.isfile(p) and not p.endswith(".out") and not os.path.exists(p + ".out")]
     count = f"{RUN}/{re.sub(chr(92) + 'W', '', os.environ.get('CLAUDE_CODE_SESSION_ID', 'unknown'))}/pieces"; os.makedirs(os.path.dirname(count), exist_ok=True)
     def one(p):
@@ -227,15 +228,17 @@ def objects(q, cfg):
                obj(objects={"type": "boolean"}, again={"type": "boolean"}, about=S), cfg["read_model"], "low")[0]
 def read_message(st, sid, text, reply):
     """Has the cheap model read it, without anyone waiting."""
-    p = f"{RUN}/{sid}/said-{st['turn']}.json"; earlier = [*before(st), *(o["about"] for o in st["objections"])][-5:]
+    p = f"{RUN}/{sid}/said-{st['turn']}-{len(st['earlier'])}.json"; earlier = [*before(st), *(o["about"] for o in st["objections"] if o["turn"] < st["turn"])][-5:]
     write(p, json.dumps({"text": text, "reply": reply, "earlier": "\n".join("- " + x for x in earlier)})); later("objects", p)
 def objected(st, sid, wait=0):
     """What that reading said about the latest message, once it is there: nothing, an objection, or the same one again."""
-    p = f"{RUN}/{sid}/said-{st['turn']}.json"
+    p = f"{RUN}/{sid}/said-{st['turn']}-{len(st['earlier'])}.json"          # of several readings of one message only the latest counts
     while wait > 0 and os.path.exists(p) and not os.path.exists(p + ".out"): time.sleep(.25); wait -= .25
     if os.path.exists(p + ".out"):
         o = json.loads(read(p + ".out")); os.remove(p + ".out"); os.remove(p)
-        if o and o["objects"]: st["objections"].append({"turn": st["turn"], "about": o["about"], "again": o["again"] and bool(st["objections"] or before(st)), "told": False})
+        if o:
+            was = [x for x in st["objections"] if x["turn"] == st["turn"]]; st["objections"] = [x for x in st["objections"] if x["turn"] < st["turn"]]
+            if o["objects"]: st["objections"].append({"turn": st["turn"], "about": o["about"], "again": o["again"] and bool(st["objections"] or before(st)), "told": any(x["told"] for x in was)})
     last = (st["objections"] or [{}])[-1]
     return last if last.get("turn") == st["turn"] else None
 def start_afresh(st, sid, o, cfg):
@@ -403,10 +406,10 @@ def main():
         now = spent(st)
         if kind == "PostToolBatch":
             asked = json.dumps([c.get("tool_input") for c in e.get("tool_calls", [])], ensure_ascii=False)
-            opened = [n for n in map(os.path.basename, sorted(glob.glob(STORE + "/work/*.md"))) if n[:-3] in asked and n not in (*st["earlier"], st["name"])]
+            opened = [n for n in map(os.path.basename, sorted(glob.glob(STORE + "/work/*.md"))) if n[:17] in asked and n not in (*st["earlier"], st["name"])]
             st["earlier"] += opened
             if opened and not st["replies"]:                   # a new sitting may begin with an objection to what the last one left
-                read_message(st, sid, "\n\n".join(w["text"] for w in words(st)), read(f"{STORE}/work/{opened[-1]}").partition("\n## Last reply\n")[2])
+                read_message(st, sid, "\n\n".join(w["text"] for w in words(st)), "\n\n".join(cut(read(f"{STORE}/work/{n}").partition("\n## Last reply\n")[2], 3000 // len(st["earlier"])) for n in st["earlier"]))
             if st["fails"] and st["fails"] % 3 == 0 and st["fails"] != st["told"]:
                 tell = f"{st['fails']} tool calls in a row have failed. The agent `fresh` can take this one step: with the person's words, the material and what failed, not the attempts."
             st["told"] = st["fails"]

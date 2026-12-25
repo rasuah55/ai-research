@@ -64,7 +64,7 @@ ok("record reaches the private repository", wait(lambda: "work/" in sh(f"git -C 
 Q = "abab6666"; answer(); say("Fix the gate, keep the old hinge", Q); step(.1, Q); k = len(calls()); stop("Fixed.", Q); ok("small work, nobody objected yet: no look", len(calls()) == k)
 say("WRONG, it STILL squeaks", Q); step(.01, Q); o = stop("Oiled.", Q); ok("the answer to a first objection gets a look, however small, and no clean helper yet, though it says still", o == {} and calls()[k:] == ["sonnet"])
 say("How long will that last?", Q); k = len(calls()); ok("an ordinary message after it doesn't", stop("A year.", Q) == {} and len(calls()) == k)
-say("WRONG, it STILL squeaks", Q); wait(lambda: os.path.exists(f"{H}/run/{Q}/said-4.json.out")); o = ctx(step(.01, Q))
+say("WRONG, it STILL squeaks", Q); wait(lambda: os.path.exists(f"{H}/run/{Q}/said-4-0.json.out")); o = ctx(step(.01, Q))
 ok("the same trouble again: the fresh helper is named at the next step, with a file that holds words and work", "fresh" in o and "hinge squeaks" in o and all(x in open(f"{H}/run/{Q}/fresh.md").read() for x in ("keep the old hinge", "it STILL squeaks", "Oiled.", "# Steps")))
 ok("the reading was told what they objected to before", "- the hinge squeaks" in open(T + "/earlier").read())
 ok("said once", step(.01, Q) == {}); k = len(calls()); ok("and that answer gets a look too", stop("New hinge pin.", Q) == {} and len(calls()) == k + 1)
@@ -141,11 +141,16 @@ answer(); o = ctx(say("And a second page", s)); ok("the session gets it with the
 answer([U, F]); say("only in blue", s); step(.6, s); ok("together with something worse it does hold it back", stop("Done", s).get("decision") == "block")
 # an objection that opens a new sitting
 s = "adad8888"; answer(); say("Fix the lamp", s); step(.1, s); stop("Fixed the lamp.", s); say("Thanks. How old is it?", s); stop("Ten years.\n## Not a heading\nREALLY", s)
-s2 = "bdbd9999"; say("go on with the lamp, WRONG, it STILL flickers", s2); k = len(calls()); step(.01, s2, inp={"command": "cat " + rec(s)}); wait(lambda: os.path.exists(f"{H}/run/{s2}/said-1.json.out"))
+s2 = "bdbd9999"; say("go on with the lamp, WRONG, it STILL flickers", s2); k = len(calls()); step(.01, s2, inp={"command": "cat " + rec(s)}); wait(lambda: os.path.exists(f"{H}/run/{s2}/said-1-1.json.out"))
 ok("the first message of a new sitting is read against the last reply of the record it opens", "REALLY" in open(T + "/earlier").read() and "go on with the lamp" in open(T + "/earlier").read())
 ok("and counts as a first objection: a look, no clean helper", stop("Changed the bulb.", s2) == {} and len(calls()) == k + 1 and "- turn 1:" in open(rec(s2)).read())
-s3 = "cdcda000"; say("go on, WRONG, STILL", s3); step(.01, s3, inp={"command": "cat " + rec(s2)}); wait(lambda: os.path.exists(f"{H}/run/{s3}/said-1.json.out")); o = ctx(step(.01, s3))
+s3 = "cdcda000"; say("go on, WRONG, STILL", s3); step(.01, s3, inp={"command": "cat " + rec(s2)}); wait(lambda: os.path.exists(f"{H}/run/{s3}/said-1-1.json.out")); o = ctx(step(.01, s3))
 ok("the second objection, a sitting later, brings the clean helper, with the first words", "fresh" in o and "Fix the lamp" in open(f"{H}/run/{s3}/fresh.md").read())
+s4 = "cece1111"; say("go on, WRONG, STILL", s4); two = [rec("aaaa1111") or rec(L), rec(M)]
+for i, r in enumerate(two, 1): step(.01, s4, inp={"command": f"cat {r[:len(H + '/store/work/') + 17]}*"}); wait(lambda: os.path.exists(f"{H}/run/{s4}/said-1-{i}.json.out")); o = step(.01, s4)
+stop("Better.", s4); t = open(rec(s4)).read()
+ok("records opened by a shortened name are recognised", all(os.path.basename(r) in t.split("## Continues")[1].split("## Files")[0] for r in two))
+ok("one objection, two records opened a step apart: counts once, no clean helper", o == {} and t.count("- turn 1:") == 1 and "(again)" not in t)
 # many separate pieces
 s = "aeae1111"; os.makedirs(T + "/pieces dir"); [open(f"{T}/pieces dir/{i}.txt", "w").write(f"piece {i}") for i in range(3)]; open(T + "/answer", "w").write('{"result": "R", "total_cost_usd": 0.2}'); say("Check these", s); step(.01, s)
 each = lambda: subprocess.run([sys.executable, W, "each", T + "/pieces dir"], env={**env, "CLAUDE_CODE_SESSION_ID": s}, capture_output=True, text=True).stdout
