@@ -13,7 +13,7 @@ Six parts. They get defined one at a time.
 | Intent | [intent](kitchen/intent.md) |
 | Problems | [problems](kitchen/problems.md) |
 | Ideas | [ideas](kitchen/ideas.md) |
-| Research | [the topics below](#the-research) |
+| Research | [what we have](kitchen/research.md), and [the topics below](#the-research) |
 | Domains | For now a [section of the hypothesis](kitchen/hypothesis.md#fields-to-learn-from) |
 | Hypothesis | [hypothesis](kitchen/hypothesis.md) |
 
