@@ -155,7 +155,7 @@
 151. *Used*: a lesson is tried with and without.
 152. *Joined* with 65 and 40.
 153. *Used*: one alarm on good work refuses a lesson. *Open*: a lower limit for work that can't be undone.
-154. *Used*: known enough to act: [weaker models bent to a stated belief, stronger ones didn't](https://arxiv.org/abs/2611.05720). Hence the clean look.
+154. *Used*: known enough to act: a stated wrong belief [cost some models dearly and others nothing](https://arxiv.org/abs/2611.05720). Hence the clean look.
 155. *Used*: all texts describe the task plainly.
 156. *Left out*: effort and stopping rules do this already. Worth trying only if work overruns.
 157. *Open*: with 35, as a card.
