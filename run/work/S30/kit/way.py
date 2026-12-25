@@ -30,7 +30,7 @@ def look(d,answer,who):
     say=lambda k:(re.search(rf'"{k}"\s*:\s*"(.*?)"\s*[,}}]\s*("why"|$)',out,re.S) or [0,''])[1]
     small=v.get('matters')=='false'; found=[k for k,x in v.items() if x=='true' and k!='matters']; note=f"{', '.join(found)}: {say('why')} (words: {say('quote')})" if found and not small else ''          # a trifle is written down, and nobody is disturbed
     add(d/'looks.jsonl',by=who,ok=len(v)==7,found=found,small=small,note=note,cost=cost); return (set(found) if len(v)==7 else None),note
-def cards(): return {p.stem:p.read_text() for p in sorted((HERE.parent/'cards').glob('*.md'))}                 # first line of a card: when it helps
+def cards(): return {p.stem:re.sub(r'^Cases:.*\n?','',p.read_text(),flags=re.M) for p in sorted((HERE.parent/'cards').glob('*.md'))}                 # first line of a card: when it helps
 def points(d):
     c=cards(); shelf='\n'.join(f"{n}: {t.splitlines()[0]}" for n,t in c.items())
     out,cost=model(SET['reader'],'points.txt',f"THEIR MESSAGES\n{words(d)}"+(f"\n\nCARDS\n{shelf}" if c else '')); add(d/'looks.jsonl',by=SET['reader'],wrote='points',cost=cost); m=re.search(r'\{.*\}',out,re.S)

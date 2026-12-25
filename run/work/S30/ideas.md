@@ -1,0 +1,181 @@
+# Every idea accounted for
+
+Numbers and wording are in `run/packets/round-2/ideas.md`; "step" means a step in `design.md`. Where no source is named, the reason is my judgment.
+
+- 1 *used*: step 6; the strong model does the building too when steps build on each other.
+- 2 *used*: the script decides what is copied; no model condenses the record.
+- 3 *joined*: 73: the queue is `run.py`, not a model.
+- 4 *used*: step 5, while steps depend on each other.
+- 5 *joined*: 38: the record is the diary. Calling the strong model in batches is left out, since its context has to be paid for again each time.
+- 6 *joined*: 29: the reader's seven questions are the decision steps, asked by an outsider.
+- 7 *left out*: the goal goes to everybody; only the reader is kept from the reasoning. Drift comes from not seeing the whole.
+- 8 *joined*: 1: too narrow, but a miss in reading stays invisible, so quotes are required.
+- 9 *used*: step 1: modest effort. Whether the system should raise it by itself is open: replay cases at two efforts.
+- 10 *left out*: nine judges were worth about two (arxiv.org/abs/2605.29800); stages of rising strength remain, in step 4.
+- 11 *used*: cards: only the first line is read until one fits.
+- 12 *left out*: for now one short list is read whole. A web helps only once a list no longer fits in one reading.
+- 13 *open*: does a large library beat a handful of tested cards here? Test: 20 past jobs, with and without the best outside skill.
+- 14 *open*: once there are more than about 50 cards: count how often the first line misses a card that would have helped.
+- 15 *joined*: 11: the first lines are the index.
+- 16 *joined*: 11: frameworks can be cards; mixing them has to pass the same test.
+- 17 *open*: matters with a large library only; stream 09 on finding skills has the methods. See 13.
+- 18 *joined*: the fresh session in step 2 picks, and "none" is the usual answer. Several scorers: see 10.
+- 19 *used*: step 2 reads every first line; scores add nothing while the list is short.
+- 20 *open*: matters once cards depend on each other; plain code could do it.
+- 21 *open*: record which words a job used when a card was missed, then see if adding them helps.
+- 22 *used*: `cards/`: few, and tested first. Chosen by a fresh reader instead of a rule.
+- 23 *used*: step 4 (fresh helper) and `run.py`.
+- 24 *left out*: swapping text breaks the stored part of the conversation, which costs more; the script only adds.
+- 25 *joined*: 2: `fresh.md` is a clean context made by code. A model choosing would add a place to lose details.
+- 26 *used*: the script only adds; the standing text comes first.
+- 27 *open*: for jobs with much reading: does a cheap filter lose things that mattered? Test on finished jobs whose sources are known.
+- 28 *left out*: several voters add little (see 10); one reader with yes/no questions stays.
+- 29 *used*: `points.txt` and `reader.txt`, though the general questions are fixed.
+- 30 *used*: first line of `standing.md`; also "after" in the points.
+- 31 *joined*: 155: clear description helps, tricks don't.
+- 32 *joined*: 141 and 151 are the parts that hold up; further methods can be cards.
+- 33 *used*: step 8 from the person's own messages, since those need no ratings.
+- 34 *joined*: 59: noticing runs by itself, changes must pass a test.
+- 35 *left out*: as a rule for everything; a strong model already searches where the topic asks for it. Could be a card, see 157.
+- 36 *joined*: 152 for simulations; free machines are open: list what they allow, then compare with the cost of a Claude call.
+- 37 *used*: the words go to everybody, there is one record, and the reader is told nothing about cost.
+- 38 *used*: step 5.
+- 39 *used*: step 2, with a question only when two readings lead to different work.
+- 40 *left out*: as a habit: many sessions on one thing cost several times more. For a rare large decision it is open: this project's own round 2 is the test.
+- 41 *joined*: 78 and 133. Walking through on paper is left to the worker.
+- 42 *used*: modest effort instead of a hard cap; the reader's text says trifles don't count.
+- 43 *joined*: 11 and 26: the record and the cards.
+- 44 *used*: the script decides when and what, never the worker.
+- 45 *joined*: the steps in `design.md` rest on each other; nothing is parked without a question.
+- 46 *joined*: with the open questions at the end of `design.md`.
+- 47 *joined*: 163.
+- 48 *used*: the outside monitor (arxiv.org/abs/2612.06122) was the starting point.
+- 49 *left out*: nothing found that a separate analysis step chooses better than the worker does while working.
+- 50 *joined*: 160.
+- 51 *left out*: the widest net costs most and changes the result least after the first good sources; 126 and 172 instead. 89 guards the bias.
+- 52 *left out*: as a part: it is an aim, and nothing in a design could act on it.
+- 53 *used*: step 1.
+- 54 *left out*: the plan and its carrying out stay with one model; a handed-over plan loses its reasons. Points and proofs go across.
+- 55 *open*: would need a reading of each limit that a script can use; look for one, then a small script decides.
+- 56 *used*: B and F can run while the kit is in use.
+- 57 *used*: plain answers get no look; the stronger reader comes only after a finding.
+- 58 *joined*: 46: one large test (A) instead of many tiny ones, but B first because it could overturn A.
+- 59 *used*: record, looks, runner and weekly reading; not rule changes.
+- 60 *used*: `settings.json` in the kit sets the rounds and the models.
+- 61 *joined*: 166 and 168.
+- 62 *used*: step 4: Opus comes in only when a finding remains. The worker is strong already.
+- 63 *joined*: 62: at most one such call for each answer.
+- 64 *used*: the questions in the four text files were written once by a strong model.
+- 65 *open*: the same 20 jobs with the strong model in each role; do it only if A shows the cost is too high.
+- 66 *used*: step 4, first rung: "repair only that".
+- 67 *left out*: nothing is condensed by a model, so there is no condenser to pay for.
+- 68 *joined*: 72: only where parts are independent.
+- 69 *used*: helpers and the runner get the goal and one point, not steps.
+- 70 *left out*: in part: helpers get a task, not a role. The readers do have one fixed job and no tools.
+- 71 *open*: run the cases from question B on another maker's model and see if its misses differ.
+- 72 *used*: step 5.
+- 73 *used*: `way.py`, `run.py` and the permission rules.
+- 74 *used*: step 4, third rung.
+- 75 *joined*: 22: a plan that worked can become a card.
+- 76 *open*: worker at modest effort throughout for now; replay cases with effort raised only for the hard points.
+- 77 *left out*: checks of order and format say little about whether a plan is right; the points are checked by proof instead.
+- 78 *used*: step 2.
+- 79 *joined*: 22, shortened: a card says when it helps and what to do. The rest is in the record of its test.
+- 80 *used*: step 8.
+- 81 *used*: step 8, with 14 cases. With one of each, 30% of the changes kept broke something else.
+- 82 *open*: as 13: do parts of outside skills pass the card test?.
+- 83 *joined*: 80: another field's method may be proposed when a lapse matches it.
+- 84 *joined*: the check never comes from a card, and is never put to a vote.
+- 85 *used*: the normal case.
+- 86 *open*: only with a large library, see 13.
+- 87 *open*: with long jobs and many cards: choose again for each point, and count what that adds.
+- 88 *left out*: a grid of scores costs more than reading a short list; look again with a large library.
+- 89 *used*: step 8: one unflagged job in ten.
+- 90 *used*: first line, then the whole card.
+- 91 *left out*: a summary kept 22–35% of the details, searching the record 81–94% (arxiv.org/abs/2611.39334).
+- 92 *joined*: 105: put back by code after shortening. In every message it would cost each time.
+- 93 *used*: seven questions in one call; code reads the replies.
+- 94 *joined*: 134 and step 4: clear, repair, stronger reader. No scores, since they weren't calibrated.
+- 95 *used*: `try_reader.py` is that check; question B repeats it on real cases.
+- 96 *joined*: 124. Disagreement needs several judges, see 10.
+- 97 *joined*: 122.
+- 98 *open*: part of F: can a simple classifier spot a guess for almost nothing?.
+- 99 *left out*: possible uses, not parts of a way of working; a card if one is needed.
+- 100 *used*: the record stays private; other sites only when the person pastes.
+- 101 *used*: `run.py` and the points.
+- 102 *joined*: the reasoning is never cut; long output goes to files.
+- 103 *used*: the record is only added to.
+- 104 *joined*: 38: one folder for each job.
+- 105 *used*: step 1.
+- 106 *used*: words, tool results and an AI's readings are in separate files.
+- 107 *joined*: the worker answers in plain words; only the readers reply in a format.
+- 108 *used*: the record is searchable. "Always search before finishing" is replaced by the outside look.
+- 109 *used*: `fresh.md` and the runner's text.
+- 110 *used*: the script passes file paths; whether the receiver opened them shows in the tool results.
+- 111 *joined*: 1 and 73: legwork.
+- 112 *joined*: 138 and 142: a loss found this way becomes a case.
+- 113 *used*: the readers get the words only, with hopes marked as hopes.
+- 114 *used*: the reader sees what the tools returned.
+- 115 *joined*: 125 and the reader's "unbacked".
+- 116 *joined*: 125: say which it is, where it matters.
+- 117 *left out*: as a fixed step. For a heavy decision it is a good first card.
+- 118 *open*: as a card: replay choices with several conditions, with and without it.
+- 119 *open*: as a card: replay questions where many pages copy one source.
+- 120 *open*: as a card, better done by code; replay answers with sums.
+- 121 *used*: the reader never sees the reasoning or earlier verdicts; the runner does tell a second try what failed.
+- 122 *used*: step 9, rarely; whether it finds more is 71.
+- 123 *used*: one look, and "missed" is its first question.
+- 124 *used*: step 8.
+- 125 *used*: `standing.md`.
+- 126 *used*: `standing.md`, "stop looking".
+- 127 *joined*: 126.
+- 128 *used*: the runner's stopping rules are fixed before it starts.
+- 129 *joined*: 126 and 132.
+- 130 *used*: step 4; the worker's confidence plays no part.
+- 131 *used*: step 4 goes from cheap to dear.
+- 132 *used*: the runner stops after two tries at one point and says so.
+- 133 *used*: step 2.
+- 134 *used*: step 4 and the order in which B comes before A.
+- 135 *open*: needs a note of what depends on what; see on long jobs how much is redone or wrongly kept.
+- 136 *left out*: as a rule for every answer: it adds length to plain ones. Could be a card for choices.
+- 137 *used*: `standing.md`.
+- 138 *used*: the record makes it possible: words, points, results and answer lie side by side.
+- 139 *joined*: 138.
+- 140 *joined*: 139, for cards: the record shows whether one was offered and used.
+- 141 *used*: step 8.
+- 142 *used*: `cases/`.
+- 143 *joined*: 142: cases can be replayed when models change.
+- 144 *open*: part of A: count all spending for each accepted result.
+- 145 *open*: part of A, but the person shouldn't have to keep time: count their corrections instead.
+- 146 *used*: A compares with plain Claude.
+- 147 *used*: step 8 replays saved cases with one card changed.
+- 148 *used*: A and B use the person's real work, kept out of this repository.
+- 149 *open*: add all three to the cases of B and F.
+- 150 *open*: part of A: include work the kit was not tried on.
+- 151 *used*: step 8, with and without.
+- 152 *used*: `when_to_look.py` settled the rounds that way.
+- 153 *used*: deletions need a yes beforehand, and a fault that matters is told apart from a trifle.
+- 154 *left out*: as a test to run: published ones show it varies by model (stream 11). The reader's "swayed" watches for it.
+- 155 *used*: the texts are plain descriptions.
+- 156 *left out*: a lower effort setting does this directly, without a trick in the wording.
+- 157 *open*: as a card for topics tied to a place; replay a few such questions.
+- 158 *left out*: a habit for one kind of search; no general effect.
+- 159 *left out*: as a fixed order; it suits a large review, not work in general.
+- 160 *joined*: 117: a card for heavy decisions.
+- 161 *joined*: 118.
+- 162 *left out*: a search tip whose gain nobody measured, as far as I found.
+- 163 *used*: here: every open idea names its test.
+- 164 *used*: `design.md` keeps to its own rules: one reader, a test before a rule, spending counted.
+- 165 *used*: the person isn't asked to check the work, only for what they alone know.
+- 166 *used*: separate files, `kept.md` with their words only, and step 8's two halves.
+- 167 *joined*: 166: the record has date and origin. What would undo a decision is noted for long jobs only if it matters.
+- 168 *left out*: for one person's work it is upkeep without a reader; `links.md` did it once here.
+- 169 *used*: every outside call logs its cost.
+- 170 *used*: the core: steps 1 and 2.
+- 171 *used*: the core: step 3.
+- 172 *joined*: 126: judged by the worker, so it is a wish; the agreed limit is the hard part.
+- 173 *used*: `standing.md`, and the reader's "dropped".
+- 174 *used*: `standing.md`.
+- 175 *used*: `standing.md`, and the reader's "other question".
+
+81 used, 46 joined, 25 left out, 23 open.
