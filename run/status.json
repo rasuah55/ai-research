@@ -36,10 +36,11 @@
    "proof": "Each of the three questions has two answers made apart, both with a small test on real models"
   },
   "4": {
-   "is": "on"
+   "is": "done",
+   "proof": "Three answer cards, the conflicts, a new version of the whole with its code and tests, and every idea brought up to date, all in run/work/S41"
   },
   "5": {
-   "is": "no"
+   "is": "on"
   },
   "6": {
    "is": "no"
@@ -182,6 +183,17 @@
    "id": "S41",
    "step": "4",
    "role": "analyst",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
+   "is": "in",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S42",
+   "step": "5",
+   "role": "gatekeeper",
    "model": "opus",
    "gap": null,
    "pass": 1,
@@ -703,6 +715,22 @@
   [
    "2026-12-25 05:33",
    "S41 opened: analyst, opus"
+  ],
+  [
+   "2026-12-25 05:55",
+   "S41 handed in"
+  ],
+  [
+   "2026-12-25 05:55",
+   "Step 4 done: Three answer cards, the conflicts, a new version of the whole with its code and tests, and every idea brought up to date, all in run/work/S41"
+  ],
+  [
+   "2026-12-25 05:55",
+   "Step 5 started: Check the whole"
+  ],
+  [
+   "2026-12-25 05:55",
+   "S42 opened: gatekeeper, opus"
   ]
  ],
  "before": {
