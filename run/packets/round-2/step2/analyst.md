@@ -1,0 +1,11 @@
+# Task for the analyst, step 2 of round 2
+
+Read `run/packets/blind.md` (the intent, the problems, what there is to work with; its last section is replaced), `run/packets/round-2/task.md`, `learned.md` and `ideas.md`, then both drafts in `run/packets/round-2/step2/A/` and `B/`: `links.md`, `design.md`, `ideas.md` and any code.
+
+1. **Pick the better draft as a whole.** Judge by the intent, as the person would: would it be what they meant, worth its cost, without them having to steer? More parts, sources, code or words don't count for a draft. Imagine using each on very different requests, among them one plain question, vague work that runs for weeks over many sittings while the facts change, and work where nothing outside can show whether the answer is right. Say where each would fail.
+2. **Take over what is better in the other one,** and what the two sets of links show together. Say what you took, what you left out and why.
+3. **Look at the ideas once more.** Compare the two `ideas.md`. Where the drafts disagree about an idea, or both left one out on a narrow reading, a thin reason or no evidence, say what would settle it. "Open" ideas stay visible: list them, grouped by what would have to be found out.
+4. **Write the new version** in your folder: the whole way of working with every file's exact text and all code, runnable. As simple as it can be without losing a result. Run the code on realistic and awkward input. Whatever a file or script claims to do must be possible.
+5. **Name up to three gaps:** questions whose answers would change the result most, including any idea whose worth is really unknown. A gap may be broad enough to cover several ideas that hang together. For each: a neutral question that doesn't hint at the answer you expect, what it could change, which ideas it concerns, and what kind of evidence or small test would settle it. Gaps must be workable at the same time by separate teams. List separately, in a line each, what only use can show.
+
+Save in your folder: `compare.md`, `version.md`, and the files themselves in `way/`. Open a source yourself if your choice hangs on it. You can't approve your own work: a separate gatekeeper checks it afterwards.

@@ -72,7 +72,7 @@
    "model": "opus",
    "gap": null,
    "pass": 1,
-   "is": "running",
+   "is": "in",
    "stops": 0,
    "saved": ""
   }
@@ -444,6 +444,10 @@
   [
    "2026-12-25 03:56",
    "S31 opened: building draft, opus"
+  ],
+  [
+   "2026-12-25 04:11",
+   "S31 handed in"
   ]
  ],
  "before": {
