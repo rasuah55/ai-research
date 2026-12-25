@@ -18,6 +18,7 @@ Write to the person in normal replies, laid out like the pictures in `run/explai
 
 - **No tests for now.** A case study comes much later, after the ideas and the research.
 - **Go over the research and the ideas.** Find which ideas conflict. See what remains: several distinct strategies to choose from, or a process.
+- **No helpers yet, here or in other AI tools.** "Don't start cooking. We haven't set up the kitchen yet." First decide how and when the lists of ideas and problems are used.
 - **Go by the intent.** The gaps in the list of ideas matter, but filling the list isn't the aim.
 - **The last trial is over.** The project moves on from it.
 

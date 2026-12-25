@@ -92,6 +92,7 @@ Problems 17 and 18, about the load on the person, belong to every book.
 | Real kitchens | Many dishes at once, tasting | Not covered |
 | Reasoning methods | Deduction, induction and others, as recipes | Not covered |
 | Corporate strategy | Choosing between options | Not covered |
+| Auditing processes | 🟢 Left open on purpose: which kind of audit is not defined | Not looked at yet |
 | Libraries, medicine, aviation and others | Finding, checking, using lessons | Partly covered, topics 4 and 16 |
 
 ## Rule for rabbit holes
