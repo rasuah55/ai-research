@@ -1,4 +1,6 @@
 """python3 edge.py /full/path/to/way.py CASE   One awkward case with a stand-in model, in a temporary folder.
+From S33. Adapted in S34 where a repair moved something: the stand-in answers the new reading for wishes apart (it isn't a look, so it isn't
+counted as one); `week` goes through real sessions, because that is where wishes are now read; `learnfail` shows both readings.
 CASE: heading, control, two, one, pause, week, learnfail, stale, conflict, perm"""
 import glob,json,os,re,subprocess,sys,tempfile,time
 W=sys.argv[1]; only=sys.argv[2]; HERE=os.path.dirname(W)
@@ -10,8 +12,10 @@ env.pop("WAY_OFF",None)
 open(H+"/store/learned","w").write("2999-01-01")
 def standin(delay=0,learn=None,find=()):
     open(T+"/bin/claude","w").write(f"""#!/usr/bin/env python3
-import sys,json,time; t=sys.stdin.read(); a=' '.join(sys.argv); time.sleep({delay}); open('{T}/calls','a').write('x\\n'); open('{T}/asked','w').write(t)
-o={learn!r} if '"wishes"' in a else {{"after":"a","findings":{list(find)!r},"open":[],"cards":[]}}
+import sys,json,time; t=sys.stdin.read(); a=' '.join(sys.argv)
+if '"wishes"' in a: print(json.dumps({{"structured_output":{{"wishes":["From now on always give me prices with VAT."] if "VAT" in t else []}}}})); sys.exit()
+time.sleep({delay}); open('{T}/calls','a').write('x\\n'); open('{T}/asked','w').write(t)
+o={learn!r} if '"case"' in a else {{"after":"a","findings":{list(find)!r},"open":[],"cards":[]}}
 print(json.dumps({{"structured_output":o,"total_cost_usd":.02}}))"""); os.chmod(T+"/bin/claude",0o755)
 calls=lambda: open(T+"/calls").read().count("x") if os.path.exists(T+"/calls") else 0
 def hook(k,sid,**x):
@@ -49,11 +53,14 @@ if only=="pause":
 if only=="week":
     for i in range(20):
         s=f"{i:04d}w"; open(f"{H}/store/work/2026-12-2{i//4}-0000{i:02d}-x-{s[:4]}.md","w").write(f"Status: closed\n## Their words\n[x] job {i}"+(" From now on always give me prices with VAT." if i==1 else "")+"\n## Still open\n## Continues\n## Files\n## Looks\n## Last reply\nok\n")
-    standin(learn={"lesson":"","case":"","wishes":["From now on always give me prices with VAT."]}); open(H+"/store/learned","w").write("0")
-    print("WEEK with 20 records, wish in the 2nd:",subprocess.run([sys.executable,W,"learn"],capture_output=True,text=True,env=env).stdout.strip(),"| shown to the reader:", "with VAT" in open(T+"/asked").read(),"| learned now",open(H+"/store/learned").read())
+    standin(learn={"lesson":"","case":""}); open(H+"/store/learned","w").write("0")
+    for i in(1,2): print("WEEK with 20 records, wish in the 2nd, reading",i,":",subprocess.run([sys.executable,W,"learn"],capture_output=True,text=True,env=env).stdout.strip(),"| shown to the reader:", "with VAT" in open(T+"/asked").read(),"| day and number now marked as read",open(H+"/store/learned").read().split()[0],open(H+"/store/learned").read().count(".md "))
+    s="real1"; say("What is a stock?",s); stop("A share.",s); say("From now on always give me prices with VAT.",s); stop("ok",s)
+    print("WEEK: the wish of a real session is in wishes.md within seconds:",bool(wait(lambda: "with VAT" in open(H+"/store/wishes.md").read())))
 if only=="learnfail":
     open(H+"/store/work/2026-12-20-000000-x-aaaa.md","w").write("Status: closed\n## Their words\nhi\n"); open(H+"/store/learned","w").write("0")
     open(T+"/bin/claude","w").write("#!/bin/sh\necho limit\n"); print("LEARN fails:",subprocess.run([sys.executable,W,"learn"],capture_output=True,text=True,env=env).stdout.strip(),"| marked as read up to",open(H+"/store/learned").read())
+    s="real1"; say("What is a stock?",s); stop("A share.",s); say("From now on always give me prices with VAT.",s); stop("ok",s); time.sleep(2); print("LEARN: the reading for wishes fails: words still waiting:",len(glob.glob(H+"/store/unread/*")))
 if only=="stale":
     standin(delay=3,find=[{"kind":"lost","person":"poster","work":"","why":"OLD FAULT","fix":"f","lesson":""}]); s="aaaa1"; say("a poster, green",s); tool(s,.3); r=stop("Done",s); print("STALE stop:",r.get("decision")); standin(); 
     hook("Stop",s,last_assistant_message="Fixed",stop_hook_active=True); time.sleep(1); say("Now something else: what time is it in Lima",s); print("STALE: old finding delivered in the next task:", "OLD FAULT" in json.dumps(tool(s,.01)))
