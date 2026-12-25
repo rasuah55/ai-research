@@ -10,7 +10,7 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **For the person**
 
-- Q1: Which of the trial results is closest to what you meant? (step 6 waits for this)
+- Nothing.
 
 **Round 2.** The earlier ones are in [run/rounds](run/rounds).
 
@@ -113,6 +113,7 @@ Parked means the simplest answer is used for now. It isn't settled.
 
 ## Latest changes
 
+- 2026-12-25 14:18 UTC: Q1 answered
 - 2026-12-25 10:29 UTC: Q1 asked
 - 2026-12-25 10:29 UTC: S48 handed in
 - 2026-12-25 10:29 UTC: S47 handed in
@@ -120,14 +121,13 @@ Parked means the simplest answer is used for now. It isn't settled.
 - 2026-12-25 10:29 UTC: S45 handed in
 - 2026-12-25 10:29 UTC: S44 handed in
 - 2026-12-25 10:29 UTC: S43 handed in
-- 2026-12-25 10:20 UTC: S48 opened: trial, opus
 
 ## The research so far
 
 <details>
 <summary>Topics, findings and reports</summary>
 
-15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 204 helpers have worked on it. At list price the cloud work would have cost $246; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
+15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 217 helpers have worked on it. At list price the cloud work would have cost $265; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
