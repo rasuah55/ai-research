@@ -302,8 +302,10 @@ def main():
     here = os.path.dirname(os.path.abspath(__file__))
     if here != STORE and "store/way.py" in read(os.path.expanduser("~/.claude/settings.json")): return   # already runs for every folder
     if not os.path.isdir(STORE):                             # a cloud session that starts in the repository itself
-        url = subprocess.run(["git", "-C", here, "remote", "get-url", "origin"], capture_output=True, text=True).stdout.strip()
-        if url: os.makedirs(HOME, exist_ok=True); subprocess.run(["git", "clone", "-q", "-b", "main", url, STORE], timeout=30, capture_output=True)
+        def from_git(*a): return subprocess.run(["git", "-C", here, *a], capture_output=True, text=True).stdout.strip()
+        # only if this file lies at the top of the repository `way`: records must never end up in some other project
+        url = from_git("remote", "get-url", "origin") if from_git("rev-parse", "--show-toplevel") == os.path.realpath(here) else ""
+        if re.search(r"(^|[/:])way(\.git)?/?$", url): os.makedirs(HOME, exist_ok=True); subprocess.run(["git", "clone", "-q", "-b", "main", url, STORE], timeout=30, capture_output=True)
     e = json.load(sys.stdin); kind = e["hook_event_name"]; sid = re.sub(r"\W", "", e["session_id"])
     if e.get("agent_id"): return
     cfg, sp = config(), f"{RUN}/{sid}/state.json"
@@ -346,6 +348,8 @@ def main():
             if os.path.exists(mid + ".out"):
                 res = json.loads(read(mid + ".out")); os.remove(mid + ".out"); st["busy"] = 0
                 note(res["out"], res["cost"], "underway"); tell += "\n" + (say(res["out"], False) if res["out"] else "")
+                if sum(l["when"] == "underway" for l in st["looks"]) > 1:      # far from the first message by now, and rules fade with distance
+                    tell = "The person's words so far, copied by code, so that they stay close:\n" + cut("\n\n".join(w["text"] for w in words(st)), 4000) + "\n" + tell
                 record(st, sid, "(still at work)")             # so that a session that dies leaves something behind
             elif not (st["busy"] and time.time() - st["busy"] < 300) and since >= (cfg["every"] / 4 if st["due"] else cfg["first"] if st["last"] is None else cfg["every"]):
                 write(mid, json.dumps(material(st, "", cfg))); st["busy"], st["last"], st["due"] = time.time(), now, False

@@ -54,6 +54,8 @@ k = len(calls()); ok("no third round", stop("Now blue.", L, True) == {} and len(
 say("Thanks!", L); ok("a short reply after that: silent", stop("Welcome.", L) == {} and len(calls()) == k)
 answer(); step(.2, L); stop("Blue.", L); say("Where is it?", L); step(.2, L); answer([F]); stop("x", L); answer(); k = len(calls()); ok("a finding that was put right: one stronger look, then done", stop("y", L, True) == {} and calls()[k:] == ["opus"])
 ok("record reaches the private repository", wait(lambda: "work/" in sh(f"git -C {T}/r.git ls-tree -r --name-only main")))
+Q = "abab6666"; say("Fix the gate, keep the old hinge", Q); answer(); step(.3, Q); wait(lambda: os.path.exists(f"{H}/run/{Q}/mid.json.out")); o1 = ctx(step(.01, Q)); step(1.1, Q); wait(lambda: os.path.exists(f"{H}/run/{Q}/mid.json.out"))
+ok("long work: the exact words come back, and only then", "old hinge" not in o1 and "old hinge" in ctx(step(.01, Q))); stop("done", Q)
 # three sittings
 answer(left=["the frame"]); step(.3, L); time.sleep(1); step(.2, L); stop("To be continued.", L); r1 = rec(L)
 M = "cccc3333"; o = ctx(hook("SessionStart", M, source="startup")); ok("a new session hears of earlier work, the open one marked", r1 + " (open)" in o)
@@ -61,14 +63,21 @@ say("continue the sign, bigger", M); step(.2, M, inp={"command": "cat " + r1}); 
 N = "dddd4444"; o = ctx(hook("SessionStart", N, source="startup")); ok("only the latest sitting is listed", rec(M) in o and r1 not in o)
 say("go on", N); step(.2, N, inp={"command": "cat " + rec(M)}); stop("ok", N)
 a = open(T + "/asked").read(); ok("third sitting: the look still has the first words, in order", 0 < a.find("only in blue") < a.find("bigger") < a.find("go on"))
+open(H + "/store/learned", "w").write("2999-01-01")      # no weekly reading in between
 P = "eeee5555"; say("A long job", P); step(.1, P); hook("StopFailure", P, error="rate_limit"); ok("cut off by a limit: record kept, marked open", open(rec(P)).read().startswith("Status: open"))
 step(.2, P, inp={"command": "export API_KEY=abcdef123456"}); open(T + "/answer", "w").write("broken"); o = stop("z", P)
 ok("a failed look never stands in the way, and the person hears at once", "decision" not in o and "nobody has checked" in o.get("systemMessage", ""))
 ok("and once more at the next start", "unwatched" in hook("SessionStart", "ffff", source="startup").get("systemMessage", "") and "systemMessage" not in hook("SessionStart", "gggg", source="startup"))
 ok("secrets hidden", "abcdef123456" not in "".join(open(p).read() for p in glob.glob(H + "/store/*/*") + glob.glob(H + "/run/*/turn*")))
+# a copy of way.py inside someone else's repository must not take that for its store; the repository `way` itself must work
+for name, want in (("other", False), ("way", True)):
+    sh(f"cd {T}; git init -q --bare -b main {name}.git; git clone -q {name}.git c-{name}; cd c-{name}; git checkout -q -b main; cp {W} .; git add -A; git -c user.name=t -c user.email=t@t commit -qm s; git push -q origin main")
+    subprocess.run([sys.executable, f"{T}/c-{name}/way.py"], input=json.dumps({"hook_event_name": "UserPromptSubmit", "session_id": "s", "prompt": "x"}), text=True, env={**env, "WAY_HOME": f"{T}/home-{name}"})
+    ok(f"store made from repository '{name}': {want}", os.path.isdir(f"{T}/home-{name}/store") == want)
 ok("rubbish on stdin: no harm", subprocess.run([sys.executable, W], input="{", capture_output=True, text=True, env=env).returncode == 0)
 wait(lambda: not os.path.exists(H + "/sync.lock"))
 # learning: a stand-in that flags GREEN only when the new lesson is there
+open(H + "/store/learned", "w").write("0")
 def week(noisy=False, wish="always write to me in plain words"):
     open(T + "/bin/claude", "w").write(f'''#!/usr/bin/env python3
 import sys,json; t=sys.stdin.read(); f=[]
