@@ -6,15 +6,15 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Next**
 
-- Step 6, try it: S43, S44, S45, S46 still working.
+- Step 6, try it: still needed: gatekeeper (0 of 1 in).
 
 **For the person**
 
-- Nothing.
+- Q1: Which of the trial results is closest to what you meant? (step 6 waits for this)
 
 **Round 2.** The earlier ones are in [run/rounds](run/rounds).
 
-**Sessions used:** 14 of 20 for building, 4 of 14 for the trial.
+**Sessions used:** 14 of 20 for building, 6 of 14 for the trial.
 
 **The result so far:** [the way of working](run/board/whole.md). Checked, but not yet tried on real tasks.
 
@@ -95,10 +95,12 @@ Parked means the simplest answer is used for now. It isn't settled.
 | S40 | 3 | ideas team G6 | Opus | In |
 | S41 | 4 | analyst | Opus | In |
 | S42 | 5 | gatekeeper | Opus | In |
-| S43 | 6 | trial | Opus | Running |
-| S44 | 6 | trial | Opus | Running |
-| S45 | 6 | trial | Opus | Running |
-| S46 | 6 | trial | Opus | Running |
+| S43 | 6 | trial | Opus | In |
+| S44 | 6 | trial | Opus | In |
+| S45 | 6 | trial | Opus | In |
+| S46 | 6 | trial | Opus | In |
+| S47 | 6 | trial | Opus | In |
+| S48 | 6 | trial | Opus | In |
 
 ## What keeps it on course
 
@@ -111,21 +113,21 @@ Parked means the simplest answer is used for now. It isn't settled.
 
 ## Latest changes
 
-- 2026-12-25 06:16 UTC: S46 opened: trial, opus
-- 2026-12-25 06:16 UTC: S45 opened: trial, opus
-- 2026-12-25 06:16 UTC: S44 opened: trial, opus
-- 2026-12-25 06:16 UTC: S43 opened: trial, opus
-- 2026-12-25 06:16 UTC: Step 6 started: Try it
-- 2026-12-25 06:14 UTC: Step 5 done: The gatekeeper's four corrections and two later ones are made; 65 of 65 checks and all eight awkward cases pass; G5 and G6 settled, G4 parked
-- 2026-12-25 06:14 UTC: G4 parked
-- 2026-12-25 06:14 UTC: G6 settled
+- 2026-12-25 10:29 UTC: Q1 asked
+- 2026-12-25 10:29 UTC: S48 handed in
+- 2026-12-25 10:29 UTC: S47 handed in
+- 2026-12-25 10:29 UTC: S46 handed in
+- 2026-12-25 10:29 UTC: S45 handed in
+- 2026-12-25 10:29 UTC: S44 handed in
+- 2026-12-25 10:29 UTC: S43 handed in
+- 2026-12-25 10:20 UTC: S48 opened: trial, opus
 
 ## The research so far
 
 <details>
 <summary>Topics, findings and reports</summary>
 
-15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 202 helpers have worked on it. At list price the cloud work would have cost $243; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
+15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 204 helpers have worked on it. At list price the cloud work would have cost $246; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
