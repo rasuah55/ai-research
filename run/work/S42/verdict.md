@@ -108,3 +108,38 @@ Outside these ten, "Together" 5 carries the wrong 6 of 24 from point 1.
 - The tests by answers A and B; I read their reports but didn't repeat them.
 - The 48 real conversations behind the look's test aren't stored. I could recompute the counts, not judge the cases again.
 - My model tests are small: 14 messages, ten wishes, one run of each real session.
+
+# After the corrections
+
+I checked `run/packets/round-2/step5/corrected/`: only the four points and whether they broke anything.
+
+**STILL OPEN: one point of four, with two small faults in the same place in `way.py`.** Points 1, 3 and 4 are settled.
+
+| Point | Result | What I saw |
+|---|---|---|
+| 1. "Untested" alone | **Settled** | The answer goes out, the person gets one line, the session gets the finding with the next message, and it is in the record. That also holds after an objection. The rates on the page are the real ones |
+| 2. Objection opening a new sitting | **Not yet** | My old case now works: a look at the first objection, `fresh` at the second, a sitting later. Two faults below |
+| 3. Separate pieces | **Settled** | In a real session `way.py each` ran in the background, gave three answers, and its cost reached the counter. With a stand-in: odd file names, a used-up limit, garbage answers and 30 pieces all handled |
+| 4. Wording for wishes | **Settled** | Identical to the one in `run/board`; the page gives the right numbers |
+
+**Nothing else broke:** `test.py` 63 of 63, `assemble.py check` matches, all eight cases of `edge.py` right.
+
+## What is still wrong in point 2
+
+**a. One objection can count twice and call `fresh` at once.** This is new, brought in by the correction.
+- *How:* until the first answer, every newly opened record has the first message read again. If the first reading has already been taken in, the objection from that same message counts as an "earlier" one.
+- *Seen with the stand-in:* one message, two records opened one after the other, and the record says `turn 1: …` and `turn 1: … (again)`; `fresh` was called.
+- *Seen with the real cheap model:* given its own first reading as "earlier", it said "again" 6 times out of 6, on two messages.
+- *How likely:* in seven real sessions, all seven opened the two records in separate steps. The program recognised both openings in three of them. None called `fresh` wrongly, but only because the second opening came before the first reading was taken in. In one of them the two readings collided and left an error in the log.
+- *Change:* read the first message once, against the first record opened. Or let a second reading of the same turn replace the first, and never count an objection from the current turn as earlier.
+
+**b. A record opened with a shortened name isn't recognised.** The program looks for the whole file name in the command.
+- *Seen in a real session with Opus:* it opened the record with `cat …/2026-12-25-060938*`. The objection was not read, no look came, and the sitting wasn't linked to the one before. That is one of seven sessions, one of three with Opus.
+- The matching itself is older than the correction, but point 2 now depends on it, and the page says such objections count "once their record is opened".
+- *Change:* look for the date and time at the start of the name (`2026-12-25-060938`) instead of the whole name.
+
+Once both are changed, a check in `way/test.py` for each is enough: one objection with two records opened a step apart, the first reading taken in between, must count once; and a record opened with `*` must be recognised. **If both pass and the other checks stay right, the whole is a PASS from my side**; nothing else needs to come back to me.
+
+*Small, no reason to hold it:* `each` with a folder that doesn't exist says "0 of 0 answered", which hides a typing error.
+
+*Not checked:* a real session in which (a) actually calls `fresh`; long runs of `each` with many real pieces.
