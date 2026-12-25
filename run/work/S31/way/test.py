@@ -1,6 +1,6 @@
 # Mechanics only, with a stand-in for the model. No quota used.
 import json, os, subprocess, tempfile, time, glob, sys
-T=tempfile.mkdtemp(); H=T+"/h"; os.makedirs(T+"/bin"); W=os.path.abspath("way.py")
+T=tempfile.mkdtemp(); H=T+"/h"; os.makedirs(T+"/bin"); W=os.path.join(os.path.dirname(os.path.abspath(__file__)),"way.py")
 sh=lambda c: subprocess.run(c,shell=True,check=True,capture_output=True,text=True)
 sh(f"cd {T}&&git init -q --bare -b main r.git&&git clone -q r.git seed 2>/dev/null; cd {T}/seed&&git checkout -q -b main; cp {W} . && echo '- old lesson' > lessons.md&&mkdir cards&&printf 'When: sums matter\\nWork them out again.' > cards/sums.md&&git add -A&&git -c user.name=t -c user.email=t@t commit -qm s&&git push -q origin main; mkdir {H}; git clone -q {T}/r.git {H}/store")
 open(T+"/bin/claude","w").write(f"#!/bin/sh\ncat > {T}/asked\necho x >> {T}/n\ncat {T}/answer\n"); os.chmod(T+"/bin/claude",0o755)
@@ -36,6 +36,7 @@ o=hook("SessionStart",sid="next2222",source="startup"); ok("a new session hears 
 hook("UserPromptSubmit",sid="next2222",prompt="continue the sign"); hook("PostToolBatch",sid="next2222",tool_calls=[{"tool_input":{"command":"cat "+w[0]}}])
 hook("Stop",sid="next2222",last_assistant_message="x"); c=json.load(open(H+"/run/next2222/turn-1.json")); ok("continuing carries the first ask along","only in blue" in c["person"])
 open(T+"/answer","w").write("broken"); step(60000); o=hook("Stop",sid="next2222",last_assistant_message="y"); ok("a failed look never stands in the way",o=="")
+ok("but the next session says so","unwatched" in hook("SessionStart",sid="third333",source="startup"))
 step(5,inp={"command":"export API_KEY=abcdef123456"}); hook("Stop",sid="next2222",stop_hook_active=True,last_assistant_message="z"); ok("secrets hidden in records","abcdef123456" not in open(H+"/run/next2222/turn-1.json").read())
 ok("no errors logged",not os.path.exists(H+"/errors.log")); print(open(H+"/errors.log").read() if os.path.exists(H+"/errors.log") else "")
 # The gate for lessons: a stand-in that flags the faulty case only when the new lesson is present
