@@ -6,7 +6,7 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Next**
 
-- Step 3, teams work on the gaps: S37, S38, S39 still working.
+- Step 3, teams work on the gaps: S37, S39 still working.
 
 **For the person**
 
@@ -88,7 +88,7 @@ flowchart TD
 | S35 | 3 | blind team G4 | Opus | In |
 | S36 | 3 | ideas team G4 | Opus | In |
 | S37 | 3 | blind team G5 | Opus | Running |
-| S38 | 3 | ideas team G5 | Opus | Running |
+| S38 | 3 | ideas team G5 | Opus | In |
 | S39 | 3 | blind team G6 | Opus | Running |
 | S40 | 3 | ideas team G6 | Opus | In |
 
@@ -103,6 +103,7 @@ flowchart TD
 
 ## Latest changes
 
+- 2026-12-25 05:14 UTC: S38 handed in
 - 2026-12-25 05:13 UTC: S40 handed in
 - 2026-12-25 05:13 UTC: S36 handed in
 - 2026-12-25 05:13 UTC: S35 handed in
@@ -110,7 +111,6 @@ flowchart TD
 - 2026-12-25 05:02 UTC: S39 opened: blind team, opus, G6
 - 2026-12-25 05:02 UTC: S38 opened: ideas team, opus, G5
 - 2026-12-25 05:02 UTC: S37 opened: blind team, opus, G5
-- 2026-12-25 05:02 UTC: S36 opened: ideas team, opus, G4
 
 ## The research so far
 
