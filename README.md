@@ -6,7 +6,7 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Next**
 
-- Step 2, compare: S34 still working.
+- Step 3, teams work on the gaps: S35, S36, S37, S38, S39, S40 still working.
 
 **For the person**
 
@@ -14,7 +14,7 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Round 2.** The earlier ones are in [run/rounds](run/rounds).
 
-**Sessions used:** 6 of 20 for building, 0 of 14 for the trial.
+**Sessions used:** 12 of 20 for building, 0 of 14 for the trial.
 
 **The result so far:** [the way of working](run/board/whole.md)
 
@@ -30,8 +30,8 @@ flowchart TD
   sA4["A4. Make sure the run can start and restart"]:::done
   sA5["A5. Pick real tasks"]:::done
   s1["1. Two whole drafts"]:::done
-  s2["2. Compare"]:::now
-  s3["3. Teams work on the gaps"]:::todo
+  s2["2. Compare"]:::done
+  s3["3. Teams work on the gaps"]:::now
   s4["4. Put it together"]:::todo
   s5["5. Check the whole"]:::todo
   s6["6. Try it"]:::todo
@@ -61,8 +61,8 @@ flowchart TD
 | A4. Make sure the run can start and restart | Coordinator | A coordinator working from this repo has started a session and received its answer, and a scheduled check has woken it once. The repo's settings block both today | Done: The coordinator started S2 and read its answer, and a scheduled wake-up reached it on 23 December. Still open: this repo's settings would block a replacement coordinator, so restarts go to the same session |
 | A5. Pick real tasks | The person | The person has at least one that is long enough to drift, or has left the choice to a session that hasn't seen the way of working. Nobody who builds learns what it is before step 6 | Done: The person gave a real one. It stays out of this repository, and nobody who builds sees it |
 | 1. Two whole drafts | Two sessions, apart | Both drafts are in, one from scratch and one that builds on the last version. Each covers the whole and accounts for every idea | Done: Both drafts are saved in run/work/S30 and S31, each with its connections, its design, running code and an answer for all 175 ideas |
-| 2. Compare | Analyst, then gatekeeper | The better draft is picked, up to three gaps are named, and the gatekeeper has checked both | **Working** |
-| 3. Teams work on the gaps | Up to three teams | Every gap has its answers on the board | Not started |
+| 2. Compare | Analyst, then gatekeeper | The better draft is picked, up to three gaps are named, and the gatekeeper has checked both | Done: The merged version is picked and checked. The gatekeeper sent it back once; all eight repairs are in, and the coordinator ran its 48 tests and the ten awkward cases again |
+| 3. Teams work on the gaps | Up to three teams | Every gap has its answers on the board | **Working** |
 | 4. Put it together | Analyst | The answers are compared and attacked, conflicts are marked, and the whole is updated | Not started |
 | 5. Check the whole | Gatekeeper | The whole is checked against the intent, the key sources are opened, and every gap is settled or parked | Not started |
 | 6. Try it | Up to twelve trial runs, the gatekeeper, the person | The gatekeeper has judged the results without knowing which is which, the person has seen them side by side, and what each cost is known | Not started |
@@ -84,7 +84,13 @@ flowchart TD
 | S31 | 1 | building draft | Opus | In |
 | S32 | 2 | analyst | Opus | In |
 | S33 | 2 | gatekeeper | Opus | In |
-| S34 | 2 | analyst | Opus | Running |
+| S34 | 2 | analyst | Opus | In |
+| S35 | 3 | blind team G4 | Opus | Running |
+| S36 | 3 | ideas team G4 | Opus | Running |
+| S37 | 3 | blind team G5 | Opus | Running |
+| S38 | 3 | ideas team G5 | Opus | Running |
+| S39 | 3 | blind team G6 | Opus | Running |
+| S40 | 3 | ideas team G6 | Opus | Running |
 
 ## What keeps it on course
 
@@ -97,21 +103,21 @@ flowchart TD
 
 ## Latest changes
 
-- 2026-12-25 04:40 UTC: S34 opened: analyst, opus
-- 2026-12-25 04:40 UTC: G6 named: How should work be divided over models, effort levels, sessions and subscriptions, so that the result is best for what is spent? Not dividing counts as an answer.
-- 2026-12-25 04:40 UTC: G5 named: Does knowledge prepared beforehand change the results of a capable model, and if so, when, in what form and amount, and at what moment?
-- 2026-12-25 04:40 UTC: G4 named: By what signs, if any, can it be recognised that a result falls short of what the person was after, claims more than was found, or takes more work than changes it? Who or what can recognise it, when, and what should follow?
-- 2026-12-25 04:40 UTC: S33 handed in
-- 2026-12-25 04:33 UTC: S33 opened: gatekeeper, opus
-- 2026-12-25 04:33 UTC: S32 handed in
-- 2026-12-25 04:11 UTC: S32 opened: analyst, opus
+- 2026-12-25 05:02 UTC: S40 opened: ideas team, opus, G6
+- 2026-12-25 05:02 UTC: S39 opened: blind team, opus, G6
+- 2026-12-25 05:02 UTC: S38 opened: ideas team, opus, G5
+- 2026-12-25 05:02 UTC: S37 opened: blind team, opus, G5
+- 2026-12-25 05:02 UTC: S36 opened: ideas team, opus, G4
+- 2026-12-25 05:02 UTC: S35 opened: blind team, opus, G4
+- 2026-12-25 05:02 UTC: Step 3 started: Teams work on the gaps
+- 2026-12-25 05:02 UTC: Plan revised: The teams may run on Opus as well as Sonnet. Because we learned: Each question now covers thirty to fifty ideas and asks for research, analysis and a test, which is mostly judgment. Sonnet still does the look-ups as a helper
 
 ## The research so far
 
 <details>
 <summary>Topics, findings and reports</summary>
 
-15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 202 helpers have worked on it. At list price the cloud work would have cost $236; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
+15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 202 helpers have worked on it. At list price the cloud work would have cost $237; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
