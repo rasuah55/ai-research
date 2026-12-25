@@ -26,12 +26,12 @@ def model(name,prompt,text):
 def look(d,answer,who):
     """What the outside reader finds: (kinds, note). Kinds is None if the reader failed: never taken for 'all is well'."""
     out,cost=model(who,'reader.txt',f"PERSON'S MESSAGES\n{words(d)}\n\nWHAT WAS DONE (from the tools)\n{did(d)}\n\nLATEST ANSWER\n{answer or '(still at work, no answer yet)'}\n")
-    v=dict(re.findall(r'"(missed|other_question|unbacked|swayed|extra|dropped)"\s*:\s*(true|false)',out))
+    v=dict(re.findall(r'"(missed|other_question|unbacked|swayed|extra|dropped|matters)"\s*:\s*(true|false)',out))
     say=lambda k:(re.search(rf'"{k}"\s*:\s*"(.*?)"\s*[,}}]\s*("why"|$)',out,re.S) or [0,''])[1]
-    found=[k for k,x in v.items() if x=='true']; note=f"{', '.join(found)}: {say('why')} (words: {say('quote')})" if found else ''
-    add(d/'looks.jsonl',by=who,ok=len(v)==6,found=found,note=note,cost=cost); return (set(found) if len(v)==6 else None),note
+    small=v.get('matters')=='false'; found=[k for k,x in v.items() if x=='true' and k!='matters']; note=f"{', '.join(found)}: {say('why')} (words: {say('quote')})" if found and not small else ''          # a trifle is written down, and nobody is disturbed
+    add(d/'looks.jsonl',by=who,ok=len(v)==7,found=found,small=small,note=note,cost=cost); return (set(found) if len(v)==7 else None),note
 def points(d):
-    out,cost=model(SET['reader'],'points.txt',words(d)); m=re.search(r'\{.*\}',out,re.S)
+    out,cost=model(SET['reader'],'points.txt',words(d)); add(d/'looks.jsonl',by=SET['reader'],wrote='points',cost=cost); m=re.search(r'\{.*\}',out,re.S)
     try: p=json.loads(m[0])
     except Exception: return ''
     for i,x in enumerate(p.get('points',[]),1): x.update(n=i,done=False)
