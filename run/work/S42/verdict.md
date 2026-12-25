@@ -99,12 +99,11 @@ Outside these ten, "Together" 5 carries the wrong 6 of 24 from point 1.
 ## What I ran and opened
 
 - **Ran:** `way/test.py`, 55 of 55. `assemble.py check`: the page matches the files. `edge.py`, all eight cases right. `same_again.sh` and `two_sittings.sh` with real models. My own cases with a stand-in: points 1 to 3, a silent short answer, a quick reply to an objection.
-- **Opened, and the numbers stand:** 2611.25760, 2605.29442, 2602.03338, 2602.17037, 2610.35971, 2610.01471 (except as above), 2602.12670, 2605.12978, 2607.08716, 2612.09314, 2603.15401, 2608.14036, 2610.06191, and the vendor's pages on cost, prices, hooks, cloud sessions, the advisor and best practices.
+- **Opened, and the numbers stand:** 2611.25760, 2605.29442, 2602.03338, 2602.17037, 2610.35971, 2610.01471 (except as above), 2602.12670, 2605.12978, 2607.08716, 2612.09314, 2603.15401, 2608.14036, 2610.06191, and the vendor's pages on cost, prices, hooks, cloud sessions, the advisor and best practices, and its post on removing over 80% of its standing instructions ("no measurable loss", on its own coding tests).
 
 ## What I couldn't check
 
 - Whether any of this gives better results in real use. Nobody has shown it.
-- The vendor's post on "over 80%" of instructions removed: not opened, so a doubt. G5 doesn't rest on it.
 - Installing it on the person's own computer, and running it there over weeks.
 - The tests by answers A and B; I read their reports but didn't repeat them.
 - The 48 real conversations behind the look's test aren't stored. I could recompute the counts, not judge the cases again.
