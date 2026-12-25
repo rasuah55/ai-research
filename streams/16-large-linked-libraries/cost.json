@@ -2,18 +2,18 @@
  "parts": {
   "333b64": {
    "lead": {
-    "turns": 680,
+    "turns": 694,
     "start_tokens": 80635,
     "largest": 367008,
-    "fresh": 1444,
-    "written": 8441068,
-    "reread": 162431796,
-    "out": 1719594,
+    "fresh": 1480,
+    "written": 8629085,
+    "reread": 165904259,
+    "out": 1729685,
     "searches": 27,
-    "tool_calls": 1380,
-    "usd": 134.6826,
+    "tool_calls": 1408,
+    "usd": 137.0832,
     "model": "opus",
-    "minutes": 2320.0
+    "minutes": 2324.8
    },
    "helpers": [
     {
@@ -241,6 +241,22 @@
      "minutes": 19.3
     },
     {
+     "job": "List every idea in the linked documents",
+     "kind": "general-purpose",
+     "turns": 9,
+     "start_tokens": 62395,
+     "largest": 329273,
+     "fresh": 18,
+     "written": 329271,
+     "reread": 1176177,
+     "out": 20042,
+     "searches": 0,
+     "tool_calls": 40,
+     "usd": 1.1413,
+     "model": "sonnet",
+     "minutes": 460.7
+    },
+    {
      "job": "Look for leftover verdicts, reports 1-7",
      "kind": "general-purpose",
      "turns": 4,
@@ -307,12 +323,12 @@
    ]
   }
  },
- "usd_total": 147.08,
- "helpers_total": 18,
+ "usd_total": 150.62,
+ "helpers_total": 19,
  "usd_by_model": {
-  "opus": 145.76,
+  "opus": 148.16,
   "haiku": 0.39,
-  "sonnet": 0.93
+  "sonnet": 2.07
  },
- "usd_lead": 134.68
+ "usd_lead": 137.08
 }

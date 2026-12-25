@@ -355,6 +355,17 @@
    "is": "running",
    "stops": 0,
    "saved": ""
+  },
+  {
+   "id": "S29",
+   "step": "6",
+   "role": "gatekeeper",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
+   "is": "running",
+   "stops": 0,
+   "saved": ""
   }
  ],
  "gaps": [
@@ -666,6 +677,10 @@
   [
    "2026-12-25 03:26",
    "S28 opened: trial, opus"
+  ],
+  [
+   "2026-12-25 03:30",
+   "S29 opened: gatekeeper, opus"
   ]
  ]
 }
