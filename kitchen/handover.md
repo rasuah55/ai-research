@@ -10,7 +10,8 @@ Updated on 25 December 2026. This page is also the tracker: now, next, parked.
 | **Done** | The repository is cleaned up. Nothing was deleted |
 | **Done** | Kitchen part 1, the intent: the person called it "perfect" |
 | **Done** | Kitchen part 2, the problems: "looks good". The person may look again |
-| **Now** | Kitchen part 3, the ideas: collected, waiting for the person's additions. "We'll sort them later, just collect them for now." The whole of this step is to set up the kitchen: intent, problems, ideas, research, domains, hypothesis. Define them **one at a time** with the person, "because we're not ready for more yet" |
+| **Done** | Kitchen part 3, the ideas: "looks good". Collected, to be sorted later |
+| **Now** | Kitchen part 4, the research: stock taken in [research.md](research.md), waiting for the person's view. No new research. The whole of this step is to set up the kitchen: intent, problems, ideas, research, domains, hypothesis. Define them **one at a time** with the person, "because we're not ready for more yet" |
 | **Then** | 1. Define the protocol: when to point to what, and "a process that we don't stray from". 2. Consider the tasks to be done. 3. Take stock of the applicants, then choose whom to hire: DeepSeek, Gemini, Gemini Deep Research, Duet, and last Claude with its own agents, because "Claude's usage limits have to be efficiently considered above all" |
 | **Not yet** | Cooking. No research, no orders to other AI tools, no helpers. The case study and tests come later still |
 
@@ -55,6 +56,7 @@ All three went wrong in the last trial. The coordinator wrote follow-up messages
 | Lines waiting for the protocol | [for-the-protocol.md](for-the-protocol.md) | Taken out of the intent. Not agreed yet |
 | The problems | [problems.md](problems.md) | What the system has to solve |
 | All 242 ideas. The first 199 with what supports them, the rest with who raised them | [ideas/list.md](ideas.md) | The starting point. No verdicts in it |
+| The research by question, with its holes | [research.md](research.md) | The way in |
 | Research on 16 topics | [streams](../streams/), each with a `report.md` where one is finished | The findings stand. Topic 15 and 16 have no full report |
 | Two small tests | [Tests 1 and 2](../evidence/results/Tests-1-and-2.md) | Evidence, small |
 | Our own sums | [analysis](../evidence/analysis/) | Evidence, with its assumptions |

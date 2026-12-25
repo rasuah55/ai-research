@@ -77,7 +77,7 @@ def build():
            "## The kitchen", "", "Six parts. They get defined one at a time.", "",
            "| Part | Where |", "|---|---|",
            "| Intent | [intent](kitchen/intent.md) |", "| Problems | [problems](kitchen/problems.md) |", "| Ideas | [ideas](kitchen/ideas.md) |",
-           "| Research | [the topics below](#the-research) |", "| Domains | For now a [section of the hypothesis](kitchen/hypothesis.md#fields-to-learn-from) |",
+           "| Research | [what we have](kitchen/research.md), and [the topics below](#the-research) |", "| Domains | For now a [section of the hypothesis](kitchen/hypothesis.md#fields-to-learn-from) |",
            "| Hypothesis | [hypothesis](kitchen/hypothesis.md) |", "",
            "## What is in each folder", "",
            "| Folder | What it holds |", "|---|---|",
