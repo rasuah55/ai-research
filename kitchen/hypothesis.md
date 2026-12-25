@@ -39,14 +39,14 @@ Open: how fine the dials are, and how the chef learns to set them.
 
 | Book | Decides | Problems |
 |---|---|---|
-| Asking | Is it clear? Ask, or state a guess? | 1, 2, 20, 21 |
-| Effort | Where the dials start, and when to turn them | 11 |
+| Asking | Is it clear? Ask, or state a guess? | 1, 2, 20, 21, 24 |
+| Effort | Where the dials start, and when to turn them | 11, 31, 32 |
 | Crew | What runs side by side, what waits, how many cooks, what each is told | 3, 12, 19 |
 | Cooking | How to do the work itself, such as ways of reasoning and planning | 13 |
-| Tasting | How to pick and check, and whether it is what was meant | 4 to 10, 22, 23 |
-| Lessons | What gets added, changed or thrown out | 14, 15, 16 |
+| Tasting | How to pick and check, and whether it is what was meant | 4 to 10, 22, 23, 26, 28, 30 |
+| Lessons | What gets added, changed or thrown out | 14, 15, 16, 27, 29 |
 
-Problems 17 and 18, about the load on the person, belong to every book.
+Problems 17 and 18, about the load on the person, and 25, a process that serves itself, belong to every book.
 
 ## The crew: a first draft
 

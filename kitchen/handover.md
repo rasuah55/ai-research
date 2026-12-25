@@ -8,7 +8,8 @@ Updated on 25 December 2026. This page is also the tracker: now, next, parked.
 |---|---|
 | **Done** | What lies ahead has been explained. The person gave a hypothesis: a kitchen, with a strong leader, cheap helpers and recipe books. It is written down in [hypothesis.md](hypothesis.md), with a mark for who said what |
 | **Done** | The repository is cleaned up. Nothing was deleted |
-| **Now** | Set up the kitchen: intent, problems, ideas, research, domains, hypothesis. Define them **one at a time** with the person, "because we're not ready for more yet" |
+| **Done** | Kitchen part 1, the intent: the person called it "perfect" |
+| **Now** | Kitchen part 2, the problems: refined from the main chat, waiting for the person's view. The whole of this step is to set up the kitchen: intent, problems, ideas, research, domains, hypothesis. Define them **one at a time** with the person, "because we're not ready for more yet" |
 | **Then** | 1. Define the protocol: when to point to what, and "a process that we don't stray from". 2. Consider the tasks to be done. 3. Take stock of the applicants, then choose whom to hire: DeepSeek, Gemini, Gemini Deep Research, Duet, and last Claude with its own agents, because "Claude's usage limits have to be efficiently considered above all" |
 | **Not yet** | Cooking. No research, no orders to other AI tools, no helpers. The case study and tests come later still |
 
