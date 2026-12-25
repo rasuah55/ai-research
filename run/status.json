@@ -1,6 +1,6 @@
 {
  "intent": "dccca994240dc3aa",
- "steps_file": "a53a46a4be8f3c55",
+ "steps_file": "158ee9b7b30f3e15",
  "pass": 1,
  "steps": {
   "A1": {
@@ -21,30 +21,25 @@
   },
   "A5": {
    "is": "done",
-   "proof": "The person left the trial to us. A session that hasn't seen the way of working picks real requests from the public web"
+   "proof": "The person gave a real one. It stays out of this repository, and nobody who builds sees it"
   },
   "1": {
-   "is": "done",
-   "proof": "Two drafts, about a page each, both cover the whole. The blind one's log shows only public pages opened"
+   "is": "on"
   },
   "2": {
-   "is": "done",
-   "proof": "Draft picked, best parts of the other taken over. The gatekeeper opened the sources, ran the script and sent it back once; the three faults are fixed and tested. Three gaps named"
+   "is": "no"
   },
   "3": {
-   "is": "done",
-   "proof": "Three questions, two answers each, made apart. All six are filed word for word"
+   "is": "no"
   },
   "4": {
-   "is": "done",
-   "proof": "Each pair compared and attacked, three cards written, conflicts named, the whole updated and its script run in Claude Code"
+   "is": "no"
   },
   "5": {
-   "is": "done",
-   "proof": "PASS. The gatekeeper read the whole against the intent, opened the sources, ran the script and small tasks with Opus, and settled all three gaps in the first pass"
+   "is": "no"
   },
   "6": {
-   "is": "on"
+   "is": "no"
   }
  },
  "sessions": [
@@ -60,337 +55,29 @@
    "saved": ""
   },
   {
-   "id": "S2",
-   "step": "A2",
-   "role": "blind check",
-   "model": "haiku",
-   "gap": null,
-   "pass": 1,
-   "is": "in",
-   "stops": 0,
-   "saved": ""
-  },
-  {
-   "id": "S3",
+   "id": "S30",
    "step": "1",
-   "role": "blind draft",
+   "role": "fresh draft",
    "model": "opus",
    "gap": null,
    "pass": 1,
-   "is": "in",
+   "is": "running",
    "stops": 0,
    "saved": ""
   },
   {
-   "id": "S4",
+   "id": "S31",
    "step": "1",
-   "role": "ideas draft",
+   "role": "building draft",
    "model": "opus",
    "gap": null,
    "pass": 1,
-   "is": "in",
-   "stops": 0,
-   "saved": ""
-  },
-  {
-   "id": "S5",
-   "step": "2",
-   "role": "analyst",
-   "model": "opus",
-   "gap": null,
-   "pass": 1,
-   "is": "in",
-   "stops": 0,
-   "saved": ""
-  },
-  {
-   "id": "S6",
-   "step": "2",
-   "role": "gatekeeper",
-   "model": "opus",
-   "gap": null,
-   "pass": 1,
-   "is": "in",
-   "stops": 0,
-   "saved": ""
-  },
-  {
-   "id": "S7",
-   "step": "2",
-   "role": "analyst",
-   "model": "opus",
-   "gap": null,
-   "pass": 1,
-   "is": "in",
-   "stops": 0,
-   "saved": ""
-  },
-  {
-   "id": "S8",
-   "step": "3",
-   "role": "blind team",
-   "model": "sonnet",
-   "gap": "G1",
-   "pass": 1,
-   "is": "in",
-   "stops": 0,
-   "saved": ""
-  },
-  {
-   "id": "S9",
-   "step": "3",
-   "role": "ideas team",
-   "model": "sonnet",
-   "gap": "G1",
-   "pass": 1,
-   "is": "in",
-   "stops": 0,
-   "saved": ""
-  },
-  {
-   "id": "S10",
-   "step": "3",
-   "role": "blind team",
-   "model": "sonnet",
-   "gap": "G2",
-   "pass": 1,
-   "is": "in",
-   "stops": 0,
-   "saved": ""
-  },
-  {
-   "id": "S11",
-   "step": "3",
-   "role": "ideas team",
-   "model": "sonnet",
-   "gap": "G2",
-   "pass": 1,
-   "is": "in",
-   "stops": 0,
-   "saved": ""
-  },
-  {
-   "id": "S12",
-   "step": "3",
-   "role": "blind team",
-   "model": "sonnet",
-   "gap": "G3",
-   "pass": 1,
-   "is": "in",
-   "stops": 0,
-   "saved": ""
-  },
-  {
-   "id": "S13",
-   "step": "3",
-   "role": "ideas team",
-   "model": "sonnet",
-   "gap": "G3",
-   "pass": 1,
-   "is": "in",
-   "stops": 0,
-   "saved": ""
-  },
-  {
-   "id": "S14",
-   "step": "4",
-   "role": "analyst",
-   "model": "opus",
-   "gap": null,
-   "pass": 1,
-   "is": "in",
-   "stops": 0,
-   "saved": ""
-  },
-  {
-   "id": "S15",
-   "step": "5",
-   "role": "gatekeeper",
-   "model": "opus",
-   "gap": null,
-   "pass": 1,
-   "is": "in",
-   "stops": 0,
-   "saved": ""
-  },
-  {
-   "id": "S16",
-   "step": "6",
-   "role": "task picker",
-   "model": "opus",
-   "gap": null,
-   "pass": 1,
-   "is": "in",
-   "stops": 0,
-   "saved": ""
-  },
-  {
-   "id": "S17",
-   "step": "6",
-   "role": "trial",
-   "model": "opus",
-   "gap": null,
-   "pass": 1,
-   "is": "in",
-   "stops": 0,
-   "saved": ""
-  },
-  {
-   "id": "S18",
-   "step": "6",
-   "role": "trial",
-   "model": "opus",
-   "gap": null,
-   "pass": 1,
-   "is": "in",
-   "stops": 0,
-   "saved": ""
-  },
-  {
-   "id": "S19",
-   "step": "6",
-   "role": "trial",
-   "model": "opus",
-   "gap": null,
-   "pass": 1,
-   "is": "in",
-   "stops": 0,
-   "saved": ""
-  },
-  {
-   "id": "S20",
-   "step": "6",
-   "role": "trial",
-   "model": "opus",
-   "gap": null,
-   "pass": 1,
-   "is": "in",
-   "stops": 0,
-   "saved": ""
-  },
-  {
-   "id": "S21",
-   "step": "6",
-   "role": "trial",
-   "model": "opus",
-   "gap": null,
-   "pass": 1,
-   "is": "in",
-   "stops": 0,
-   "saved": ""
-  },
-  {
-   "id": "S22",
-   "step": "6",
-   "role": "trial",
-   "model": "opus",
-   "gap": null,
-   "pass": 1,
-   "is": "in",
-   "stops": 0,
-   "saved": ""
-  },
-  {
-   "id": "S23",
-   "step": "6",
-   "role": "trial",
-   "model": "opus",
-   "gap": null,
-   "pass": 1,
-   "is": "in",
-   "stops": 0,
-   "saved": ""
-  },
-  {
-   "id": "S24",
-   "step": "6",
-   "role": "trial",
-   "model": "opus",
-   "gap": null,
-   "pass": 1,
-   "is": "in",
-   "stops": 0,
-   "saved": ""
-  },
-  {
-   "id": "S25",
-   "step": "6",
-   "role": "trial",
-   "model": "opus",
-   "gap": null,
-   "pass": 1,
-   "is": "in",
-   "stops": 0,
-   "saved": ""
-  },
-  {
-   "id": "S26",
-   "step": "6",
-   "role": "trial",
-   "model": "opus",
-   "gap": null,
-   "pass": 1,
-   "is": "in",
-   "stops": 0,
-   "saved": ""
-  },
-  {
-   "id": "S27",
-   "step": "6",
-   "role": "trial",
-   "model": "opus",
-   "gap": null,
-   "pass": 1,
-   "is": "in",
-   "stops": 0,
-   "saved": ""
-  },
-  {
-   "id": "S28",
-   "step": "6",
-   "role": "trial",
-   "model": "opus",
-   "gap": null,
-   "pass": 1,
-   "is": "in",
-   "stops": 0,
-   "saved": ""
-  },
-  {
-   "id": "S29",
-   "step": "6",
-   "role": "gatekeeper",
-   "model": "opus",
-   "gap": null,
-   "pass": 1,
-   "is": "in",
+   "is": "running",
    "stops": 0,
    "saved": ""
   }
  ],
- "gaps": [
-  {
-   "id": "G1",
-   "q": "When a request concerns files in another repository or folder, which setups make the instructions, lessons, helper and script available, on a computer and in the cloud, and what does each cost to set up and keep?",
-   "changes": "Where the files live, and whether the script can be relied on",
-   "is": "settled",
-   "answer": "Start in the private repository and add the other folder; in the cloud select both, where no script runs and CLAUDE.md does its jobs. Unproven until first real use: that a real two-repository cloud session loads it"
-  },
-  {
-   "id": "G2",
-   "q": "For a judgment that nothing outside can test, how do one pass, more effort, a second look in the same session, a review by a fresh reader and a separate second answer compare, in the quality of the final answer and in cost?",
-   "changes": "What the helper is given and when, or whether it is used for this at all",
-   "is": "settled",
-   "answer": "One pass at default effort. If a mistake would be costly, one separate answer without showing the first, then look up what decides the difference"
-  },
-  {
-   "id": "G3",
-   "q": "How accurately do current models judge, before or during work, how much a request needs, and what changes that accuracy?",
-   "changes": "The wording of Need, when the work file starts, and the starting effort",
-   "is": "settled",
-   "answer": "It can be judged only roughly, so no rating step: start at the default and let failures and surprises raise the effort"
-  }
- ],
+ "gaps": [],
  "questions": [],
  "changes": 0,
  "log": [
@@ -733,6 +420,35 @@
   [
    "2026-12-25 03:34",
    "S29 handed in"
+  ],
+  [
+   "2026-12-25 03:56",
+   "Plan revised: Step 1 has one draft from scratch and one that builds on the last version, and both account for every idea. The trial uses work long enough to drift. Because we learned: Round 1 fitted everything on one page, so most ideas were never worked on, and its trial was too short to show drift"
+  ],
+  [
+   "2026-12-25 03:56",
+   "Round 2 started: The ideas themselves were hardly worked on in round 1. Its trial is judged; the person has read the outcome but hasn't said whether they looked at the results side by side"
+  ],
+  [
+   "2026-12-25 03:56",
+   "Step A5 done: The person gave a real one. It stays out of this repository, and nobody who builds sees it"
+  ],
+  [
+   "2026-12-25 03:56",
+   "Step 1 started: Two whole drafts"
+  ],
+  [
+   "2026-12-25 03:56",
+   "S30 opened: fresh draft, opus"
+  ],
+  [
+   "2026-12-25 03:56",
+   "S31 opened: building draft, opus"
   ]
- ]
+ ],
+ "before": {
+  "sessions": 28,
+  "gaps": 3
+ },
+ "round": 2
 }

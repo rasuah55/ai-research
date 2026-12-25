@@ -16,6 +16,7 @@ Only the coordinator runs the commands that change something. After each one: ba
   again G1 [G2 ..] "what the gatekeeper rejected, or the new evidence"     the second and last pass
   cut "why"                             the sessions are used up: go to the trial, or judge the trial, with what there is
   change "what and why"                 the one change after the trial
+  round "why"                           go through steps 1 to 6 again with what was learned; the old round is kept in run/rounds/
   ask "question" STEP                   for the person; only STEP waits for the answer
   answered Q1 "answer"
   revise "what changed" "what we learned"       after an edit of run/steps.json; only between steps
@@ -169,7 +170,7 @@ def run(a):
             if len(same) >= r["max"]: no(f"{role} has had its {r['max']} session(s)")
             if r.get("same_model") and same and same[0]["model"] != model: no(f"the trial runs on one model, {same[0]['model']}")
         if i not in ("6", "after") and b >= share: no(f"the {share} sessions for building are used. Park what is open, then: cut")
-        sid = f"S{len(st['sessions']) + 1}"
+        sid = f"S{st.get('before', {}).get('sessions', 0) + len(st['sessions']) + 1}"
         st["sessions"].append({"id": sid, "step": i, "role": role, "model": model, "gap": gap, "pass": st["pass"], "is": "running", "stops": 0, "saved": ""})
         save(st, f"{sid} opened: {role}, {model}{', ' + gap if gap else ''}"); print(sid); return
     if c in ("in", "stopped", "resume"):
@@ -200,7 +201,7 @@ def run(a):
         q, changes = a
         if st["steps"]["2"]["is"] != "on": no("gaps are named in step 2")
         if len(st["gaps"]) >= lim["gaps"]: no(f"{lim['gaps']} gaps at most. Keep the ones that would change the result most")
-        g = f"G{len(st['gaps']) + 1}"; st["gaps"].append({"id": g, "q": q, "changes": changes, "is": "open", "answer": ""}); save(st, f"{g} named: {q}"); print(g); return
+        g = f"G{st.get('before', {}).get('gaps', 0) + len(st['gaps']) + 1}"; st["gaps"].append({"id": g, "q": q, "changes": changes, "is": "open", "answer": ""}); save(st, f"{g} named: {q}"); print(g); return
     if c in ("settle", "park"):
         g = find(st["gaps"], a[0], "gap")
         if g["is"] != "open": no(f"{g['id']} is {g['is']}. Only new evidence reopens it: again")
@@ -238,6 +239,18 @@ def run(a):
         if st["steps"]["6"]["is"] != "done": no("the trial comes first")
         if st["changes"] >= lim["changes_after_trial"]: no("the result has been changed once already")
         st["changes"] += 1; return save(st, f"Changed after the trial: {a[0]}")
+    if c == "round":
+        if not a[0].strip(): no("say why")
+        if live(st): no("sessions are still working")
+        if st["steps"]["6"]["is"] not in ("on", "done") or missing(st, p, "6"): no("the trial has to be judged first")
+        n = st.get("round", 1); d = os.path.join(RUN, "rounds", str(n)); os.makedirs(d)
+        json.dump(st, open(os.path.join(d, "status.json"), "w", encoding="utf8"), indent=1, ensure_ascii=False)
+        b = st.get("before", {}); st["before"] = {"sessions": b.get("sessions", 0) + len(st["sessions"]), "gaps": b.get("gaps", 0) + len(st["gaps"])}
+        st.update({"round": n + 1, "pass": 1, "sessions": [s for s in st["sessions"] if s["role"] == "coordinator"], "gaps": [], "questions": [], "changes": 0}); st.pop("trial_cut", None)
+        st["before"]["sessions"] -= len(st["sessions"])
+        for i in st["steps"]:
+            if i == "A5" or i[0] != "A": st["steps"][i] = {"is": "no"}
+        return save(st, f"Round {n + 1} started: {a[0]}")
     if c == "ask":
         find(p["steps"], a[1], "step"); q = f"Q{len(st['questions']) + 1}"
         st["questions"].append({"id": q, "q": a[0], "step": a[1], "answer": ""}); save(st, f"{q} asked"); print(q); return
@@ -257,6 +270,7 @@ def page():
     if bad: out += ["> **Stopped:** " + ". ".join(bad) + ".", ""]
     out += ["**Next**", "", *["- " + x for x in todo(st, p)], ""]
     out += ["**For the person**", "", *(["- " + x for x in ask] or ["- Nothing."]), ""]
+    if st.get("round", 1) > 1: out += [f"**Round {st['round']}.** The earlier ones are in [run/rounds](run/rounds).", ""]
     out += [f"**Sessions used:** {b} of {share} for building, {t} of {lim['kept_for_trial']} for the trial." + (" This is the second and last pass." if st["pass"] > 1 else ""), ""]
     out += [x + "\n" for x in short]
     if os.path.exists(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "run", "board", "whole.md")):

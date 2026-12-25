@@ -20,7 +20,7 @@ def refuse(word, *a):
 def fresh():
     for x in ("status.json",):
         if os.path.exists(f"{T}/run/{x}"): os.remove(f"{T}/run/{x}")
-    shutil.rmtree(T + "/run/work", ignore_errors=True)
+    for x in ("work", "rounds"): shutil.rmtree(f"{T}/run/{x}", ignore_errors=True)
     shutil.copy(f"{ROOT}/run/intent.md", T + "/run/intent.md"); P.save(P.load())
 def write(s, t="x"):
     os.makedirs(f"{T}/run/work/{s}", exist_ok=True); open(f"{T}/run/work/{s}/notes.md", "a").write(t)
@@ -33,7 +33,7 @@ def setup():
         if x == "A2": sess("A2", "blind check", "haiku")
         ok("done", x, "shown")
 def to_gaps(n):
-    setup(); ok("start", "1"); sess("1", "blind draft", "opus"); refuse("not in yet", "done", "1", "x"); sess("1", "ideas draft", "opus"); ok("done", "1", "x")
+    setup(); ok("start", "1"); sess("1", "fresh draft", "opus"); refuse("not in yet", "done", "1", "x"); sess("1", "building draft", "opus"); ok("done", "1", "x")
     ok("start", "2"); sess("2", "analyst", "opus"); [ok("gap", f"q{i}", "c") for i in range(n)]; sess("2", "gatekeeper", "opus"); ok("done", "2", "x")
 def first_pass(n):
     to_gaps(n); ok("start", "3")
@@ -53,13 +53,17 @@ refuse("last", "again", "G1", "more"); [ok("park", f"G{i}", "a") for i in (1, 2,
 to_gaps(0); trial(); assert P.load()["steps"]["4"]["is"] == "skip"; zero = count()
 
 # 2. what it must refuse
-fresh(); refuse("comes after", "start", "1"); refuse("comes after", "start", "3"); refuse("isn't under way", "open", "1", "blind draft", "opus"); refuse("for the person", "start", "A5")
+fresh(); refuse("comes after", "start", "1"); refuse("comes after", "start", "3"); refuse("isn't under way", "open", "1", "fresh draft", "opus"); refuse("for the person", "start", "A5")
 to_gaps(2); refuse("step 2", "gap", "q", "c"); ok("start", "3"); refuse("runs on", "open", "3", "blind team", "opus", "G1"); refuse("no gap", "open", "3", "blind team", "sonnet", "G9")
 sess("3", "blind team", "sonnet", "G1"); refuse("had its", "open", "3", "blind team", "sonnet", "G1"); refuse("building sessions left", "cut", "x")
 first_pass(1); sess("5", "gatekeeper", "opus"); ok("settle", "G1", "a"); ok("done", "5", "x"); ok("done", "A5", "x"); ok("start", "6"); sess("6", "trial", "sonnet"); refuse("one model", "open", "6", "trial", "opus"); refuse("sessions left", "cut", "x"); refuse("not in yet", "done", "6", "x")
-setup(); ok("start", "1"); s = ok("open", "1", "blind draft", "opus"); refuse("nothing is saved", "in", s); refuse("still working", "revise", "a", "b")
+setup(); ok("start", "1"); s = ok("open", "1", "fresh draft", "opus"); refuse("nothing is saved", "in", s); refuse("still working", "revise", "a", "b")
 ok("stopped", s, "limit"); ok("resume", s); ok("stopped", s, "limit"); ok("resume", s); ok("stopped", s); ok("resume", s); write(s, "more"); ok("stopped", s); ok("resume", s); assert "person" in ok("stopped", s); refuse("is over", "resume", s)
-refuse("answered first", "open", "1", "blind draft", "opus"); ok("answered", "Q1", "again"); sess("1", "blind draft", "opus")
+refuse("answered first", "open", "1", "fresh draft", "opus"); ok("answered", "Q1", "again"); sess("1", "fresh draft", "opus")
+to_gaps(1); refuse("judged first", "round", "x"); first_pass(1); sess("5", "gatekeeper", "opus"); ok("settle", "G1", "a"); ok("done", "5", "x"); ok("done", "A5", "x"); ok("start", "6")
+[sess("6", "trial", "opus") for _ in range(4)]; refuse("judged first", "round", "x"); sess("6", "gatekeeper", "opus"); n = count(); ok("round", "learned"); st = P.load()                       # a second round: numbers go on, limits start again
+assert st["steps"]["A3"]["is"] == "done" and st["steps"]["A5"]["is"] == st["steps"]["1"]["is"] == "no" and P.used(st) == (1, 0) and os.path.exists(T + "/run/rounds/1/status.json"); refuse("judged first", "round", "x")
+ok("start", "1"); assert sess("1", "fresh draft", "opus") == f"S{n + 1}"; sess("1", "building draft", "opus"); ok("done", "1", "x"); ok("start", "2"); sess("2", "analyst", "opus"); assert ok("gap", "q", "c") == "G2"; assert "Round 2" in "\n".join(P.page())
 fresh(); open(T + "/run/intent.md", "a").write("changed"); refuse("Only the person", "start", "A1"); assert "Stopped" in "\n".join(P.page()); ok("intent", "they said so"); ok("start", "A1")
 
 # 3. random runs: limits always hold, it always ends, and it is never stuck
