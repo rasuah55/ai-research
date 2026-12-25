@@ -67,7 +67,7 @@ ok("a failed look never stands in the way, and the person hears at once", "decis
 ok("and once more at the next start", "unwatched" in hook("SessionStart", "ffff", source="startup").get("systemMessage", "") and "systemMessage" not in hook("SessionStart", "gggg", source="startup"))
 ok("secrets hidden", "abcdef123456" not in "".join(open(p).read() for p in glob.glob(H + "/store/*/*") + glob.glob(H + "/run/*/turn*")))
 ok("rubbish on stdin: no harm", subprocess.run([sys.executable, W], input="{", capture_output=True, text=True, env=env).returncode == 0)
-wait(lambda: not os.path.exists(H + "/push.lock"))
+wait(lambda: not os.path.exists(H + "/sync.lock"))
 # learning: a stand-in that flags GREEN only when the new lesson is there
 def week(noisy=False, wish="always write to me in plain words"):
     open(T + "/bin/claude", "w").write(f'''#!/usr/bin/env python3

@@ -184,7 +184,7 @@ def record(st, sid, reply):
     if not os.path.isdir(STORE + "/.git") or not words(st): return
     if not st["name"]:
         slug = "-".join(flat(words(st)[0]["text"]).split()[:6])[:50] or "work"
-        st["name"] = f"{time.strftime('%Y-%m-%d-%H%M')}-{slug}-{sid[:4]}.md"
+        st["name"] = f"{time.strftime('%Y-%m-%d-%H%M%S')}-{slug}-{sid[:4]}.md"
     body = [f"Status: {'open' if st['open'] else 'closed'}", "## Their words", *[f"[{w['when']}] {hide(w['text'])}\n" for w in words(st)],
         "## Still open", *[f"- {x}" for x in st["open"]], "## Continues", *st["earlier"], "## Files", *st["files"],
         "## Looks", *[f"- {json.dumps(x, ensure_ascii=False)}" for x in st["looks"]], "## Last reply", hide(reply)]
@@ -193,23 +193,28 @@ def record(st, sid, reply):
     kept = read(STORE + "/lessons.md")
     for p in sorted(glob.glob(STORE + "/cases/*.json"), key=os.path.getmtime)[:-80]:
         if os.path.basename(p) not in kept: os.remove(p)
-    later("push")
+    later("sync")
 
-def push():
-    lock = HOME + "/push.lock"
-    for _ in range(40):
+def sync(send, wait):
+    """Fetches the private repository, and sends what is new here. One at a time: two sessions share this clone."""
+    lock = HOME + "/sync.lock"
+    for _ in range(wait):
         try: os.close(os.open(lock, os.O_CREAT | os.O_EXCL)); break
         except FileExistsError:
-            if time.time() - os.path.getmtime(lock) > 90: os.remove(lock)
+            try:
+                if time.time() - os.path.getmtime(lock) > 90: os.remove(lock)
+            except OSError: pass
             time.sleep(1)
-    else: return
+    else: return False
     try:
         git("add", "-A"); git("commit", "-m", "record")
-        for _ in range(4):
-            if git("pull", "--rebase", "origin", "main") and git("push", "origin", "HEAD:main"): return
-            git("rebase", "--abort"); time.sleep(2)
-        trouble(RuntimeError("the record could not be sent to the private repository; it is on this machine only"))
-    finally: os.remove(lock)
+        for _ in range(4 if send else 1):
+            if git("pull", "--rebase", "origin", "main", t=20) and (not send or git("push", "origin", "HEAD:main")): return True
+            git("rebase", "--abort"); time.sleep(2 if send else 0)
+        if send: trouble(RuntimeError("the record could not be sent to the private repository; it is on this machine only"))
+        return False
+    finally:
+        if os.path.exists(lock): os.remove(lock)
 
 # ---------- learning
 LEARN = """You get records of finished work: a person's words, the replies, and what outside looks found. Two things are wanted.
@@ -222,8 +227,8 @@ the person's words show it, that is the turn before those words. If there is no 
 def learn(cfg):
     """A lesson gets in only if it makes the look catch the mistake it came from, and stay quiet on good work.
     A wish gets in only if the person wrote it, word for word."""
-    git("pull", "--rebase", "origin", "main")
-    since = read(STORE + "/learned", "0").strip(); write(STORE + "/learned", str(datetime.date.today())); later("push")     # other machines needn't do it too
+    sync(False, 40)
+    since = read(STORE + "/learned", "0").strip(); write(STORE + "/learned", str(datetime.date.today())); later("sync")     # other machines needn't do it too
     new = [p for p in sorted(glob.glob(STORE + "/work/*.md")) if os.path.basename(p)[:10] >= since][-15:]
     cases = {os.path.basename(p): json.loads(read(p)) for p in sorted(glob.glob(STORE + "/cases/*.json"))}
     listed = "\n".join(f"- {n}: asked: ...{c['person'][-120:]!r} replied: {c['work'].split('called finished', 1)[-1][:160]!r}" for n, c in cases.items())
@@ -242,7 +247,7 @@ def learn(cfg):
         write(STORE + "/lessons.md", "".join([l for l in old.splitlines(True) if l.startswith("- ")][-19:]) + line)      # twenty at most: the oldest leaves
         news.append(f"new question for the outside look: {out['lesson'].strip()}")
     if news: write(HOME + "/news", "Learned from recent work: " + "; ".join(news) + f". To undo one, delete its line in {STORE}.")
-    push(); return f"{'; '.join(news) or 'nothing new'} (lesson: {why})"
+    sync(True, 40); return f"{'; '.join(news) or 'nothing new'} (lesson: {why})"
 
 def gate(lesson, case, cases, old, cfg):
     if case not in cases: return "names no saved case"
@@ -281,7 +286,7 @@ def main():
         a = sys.argv[1]
         if a == "install": return install()
         if a == "learn": return print(learn(config()))
-        if a == "push": return push()
+        if a == "sync": return sync(True, 40)
         if a == "look":                                      # started below; the session works on meanwhile
             out, cost = look(json.loads(read(sys.argv[2])), config())
             return write(sys.argv[2] + ".out", json.dumps({"out": out, "cost": cost}))
@@ -311,7 +316,7 @@ def main():
                 + (f"\nStill open at the last look: {st['open']}" if st["open"] else "") + f"\nThe full record of this session can be searched: {e.get('transcript_path')}"
             st["due"] = True
         elif os.path.isdir(STORE + "/.git"):
-            if not git("pull", "--rebase", "origin", "main", t=20): git("rebase", "--abort"); person += "Earlier work and lessons could not be updated, so they may be behind. "
+            if not sync(False, 12): person += "Earlier work and lessons could not be updated, so they may be behind. "
             for f, lead in (("/errors.log", "Something in the way of working failed since last time, so some work went unwatched: "), ("/news", "")):
                 if os.path.exists(HOME + f): person += lead + read(HOME + f).strip()[-400:] + " "; os.replace(HOME + f, HOME + f + ".told")
             left = [p for p in sorted(glob.glob(STORE + "/work/*.md")) if read(p).startswith("Status: open")]
