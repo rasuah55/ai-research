@@ -6,7 +6,7 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Next**
 
-- Step 2, compare: S32 still working.
+- Step 2, compare: S33 still working.
 
 **For the person**
 
@@ -14,7 +14,7 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Round 2.** The earlier ones are in [run/rounds](run/rounds).
 
-**Sessions used:** 4 of 20 for building, 0 of 14 for the trial.
+**Sessions used:** 5 of 20 for building, 0 of 14 for the trial.
 
 **The result so far:** [the way of working](run/board/whole.md)
 
@@ -74,7 +74,8 @@ flowchart TD
 | S1 | A1 | coordinator | Opus | Running |
 | S30 | 1 | fresh draft | Opus | In |
 | S31 | 1 | building draft | Opus | In |
-| S32 | 2 | analyst | Opus | Running |
+| S32 | 2 | analyst | Opus | In |
+| S33 | 2 | gatekeeper | Opus | Running |
 
 ## What keeps it on course
 
@@ -87,21 +88,21 @@ flowchart TD
 
 ## Latest changes
 
+- 2026-12-25 04:33 UTC: S33 opened: gatekeeper, opus
+- 2026-12-25 04:33 UTC: S32 handed in
 - 2026-12-25 04:11 UTC: S32 opened: analyst, opus
 - 2026-12-25 04:11 UTC: Step 2 started: Compare
 - 2026-12-25 04:11 UTC: Step 1 done: Both drafts are saved in run/work/S30 and S31, each with its connections, its design, running code and an answer for all 175 ideas
 - 2026-12-25 04:11 UTC: S30 handed in
 - 2026-12-25 04:11 UTC: S31 handed in
 - 2026-12-25 03:56 UTC: S31 opened: building draft, opus
-- 2026-12-25 03:56 UTC: S30 opened: fresh draft, opus
-- 2026-12-25 03:56 UTC: Step 1 started: Two whole drafts
 
 ## The research so far
 
 <details>
 <summary>Topics, findings and reports</summary>
 
-15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 202 helpers have worked on it. At list price the cloud work would have cost $234; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
+15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 202 helpers have worked on it. At list price the cloud work would have cost $235; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
