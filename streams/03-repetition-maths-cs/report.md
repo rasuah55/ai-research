@@ -1,6 +1,6 @@
 # Improvement by repetition: what maths and computer science already know
 
-> **Evidence only.** What this report used to recommend was judged against a narrower aim, so it has been [withdrawn](../../withdrawn/03.md). The findings and their sources stand.
+> **Evidence only.** What this report used to recommend was judged against a narrower aim, so it has been [withdrawn](../../archive/withdrawn/03.md). The findings and their sources stand.
 
 "A cheap model works, something checks it, a strong model steps in" is a loop. Mathematicians and programmers have studied loops like it for decades: rough solvers corrected by exact checks, compilers that build themselves, test sets that wear out. This report asks which of their rules carry over to AI work, and which don't.
 
@@ -8,9 +8,9 @@
 
 - **The check sets the quality, not the worker.** In numerical computing, a rough solver plus a precise check reaches [an accuracy that doesn't depend on the solver's precision](https://eprints.maths.manchester.ac.uk/2629/1/cahi18.pdf), as long as the problem isn't too hard for the rough solver. We think the same logic holds for a cheap model.
 - **Real AI checks leak a lot.** GPT-4o as a judge, shown only the answers, passed [37 to 66% of the wrong ones](https://arxiv.org/abs/2510.01591) in hard maths contests. A frontier model passed [14% of claims its source didn't support, a cheap one 23%](https://arxiv.org/abs/2610.20634).
-- **To match a strong model that is right 95% of the time, a check on a 70%-right cheap model may let through only 2.5 to 11% of the wrong answers**, by [our sums](../../analysis/code/retry_or_step_up.py). Few AI judges are that good. Tests and exact comparisons can be.
+- **To match a strong model that is right 95% of the time, a check on a 70%-right cheap model may let through only 2.5 to 11% of the wrong answers**, by [our sums](../../evidence/analysis/code/retry_or_step_up.py). Few AI judges are that good. Tests and exact comparisons can be.
 - **Asking the same model again is a weak second opinion.** After one wrong answer GPT-4o was right [21% of the time on the next try, and 7% after three](https://arxiv.org/abs/2612.32959).
-- **So the number of tries depends on the check.** With an exact check, about three to seven cheap tries pay off. If the check lets through 5% of wrong answers, stop after two or three. At 15%, try once and step up. For Haiku 5.5, [our own test](../../results/Tests-1-and-2.md) was stricter: step up after the first failed check.
+- **So the number of tries depends on the check.** With an exact check, about three to seven cheap tries pay off. If the check lets through 5% of wrong answers, stop after two or three. At 15%, try once and step up. For Haiku 5.5, [our own test](../../evidence/results/Tests-1-and-2.md) was stricter: step up after the first failed check.
 - **Revising without an outside check settles; it doesn't improve.** Asked to correct itself twice, GPT-4 went from [95.5% to 91.5% to 89.0%](https://arxiv.org/abs/2310.01798) on school maths.
 - **Rules written by a strong model don't work for a cheap one until tested on it.** One skill left a small model at [26 to 27% with or without it, and at 44% once adapted](https://arxiv.org/abs/2611.18624).
 - **Few test cases plus many tries is self-deception.** Pick the best of ten equal versions on seven cases, and it [will seem to score 94% when the truth is 70%](analysis/2_small_tests.py).
@@ -112,7 +112,7 @@ The table shows the largest share of wrong answers a check may let through and s
 
 *Wrong if* the strong model is much weaker than 95% on your tasks. Then the budget grows, and cheap-first gets easier.
 
-**2. Two numbers predict what another try is worth.** Take *p*, the share right on the first try, and *r*, how strongly two tries on the same question succeed or fail together. With *s* = (1 − r) ÷ r, the chance that the next try is right after *k* wrong ones is about **p × s ÷ (s + k)**. We took *p* and *r* from [one study's tables](https://arxiv.org/abs/2612.32959) and predicted 15 results it reports after three or ten failures. The average gap was 0.8 points in size (0.7 too low on balance) and the largest 3.0, [with nothing tuned](../../analysis/code/retry_or_step_up.py). The curve is a standard one from statistics; using it as a stopping rule is ours.
+**2. Two numbers predict what another try is worth.** Take *p*, the share right on the first try, and *r*, how strongly two tries on the same question succeed or fail together. With *s* = (1 − r) ÷ r, the chance that the next try is right after *k* wrong ones is about **p × s ÷ (s + k)**. We took *p* and *r* from [one study's tables](https://arxiv.org/abs/2612.32959) and predicted 15 results it reports after three or ten failures. The average gap was 0.8 points in size (0.7 too low on balance) and the largest 3.0, [with nothing tuned](../../evidence/analysis/code/retry_or_step_up.py). The curve is a standard one from statistics; using it as a stopping rule is ours.
 
 Tries worth making before stepping up, when the strong model costs 10 times as much and solves 80% of the leftovers:
 
@@ -124,7 +124,7 @@ Tries worth making before stepping up, when the strong model costs 10 times as m
 
 *Wrong if* long jobs behave differently from the short questions tested, or if each try gets new information.
 
-**Tested since, and too optimistic for Haiku 5.5.** On 240 look-ups the formula promised 24% right after three wrong answers. It was 14%, because some mistakes repeat every time. High effort cost the same and was right 72% of the time at that point. So don't use the table for Haiku: step up after the first failed check ([test 2](../../results/Tests-1-and-2.md)).
+**Tested since, and too optimistic for Haiku 5.5.** On 240 look-ups the formula promised 24% right after three wrong answers. It was 14%, because some mistakes repeat every time. High effort cost the same and was right 72% of the time at that point. So don't use the table for Haiku: step up after the first failed check ([test 2](../../evidence/results/Tests-1-and-2.md)).
 
 **3. Where a rewriting loop ends.** If each round fixes a share *f* of wrong answers and breaks a share *b* of right ones, quality heads for *f ÷ (f + b)*, wherever it starts. Others [published this first and matched it to real runs](https://arxiv.org/abs/2508.16456). What we add is the use: a draft already better than *f ÷ (f + b)* should not go round again. With the base model above (fixes 10% of wrong answers, breaks 30% of right ones) that point is about 24%, so nearly any draft gets worse. *Wrong if* rates change a lot from round to round.
 

@@ -1,6 +1,6 @@
 # Knowing whether it works, and when to stop
 
-> **Evidence only.** What this report used to recommend was judged against a narrower aim, so it has been [withdrawn](../../withdrawn/13.md). The findings and their sources stand.
+> **Evidence only.** What this report used to recommend was judged against a narrower aim, so it has been [withdrawn](../../archive/withdrawn/13.md). The findings and their sources stand.
 
 ## In short
 
@@ -98,5 +98,5 @@ We found no mention of a significance test in any of the last four. None of the 
 ## Open and unverified
 
 - No study measured whether checks placed between steps help trace a failure.
-- Our sums assume a 60% starting pass rate and moderate flipping: two runs of the same case correlate at 0.4. [Test 2](../../results/Tests-1-and-2.md) measured 0.5 for Haiku 5.5 on look-ups, so they fit. Stronger models flipped far less.
+- Our sums assume a 60% starting pass rate and moderate flipping: two runs of the same case correlate at 0.4. [Test 2](../../evidence/results/Tests-1-and-2.md) measured 0.5 for Haiku 5.5 on look-ups, so they fit. Stronger models flipped far less.
 - A second reading judged 30 statements: 77% right, 17% overstated, 7% wrong. Every fault it found is fixed here.

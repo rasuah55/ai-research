@@ -1,6 +1,6 @@
 # Harnesses people have built: what to reuse, and what is worth adding
 
-> **Evidence only.** What this report used to recommend was judged against a narrower aim, so it has been [withdrawn](../../withdrawn/01.md). The findings and their sources stand.
+> **Evidence only.** What this report used to recommend was judged against a narrower aim, so it has been [withdrawn](../../archive/withdrawn/01.md). The findings and their sources stand.
 
 A harness is everything around the model: code, tools, memory, checks and loops.
 

@@ -1,6 +1,6 @@
 # How other fields improve themselves
 
-> **Evidence only.** What this report used to recommend was judged against a narrower aim, so it has been [withdrawn](../../withdrawn/04.md). The findings and their sources stand.
+> **Evidence only.** What this report used to recommend was judged against a narrower aim, so it has been [withdrawn](../../archive/withdrawn/04.md). The findings and their sources stand.
 
 Factories, hospitals, armies, schools and scientists have tried to improve step by step for a century, and some of them measured whether it worked. This report collects what several fields found independently of each other. Then it turns that into rules for a small library of written procedures that an AI follows.
 

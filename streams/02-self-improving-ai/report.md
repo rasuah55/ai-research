@@ -1,6 +1,6 @@
 # AI that improves itself: what holds up, and what a small process library should copy
 
-> **Evidence only.** What this report used to recommend was judged against a narrower aim, so it has been [withdrawn](../../withdrawn/02.md). The findings and their sources stand.
+> **Evidence only.** What this report used to recommend was judged against a narrower aim, so it has been [withdrawn](../../archive/withdrawn/02.md). The findings and their sources stand.
 
 ## In short
 

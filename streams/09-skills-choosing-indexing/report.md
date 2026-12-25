@@ -1,6 +1,6 @@
 # Skills: choosing, loading, indexing, ordering
 
-> **Evidence only.** What this report used to recommend was judged against a narrower aim, so it has been [withdrawn](../../withdrawn/09.md). The findings and their sources stand.
+> **Evidence only.** What this report used to recommend was judged against a narrower aim, so it has been [withdrawn](../../archive/withdrawn/09.md). The findings and their sources stand.
 
 ## In short
 

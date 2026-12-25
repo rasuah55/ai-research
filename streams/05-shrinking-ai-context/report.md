@@ -1,6 +1,6 @@
 # Shrinking what AI models carry
 
-> **Evidence only.** What this report used to recommend was judged against a narrower aim, so it has been [withdrawn](../../withdrawn/05.md). The findings and their sources stand.
+> **Evidence only.** What this report used to recommend was judged against a narrower aim, so it has been [withdrawn](../../archive/withdrawn/05.md). The findings and their sources stand.
 
 A model has no memory between calls. Everything it "knows" about the job (rules, tool descriptions, files, earlier steps) is sent again each time. This report asks how to send less without losing judgment.
 

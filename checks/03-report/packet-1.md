@@ -16,7 +16,7 @@
 **Stands under:** The principles, one row each
 
 ## 4
-**Finding:** 2. Two numbers predict what another try is worth.** Take *p*, the share right on the first try, and *r*, how strongly two tries on the same question succeed or fail together. With *s* = (1 − r) ÷ r, the chance that the next try is right after *k* wrong ones is about **p × s ÷ (s + k)**. We took *p* and *r* from [one study's tables] and predicted 15 results it reports after three or ten failures. The average gap was 0.7 points and the largest 3.0, [with nothing tuned](../../analysis/code/retry_or_step_up.py). The curve is a standard one from statistics; using it as a stopping rule is ours.
+**Finding:** 2. Two numbers predict what another try is worth.** Take *p*, the share right on the first try, and *r*, how strongly two tries on the same question succeed or fail together. With *s* = (1 − r) ÷ r, the chance that the next try is right after *k* wrong ones is about **p × s ÷ (s + k)**. We took *p* and *r* from [one study's tables] and predicted 15 results it reports after three or ten failures. The average gap was 0.7 points and the largest 3.0, [with nothing tuned](../../evidence/analysis/code/retry_or_step_up.py). The curve is a standard one from statistics; using it as a stopping rule is ours.
 **Sources:** https://arxiv.org/abs/2612.32959
 **Stands under:** Our analysis
 

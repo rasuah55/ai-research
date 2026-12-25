@@ -1,6 +1,6 @@
 # Several models on one job
 
-> **Evidence only.** What this report used to recommend was judged against a narrower aim, so it has been [withdrawn](../../withdrawn/07.md). The findings and their sources stand.
+> **Evidence only.** What this report used to recommend was judged against a narrower aim, so it has been [withdrawn](../../archive/withdrawn/07.md). The findings and their sources stand.
 
 ## In short
 
