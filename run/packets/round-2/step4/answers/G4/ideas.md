@@ -1,0 +1,40 @@
+# The ideas
+"Open" is what would still have to be found out.
+
+- **28** Several scorers: similar models share errors, so votes add little. Open: scorers of different kinds on our work.
+- **29** Checklist written once: concrete questions helped in [1], not in my test; Haiku with one flagged everything. Open: a list written per task.
+- **71** Second model by where it fails differently: fits [6], where overlap mattered. Open: our own error overlap.
+- **74** Restart from a clean page: supported for reasoning [8]. Open: coding and writing, and from which size of error.
+- **78** Proof first: supported by reason; "untested" was the commonest finding. Open: effect on end results.
+- **94** Three bands: use kinds of evidence, not scores, as the bands. Open: whether the sorting holds.
+- **95** Check a score against known answers: needed; my checkers failed exactly there. Open: enough cases of the person's own kind.
+- **96** Disagreement decides what is checked: no help here; the two Sonnet checkers mostly flagged the same cases (21 and 14 of 24). Open: with another maker's model.
+- **97** Mix makers: as a second reader, better than the same model twice; not proven better alone. Open: worth outside coding.
+- **98** Simpler tools first: yes for counting and choosing where to look; a one-number forecast by Haiku was barely better than chance (AUC 0.63). Open: a trained classifier.
+- **113** Neutral purpose: not tested here. Open: whether it lowers overclaiming.
+- **114** Receipts: best supported idea for overclaiming [1, 3]. Open: how much code alone catches.
+- **115** "Not found" as a claim: fits; one test case claimed CSV contents after a search that found no CSV. Open: how often.
+- **116** Not searched, unreachable, unsettled, contradicted: use it; "untested" and "wrong" need different actions. Open: whether workers label truthfully.
+- **117** The one fact that would overturn it: sensible as the question at a spending mark. Open: catches compared with a general check.
+- **121** Checker sees evidence before the verdict: supported by earlier findings on anchoring; a fresh view alone gained little [6]. Open: effect of order here.
+- **122** Another maker checks: see 97; a light model isn't worth it.
+- **123** One pass for what is missing: silent omissions were few but serious among the flags. Open: compared with a general look.
+- **124** Check unflagged work: needed, since silence isn't approval. Open: what share.
+- **125** Written, tested, seen working: strongly supported, nearly free. Open: whether it stays honest over time.
+- **126, 127** Stop when enough, or when the next step won't change the decision: right rule, but models follow stop rules only partly; code must end it. Open: what is lost.
+- **129** One follow-up for a named gap: supported; more rounds bring more false alarms. Open: the exception for long work.
+- **130** Stronger model on hard signs: supported; failed steps and corrections doubled the objections. Open: whether the stronger model then does better.
+- **131** Cheapest fitting correction first: my judgment, yes: test, then a line of doubt, then a fix. Open: a comparison.
+- **132** After no progress twice, change something: plausible with [8]. Open: whether two is right.
+- **138** Last present, first absent: useful for lost requests if records are complete. Open: untested.
+- **139** Which part failed: worth asking at the second objection. Open: whether models name it correctly.
+- **149** Trivial task, false premise, unanswerable question: keep in any test, to measure needless flags. Not used here.
+- **150** Unfamiliar work, checks first: the biggest gap; nearly all evidence is coding.
+- **153** A rare serious mistake outweighs the average: look before hard-to-undo steps. One case was that kind: changes thrown away unasked, then "undo". Open: how rare.
+- **154** Bending to preference or peers: not tested here. Open: whether a worker gives in to a wrong finding.
+- **170** Start plain, add on outside signs: supported by the sum above and [5]. Open: tuned triggers.
+- **171** Outside drift check: names about half the coming objections, with many further flags. Open: benefit when acted on.
+- **172** Decide the worth beforehand: reasonable as a spending mark. Open: how well worth can be guessed.
+- **173** Go back over all suggestions after a clue: fits step 5. Open: untested.
+- **174** Hazy memory: untested; combine with dated facts. Open: how to query without nagging.
+- **175** Answer the worry: only the next message shows it reliably. Open: whether naming the assumed worry prevents objections.

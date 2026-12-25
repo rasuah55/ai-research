@@ -2,18 +2,18 @@
  "parts": {
   "333b64": {
    "lead": {
-    "turns": 772,
+    "turns": 775,
     "start_tokens": 80635,
     "largest": 367008,
-    "fresh": 1648,
-    "written": 9029156,
-    "reread": 185636289,
-    "out": 1804674,
+    "fresh": 1654,
+    "written": 9034761,
+    "reread": 186490540,
+    "out": 1807019,
     "searches": 27,
-    "tool_calls": 1535,
-    "usd": 145.7306,
+    "tool_calls": 1541,
+    "usd": 145.9932,
     "model": "opus",
-    "minutes": 2433.3
+    "minutes": 2439.6
    },
    "helpers": [
     {
@@ -323,12 +323,12 @@
    ]
   }
  },
- "usd_total": 159.27,
+ "usd_total": 159.53,
  "helpers_total": 19,
  "usd_by_model": {
-  "opus": 156.81,
+  "opus": 157.07,
   "haiku": 0.39,
   "sonnet": 2.07
  },
- "usd_lead": 145.73
+ "usd_lead": 145.99
 }

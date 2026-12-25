@@ -1,0 +1,10 @@
+none        46/55 = 84%  no answer 0  $0.78  out/run 448  vs none: gained 0, lost 0, p=1.000
+generic     49/55 = 89%  no answer 0  $0.90  out/run 610  vs none: gained 3, lost 0, p=0.250
+fit         49/55 = 89%  no answer 0  $0.91  out/run 392  vs none: gained 4, lost 1, p=0.375
+misfit      51/55 = 93%  no answer 0  $0.94  out/run 431  vs none: gained 5, lost 0, p=0.062
+late_fit    49/55 = 89%  no answer 0  $1.25  out/run 341  vs none: gained 3, lost 0, p=0.250
+late_check  46/55 = 84%  no answer 0  $0.95  out/run 266  vs none: gained 0, lost 0, p=1.000
+fit over late_fit gained 1, lost 1, p=1.000
+late_fit over late_check gained 3, lost 0, p=0.250
+fit over generic gained 3, lost 3, p=1.000
+total $5.73
