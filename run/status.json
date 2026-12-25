@@ -40,7 +40,8 @@
    "proof": "Three answer cards, the conflicts, a new version of the whole with its code and tests, and every idea brought up to date, all in run/work/S41"
   },
   "5": {
-   "is": "on"
+   "is": "done",
+   "proof": "The gatekeeper's four corrections and two later ones are made; 65 of 65 checks and all eight awkward cases pass; G5 and G6 settled, G4 parked"
   },
   "6": {
    "is": "no"
@@ -747,6 +748,10 @@
   [
    "2026-12-25 06:14",
    "G4 parked"
+  ],
+  [
+   "2026-12-25 06:14",
+   "Step 5 done: The gatekeeper's four corrections and two later ones are made; 65 of 65 checks and all eight awkward cases pass; G5 and G6 settled, G4 parked"
   ]
  ],
  "before": {
