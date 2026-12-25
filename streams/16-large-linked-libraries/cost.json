@@ -2,18 +2,18 @@
  "parts": {
   "333b64": {
    "lead": {
-    "turns": 837,
+    "turns": 886,
     "start_tokens": 80635,
     "largest": 367008,
-    "fresh": 1792,
-    "written": 9457602,
-    "reread": 200974209,
-    "out": 1867649,
+    "fresh": 1898,
+    "written": 10006252,
+    "reread": 213409510,
+    "out": 1928979,
     "searches": 30,
-    "tool_calls": 1642,
-    "usd": 153.5158,
+    "tool_calls": 1726,
+    "usd": 161.6191,
     "model": "opus",
-    "minutes": 2743.0
+    "minutes": 2973.1
    },
    "helpers": [
     {
@@ -49,6 +49,70 @@
      "minutes": 4.0
     },
     {
+     "job": "Cover: both research trackers",
+     "kind": "general-purpose",
+     "turns": 15,
+     "start_tokens": 62539,
+     "largest": 211782,
+     "fresh": 32,
+     "written": 211780,
+     "reread": 2130665,
+     "out": 28063,
+     "searches": 0,
+     "tool_calls": 39,
+     "usd": 1.0232,
+     "model": "sonnet",
+     "minutes": 261.0
+    },
+    {
+     "job": "Cover: original doc part 2",
+     "kind": "general-purpose",
+     "turns": 4,
+     "start_tokens": 62362,
+     "largest": 105202,
+     "fresh": 10,
+     "written": 105200,
+     "reread": 213259,
+     "out": 19905,
+     "searches": 0,
+     "tool_calls": 5,
+     "usd": 0.4834,
+     "model": "sonnet",
+     "minutes": 260.0
+    },
+    {
+     "job": "Fate of ideas 30 to 58",
+     "kind": "general-purpose",
+     "turns": 17,
+     "start_tokens": 62344,
+     "largest": 260631,
+     "fresh": 34,
+     "written": 260629,
+     "reread": 2500061,
+     "out": 24966,
+     "searches": 0,
+     "tool_calls": 34,
+     "usd": 1.1513,
+     "model": "sonnet",
+     "minutes": 260.8
+    },
+    {
+     "job": "Fate of ideas 117 to 145",
+     "kind": "general-purpose",
+     "turns": 12,
+     "start_tokens": 62342,
+     "largest": 176070,
+     "fresh": 24,
+     "written": 176068,
+     "reread": 1227067,
+     "out": 21446,
+     "searches": 0,
+     "tool_calls": 25,
+     "usd": 0.7774,
+     "model": "sonnet",
+     "minutes": 260.4
+    },
+    {
      "job": "Check three blind sessions' logs",
      "kind": "general-purpose",
      "turns": 7,
@@ -65,6 +129,38 @@
      "minutes": 2.6
     },
     {
+     "job": "Cover: original doc part 3",
+     "kind": "general-purpose",
+     "turns": 4,
+     "start_tokens": 62376,
+     "largest": 96166,
+     "fresh": 10,
+     "written": 96164,
+     "reread": 209843,
+     "out": 15069,
+     "searches": 0,
+     "tool_calls": 5,
+     "usd": 0.4121,
+     "model": "sonnet",
+     "minutes": 259.5
+    },
+    {
+     "job": "Fate of ideas 146 to 175",
+     "kind": "general-purpose",
+     "turns": 27,
+     "start_tokens": 62326,
+     "largest": 229989,
+     "fresh": 54,
+     "written": 229987,
+     "reread": 4430543,
+     "out": 28285,
+     "searches": 0,
+     "tool_calls": 43,
+     "usd": 1.301,
+     "model": "sonnet",
+     "minutes": 262.5
+    },
+    {
      "job": "Break the workflow",
      "kind": "general-purpose",
      "turns": 4,
@@ -79,6 +175,22 @@
      "usd": 0.7266,
      "model": "opus",
      "minutes": 19.5
+    },
+    {
+     "job": "Fate of ideas 59 to 87",
+     "kind": "general-purpose",
+     "turns": 18,
+     "start_tokens": 62344,
+     "largest": 255239,
+     "fresh": 36,
+     "written": 255237,
+     "reread": 2879793,
+     "out": 22968,
+     "searches": 0,
+     "tool_calls": 44,
+     "usd": 1.1558,
+     "model": "sonnet",
+     "minutes": 260.6
     },
     {
      "job": "Where transcripts are stored",
@@ -145,6 +257,54 @@
      "minutes": 16.2
     },
     {
+     "job": "Fate of ideas 1 to 29",
+     "kind": "general-purpose",
+     "turns": 12,
+     "start_tokens": 62336,
+     "largest": 186902,
+     "fresh": 24,
+     "written": 186900,
+     "reread": 1373415,
+     "out": 18624,
+     "searches": 0,
+     "tool_calls": 27,
+     "usd": 0.7909,
+     "model": "sonnet",
+     "minutes": 260.1
+    },
+    {
+     "job": "Fate of ideas 88 to 116",
+     "kind": "general-purpose",
+     "turns": 23,
+     "start_tokens": 62336,
+     "largest": 215105,
+     "fresh": 46,
+     "written": 215103,
+     "reread": 3424676,
+     "out": 27247,
+     "searches": 0,
+     "tool_calls": 40,
+     "usd": 1.1528,
+     "model": "sonnet",
+     "minutes": 261.1
+    },
+    {
+     "job": "Cover: briefs of the Fable track",
+     "kind": "general-purpose",
+     "turns": 11,
+     "start_tokens": 62379,
+     "largest": 118428,
+     "fresh": 24,
+     "written": 118426,
+     "reread": 798096,
+     "out": 14754,
+     "searches": 0,
+     "tool_calls": 14,
+     "usd": 0.5235,
+     "model": "sonnet",
+     "minutes": 259.5
+    },
+    {
      "job": "Learn from military methods",
      "kind": "general-purpose",
      "turns": 10,
@@ -177,6 +337,22 @@
      "minutes": 19.6
     },
     {
+     "job": "Cover: Depth 3 plan",
+     "kind": "general-purpose",
+     "turns": 9,
+     "start_tokens": 62494,
+     "largest": 170188,
+     "fresh": 20,
+     "written": 170186,
+     "reread": 750248,
+     "out": 22360,
+     "searches": 0,
+     "tool_calls": 27,
+     "usd": 0.7241,
+     "model": "sonnet",
+     "minutes": 260.1
+    },
+    {
      "job": "Look for leftover verdicts, reports 8-14",
      "kind": "general-purpose",
      "turns": 3,
@@ -207,6 +383,22 @@
      "usd": 0.3824,
      "model": "sonnet",
      "minutes": 19.1
+    },
+    {
+     "job": "Cover: other ideas, Opus review",
+     "kind": "general-purpose",
+     "turns": 12,
+     "start_tokens": 62444,
+     "largest": 131933,
+     "fresh": 26,
+     "written": 131931,
+     "reread": 928625,
+     "out": 20126,
+     "searches": 0,
+     "tool_calls": 19,
+     "usd": 0.624,
+     "model": "sonnet",
+     "minutes": 259.9
     },
     {
      "job": "See how one session listed its environment",
@@ -271,6 +463,22 @@
      "usd": 0.0037,
      "model": "haiku",
      "minutes": 0.2
+    },
+    {
+     "job": "Cover: original doc part 1",
+     "kind": "general-purpose",
+     "turns": 7,
+     "start_tokens": 62364,
+     "largest": 103578,
+     "fresh": 16,
+     "written": 103576,
+     "reread": 522694,
+     "out": 18035,
+     "searches": 0,
+     "tool_calls": 8,
+     "usd": 0.4916,
+     "model": "sonnet",
+     "minutes": 259.8
     },
     {
      "job": "Look for leftover verdicts, reports 1-7",
@@ -355,12 +563,12 @@
    ]
   }
  },
- "usd_total": 167.07,
- "helpers_total": 21,
+ "usd_total": 185.78,
+ "helpers_total": 34,
  "usd_by_model": {
-  "opus": 164.6,
+  "opus": 172.7,
   "haiku": 0.4,
-  "sonnet": 2.07
+  "sonnet": 12.66
  },
- "usd_lead": 153.52
+ "usd_lead": 161.62
 }

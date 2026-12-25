@@ -2,7 +2,15 @@
 
 The aim is in `run/intent.md`. Read it in full before anything else: all work is measured against it, and only the person can change it.
 
-**Then run `python3 tools/plan.py next`.** It says where the plan stands and what comes now. Do that step and nothing beyond it.
+**Then read `run/handover.md`.** It says where this stands and what comes now. Do that and nothing beyond it. The project has moved on from the earlier plan and its trial, so the step that `tools/plan.py` names no longer applies. Don't build on `run/board/`: that design was not accepted.
+
+A session that another one started does only the task it was given.
+
+**Three rules above all others:**
+
+1. When a request is vague, settle what the result should look like before building anything.
+2. Never write words in the person's name. Quote them, or ask.
+3. Ask "is this what they meant?" before "which is better?"
 
 - Only the coordinator changes the plan's state, with `tools/plan.py`, and logs every session before starting it. If the script says no, don't work around it.
 - Every other session saves its work in `run/work/<its number>/` after each finished part, and changes nothing else.

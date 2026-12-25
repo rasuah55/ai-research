@@ -297,7 +297,7 @@
    "id": "Q1",
    "q": "Which of the trial results is closest to what you meant?",
    "step": "6",
-   "answer": ""
+   "answer": "None of them. The trial answered another question than the one asked, so it decides nothing. The person stopped the trial and all testing for now."
   }
  ],
  "changes": 0,
@@ -881,6 +881,10 @@
   [
    "2026-12-25 10:29",
    "Q1 asked"
+  ],
+  [
+   "2026-12-25 14:18",
+   "Q1 answered"
   ]
  ],
  "before": {
