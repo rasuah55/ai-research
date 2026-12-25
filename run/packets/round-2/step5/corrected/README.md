@@ -1,0 +1,1 @@
+The version from step 4 with the gatekeeper's four corrections, made by the coordinator. `changes.md` lists them at the end. Everything else is unchanged; `diff -r run/work/S41 run/packets/round-2/step5/corrected` shows it.
