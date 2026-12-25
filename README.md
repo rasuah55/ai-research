@@ -6,7 +6,7 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Next**
 
-- Step 2, compare: S33 still working.
+- Step 2, compare: S34 still working.
 
 **For the person**
 
@@ -14,7 +14,7 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Round 2.** The earlier ones are in [run/rounds](run/rounds).
 
-**Sessions used:** 5 of 20 for building, 0 of 14 for the trial.
+**Sessions used:** 6 of 20 for building, 0 of 14 for the trial.
 
 **The result so far:** [the way of working](run/board/whole.md)
 
@@ -67,6 +67,14 @@ flowchart TD
 | 5. Check the whole | Gatekeeper | The whole is checked against the intent, the key sources are opened, and every gap is settled or parked | Not started |
 | 6. Try it | Up to twelve trial runs, the gatekeeper, the person | The gatekeeper has judged the results without knowing which is which, the person has seen them side by side, and what each cost is known | Not started |
 
+## Gaps
+
+| Gap | Question | Status | Answer |
+|---|---|---|---|
+| G4 | By what signs, if any, can it be recognised that a result falls short of what the person was after, claims more than was found, or takes more work than changes it? Who or what can recognise it, when, and what should follow? | Open |  |
+| G5 | Does knowledge prepared beforehand change the results of a capable model, and if so, when, in what form and amount, and at what moment? | Open |  |
+| G6 | How should work be divided over models, effort levels, sessions and subscriptions, so that the result is best for what is spent? Not dividing counts as an answer. | Open |  |
+
 ## Sessions
 
 | Session | Step | Job | Model | Status |
@@ -75,7 +83,8 @@ flowchart TD
 | S30 | 1 | fresh draft | Opus | In |
 | S31 | 1 | building draft | Opus | In |
 | S32 | 2 | analyst | Opus | In |
-| S33 | 2 | gatekeeper | Opus | Running |
+| S33 | 2 | gatekeeper | Opus | In |
+| S34 | 2 | analyst | Opus | Running |
 
 ## What keeps it on course
 
@@ -88,21 +97,21 @@ flowchart TD
 
 ## Latest changes
 
+- 2026-12-25 04:40 UTC: S34 opened: analyst, opus
+- 2026-12-25 04:40 UTC: G6 named: How should work be divided over models, effort levels, sessions and subscriptions, so that the result is best for what is spent? Not dividing counts as an answer.
+- 2026-12-25 04:40 UTC: G5 named: Does knowledge prepared beforehand change the results of a capable model, and if so, when, in what form and amount, and at what moment?
+- 2026-12-25 04:40 UTC: G4 named: By what signs, if any, can it be recognised that a result falls short of what the person was after, claims more than was found, or takes more work than changes it? Who or what can recognise it, when, and what should follow?
+- 2026-12-25 04:40 UTC: S33 handed in
 - 2026-12-25 04:33 UTC: S33 opened: gatekeeper, opus
 - 2026-12-25 04:33 UTC: S32 handed in
 - 2026-12-25 04:11 UTC: S32 opened: analyst, opus
-- 2026-12-25 04:11 UTC: Step 2 started: Compare
-- 2026-12-25 04:11 UTC: Step 1 done: Both drafts are saved in run/work/S30 and S31, each with its connections, its design, running code and an answer for all 175 ideas
-- 2026-12-25 04:11 UTC: S30 handed in
-- 2026-12-25 04:11 UTC: S31 handed in
-- 2026-12-25 03:56 UTC: S31 opened: building draft, opus
 
 ## The research so far
 
 <details>
 <summary>Topics, findings and reports</summary>
 
-15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 202 helpers have worked on it. At list price the cloud work would have cost $235; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
+15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 202 helpers have worked on it. At list price the cloud work would have cost $236; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
