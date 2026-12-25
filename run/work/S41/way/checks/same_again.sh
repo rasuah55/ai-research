@@ -1,4 +1,4 @@
-# bash same_again.sh /full/path/to/way   Real models (about 40 cents): the person says twice that the same thing is wrong. Is it noticed, does `fresh` take it, are its costs counted? H as in two_sittings.sh.
+# bash same_again.sh /full/path/to/way   Real models (about 40 cents): the person says twice that the same thing is wrong. The first time brings a look, the second time `fresh`. H as in two_sittings.sh.
 SRC=$1; M=${2:-sonnet}
 export GIT_AUTHOR_NAME=t GIT_AUTHOR_EMAIL=t@t GIT_COMMITTER_NAME=t GIT_COMMITTER_EMAIL=t@t
 cd $H; git init -q --bare -b main way.git; mkdir -p .way; git clone -q way.git .way/store 2>/dev/null; cd .way/store; git checkout -q -b main

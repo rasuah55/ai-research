@@ -214,7 +214,7 @@ def objected(st, sid, wait=0):
     while wait > 0 and os.path.exists(p) and not os.path.exists(p + ".out"): time.sleep(.25); wait -= .25
     if os.path.exists(p + ".out"):
         o = json.loads(read(p + ".out")); os.remove(p + ".out"); os.remove(p)
-        if o and o["objects"]: st["objections"].append({"turn": st["turn"], "about": o["about"], "again": o["again"], "told": False})
+        if o and o["objects"]: st["objections"].append({"turn": st["turn"], "about": o["about"], "again": o["again"] and bool(st["objections"]), "told": False})
     last = (st["objections"] or [{}])[-1]
     return last if last.get("turn") == st["turn"] else None
 def start_afresh(st, sid, o, cfg):

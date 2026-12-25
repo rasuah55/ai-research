@@ -62,10 +62,10 @@ say("Thanks!", L); ok("a short reply after that: silent", stop("Welcome.", L) ==
 ok("record reaches the private repository", wait(lambda: "work/" in sh(f"git -C {T}/r.git ls-tree -r --name-only main")))
 # the person objects
 Q = "abab6666"; answer(); say("Fix the gate, keep the old hinge", Q); step(.1, Q); k = len(calls()); stop("Fixed.", Q); ok("small work, nobody objected yet: no look", len(calls()) == k)
-say("WRONG, it squeaks", Q); step(.01, Q); o = stop("Oiled.", Q); ok("the answer to an objection gets a look, however small", o == {} and calls()[k:] == ["sonnet"])
+say("WRONG, it STILL squeaks", Q); step(.01, Q); o = stop("Oiled.", Q); ok("the answer to a first objection gets a look, however small, and no clean helper yet, though it says still", o == {} and calls()[k:] == ["sonnet"])
 say("How long will that last?", Q); k = len(calls()); ok("an ordinary message after it doesn't", stop("A year.", Q) == {} and len(calls()) == k)
 say("WRONG, it STILL squeaks", Q); wait(lambda: os.path.exists(f"{H}/run/{Q}/said-4.json.out")); o = ctx(step(.01, Q))
-ok("the same trouble again: the fresh helper is named at the next step, with a file that holds words and work", "fresh" in o and "hinge squeaks" in o and all(x in open(f"{H}/run/{Q}/fresh.md").read() for x in ("keep the old hinge", "it squeaks", "Oiled.", "# Steps")))
+ok("the same trouble again: the fresh helper is named at the next step, with a file that holds words and work", "fresh" in o and "hinge squeaks" in o and all(x in open(f"{H}/run/{Q}/fresh.md").read() for x in ("keep the old hinge", "it STILL squeaks", "Oiled.", "# Steps")))
 ok("the reading was told what they objected to before", "- the hinge squeaks" in open(T + "/earlier").read())
 ok("said once", step(.01, Q) == {}); k = len(calls()); ok("and that answer gets a look too", stop("New hinge pin.", Q) == {} and len(calls()) == k + 1)
 say("WRONG and STILL", Q); o = stop("Sorry.", Q); ok("answered without a step: held back once", o.get("decision") == "block" and "fresh" in o["reason"] and stop("Better.", Q, True) == {})
