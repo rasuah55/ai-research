@@ -6,7 +6,7 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Next**
 
-- Step 3, teams work on the gaps: S35, S36, S37, S38, S39, S40 still working.
+- Step 3, teams work on the gaps: S37, S38, S39, S40 still working.
 
 **For the person**
 
@@ -85,8 +85,8 @@ flowchart TD
 | S32 | 2 | analyst | Opus | In |
 | S33 | 2 | gatekeeper | Opus | In |
 | S34 | 2 | analyst | Opus | In |
-| S35 | 3 | blind team G4 | Opus | Running |
-| S36 | 3 | ideas team G4 | Opus | Running |
+| S35 | 3 | blind team G4 | Opus | In |
+| S36 | 3 | ideas team G4 | Opus | In |
 | S37 | 3 | blind team G5 | Opus | Running |
 | S38 | 3 | ideas team G5 | Opus | Running |
 | S39 | 3 | blind team G6 | Opus | Running |
@@ -103,21 +103,21 @@ flowchart TD
 
 ## Latest changes
 
+- 2026-12-25 05:13 UTC: S36 handed in
+- 2026-12-25 05:13 UTC: S35 handed in
 - 2026-12-25 05:02 UTC: S40 opened: ideas team, opus, G6
 - 2026-12-25 05:02 UTC: S39 opened: blind team, opus, G6
 - 2026-12-25 05:02 UTC: S38 opened: ideas team, opus, G5
 - 2026-12-25 05:02 UTC: S37 opened: blind team, opus, G5
 - 2026-12-25 05:02 UTC: S36 opened: ideas team, opus, G4
 - 2026-12-25 05:02 UTC: S35 opened: blind team, opus, G4
-- 2026-12-25 05:02 UTC: Step 3 started: Teams work on the gaps
-- 2026-12-25 05:02 UTC: Plan revised: The teams may run on Opus as well as Sonnet. Because we learned: Each question now covers thirty to fifty ideas and asks for research, analysis and a test, which is mostly judgment. Sonnet still does the look-ups as a helper
 
 ## The research so far
 
 <details>
 <summary>Topics, findings and reports</summary>
 
-15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 202 helpers have worked on it. At list price the cloud work would have cost $237; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
+15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 202 helpers have worked on it. At list price the cloud work would have cost $238; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
