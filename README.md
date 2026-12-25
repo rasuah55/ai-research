@@ -6,7 +6,7 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Next**
 
-- Step 1, two whole drafts: S30 still working.
+- Step 2, compare: S32 still working.
 
 **For the person**
 
@@ -14,7 +14,7 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Round 2.** The earlier ones are in [run/rounds](run/rounds).
 
-**Sessions used:** 3 of 20 for building, 0 of 14 for the trial.
+**Sessions used:** 4 of 20 for building, 0 of 14 for the trial.
 
 **The result so far:** [the way of working](run/board/whole.md)
 
@@ -29,8 +29,8 @@ flowchart TD
   sA3["A3. Prepare what each session gets"]:::done
   sA4["A4. Make sure the run can start and restart"]:::done
   sA5["A5. Pick real tasks"]:::done
-  s1["1. Two whole drafts"]:::now
-  s2["2. Compare"]:::todo
+  s1["1. Two whole drafts"]:::done
+  s2["2. Compare"]:::now
   s3["3. Teams work on the gaps"]:::todo
   s4["4. Put it together"]:::todo
   s5["5. Check the whole"]:::todo
@@ -60,8 +60,8 @@ flowchart TD
 | A3. Prepare what each session gets | Coordinator | Two sets are saved in run/packets: one with only the intent and the problems, one that adds the findings and the ideas without saying whose they are | Done: Both sets are in run/packets. The blind one names no finding, idea or repository; the other says nothing about whose ideas they are |
 | A4. Make sure the run can start and restart | Coordinator | A coordinator working from this repo has started a session and received its answer, and a scheduled check has woken it once. The repo's settings block both today | Done: The coordinator started S2 and read its answer, and a scheduled wake-up reached it on 23 December. Still open: this repo's settings would block a replacement coordinator, so restarts go to the same session |
 | A5. Pick real tasks | The person | The person has at least one that is long enough to drift, or has left the choice to a session that hasn't seen the way of working. Nobody who builds learns what it is before step 6 | Done: The person gave a real one. It stays out of this repository, and nobody who builds sees it |
-| 1. Two whole drafts | Two sessions, apart | Both drafts are in, one from scratch and one that builds on the last version. Each covers the whole and accounts for every idea | **Working** |
-| 2. Compare | Analyst, then gatekeeper | The better draft is picked, up to three gaps are named, and the gatekeeper has checked both | Not started |
+| 1. Two whole drafts | Two sessions, apart | Both drafts are in, one from scratch and one that builds on the last version. Each covers the whole and accounts for every idea | Done: Both drafts are saved in run/work/S30 and S31, each with its connections, its design, running code and an answer for all 175 ideas |
+| 2. Compare | Analyst, then gatekeeper | The better draft is picked, up to three gaps are named, and the gatekeeper has checked both | **Working** |
 | 3. Teams work on the gaps | Up to three teams | Every gap has its answers on the board | Not started |
 | 4. Put it together | Analyst | The answers are compared and attacked, conflicts are marked, and the whole is updated | Not started |
 | 5. Check the whole | Gatekeeper | The whole is checked against the intent, the key sources are opened, and every gap is settled or parked | Not started |
@@ -72,8 +72,9 @@ flowchart TD
 | Session | Step | Job | Model | Status |
 |---|---|---|---|---|
 | S1 | A1 | coordinator | Opus | Running |
-| S30 | 1 | fresh draft | Opus | Running |
+| S30 | 1 | fresh draft | Opus | In |
 | S31 | 1 | building draft | Opus | In |
+| S32 | 2 | analyst | Opus | Running |
 
 ## What keeps it on course
 
@@ -86,14 +87,14 @@ flowchart TD
 
 ## Latest changes
 
+- 2026-12-25 04:11 UTC: S32 opened: analyst, opus
+- 2026-12-25 04:11 UTC: Step 2 started: Compare
+- 2026-12-25 04:11 UTC: Step 1 done: Both drafts are saved in run/work/S30 and S31, each with its connections, its design, running code and an answer for all 175 ideas
+- 2026-12-25 04:11 UTC: S30 handed in
 - 2026-12-25 04:11 UTC: S31 handed in
 - 2026-12-25 03:56 UTC: S31 opened: building draft, opus
 - 2026-12-25 03:56 UTC: S30 opened: fresh draft, opus
 - 2026-12-25 03:56 UTC: Step 1 started: Two whole drafts
-- 2026-12-25 03:56 UTC: Step A5 done: The person gave a real one. It stays out of this repository, and nobody who builds sees it
-- 2026-12-25 03:56 UTC: Round 2 started: The ideas themselves were hardly worked on in round 1. Its trial is judged; the person has read the outcome but hasn't said whether they looked at the results side by side
-- 2026-12-25 03:56 UTC: Plan revised: Step 1 has one draft from scratch and one that builds on the last version, and both account for every idea. The trial uses work long enough to drift. Because we learned: Round 1 fitted everything on one page, so most ideas were never worked on, and its trial was too short to show drift
-- 2026-12-25 03:34 UTC: S29 handed in
 
 ## The research so far
 
