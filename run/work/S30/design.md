@@ -4,7 +4,7 @@
 
 A plain question sets off nothing and costs nothing extra.
 
-The scripts are in `kit/`. They ran in small live tests; whether they improve real work is not shown. *(J)* marks my own judgment.
+The scripts are in `kit/`. They ran in small live tests; better results are not shown. *(J)* marks my own judgment.
 
 ## What exists
 
@@ -63,7 +63,7 @@ Talks. Answers at most one question at a time, with a recommendation attached, w
 - **One reader, not several.** Nine AI judges were worth [about two](https://arxiv.org/abs/2605.29800).
 - **Sonnet, not Haiku, as reader.** In my 24 invented cases Sonnet caught 36 of 36 faulty tries, with 2 false alarms in 36. Haiku, tried with an earlier wording, caught 30 and missed the same cases every time, so asking again doesn't help.
 - **Every ten rounds.** In my [simulation](when_to_look.py), with 1% drift per step over 150 steps, 77% of jobs ended with an unnoticed fault if nobody looked, 25% with a look only at the end, and 2% with a look every ten. The inputs are guesses, and looks don't miss independently as it assumes, so the real gain is smaller.
-- **What comes closest.** In the study under step 7, an outside monitor took unrequested files from 2.48 to 0 per session and passed checks from 84 to 99%. The tasks were small and the drift was planted.
+- **What comes closest.** In the study under step 7, an outside monitor took unrequested files from 2.48 to 0 per session and passed checks from 84 to 99%. Small tasks, planted drift.
 - **Limits.** The outside calls also [draw on the subscription](https://support.claude.com/en/articles/15036540). On a job of a few dollars they add one or two percent *(J, from my bills)*.
 
 ## What it doesn't rest on
