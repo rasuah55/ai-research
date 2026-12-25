@@ -95,12 +95,45 @@
    "model": "opus",
    "gap": null,
    "pass": 1,
+   "is": "in",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S34",
+   "step": "2",
+   "role": "analyst",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
    "is": "running",
    "stops": 0,
    "saved": ""
   }
  ],
- "gaps": [],
+ "gaps": [
+  {
+   "id": "G4",
+   "q": "By what signs, if any, can it be recognised that a result falls short of what the person was after, claims more than was found, or takes more work than changes it? Who or what can recognise it, when, and what should follow?",
+   "changes": "Whether there are outside looks at all, who looks, when, at what, and what happens with a finding",
+   "is": "open",
+   "answer": ""
+  },
+  {
+   "id": "G5",
+   "q": "Does knowledge prepared beforehand change the results of a capable model, and if so, when, in what form and amount, and at what moment?",
+   "changes": "Whether cards and lessons stay, grow into a library or go, how entries are chosen, and what is in there on the first day",
+   "is": "open",
+   "answer": ""
+  },
+  {
+   "id": "G6",
+   "q": "How should work be divided over models, effort levels, sessions and subscriptions, so that the result is best for what is spent? Not dividing counts as an answer.",
+   "changes": "The one-session default, the model and effort, when helpers come in, when to start afresh, whether planning is a separate step",
+   "is": "open",
+   "answer": ""
+  }
+ ],
  "questions": [],
  "changes": 0,
  "log": [
@@ -495,6 +528,26 @@
   [
    "2026-12-25 04:33",
    "S33 opened: gatekeeper, opus"
+  ],
+  [
+   "2026-12-25 04:40",
+   "S33 handed in"
+  ],
+  [
+   "2026-12-25 04:40",
+   "G4 named: By what signs, if any, can it be recognised that a result falls short of what the person was after, claims more than was found, or takes more work than changes it? Who or what can recognise it, when, and what should follow?"
+  ],
+  [
+   "2026-12-25 04:40",
+   "G5 named: Does knowledge prepared beforehand change the results of a capable model, and if so, when, in what form and amount, and at what moment?"
+  ],
+  [
+   "2026-12-25 04:40",
+   "G6 named: How should work be divided over models, effort levels, sessions and subscriptions, so that the result is best for what is spent? Not dividing counts as an answer."
+  ],
+  [
+   "2026-12-25 04:40",
+   "S34 opened: analyst, opus"
   ]
  ],
  "before": {
