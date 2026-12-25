@@ -30,11 +30,13 @@ def week():
     for d in sample: missed+=bool(way.look(d,(d/'answer.txt').read_text(),way.SET['judge'])[1])
     READ.write_text(json.dumps(seen)); print(f"{len(new)} jobs. They had to correct {len(found)}. Kept in kept.md: {kept or 'nothing'}. The outside reader flagged {len(flagged)}. Of {len(sample)} unflagged ones looked at again, {missed} had something. ${cost:.3f}")
 def try_card(path,runs=3,worker='sonnet'):
-    card=Path(path).read_text(); cases=[(p.stem,json.loads(p.read_text())) for p in sorted(CASES.glob('*.json'))]        # {"text": what the worker gets, "must": what a good answer has}
+    """The card's "Cases:" line names the case that failed and three more like it. All other saved cases are neighbours, which it must not spoil."""
+    card=Path(path).read_text(); mine=re.findall(r'[\w-]+',(re.findall(r'^Cases:(.*)$',card,re.M) or [''])[0]); card=re.sub(r'^Cases:.*\n?','',card,flags=re.M)
+    cases={p.stem:json.loads(p.read_text()) for p in sorted(CASES.glob('*.json'))}; near=[n for n in cases if n not in mine][-10:]            # {"text": what the worker gets, "must": what a good answer has}
+    if len(mine)<4 or len(near)<10 or not set(mine)<=set(cases): print(f"Not enough cases yet: {len(mine)} of 4 like it, {len(near)} of 10 neighbours."); return False
     def one(j):
-        (n,c),w=j; a,x=ask(worker,c['text'],'Answer the person.\n'+(card if w else '')); v,y=ask(way.SET['reader'],f"MUST\n{c['must']}\n\nANSWER\n{a}",'Does the answer meet what it must? Reply YES or NO only.'); return n,w,v.strip().upper().startswith('YES'),x+y
-    jobs=[(c,w) for c in cases for w in(0,1) for _ in range(runs)]; res=list(ThreadPoolExecutor(8).map(one,jobs)); good={(n,w):sum(k for a,b,k,_ in res if (a,b)==(n,w)) for n,_ in cases for w in(0,1)}
-    up=[n for n,_ in cases if good[n,1]>=good[n,0]+2]; down=[n for n,_ in cases if good[n,1]<good[n,0]]
-    ok=bool(up) and not down and len(cases)>=14
-    print(f"helped: {up}\nharmed: {down}\n{'ADD, and try again in three months' if ok else 'LEAVE OUT'} ({len(cases)} cases, 14 needed; ${sum(r[3] for r in res):.2f})"); return ok
+        n,w=j; c=cases[n]; a,x=ask(worker,c['text'],'Answer the person.\n'+(card if w else '')); v,y=ask(way.SET['reader'],f"MUST\n{c['must']}\n\nANSWER\n{a}",'Does the answer meet what it must? Reply YES or NO only.'); return n,w,v.strip().upper().startswith('YES'),x+y
+    res=list(ThreadPoolExecutor(8).map(one,[(n,w) for n in mine+near for w in(0,1) for _ in range(runs)])); gain=lambda group:sum((1 if w else -1)*ok for n,w,ok,_ in res if n in group)
+    up,near_change=gain(mine),gain(near); ok=up>=4 and near_change>=-3                                                                        # limits from streams/02, repair_or_general.py
+    print(f"Its own kind: {up:+d} passes of {len(mine)*runs}. Neighbours: {near_change:+d} of {len(near)*runs}. {'ADD' if ok else 'LEAVE OUT'} (${sum(r[3] for r in res):.2f})"); return ok
 if __name__=='__main__': try_card(sys.argv[2]) if sys.argv[1:2]==['try'] else week()
