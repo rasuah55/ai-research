@@ -24,10 +24,11 @@
    "proof": "The person gave a real one. It stays out of this repository, and nobody who builds sees it"
   },
   "1": {
-   "is": "on"
+   "is": "done",
+   "proof": "Both drafts are saved in run/work/S30 and S31, each with its connections, its design, running code and an answer for all 175 ideas"
   },
   "2": {
-   "is": "no"
+   "is": "on"
   },
   "3": {
    "is": "no"
@@ -61,7 +62,7 @@
    "model": "opus",
    "gap": null,
    "pass": 1,
-   "is": "running",
+   "is": "in",
    "stops": 0,
    "saved": ""
   },
@@ -73,6 +74,17 @@
    "gap": null,
    "pass": 1,
    "is": "in",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S32",
+   "step": "2",
+   "role": "analyst",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
+   "is": "running",
    "stops": 0,
    "saved": ""
   }
@@ -448,6 +460,22 @@
   [
    "2026-12-25 04:11",
    "S31 handed in"
+  ],
+  [
+   "2026-12-25 04:11",
+   "S30 handed in"
+  ],
+  [
+   "2026-12-25 04:11",
+   "Step 1 done: Both drafts are saved in run/work/S30 and S31, each with its connections, its design, running code and an answer for all 175 ideas"
+  ],
+  [
+   "2026-12-25 04:11",
+   "Step 2 started: Compare"
+  ],
+  [
+   "2026-12-25 04:11",
+   "S32 opened: analyst, opus"
   ]
  ],
  "before": {

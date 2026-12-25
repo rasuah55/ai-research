@@ -1,0 +1,55 @@
+{
+ "permissions": {
+  "ask": [
+   "Bash(rm:*)",
+   "Bash(git push:*)",
+   "Bash(git reset:*)",
+   "Bash(git clean:*)"
+  ]
+ },
+ "hooks": {
+  "UserPromptSubmit": [
+   {
+    "hooks": [
+     {
+      "type": "command",
+      "command": "python3 \"$CLAUDE_PROJECT_DIR/.way/kit/way.py\""
+     }
+    ]
+   }
+  ],
+  "PostToolBatch": [
+   {
+    "hooks": [
+     {
+      "type": "command",
+      "command": "python3 \"$CLAUDE_PROJECT_DIR/.way/kit/way.py\"",
+      "timeout": 200
+     }
+    ]
+   }
+  ],
+  "SessionStart": [
+   {
+    "matcher": "compact|resume",
+    "hooks": [
+     {
+      "type": "command",
+      "command": "python3 \"$CLAUDE_PROJECT_DIR/.way/kit/way.py\""
+     }
+    ]
+   }
+  ],
+  "Stop": [
+   {
+    "hooks": [
+     {
+      "type": "command",
+      "command": "python3 \"$CLAUDE_PROJECT_DIR/.way/kit/way.py\"",
+      "timeout": 200
+     }
+    ]
+   }
+  ]
+ }
+}

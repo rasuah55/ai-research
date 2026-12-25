@@ -1,0 +1,3 @@
+Someone claims that a command's output shows that one point of a job is done. Does this output really show it?
+A command that would succeed whether or not the point is true shows nothing.
+Reply with YES, or with NO and at most 20 words on what is missing.
