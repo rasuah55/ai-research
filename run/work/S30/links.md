@@ -4,7 +4,7 @@ Numbers refer to `run/packets/round-2/ideas.md`. Links without a source are my j
 
 ## One idea in several wordings
 
-- **Noticing must come from outside.** 28, 29, 62, 64, 114, 121, 130, 170 and 171 share one shape: something other than the worker decides that something is wrong. It splits three ways: code counts, a cheap model answers small questions, a stronger one judges. [An outside monitor of this shape](https://arxiv.org/abs/2612.06122) removed every unrequested file and took passed checks from 84 to 99%, with 29% of the strong-model calls of reviewing each turn. (Small tasks, planted drift.)
+- **Noticing must come from outside.** 28, 29, 62, 64, 114, 121, 130, 170 and 171 share one shape: something other than the worker decides that something is wrong. Code counts, a cheap model answers small questions, a stronger one judges. [An outside monitor of this shape](https://arxiv.org/abs/2612.06122) removed every unrequested file and took passed checks from 84 to 99%, with 29% of the strong-model calls of reviewing each turn. (Small tasks, planted drift.)
 - **One record.** 4, 5, 26, 38, 103–106, 108–111, 166 and 167 all ask that nothing be retold. Code can keep the person's messages and the tools' results word for word. Diary, board and handover become views of it.
 - **Start plain, add on evidence.** 9, 42, 85, 126–132, 146, 170 and 172 are one rule about spending: the extra step must be triggered, and it must end.
 - **The process decides, not a model.** 3, 6, 44, 73, 77 and 101 are one idea. Where code held the state of a job, success went [from 38 to 98%](https://arxiv.org/abs/2609.25686).
@@ -12,7 +12,7 @@ Numbers refer to `run/packets/round-2/ideas.md`. Links without a source are my j
 ## Pairs that change the design
 
 - **171 needs 105.** An outside reader can only compare with the person's exact words if code copied them. They are so short that they never need condensing.
-- **93 makes 171, 19 and 21 cheap together.** The outside call is already paid for. The same call can say whether the person just corrected something, which procedures fit, and what else the subject is called. 
+- **93 makes 171, 19 and 21 cheap.** The outside call is already paid for. The same call can say whether the person just corrected something, which procedures fit, and what else the subject is called. 
 - **170 supplies the moment for 11–23.** A plain question never uses a tool. The first real tool use is the free sign that a task has stopped being plain, so choose procedures then, not at the prompt. Choosing from outside also avoids the usual failure, [loading nothing](https://arxiv.org/abs/2610.18522).
 - **74 joins 23 and 171.** What should happen after drift? One model that got a request in pieces scored 59, 77 when the pieces were repeated at the end, and [91 when they came as one fresh message](https://arxiv.org/abs/2505.06120). So the second correction should be a fresh session with the person's words and the checked facts, without the old draft. That also removes the pull of the earlier answer (5, 121).
 - **33 is solved by the person's next message.** People already correct AI without being asked. Those messages mark lapses, with no rating and no audit. They are [noisy as a learning signal](https://arxiv.org/abs/2507.23158), so they may propose a change, never prove one. That needs 141, 142 and 151.

@@ -3,5 +3,6 @@ Use only their words; later messages override earlier ones. A hope, a guess or a
 Reply with only this JSON:
 {"after": "what they are really after, one sentence",
  "points": [{"must": "one thing that has to be true", "words": "their exact words behind it", "proof": "what would show it: a command, a file, an opened source, or 'they judge'. No invented paths"}],
+ "cards": ["names of cards below, if any, whose first line fits this job. Usually none"],
  "two_readings": "only if their words allow two readings that lead to different work: the question to ask them, with your recommendation. Otherwise empty"}
 At most seven points, fewer if fewer will do.
