@@ -57,6 +57,12 @@ def cut(s, n):
 def trouble(x):
     os.makedirs(HOME, exist_ok=True); open(HOME + "/errors.log", "a").write(f"{time.ctime()} {type(x).__name__}: {str(x)[:200]}\n")
 def flat(s): return re.sub(r"\W+", " ", s).strip().lower()
+def quoted(q, text):                                     # a shortened quote counts if every piece of it is there, in order
+    at = 0
+    for piece in filter(None, map(flat, re.split(r"\.\.\.|…|\n", q))):
+        at = text.find(piece, at) + len(piece)
+        if at < len(piece): return False
+    return True
 def config(): return {**SET, **json.loads(read(STORE + "/settings.json") or "{}")}
 def later(*a):                                           # runs on its own; the session doesn't wait
     subprocess.Popen([sys.executable, os.path.abspath(__file__), *a], start_new_session=True,
@@ -158,7 +164,7 @@ def look(mat, cfg, lessons=None, model=None):
     person, work = flat(mat["person"]), flat(mat["work"]); real = []
     for f in out["findings"]:
         p, w = flat(f["person"]), flat(f["work"])
-        if (not p or p in person) and (not w or w in work) and (p if f["kind"] in ("lost", "missed", "unclear") else w): real.append(f)
+        if quoted(f["person"], person) and quoted(f["work"], work) and (p if f["kind"] in ("lost", "missed", "unclear") else w): real.append(f)
     out["dropped"] = len(out["findings"]) - len(real)                          # quoted something nobody wrote
     out["trifles"] = [f["why"] for f in real if not f["matters"]]              # kept in the record; nobody is disturbed
     out["findings"] = [f for f in real if f["matters"]][:3]
