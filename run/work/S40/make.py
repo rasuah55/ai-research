@@ -31,7 +31,7 @@ def plant(src, k):
         was = lines[l - 1]; lines[l - 1] = was[:a] + new + was[b:]; key.append({"line": l, "function": fn, "was": was.strip(), "now": lines[l - 1].strip()})
     ast.parse("\n".join(lines)); return "\n".join(lines), key
 i = 0
-for job, n, k in (("large", 16, 2), ("small", 3, 4)):
+for job, n, k in (("large", 10, 2), ("small", 3, 4)):
     os.makedirs(f"{out}/{job}/files"); key = {}; done = 0
     while done < n:
         name = names[i]; i += 1; src = open(f"{lib}/{name}", encoding="utf-8").read()
