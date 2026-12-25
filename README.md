@@ -6,7 +6,7 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Next**
 
-- Step 4, put it together: S41 still working.
+- Step 5, check the whole: S42 still working.
 
 **For the person**
 
@@ -14,7 +14,7 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Round 2.** The earlier ones are in [run/rounds](run/rounds).
 
-**Sessions used:** 13 of 20 for building, 0 of 14 for the trial.
+**Sessions used:** 14 of 20 for building, 0 of 14 for the trial.
 
 **The result so far:** [the way of working](run/board/whole.md)
 
@@ -32,8 +32,8 @@ flowchart TD
   s1["1. Two whole drafts"]:::done
   s2["2. Compare"]:::done
   s3["3. Teams work on the gaps"]:::done
-  s4["4. Put it together"]:::now
-  s5["5. Check the whole"]:::todo
+  s4["4. Put it together"]:::done
+  s5["5. Check the whole"]:::now
   s6["6. Try it"]:::todo
   sA1 --> sA3
   sA2 --> s1
@@ -63,8 +63,8 @@ flowchart TD
 | 1. Two whole drafts | Two sessions, apart | Both drafts are in, one from scratch and one that builds on the last version. Each covers the whole and accounts for every idea | Done: Both drafts are saved in run/work/S30 and S31, each with its connections, its design, running code and an answer for all 175 ideas |
 | 2. Compare | Analyst, then gatekeeper | The better draft is picked, up to three gaps are named, and the gatekeeper has checked both | Done: The merged version is picked and checked. The gatekeeper sent it back once; all eight repairs are in, and the coordinator ran its 48 tests and the ten awkward cases again |
 | 3. Teams work on the gaps | Up to three teams | Every gap has its answers on the board | Done: Each of the three questions has two answers made apart, both with a small test on real models |
-| 4. Put it together | Analyst | The answers are compared and attacked, conflicts are marked, and the whole is updated | **Working** |
-| 5. Check the whole | Gatekeeper | The whole is checked against the intent, the key sources are opened, and every gap is settled or parked | Not started |
+| 4. Put it together | Analyst | The answers are compared and attacked, conflicts are marked, and the whole is updated | Done: Three answer cards, the conflicts, a new version of the whole with its code and tests, and every idea brought up to date, all in run/work/S41 |
+| 5. Check the whole | Gatekeeper | The whole is checked against the intent, the key sources are opened, and every gap is settled or parked | **Working** |
 | 6. Try it | Up to twelve trial runs, the gatekeeper, the person | The gatekeeper has judged the results without knowing which is which, the person has seen them side by side, and what each cost is known | Not started |
 
 ## Gaps
@@ -91,7 +91,8 @@ flowchart TD
 | S38 | 3 | ideas team G5 | Opus | In |
 | S39 | 3 | blind team G6 | Opus | In |
 | S40 | 3 | ideas team G6 | Opus | In |
-| S41 | 4 | analyst | Opus | Running |
+| S41 | 4 | analyst | Opus | In |
+| S42 | 5 | gatekeeper | Opus | Running |
 
 ## What keeps it on course
 
@@ -104,14 +105,14 @@ flowchart TD
 
 ## Latest changes
 
+- 2026-12-25 05:55 UTC: S42 opened: gatekeeper, opus
+- 2026-12-25 05:55 UTC: Step 5 started: Check the whole
+- 2026-12-25 05:55 UTC: Step 4 done: Three answer cards, the conflicts, a new version of the whole with its code and tests, and every idea brought up to date, all in run/work/S41
+- 2026-12-25 05:55 UTC: S41 handed in
 - 2026-12-25 05:33 UTC: S41 opened: analyst, opus
 - 2026-12-25 05:33 UTC: Step 4 started: Put it together
 - 2026-12-25 05:33 UTC: Step 3 done: Each of the three questions has two answers made apart, both with a small test on real models
 - 2026-12-25 05:33 UTC: S39 handed in
-- 2026-12-25 05:19 UTC: S37 handed in
-- 2026-12-25 05:14 UTC: S38 handed in
-- 2026-12-25 05:13 UTC: S40 handed in
-- 2026-12-25 05:13 UTC: S36 handed in
 
 ## The research so far
 
