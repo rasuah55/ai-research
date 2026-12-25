@@ -7,10 +7,10 @@
 | What | Why |
 |---|---|
 | **The second look, by Opus, after a finding** | On 12 objected cases Opus named 5 objections, Sonnet 5, for nearly twice the price (my test). A second round by the same model lost quality and raised false alarms by 62% ([2610.01471](https://arxiv.org/abs/2610.01471)). A and B both say one round |
-| **The weekly lesson by Opus, its test, `lessons.md`, `learned`** | Entries a model writes for itself: −8.1 points; constant rewriting harms; four of nine failures were chance (G5). No lesson ever came out of real use. B would have kept `lessons.md` untested. I didn't: the look's wording already asks what the lessons asked, and it was test-kept complexity, about a fifth of the ideas in the code |
+| **The weekly lesson by Opus, its test, `lessons.md`, `learned`** | Entries a model writes for itself: −8.1 points; constant rewriting harms; four of nine failures were chance (G5). No lesson ever came out of real use. B would have kept `lessons.md` untested. I didn't: it stood empty, and nothing would have filled it with something shown to help |
 | **Cards picked by the look, `cards/`** | Always empty. Both answers: start with nothing. An entry that earns its place can be an ordinary skill; the rule for it is one paragraph in `whole.md` |
 | **`cases/`** | Only the weekly lesson read them |
-| **A look after the first $0.25, and before any answer from $0.15** | A look can cost 1 to 6 cents, so up to a third of such work. A's sum: at 16% faults, 100 looks repair about 5 answers and spoil 2 to 8; only where faults are likelier does looking pay |
+| **A look after the first $0.25, and before any answer from $0.15** | A look costs 1 to 4 cents, so up to a quarter of such work. A's sum: at 16% faults, 100 looks repair about 5 answers and spoil 2 to 8; only where faults are likelier does looking pay |
 | **Finding kinds "unproven", "lost", "trifles" and the like** | 28 of 39 findings before objections were "unproven", and said nothing about what to do. Now: contradicted, missing, added go back for repair; untested means run it or say so |
 
 ## New or changed
