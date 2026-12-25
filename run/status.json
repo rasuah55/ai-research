@@ -220,6 +220,138 @@
    "model": "opus",
    "gap": null,
    "pass": 1,
+   "is": "in",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S17",
+   "step": "6",
+   "role": "trial",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
+   "is": "running",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S18",
+   "step": "6",
+   "role": "trial",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
+   "is": "running",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S19",
+   "step": "6",
+   "role": "trial",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
+   "is": "running",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S20",
+   "step": "6",
+   "role": "trial",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
+   "is": "running",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S21",
+   "step": "6",
+   "role": "trial",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
+   "is": "running",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S22",
+   "step": "6",
+   "role": "trial",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
+   "is": "running",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S23",
+   "step": "6",
+   "role": "trial",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
+   "is": "running",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S24",
+   "step": "6",
+   "role": "trial",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
+   "is": "running",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S25",
+   "step": "6",
+   "role": "trial",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
+   "is": "running",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S26",
+   "step": "6",
+   "role": "trial",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
+   "is": "running",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S27",
+   "step": "6",
+   "role": "trial",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
+   "is": "running",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S28",
+   "step": "6",
+   "role": "trial",
+   "model": "opus",
+   "gap": null,
+   "pass": 1,
    "is": "running",
    "stops": 0,
    "saved": ""
@@ -482,6 +614,58 @@
   [
    "2026-12-25 03:20",
    "S16 opened: task picker, opus"
+  ],
+  [
+   "2026-12-25 03:26",
+   "S16 handed in"
+  ],
+  [
+   "2026-12-25 03:26",
+   "S17 opened: trial, opus"
+  ],
+  [
+   "2026-12-25 03:26",
+   "S18 opened: trial, opus"
+  ],
+  [
+   "2026-12-25 03:26",
+   "S19 opened: trial, opus"
+  ],
+  [
+   "2026-12-25 03:26",
+   "S20 opened: trial, opus"
+  ],
+  [
+   "2026-12-25 03:26",
+   "S21 opened: trial, opus"
+  ],
+  [
+   "2026-12-25 03:26",
+   "S22 opened: trial, opus"
+  ],
+  [
+   "2026-12-25 03:26",
+   "S23 opened: trial, opus"
+  ],
+  [
+   "2026-12-25 03:26",
+   "S24 opened: trial, opus"
+  ],
+  [
+   "2026-12-25 03:26",
+   "S25 opened: trial, opus"
+  ],
+  [
+   "2026-12-25 03:26",
+   "S26 opened: trial, opus"
+  ],
+  [
+   "2026-12-25 03:26",
+   "S27 opened: trial, opus"
+  ],
+  [
+   "2026-12-25 03:26",
+   "S28 opened: trial, opus"
   ]
  ]
 }
