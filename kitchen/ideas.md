@@ -1,6 +1,6 @@
 # All ideas
 
-The first 175 are the list of the second round. 176 to 199 were found later to be missing from it. An idea is here because someone raised it, not because it is right.
+The first 175 are the list of the second round. 176 to 199 were found later to be missing from it. 200 to 242 were collected in the main chat. An idea is here because someone raised it, not because it is right.
 
 **What we have** is the strongest support found so far. It says how well an idea was looked at, not whether it is good. Simple readers sorted this and a script checked their quotes, so some cases could be sorted differently. Verdicts are left out on purpose, so that they don't steer a fresh look. They are in [old-verdicts.md](../archive/old-verdicts.md).
 
@@ -223,3 +223,53 @@ The first 175 are the list of the second round. 176 to 199 were found later to b
 | 199 | How to work with a person: one step at a time, plain words, exact prompts to copy, an order for what to save first | Followed so far, never examined |  |
 
 Many of the first 175 also lost some detail when the list was written. The person's own documents hold the full wording.
+
+## 200 to 242: from the main chat, 25 December
+
+Collected, not sorted or judged. Some come close to older ideas, and that gets settled when they are sorted.
+
+| No. | Idea | Who raised it | Source |
+|---|---|---|---|
+| 200 | One process that finds its own way, with a strong leader's judgment inside it: a kitchen with a chef, line cooks and recipes. | The person |  |
+| 201 | An order slip: before work starts, the leader writes down the effort, the type of lookup, how many recipes, and who cooks. | The person, worked out with the AI |  |
+| 202 | Effort as several dials instead of one setting. They may change midway, and differ between parts of a job. | The person, worked out with the AI |  |
+| 203 | The leader decides when a question to the person is needed, and whether it is needed at all. | The person |  |
+| 204 | A fixed process for the leader itself, to check whether the intent is clear and to set the effort. System prompts and standing rules already work this way. | The person |  |
+| 205 | The leader picks the type of lookup and how many recipes to fetch. | The person |  |
+| 206 | Different recipe books for different types of decisions. | The person |  |
+| 207 | The leader works out the crew: what can run side by side, what needs something else first, what needs just one cook, and how many. | The person |  |
+| 208 | Any number of chefs, with any number of dishes and recipe books. | The person |  |
+| 209 | The leader tastes what the cheap helpers make, the way a chef does for line cooks. | The person |  |
+| 210 | No votes. "No democracy replaces a head chef." | The person | [votes](https://arxiv.org/abs/2606.13003) |
+| 211 | Ways of reasoning, such as deductive and inductive, as methods to use. | The person |  |
+| 212 | Methods from military and corporate strategy, and from real kitchens. | The person |  |
+| 213 | What computer science knows about running things in parallel: chips, networks, search engines, the internet. | The person |  |
+| 214 | Auditing processes. Which kind is left open on purpose. | The person |  |
+| 215 | Learn from the best and from the worst, both. | The person |  |
+| 216 | Learn from what others built without copying it: use what is good when it applies, and avoid what is bad, with the conditions that made it so. | The person |  |
+| 217 | Learn from the process while using it, so that each round improves the next. | The person |  |
+| 218 | Every helper keeps honing its craft, the best ones too. Some may have to be let go. | The person |  |
+| 219 | Take stock of the available AIs and their settings before choosing who does what. | The person |  |
+| 220 | Several channels at once, each going deep into one field, round after round. | The person |  |
+| 221 | One AI distills or refines what another one found. | The person |  |
+| 222 | Deep-research tools from other makers, where they help. | The person |  |
+| 223 | Set everything up before work starts: the parts, then the protocol, then the tasks, then who does them. | The person |  |
+| 224 | Keep the intent free of how-to. Rules on how to work go elsewhere. | The person |  |
+| 225 | A rule for rabbit holes: go one level down. If it is still open, take the simplest answer that could work, mark it as a guess and move on. | AI's proposal, the person agreed |  |
+| 226 | Define one part at a time, and stop for the person's view before the next. | The person |  |
+| 227 | Code makes sure that the leader made a decision, then carries it out. | The AI, in this chat |  |
+| 228 | A finished job becomes a new recipe (inductive), and a recipe is applied to a new job (deductive). | The AI, in this chat |  |
+| 229 | Fixed moments for looking at the list of problems: before a big step, and at the end. | The AI, in this chat |  |
+| 230 | Keep only what is in use up front, and everything else in an archive, so that old pages stop steering. | The AI, in this chat |  |
+| 231 | One shared picture, such as the kitchen, to talk about a complicated design in plain words. | The AI, in this chat |  |
+| 232 | A recipe guides every step and can be swapped midway, instead of only being pasted in. | Research | [MetaSkill](https://arxiv.org/abs/2611.29274) |
+| 233 | Prepare methods beforehand rather than have the AI make one up on the spot. | Research | [MetaSkill](https://arxiv.org/abs/2611.29274) |
+| 234 | Make each helper when it is needed, from four parts: instruction, context, tools and model. | Research | [AOrchestra](https://arxiv.org/abs/2602.03786) |
+| 235 | Draw a map of what depends on what, and choose the shape of the team from it. | Research | [AdaptOrch](https://arxiv.org/abs/2602.16873), [Co-Coder](https://arxiv.org/abs/2606.00953) |
+| 236 | Start with one worker. Send a second only when the first is unusually slow or stuck. | Research | [large web services](https://blog.acolyer.org/2015/01/15/the-tail-at-scale/) |
+| 237 | When two workers have the same job, the first to start tells the other to stop. | Research | [large web services](https://blog.acolyer.org/2015/01/15/the-tail-at-scale/) |
+| 238 | Choose the leader by how well it merges the work of others, not by how strong it is alone. | Research | [TrustedRouter, a seller's own test](https://trustedrouter.com/blog/fusion-evals-open-source) |
+| 239 | Several tries at the same job, merged into one answer by a good writer. | Research | [Fusion](https://openrouter.ai/blog/announcements/fusion-beats-frontier/), a seller's own test |
+| 240 | Several tries at the same job, with a separate checker that picks the best. | Research | [LLM-as-a-Verifier](https://github.com/llm-as-a-verifier/llm-as-a-verifier), the makers' own test |
+| 241 | Someone other than the leader checks the leader's own result. | Research | [errors by leaders](https://arxiv.org/abs/2608.24306) |
+| 242 | Knowing how to lead a team is a skill of its own, and gets better with use. | Research | [Skill-MAS](https://arxiv.org/abs/2606.18837) |

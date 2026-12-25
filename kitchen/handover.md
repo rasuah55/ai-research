@@ -9,11 +9,12 @@ Updated on 25 December 2026. This page is also the tracker: now, next, parked.
 | **Done** | What lies ahead has been explained. The person gave a hypothesis: a kitchen, with a strong leader, cheap helpers and recipe books. It is written down in [hypothesis.md](hypothesis.md), with a mark for who said what |
 | **Done** | The repository is cleaned up. Nothing was deleted |
 | **Done** | Kitchen part 1, the intent: the person called it "perfect" |
-| **Now** | Kitchen part 2, the problems: refined from the main chat, waiting for the person's view. The whole of this step is to set up the kitchen: intent, problems, ideas, research, domains, hypothesis. Define them **one at a time** with the person, "because we're not ready for more yet" |
+| **Done** | Kitchen part 2, the problems: "looks good". The person may look again |
+| **Now** | Kitchen part 3, the ideas: collected, waiting for the person's additions. "We'll sort them later, just collect them for now." The whole of this step is to set up the kitchen: intent, problems, ideas, research, domains, hypothesis. Define them **one at a time** with the person, "because we're not ready for more yet" |
 | **Then** | 1. Define the protocol: when to point to what, and "a process that we don't stray from". 2. Consider the tasks to be done. 3. Take stock of the applicants, then choose whom to hire: DeepSeek, Gemini, Gemini Deep Research, Duet, and last Claude with its own agents, because "Claude's usage limits have to be efficiently considered above all" |
 | **Not yet** | Cooking. No research, no orders to other AI tools, no helpers. The case study and tests come later still |
 
-Two suggestions by the AI, not agreed yet: add this chat's ideas to the list when the ideas are defined, and sort the ideas and find the conflicts among the tasks.
+A suggestion by the AI, not agreed yet: sorting the ideas and finding the conflicts is one of the tasks.
 
 Write to the person in normal replies, laid out like the pictures in `kitchen/pictures/`: short blocks, tables, plain words. New pictures are not needed.
 
@@ -53,7 +54,7 @@ All three went wrong in the last trial. The coordinator wrote follow-up messages
 | The working hypothesis | [hypothesis.md](hypothesis.md) | A draft to attack and improve. Not the aim |
 | Lines waiting for the protocol | [for-the-protocol.md](for-the-protocol.md) | Taken out of the intent. Not agreed yet |
 | The problems | [problems.md](problems.md) | What the system has to solve |
-| All 199 ideas, with what supports them | [ideas/list.md](ideas.md) | The starting point. No verdicts in it |
+| All 242 ideas. The first 199 with what supports them, the rest with who raised them | [ideas/list.md](ideas.md) | The starting point. No verdicts in it |
 | Research on 16 topics | [streams](../streams/), each with a `report.md` where one is finished | The findings stand. Topic 15 and 16 have no full report |
 | Two small tests | [Tests 1 and 2](../evidence/results/Tests-1-and-2.md) | Evidence, small |
 | Our own sums | [analysis](../evidence/analysis/) | Evidence, with its assumptions |
