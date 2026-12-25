@@ -6,13 +6,13 @@ Building a way of working with AI that gets the best judgment for the least cost
 
 **Next**
 
-- Step 6, try it: S17, S18, S19, S20, S21, S22, S23, S24, S25, S26, S27, S28 still working.
+- Step 6, try it: S17, S18, S19, S20, S21, S22, S23, S24, S25, S26, S27, S28, S29 still working.
 
 **For the person**
 
 - Nothing.
 
-**Sessions used:** 15 of 20 for building, 13 of 14 for the trial.
+**Sessions used:** 15 of 20 for building, 14 of 14 for the trial.
 
 **The result so far:** [the way of working](run/board/whole.md). Checked, but not yet tried on real tasks.
 
@@ -105,6 +105,7 @@ flowchart TD
 | S26 | 6 | trial | Opus | Running |
 | S27 | 6 | trial | Opus | Running |
 | S28 | 6 | trial | Opus | Running |
+| S29 | 6 | gatekeeper | Opus | Running |
 
 ## What keeps it on course
 
@@ -117,6 +118,7 @@ flowchart TD
 
 ## Latest changes
 
+- 2026-12-25 03:30 UTC: S29 opened: gatekeeper, opus
 - 2026-12-25 03:26 UTC: S28 opened: trial, opus
 - 2026-12-25 03:26 UTC: S27 opened: trial, opus
 - 2026-12-25 03:26 UTC: S26 opened: trial, opus
@@ -124,14 +126,13 @@ flowchart TD
 - 2026-12-25 03:26 UTC: S24 opened: trial, opus
 - 2026-12-25 03:26 UTC: S23 opened: trial, opus
 - 2026-12-25 03:26 UTC: S22 opened: trial, opus
-- 2026-12-25 03:26 UTC: S21 opened: trial, opus
 
 ## The research so far
 
 <details>
 <summary>Topics, findings and reports</summary>
 
-15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 201 helpers have worked on it. At list price the cloud work would have cost $226; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
+15 of 16 topics done, 0 running, 1 paused, 0 waiting. 3796 findings saved, 3621 with the quote found in its source by a script. So far 202 helpers have worked on it. At list price the cloud work would have cost $230; the look-ups done in Claude Duet and the test runs ($14) are not in that. Times are UTC.
 
 | # | Topic | Status | Step | Verified findings | Report | Last change |
 |---|---|---|---|---|---|---|
