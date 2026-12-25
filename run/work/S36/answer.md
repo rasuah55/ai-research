@@ -1,7 +1,7 @@
 # G4: signs that a result falls short, overclaims or costs more than it changes (S36)
 
 ## 1 Answer
-Yes, but no single sign does it. The faults show in different places:
+Yes, but by no single sign:
 
 | Fault | Best sign | Who and when |
 |---|---|---|
