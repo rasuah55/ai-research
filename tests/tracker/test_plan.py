@@ -54,7 +54,7 @@ to_gaps(0); trial(); assert P.load()["steps"]["4"]["is"] == "skip"; zero = count
 
 # 2. what it must refuse
 fresh(); refuse("comes after", "start", "1"); refuse("comes after", "start", "3"); refuse("isn't under way", "open", "1", "fresh draft", "opus"); refuse("for the person", "start", "A5")
-to_gaps(2); refuse("step 2", "gap", "q", "c"); ok("start", "3"); refuse("runs on", "open", "3", "blind team", "opus", "G1"); refuse("no gap", "open", "3", "blind team", "sonnet", "G9")
+to_gaps(2); refuse("step 2", "gap", "q", "c"); ok("start", "3"); refuse("runs on", "open", "3", "blind team", "haiku", "G1"); refuse("no gap", "open", "3", "blind team", "sonnet", "G9")
 sess("3", "blind team", "sonnet", "G1"); refuse("had its", "open", "3", "blind team", "sonnet", "G1"); refuse("building sessions left", "cut", "x")
 first_pass(1); sess("5", "gatekeeper", "opus"); ok("settle", "G1", "a"); ok("done", "5", "x"); ok("done", "A5", "x"); ok("start", "6"); sess("6", "trial", "sonnet"); refuse("one model", "open", "6", "trial", "opus"); refuse("sessions left", "cut", "x"); refuse("not in yet", "done", "6", "x")
 setup(); ok("start", "1"); s = ok("open", "1", "fresh draft", "opus"); refuse("nothing is saved", "in", s); refuse("still working", "revise", "a", "b")

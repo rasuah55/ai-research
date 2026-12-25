@@ -28,7 +28,7 @@
   "A2": {"blind check": {"max": 1, "models": ["haiku", "sonnet", "opus"]}},
   "1": {"fresh draft": {"max": 1, "models": ["opus"], "must": 1}, "building draft": {"max": 1, "models": ["opus"], "must": 1}},
   "2": {"analyst": {"max": 2, "models": ["opus"], "must": 1}, "gatekeeper": {"max": 1, "models": ["opus"], "must": 1}},
-  "3": {"blind team": {"max": 1, "models": ["sonnet"], "must": 1, "per_gap": true, "pass": 1}, "ideas team": {"max": 1, "models": ["sonnet"], "must": 1, "per_gap": true, "pass": 1},
+  "3": {"blind team": {"max": 1, "models": ["sonnet", "opus"], "must": 1, "per_gap": true, "pass": 1}, "ideas team": {"max": 1, "models": ["sonnet", "opus"], "must": 1, "per_gap": true, "pass": 1},
         "second look": {"max": 1, "models": ["opus"], "must": 1, "per_gap": true, "pass": 2}},
   "4": {"analyst": {"max": 1, "models": ["opus"], "must": 1}},
   "5": {"gatekeeper": {"max": 1, "models": ["opus"], "must": 1}},

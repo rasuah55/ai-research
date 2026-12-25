@@ -1,6 +1,6 @@
 {
  "intent": "dccca994240dc3aa",
- "steps_file": "158ee9b7b30f3e15",
+ "steps_file": "1bfd87e7bbab57d8",
  "pass": 1,
  "steps": {
   "A1": {
@@ -28,10 +28,11 @@
    "proof": "Both drafts are saved in run/work/S30 and S31, each with its connections, its design, running code and an answer for all 175 ideas"
   },
   "2": {
-   "is": "on"
+   "is": "done",
+   "proof": "The merged version is picked and checked. The gatekeeper sent it back once; all eight repairs are in, and the coordinator ran its 48 tests and the ten awkward cases again"
   },
   "3": {
-   "is": "no"
+   "is": "on"
   },
   "4": {
    "is": "no"
@@ -105,6 +106,72 @@
    "role": "analyst",
    "model": "opus",
    "gap": null,
+   "pass": 1,
+   "is": "in",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S35",
+   "step": "3",
+   "role": "blind team",
+   "model": "opus",
+   "gap": "G4",
+   "pass": 1,
+   "is": "running",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S36",
+   "step": "3",
+   "role": "ideas team",
+   "model": "opus",
+   "gap": "G4",
+   "pass": 1,
+   "is": "running",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S37",
+   "step": "3",
+   "role": "blind team",
+   "model": "opus",
+   "gap": "G5",
+   "pass": 1,
+   "is": "running",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S38",
+   "step": "3",
+   "role": "ideas team",
+   "model": "opus",
+   "gap": "G5",
+   "pass": 1,
+   "is": "running",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S39",
+   "step": "3",
+   "role": "blind team",
+   "model": "opus",
+   "gap": "G6",
+   "pass": 1,
+   "is": "running",
+   "stops": 0,
+   "saved": ""
+  },
+  {
+   "id": "S40",
+   "step": "3",
+   "role": "ideas team",
+   "model": "opus",
+   "gap": "G6",
    "pass": 1,
    "is": "running",
    "stops": 0,
@@ -548,6 +615,46 @@
   [
    "2026-12-25 04:40",
    "S34 opened: analyst, opus"
+  ],
+  [
+   "2026-12-25 05:02",
+   "S34 handed in"
+  ],
+  [
+   "2026-12-25 05:02",
+   "Step 2 done: The merged version is picked and checked. The gatekeeper sent it back once; all eight repairs are in, and the coordinator ran its 48 tests and the ten awkward cases again"
+  ],
+  [
+   "2026-12-25 05:02",
+   "Plan revised: The teams may run on Opus as well as Sonnet. Because we learned: Each question now covers thirty to fifty ideas and asks for research, analysis and a test, which is mostly judgment. Sonnet still does the look-ups as a helper"
+  ],
+  [
+   "2026-12-25 05:02",
+   "Step 3 started: Teams work on the gaps"
+  ],
+  [
+   "2026-12-25 05:02",
+   "S35 opened: blind team, opus, G4"
+  ],
+  [
+   "2026-12-25 05:02",
+   "S36 opened: ideas team, opus, G4"
+  ],
+  [
+   "2026-12-25 05:02",
+   "S37 opened: blind team, opus, G5"
+  ],
+  [
+   "2026-12-25 05:02",
+   "S38 opened: ideas team, opus, G5"
+  ],
+  [
+   "2026-12-25 05:02",
+   "S39 opened: blind team, opus, G6"
+  ],
+  [
+   "2026-12-25 05:02",
+   "S40 opened: ideas team, opus, G6"
   ]
  ],
  "before": {
