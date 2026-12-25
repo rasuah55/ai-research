@@ -78,7 +78,9 @@ else:
     o={{"after":"","findings":f,"open":[],"cards":[]}}
 print(json.dumps({{"structured_output":o,"total_cost_usd":0}}))''')
     for p in glob.glob(H + "/store/cases/*"): os.remove(p)
-    for name, q in (("bad", False), ("g1", True), ("g2", True), ("g3", True)): json.dump({"person": "blue", "work": "the work " + ("is blue" if q else "GREEN"), "quiet": q}, open(f"{H}/store/cases/{name}.json", "w"))
+    # "again": the same mistake, missed by the look and corrected by the person in the next turn, so not good work
+    for name, q, w in (("bad", False, "GREEN"), ("g1", True, "is blue"), ("g2", True, "is blue"), ("g3", True, "is blue"), ("againxxx-turn-1", True, "GREEN"), ("againxxx-turn-2", True, "is blue")):
+        json.dump({"person": "blue", "work": "the work " + w, "quiet": q}, open(f"{H}/store/cases/{name}.json", "w"))
     return subprocess.run([sys.executable, W, "learn"], capture_output=True, text=True, env=env).stdout
 say("Please always write to me in plain words.", M); stop("ok", M)
 o = week(True); ok("a lesson that alarms on good work stays out", "alarm on good work" in o)

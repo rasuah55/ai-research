@@ -256,7 +256,9 @@ def learn(cfg):
 
 def gate(lesson, case, cases, old, cfg):
     if case not in cases: return "names no saved case"
-    good = [n for n, c in cases.items() if c.get("quiet") and n != case][-6:]
+    turn = lambda n: (n[:8], int((re.findall(r"turn-(\d+)", n) or [0])[0])); last = {}
+    for n in cases: last[n[:8]] = max(last.get(n[:8], 0), turn(n)[1])
+    good = [n for n, c in cases.items() if c.get("quiet") and n != case and turn(n)[1] == last[n[:8]]][-6:]     # nobody came back on these
     if len(good) < 3: return "too few good cases to try it on"
     def found(n, l):
         out = look(cases[n], cfg, l)[0]
