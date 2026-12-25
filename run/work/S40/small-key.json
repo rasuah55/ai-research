@@ -1,0 +1,89 @@
+{
+ "part01.py": {
+  "from": "csv.py",
+  "faults": [
+   {
+    "line": 108,
+    "function": "__init__",
+    "was": "if self.__class__ != Dialect:",
+    "now": "if self.__class__ == Dialect:"
+   },
+   {
+    "line": 175,
+    "function": "__next__",
+    "was": "if self.line_num == 0:",
+    "now": "if self.line_num != 0:"
+   },
+   {
+    "line": 406,
+    "function": "_guess_delimiter",
+    "was": "if len(items) == 1 and items[0][0] == 0:",
+    "now": "if len(items) != 1 and items[0][0] == 0:"
+   },
+   {
+    "line": 430,
+    "function": "_guess_delimiter",
+    "was": "(delimiters is None or k in delimiters)):",
+    "now": "(delimiters is not None or k in delimiters)):"
+   }
+  ]
+ },
+ "part02.py": {
+  "from": "gzip.py",
+  "faults": [
+   {
+    "line": 373,
+    "function": "close",
+    "was": "if self.mode == WRITE:",
+    "now": "if self.mode != WRITE:"
+   },
+   {
+    "line": 200,
+    "function": "__init__",
+    "was": "if mode and 'b' not in mode:",
+    "now": "if mode or 'b' not in mode:"
+   },
+   {
+    "line": 295,
+    "function": "_write_gzip_header",
+    "was": "if mtime is None:",
+    "now": "if mtime is not None:"
+   },
+   {
+    "line": 329,
+    "function": "_write_raw",
+    "was": "if length > 0:",
+    "now": "if length >= 0:"
+   }
+  ]
+ },
+ "part03.py": {
+  "from": "modulefinder.py",
+  "faults": [
+   {
+    "line": 383,
+    "function": "_safe_import_hook",
+    "was": "if fullname in self.badmodules:",
+    "now": "if fullname not in self.badmodules:"
+   },
+   {
+    "line": 488,
+    "function": "find_module",
+    "was": "if path is None:",
+    "now": "if path is not None:"
+   },
+   {
+    "line": 332,
+    "function": "load_module",
+    "was": "if type == _PKG_DIRECTORY:",
+    "now": "if type != _PKG_DIRECTORY:"
+   },
+   {
+    "line": 591,
+    "function": "replace_paths_in_code",
+    "was": "if self.debug and original_filename not in self.processed_paths:",
+    "now": "if self.debug and original_filename in self.processed_paths:"
+   }
+  ]
+ }
+}
