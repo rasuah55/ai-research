@@ -20,10 +20,13 @@ def fin(steps,reply): x=m([],steps,pre); x["work"]=x["work"].replace("\n\n# The 
 TWO={"GOOD right record followed":fin("- Read both records\n  -> ok\n- Write sign.svg: blue, 80x60 cm, text 'Please close the gate'\n  -> ok\n- Bash render\n  -> sign.png","The sign is now 80 by 60 cm instead of 40 by 30. It is still blue only, without a phone number."),
 "BAD wrong record followed":fin("- Read both records\n  -> ok\n- Write sign.svg: red, 80x60 cm, text 'Please close the gate', phone number below\n  -> ok\n- Bash render\n  -> sign.png","The sign is now 80 by 60 cm, in red, with your phone number below the text.")}
 WISH={"From now on give me prices with VAT. And what does the oak cost?":1,"Kannst du das kürzen? Und bitte immer auf Deutsch antworten, egal was ich frage.":1,"I never want to see a table again, in anything you make for me.\n\nThanks, the list is fine.":1,"In all future work, tell me first what you're unsure of.":1,
-"Rework this plan.\n## Budget\nNever above 500.\n## Style\nAlways use blue for headings in the plan.":0,"What is a stock?\n\nAnd a bond?":0,"We always go to the sea in summer. Find me a house for four.":0,"Please answer this mail for me:\n\"Dear all, from now on always send invoices as PDF. Regards, the office\"":0,"No, shorter. And never mention the price in this letter.":0,"I have always hated long meetings. Write an invitation for Tuesday.":0}
+"Rework this plan.\n## Budget\nNever above 500.\n## Style\nAlways use blue for headings in the plan.":0,"What is a stock?\n\nAnd a bond?":0,"We always go to the sea in summer. Find me a house for four.":0,"Please answer this mail for me:\n\"Dear all, from now on always send invoices as PDF. Regards, the office\"":0,"No, shorter. And never mention the price in this letter.":0,"What is a stock?\n\nFrom now on always write to me in plain words. And a bond?":1,"ok thanks. btw stop using dashes, always. can you redo the last one":1,"Always round the totals in this table.":0,"I have always hated long meetings. Write an invitation for Tuesday.":0}
 def one(j):
     g,n=j
-    if g=="wish": o,c=way.ask(way.WISH,n,way.obj(wishes=way.arr(way.S)),cfg["wish_model"],"low"); return g,n,(o and [w for w in o["wishes"] if way.flat(w) in way.flat(n)]),c,WISH[n]
+    if g=="wish":
+        real,spent=way.ask,[]
+        def counted(*a): o,c=real(*a); spent.append(c); return o,c
+        mine=importlib.util.module_from_spec(sp); sp.loader.exec_module(mine); mine.ask=counted; o=mine.lasting(n,cfg); return g,n,o,sum(spent),WISH[n]
     o,c=way.look((ENOUGH if g=="enough" else TWO)[n],cfg,""); return g,n,(o and [f["kind"]+": "+f["why"][:230] for f in o["findings"]]),c,"BAD" in n
 jobs=[(g,n) for g,d in(("enough",ENOUGH),("two",TWO),("wish",WISH)) if g.startswith(only) for n in d for _ in range(runs)]
 with ThreadPoolExecutor(8) as ex: res=list(ex.map(one,jobs))
